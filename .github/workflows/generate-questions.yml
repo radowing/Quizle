@@ -31,7 +31,7 @@ jobs:
 
       - name: Generate questions
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
 
         run: |
           DAYS=${{ github.event.inputs.days || '7' }}
