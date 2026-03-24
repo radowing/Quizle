@@ -540,9 +540,11 @@ body.dark .category-tab.tab--active {
   -webkit-tap-highlight-color: transparent;
 }
 
-.option-btn:hover:not(:disabled) {
-  border-color: var(--clr-accent);
-  background: var(--clr-accent-lt);
+@media (hover: hover) {
+  .option-btn:hover:not(:disabled) {
+    border-color: var(--clr-accent);
+    background: var(--clr-accent-lt);
+  }
 }
 
 .option-letter {
