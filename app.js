@@ -250,7 +250,6 @@ function renderQuestion() {
     grid.appendChild(btn);
   });
 
-  $('btnNext').classList.add('hidden');
   $('questionCard').style.opacity = '1';
 }
 
@@ -279,24 +278,11 @@ function onOptionClick(selectedIdx, correctIdx, clickedBtn) {
   renderProgress();
   saveProgress();
 
-  // Show Next button after delay
+  // AUTO-ADVANCE: Instead of a manual "Next" button, we move to the 
+  // next question or results screen automatically after a short delay.
   setTimeout(() => {
-    $('btnNext').classList.remove('hidden');
-    updateNextButtonLabel();
-  }, 600);
-}
-
-function updateNextButtonLabel() {
-  const isLastQ = state.qIndex === 2;
-  const isLastCat = state.catIndex === 2;
-  const btn = $('btnNext');
-  if (isLastQ && isLastCat) {
-    btn.innerHTML = `See Results <span class="next-arrow">🏆</span>`;
-  } else if (isLastQ) {
-    btn.innerHTML = `Next Category <span class="next-arrow">→</span>`;
-  } else {
-    btn.innerHTML = `Next Question <span class="next-arrow">→</span>`;
-  }
+    onNext();
+  }, 1500);
 }
 
 function onNext() {
@@ -423,6 +409,12 @@ async function copyToClipboard(text) {
 
 // ── INIT ──────────────────────────────────────────────────
 async function init() {
+  // Utility: appending ?reset=1 to the URL clears all quiz progress and refreshes
+  if (window.location.search.includes('reset=1')) {
+    localStorage.clear();
+    window.location.href = window.location.pathname;
+    return;
+  }
   state.todayKey = getTodayKey();
   initTheme();
   renderHeader();
@@ -479,9 +471,6 @@ async function init() {
     renderProgress();
     renderQuestion();
   });
-
-  // Bind next button
-  $('btnNext').addEventListener('click', onNext);
 
   // Bind share button (already-played)
   $('btnShareAgain').addEventListener('click', () => {
