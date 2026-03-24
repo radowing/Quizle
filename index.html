@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quizle – Daily Quiz Challenge</title>
+  <meta name="description"
+    content="A Wordle-style daily trivia quiz. Answer 9 questions across 3 categories every day and share your results!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ─── HEADER ─────────────────────────────────────────────────────────── -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-text">Quizle</span>
+      </div>
+      <div class="header-meta">
+        <div class="date-badge" id="dateBadge"></div>
+        <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
+          <span id="themeIcon">◑</span>
+        </button>
+        <div class="streak-badge" id="streakBadge" title="Current streak">
+          <span class="streak-label">streak</span>
+          <span class="streak-count" id="streakCount">0</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ─── MAIN CONTENT ──────────────────────────────────────────────────── -->
+  <main class="main-content">
+
+    <!-- ── LOADING SCREEN ─────────────────────────────────────────────── -->
+    <div id="screenLoading" class="screen screen--active">
+      <div class="loading-spinner"></div>
+      <p class="loading-text">Loading today's quiz…</p>
+    </div>
+
+    <!-- ── ALREADY PLAYED SCREEN ──────────────────────────────────────── -->
+    <div id="screenAlreadyPlayed" class="screen">
+      <div class="card glass-card already-played-card">
+        <div class="already-played-icon">✓</div>
+        <h1 class="already-played-title">You're done for today!</h1>
+        <p class="already-played-sub">Come back tomorrow for a fresh set of questions.</p>
+        <div class="score-summary" id="alreadyPlayedScore"></div>
+        <div class="emoji-grid-display" id="alreadyPlayedEmoji"></div>
+        <button class="btn btn--primary" id="btnShareAgain">
+          <span class="btn-icon">📋</span> Share Results
+        </button>
+        <p class="next-quiz-timer">Next quiz in: <strong id="nextQuizCountdown"></strong></p>
+      </div>
+    </div>
+
+    <!-- ── INTRO / START SCREEN ────────────────────────────────────────── -->
+    <div id="screenIntro" class="screen">
+      <div class="card glass-card intro-card">
+
+        <h1 class="intro-title">Quizle</h1>
+        <p class="intro-sub">9 questions · 3 categories · 1 chance per day</p>
+        <div class="intro-categories" id="introCategoryPreview"></div>
+        <button class="btn btn--primary btn--large" id="btnStartQuiz">
+          <span class="btn-icon">▶</span> Start Today's Quiz
+        </button>
+        <p class="intro-hint">Answer one category at a time. No going back!</p>
+      </div>
+    </div>
+
+    <!-- ── GAME SCREEN ─────────────────────────────────────────────────── -->
+    <div id="screenGame" class="screen">
+      <!-- Progress bar across all 9 questions -->
+      <div class="progress-container">
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <span class="progress-label" id="progressLabel">0 / 9</span>
+      </div>
+
+      <!-- Category header -->
+      <div class="category-header" id="categoryHeader">
+        <div class="category-tabs" id="categoryTabs"></div>
+      </div>
+
+      <!-- Current category banner -->
+      <div class="category-banner" id="categoryBanner">
+        <span class="category-emoji" id="catEmoji"></span>
+        <div class="category-info">
+          <span class="category-name" id="catName"></span>
+          <span class="category-qcount" id="catQCount"></span>
+        </div>
+      </div>
+
+      <!-- Question card -->
+      <div class="card glass-card question-card" id="questionCard">
+        <div class="question-number" id="questionNumber"></div>
+        <p class="question-text" id="questionText"></p>
+        <div class="options-grid" id="optionsGrid"></div>
+        <button class="btn btn--ghost next-btn hidden" id="btnNext">
+          Next <span class="next-arrow">→</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ── RESULTS SCREEN ──────────────────────────────────────────────── -->
+    <div id="screenResults" class="screen">
+      <div class="card glass-card results-card">
+        <div class="results-header">
+          <div class="results-trophy" id="resultsTrophy"></div>
+          <h1 class="results-title">Today's Results</h1>
+          <div class="results-score" id="resultsScore"></div>
+        </div>
+
+        <div class="results-categories" id="resultsCategories"></div>
+
+        <div class="emoji-block" id="emojiBlock">
+          <pre class="emoji-text" id="emojiText"></pre>
+        </div>
+
+        <div class="results-actions">
+          <button class="btn btn--primary" id="btnCopyShare">
+            <span class="btn-icon">📋</span> Copy to Clipboard
+          </button>
+        </div>
+
+        <p class="results-comeback">Come back tomorrow for a new challenge!</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ─── TOAST NOTIFICATION ────────────────────────────────────────────── -->
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
