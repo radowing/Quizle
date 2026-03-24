@@ -161,7 +161,7 @@ function buildEmojiText() {
   });
 
   lines.push(`Score: ${correct}/9`);
-  lines.push('Play at quizle.vercel.app');
+  lines.push('Play at quizle-rho.vercel.app');
   return lines.join('\n');
 }
 
@@ -343,7 +343,7 @@ function renderResults() {
         <span>${cat.name}</span>
       </div>
       <div class="result-cat-dots">${dotsHtml}</div>
-      <span style="font-size:0.8rem;color:var(--clr-text-muted);font-weight:600">${cc}/3</span>`;
+      <span style="font-size:0.8rem;color:var(--clr-text-muted);font-weight:600;justify-self:end;text-align:right">${cc}/3</span>`;
     catEl.appendChild(row);
   });
 
@@ -391,13 +391,22 @@ function updateCountdown() {
     `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
 }
 
-// ── COPY TO CLIPBOARD ─────────────────────────────────────
-async function copyToClipboard(text) {
+// ── SHARE / COPY ──────────────────────────────────────────
+async function shareResults(text) {
+  if (navigator.share) {
+    try {
+      await navigator.share({ text });
+      return; // native share sheet handled it
+    } catch (e) {
+      if (e.name === 'AbortError') return; // user cancelled — do nothing
+      // Other error: fall through to clipboard
+    }
+  }
+  // Clipboard fallback (desktop / unsupported browsers)
   try {
     await navigator.clipboard.writeText(text);
     showToast('Copied to clipboard! 🎉');
   } catch {
-    // Fallback for non-secure contexts
     const ta = document.createElement('textarea');
     ta.value = text; ta.style.cssText = 'position:fixed;opacity:0';
     document.body.appendChild(ta);
@@ -474,12 +483,12 @@ async function init() {
 
   // Bind share button (already-played)
   $('btnShareAgain').addEventListener('click', () => {
-    copyToClipboard(buildEmojiText());
+    shareResults(buildEmojiText());
   });
 
   // Bind copy button (results)
   $('btnCopyShare').addEventListener('click', () => {
-    copyToClipboard(buildEmojiText());
+    shareResults(buildEmojiText());
   });
 }
 

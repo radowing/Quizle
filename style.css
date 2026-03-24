@@ -661,43 +661,57 @@ body.dark .category-tab.tab--active {
 
 /* ── RESULTS SCREEN ────────────────────────────────────── */
 .results-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
+  gap: 20px;
+  padding: 28px 24px;
+}
+
+.results-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
 }
 
 .results-trophy {
   font-size: 2rem;
-  margin-bottom: 12px;
   color: var(--clr-accent);
+  line-height: 1;
 }
 
 .results-title {
   font-size: 1.4rem;
   font-weight: 800;
-  margin-bottom: 8px;
+  letter-spacing: -0.02em;
 }
 
 .results-score {
-  font-size: 2.2rem;
+  font-size: 2.4rem;
   font-weight: 900;
   color: var(--clr-accent);
-  margin-bottom: 24px;
+  letter-spacing: -0.03em;
+  line-height: 1;
 }
 
 .results-categories {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  margin-bottom: 20px;
+  width: 100%;
 }
 
 .result-category-row {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
   background: var(--clr-bg);
   border: 1px solid var(--clr-border);
   border-radius: var(--radius-md);
-  padding: 10px 14px;
+  padding: 12px 16px;
 }
 
 .result-cat-label {
@@ -711,6 +725,7 @@ body.dark .category-tab.tab--active {
 .result-cat-dots {
   display: flex;
   gap: 4px;
+  justify-self: center;
 }
 
 .result-dot {
@@ -728,9 +743,9 @@ body.dark .category-tab.tab--active {
   background: var(--clr-bg);
   border: 1px solid var(--clr-border);
   border-radius: var(--radius-md);
-  padding: 16px;
-  margin-bottom: 20px;
-  text-align: left;
+  padding: 16px 20px;
+  width: 100%;
+  text-align: center;
 }
 
 .emoji-text {
@@ -739,12 +754,14 @@ body.dark .category-tab.tab--active {
   color: var(--clr-text-muted);
   white-space: pre;
   line-height: 1.9;
+  display: inline-block;
+  text-align: left;
 }
 
 .results-actions {
   display: flex;
   justify-content: center;
-  margin-bottom: 14px;
+  width: 100%;
 }
 
 .results-comeback {
