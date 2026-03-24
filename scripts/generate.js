@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /**
- * Quizle – Question Generator (Google Gemini / AI Studio)
+ * Quizle – Question Generator (OpenAI)
  * Generates new daily quiz entries and appends them to questions.json
  *
  * Usage:
- *   GEMINI_API_KEY=AIza... node scripts/generate.js [--days=N]
+ *   OPENAI_API_KEY=sk-... node scripts/generate.js [--days=N]
  *
  * Default: generates 7 new days of questions.
  */
@@ -39,11 +39,10 @@ const CATEGORIES = [
 ];
 
 const QUESTIONS_FILE = path.join(__dirname, '..', 'questions.json');
-const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-const GEMINI_MODEL = 'gemini-2.0-flash';
+const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
 
-if (!GEMINI_API_KEY) {
-    console.error('❌  GEMINI_API_KEY environment variable is not set.');
+if (!OPENAI_API_KEY) {
+    console.error('❌  OPENAI_API_KEY environment variable is not set.');
     process.exit(1);
 }
 
@@ -52,19 +51,25 @@ function pickRandom(arr, n) {
     return [...arr].sort(() => Math.random() - 0.5).slice(0, n);
 }
 
-function callGemini(prompt) {
-    return new Promise((resolve, reject) => {
-        const body = JSON.stringify({
-            contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: { responseMimeType: 'application/json' },
-        });
+async function callOpenAI(prompt, retries = 3) {
+    const body = JSON.stringify({
+        model: 'gpt-4o-mini',
+        messages: [
+            { role: 'system', content: 'You are a trivia question writer. Always respond with valid JSON only.' },
+            { role: 'user', content: prompt },
+        ],
+        temperature: 0.9,
+        response_format: { type: 'json_object' },
+    });
 
+    return new Promise((resolve, reject) => {
         const options = {
-            hostname: 'generativelanguage.googleapis.com',
-            path: `/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`,
+            hostname: 'api.openai.com',
+            path: '/v1/chat/completions',
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
+                'Authorization': `Bearer ${OPENAI_API_KEY}`,
                 'Content-Length': Buffer.byteLength(body),
             },
         };
@@ -72,11 +77,21 @@ function callGemini(prompt) {
         const req = https.request(options, (res) => {
             let data = '';
             res.on('data', chunk => { data += chunk; });
-            res.on('end', () => {
+            res.on('end', async () => {
                 try {
                     const parsed = JSON.parse(data);
-                    if (parsed.error) return reject(new Error(parsed.error.message));
-                    resolve(parsed.candidates[0].content.parts[0].text);
+                    if (parsed.error) {
+                        const msg = parsed.error.message ?? 'Unknown error';
+                        const isRateLimit = parsed.error.type === 'requests' || msg.includes('Rate limit');
+                        if (isRateLimit && retries > 0) {
+                            const wait = (4 - retries) * 10000 + 5000;
+                            console.log(`  ⏳  Rate limited — retrying in ${Math.round(wait / 1000)}s... (${retries} left)`);
+                            await new Promise(r => setTimeout(r, wait));
+                            return callOpenAI(prompt, retries - 1).then(resolve).catch(reject);
+                        }
+                        return reject(new Error(msg));
+                    }
+                    resolve(parsed.choices[0].message.content);
                 } catch (e) { reject(e); }
             });
         });
@@ -115,7 +130,7 @@ Return ONLY valid JSON in this exact structure:
   ]
 }`;
 
-    const text = await callGemini(prompt);
+    const text = await callOpenAI(prompt);
     const parsed = JSON.parse(text);
 
     // Ensure emojis match our master list
@@ -153,7 +168,7 @@ async function main() {
 
         // Small delay between requests
         if (i < DAYS_TO_GENERATE - 1) {
-            await new Promise(r => setTimeout(r, 800));
+            await new Promise(r => setTimeout(r, 1000));
         }
     }
 
