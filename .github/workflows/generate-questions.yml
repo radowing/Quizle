@@ -31,7 +31,7 @@ jobs:
 
       - name: Generate questions
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           DAYS=${{ github.event.inputs.days || '7' }}
           echo "Generating $DAYS day(s) of questions..."

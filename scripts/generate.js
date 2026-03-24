@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /**
- * Quizle – Question Generator
- * Uses OpenAI API to generate new daily quiz entries and appends them to questions.json
+ * Quizle – Question Generator (Google Gemini / AI Studio)
+ * Generates new daily quiz entries and appends them to questions.json
  *
  * Usage:
- *   OPENAI_API_KEY=sk-... node scripts/generate.js [--days N]
+ *   GEMINI_API_KEY=AIza... node scripts/generate.js [--days=N]
  *
  * Default: generates 7 new days of questions.
  */
@@ -39,35 +39,32 @@ const CATEGORIES = [
 ];
 
 const QUESTIONS_FILE = path.join(__dirname, '..', 'questions.json');
-const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
+const GEMINI_MODEL = 'gemini-2.0-flash';
 
-if (!OPENAI_API_KEY) {
-    console.error('❌  OPENAI_API_KEY environment variable is not set.');
+if (!GEMINI_API_KEY) {
+    console.error('❌  GEMINI_API_KEY environment variable is not set.');
     process.exit(1);
 }
 
 // ── HELPERS ───────────────────────────────────────────────
 function pickRandom(arr, n) {
-    const copy = [...arr].sort(() => Math.random() - 0.5);
-    return copy.slice(0, n);
+    return [...arr].sort(() => Math.random() - 0.5).slice(0, n);
 }
 
-function callOpenAI(messages) {
+function callGemini(prompt) {
     return new Promise((resolve, reject) => {
         const body = JSON.stringify({
-            model: 'gpt-4o-mini',
-            messages,
-            temperature: 0.9,
-            response_format: { type: 'json_object' },
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: { responseMimeType: 'application/json' },
         });
 
         const options = {
-            hostname: 'api.openai.com',
-            path: '/v1/chat/completions',
+            hostname: 'generativelanguage.googleapis.com',
+            path: `/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`,
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
-                'Authorization': `Bearer ${OPENAI_API_KEY}`,
                 'Content-Length': Buffer.byteLength(body),
             },
         };
@@ -79,7 +76,7 @@ function callOpenAI(messages) {
                 try {
                     const parsed = JSON.parse(data);
                     if (parsed.error) return reject(new Error(parsed.error.message));
-                    resolve(parsed.choices[0].message.content);
+                    resolve(parsed.candidates[0].content.parts[0].text);
                 } catch (e) { reject(e); }
             });
         });
@@ -91,20 +88,17 @@ function callOpenAI(messages) {
 }
 
 async function generateDay(categories) {
-    const categoryList = categories
-        .map(c => `"${c.name}"`)
-        .join(', ');
+    const categoryList = categories.map(c => `"${c.name}"`).join(', ');
 
-    const prompt = `Generate a daily trivia quiz for Quizle. 
+    const prompt = `Generate a daily trivia quiz for Quizle.
 The quiz has exactly 3 categories today: ${categoryList}.
 For each category, create exactly 3 multiple-choice questions.
 
 Rules:
-- Each question must have exactly 4 options labeled 0-3.
+- Each question must have exactly 4 options.
 - "answer" is the index (0-3) of the correct option.
-- Questions should be factual, clear, and varied in difficulty.
-- Do NOT repeat questions that are too obvious (e.g. "What color is the sky?").
-- Mix easy, medium, and hard questions within each category.
+- Questions should be factual, clear, and varied in difficulty (easy, medium, hard).
+- Avoid overly obvious questions.
 
 Return ONLY valid JSON in this exact structure:
 {
@@ -113,22 +107,18 @@ Return ONLY valid JSON in this exact structure:
       "name": "Category Name",
       "emoji": "emoji",
       "questions": [
-        { "q": "Question text?", "options": ["A", "B", "C", "D"], "answer": 0 },
-        { "q": "Question text?", "options": ["A", "B", "C", "D"], "answer": 2 },
-        { "q": "Question text?", "options": ["A", "B", "C", "D"], "answer": 1 }
+        { "q": "Question?", "options": ["A", "B", "C", "D"], "answer": 0 },
+        { "q": "Question?", "options": ["A", "B", "C", "D"], "answer": 2 },
+        { "q": "Question?", "options": ["A", "B", "C", "D"], "answer": 1 }
       ]
     }
   ]
 }`;
 
-    const content = await callOpenAI([
-        { role: 'system', content: 'You are a trivia question writer. Always respond with valid JSON only.' },
-        { role: 'user', content: prompt },
-    ]);
+    const text = await callGemini(prompt);
+    const parsed = JSON.parse(text);
 
-    const parsed = JSON.parse(content);
-
-    // Attach correct emojis from our master list
+    // Ensure emojis match our master list
     parsed.categories = parsed.categories.map(cat => {
         const found = categories.find(c => c.name === cat.name);
         return { ...cat, emoji: found?.emoji ?? cat.emoji };
@@ -141,7 +131,6 @@ Return ONLY valid JSON in this exact structure:
 async function main() {
     console.log(`🎯  Generating ${DAYS_TO_GENERATE} new day(s) of questions…\n`);
 
-    // Load existing data
     let existing = { days: [] };
     if (fs.existsSync(QUESTIONS_FILE)) {
         existing = JSON.parse(fs.readFileSync(QUESTIONS_FILE, 'utf8'));
@@ -162,13 +151,12 @@ async function main() {
             process.exit(1);
         }
 
-        // Small delay to respect rate limits
+        // Small delay between requests
         if (i < DAYS_TO_GENERATE - 1) {
-            await new Promise(r => setTimeout(r, 1000));
+            await new Promise(r => setTimeout(r, 800));
         }
     }
 
-    // Append new days
     existing.days = [...existing.days, ...newDays];
     fs.writeFileSync(QUESTIONS_FILE, JSON.stringify(existing, null, 2), 'utf8');
 
