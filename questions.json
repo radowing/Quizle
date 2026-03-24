@@ -1679,6 +1679,1462 @@
                     ]
                 }
             ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Nature & Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Which animal has the longest lifespan?",
+                            "options": [
+                                "Tortoise",
+                                "Greenland Shark",
+                                "Bowhead Whale",
+                                "Ocean Quahog Clam"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "How many eyes does a bee have?",
+                            "options": [
+                                "2",
+                                "3",
+                                "4",
+                                "5"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the only mammal capable of true flight?",
+                            "options": [
+                                "Flying Squirrel",
+                                "Sugar Glider",
+                                "Bat",
+                                "Colugo"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which Renaissance artist sculpted 'David'?",
+                            "options": [
+                                "Donatello",
+                                "Raphael",
+                                "Michelangelo",
+                                "Bernini"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The Prado museum is located in which city?",
+                            "options": [
+                                "Lisbon",
+                                "Barcelona",
+                                "Madrid",
+                                "Seville"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What literary technique involves giving human traits to non-human things?",
+                            "options": [
+                                "Metaphor",
+                                "Simile",
+                                "Personification",
+                                "Alliteration"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What does 'GPU' stand for?",
+                            "options": [
+                                "General Processing Unit",
+                                "Graphics Processing Unit",
+                                "Global Processing Unit",
+                                "Graphical Power Unit"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which company developed the Swift programming language?",
+                            "options": [
+                                "Google",
+                                "Microsoft",
+                                "Apple",
+                                "Meta"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the world's most visited website?",
+                            "options": [
+                                "Facebook",
+                                "YouTube",
+                                "Google",
+                                "Wikipedia"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "In Hindu mythology, who is the god of destruction?",
+                            "options": [
+                                "Brahma",
+                                "Vishnu",
+                                "Shiva",
+                                "Indra"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was the name of Achilles' best friend in Greek mythology?",
+                            "options": [
+                                "Odysseus",
+                                "Ajax",
+                                "Patroclus",
+                                "Diomedes"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Aztec mythology, who is the feathered serpent god?",
+                            "options": [
+                                "Huitzilopochtli",
+                                "Quetzalcoatl",
+                                "Tlaloc",
+                                "Tezcatlipoca"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is the capital city of Brazil?",
+                            "options": [
+                                "Rio de Janeiro",
+                                "São Paulo",
+                                "Brasília",
+                                "Salvador"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many time zones does Russia span?",
+                            "options": [
+                                "9",
+                                "10",
+                                "11",
+                                "12"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the currency of Japan?",
+                            "options": [
+                                "Won",
+                                "Yuan",
+                                "Yen",
+                                "Baht"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Which athlete has won the most Olympic gold medals?",
+                            "options": [
+                                "Carl Lewis",
+                                "Usain Bolt",
+                                "Michael Phelps",
+                                "Larisa Latynina"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the standard distance of a marathon?",
+                            "options": [
+                                "40 km",
+                                "41.195 km",
+                                "42.195 km",
+                                "43 km"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In cricket, how many players are in a team?",
+                            "options": [
+                                "9",
+                                "10",
+                                "11",
+                                "12"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Who wrote 'A Brief History of Time'?",
+                            "options": [
+                                "Carl Sagan",
+                                "Neil deGrasse Tyson",
+                                "Stephen Hawking",
+                                "Richard Feynman"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which artist had a famous rivalry with Pablo Picasso?",
+                            "options": [
+                                "Henri Matisse",
+                                "Salvador Dalí",
+                                "Marc Chagall",
+                                "Georges Braque"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who was the first female Prime Minister of the United Kingdom?",
+                            "options": [
+                                "Theresa May",
+                                "Margaret Thatcher",
+                                "Elizabeth II",
+                                "Nicola Sturgeon"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Which director made 'Pulp Fiction'?",
+                            "options": [
+                                "Martin Scorsese",
+                                "Quentin Tarantino",
+                                "Oliver Stone",
+                                "David Fincher"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of the toy cowboy in 'Toy Story'?",
+                            "options": [
+                                "Buzz",
+                                "Rex",
+                                "Woody",
+                                "Hamm"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In which film does Keanu Reeves play Neo?",
+                            "options": [
+                                "John Wick",
+                                "Speed",
+                                "The Matrix",
+                                "Constantine"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which is the only country that borders both the North Sea and the Baltic Sea?",
+                            "options": [
+                                "Netherlands",
+                                "Denmark",
+                                "Germany",
+                                "Sweden"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the deepest lake in the world?",
+                            "options": [
+                                "Lake Superior",
+                                "Lake Titicaca",
+                                "Lake Baikal",
+                                "Caspian Sea"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The island of Greenland belongs to which country?",
+                            "options": [
+                                "Iceland",
+                                "Norway",
+                                "Canada",
+                                "Denmark"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the rarest blood type?",
+                            "options": [
+                                "A-",
+                                "B-",
+                                "AB-",
+                                "O-"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What part of the brain controls balance?",
+                            "options": [
+                                "Cerebrum",
+                                "Cerebellum",
+                                "Medulla",
+                                "Hypothalamus"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the half-life of Carbon-14?",
+                            "options": [
+                                "1,730 years",
+                                "5,730 years",
+                                "10,000 years",
+                                "57,300 years"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which country does the musical genre 'Flamenco' originate from?",
+                            "options": [
+                                "Portugal",
+                                "Italy",
+                                "Mexico",
+                                "Spain"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who composed 'The Four Seasons'?",
+                            "options": [
+                                "Bach",
+                                "Mozart",
+                                "Vivaldi",
+                                "Beethoven"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the highest male singing voice called?",
+                            "options": [
+                                "Tenor",
+                                "Baritone",
+                                "Countertenor",
+                                "Bass"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "In 'The Simpsons', what is the name of Homer's boss?",
+                            "options": [
+                                "Ned Flanders",
+                                "Chief Wiggum",
+                                "Montgomery Burns",
+                                "Apu"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which show features a chemistry teacher turned drug lord?",
+                            "options": [
+                                "Dexter",
+                                "Breaking Bad",
+                                "Narcos",
+                                "Ozark"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of the coffee shop in 'Friends'?",
+                            "options": [
+                                "The Perky Cup",
+                                "Coffee Bean",
+                                "Central Perk",
+                                "Java Joe's"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Who was Julius Caesar's adopted son and heir?",
+                            "options": [
+                                "Mark Antony",
+                                "Brutus",
+                                "Octavian",
+                                "Cicero"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In which century did the Renaissance begin?",
+                            "options": [
+                                "13th",
+                                "14th",
+                                "15th",
+                                "16th"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "The Meiji Restoration of 1868 modernized which country?",
+                            "options": [
+                                "China",
+                                "Korea",
+                                "Japan",
+                                "Vietnam"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Food & Drinks",
+                    "emoji": "🍕",
+                    "questions": [
+                        {
+                            "q": "Which country invented champagne?",
+                            "options": [
+                                "Italy",
+                                "Spain",
+                                "Germany",
+                                "France"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the main ingredient in a traditional paella?",
+                            "options": [
+                                "Pasta",
+                                "Barley",
+                                "Rice",
+                                "Couscous"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Kimchi is a traditional dish from which country?",
+                            "options": [
+                                "China",
+                                "Japan",
+                                "Korea",
+                                "Vietnam"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Nature & Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Which is the only continent with no native ant species?",
+                            "options": [
+                                "Greenland",
+                                "Iceland",
+                                "Antarctica",
+                                "Arctic"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How long is an elephant's gestation period?",
+                            "options": [
+                                "12 months",
+                                "16 months",
+                                "22 months",
+                                "26 months"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What colour is a polar bear's skin?",
+                            "options": [
+                                "White",
+                                "Pink",
+                                "Black",
+                                "Grey"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which country has the most official languages?",
+                            "options": [
+                                "India",
+                                "Switzerland",
+                                "South Africa",
+                                "Bolivia"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the capital of New Zealand?",
+                            "options": [
+                                "Auckland",
+                                "Christchurch",
+                                "Wellington",
+                                "Hamilton"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which two countries share the longest land border?",
+                            "options": [
+                                "USA & Mexico",
+                                "Russia & China",
+                                "USA & Canada",
+                                "Brazil & Argentina"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What year was the first iPhone released?",
+                            "options": [
+                                "2005",
+                                "2006",
+                                "2007",
+                                "2008"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which programming language is most used for web front-end development?",
+                            "options": [
+                                "Python",
+                                "Java",
+                                "JavaScript",
+                                "C#"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What does 'VPN' stand for?",
+                            "options": [
+                                "Virtual Private Network",
+                                "Virtual Public Node",
+                                "Verified Private Network",
+                                "Variable Protocol Node"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Who wrote 'Pride and Prejudice'?",
+                            "options": [
+                                "Charlotte Brontë",
+                                "Mary Shelley",
+                                "Jane Austen",
+                                "George Eliot"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of the longest epic poem in world literature?",
+                            "options": [
+                                "Iliad",
+                                "Mahabharata",
+                                "Aeneid",
+                                "Odyssey"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "The ballet 'Swan Lake' was composed by whom?",
+                            "options": [
+                                "Stravinsky",
+                                "Prokofiev",
+                                "Tchaikovsky",
+                                "Chopin"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Which country invented the game of rugby?",
+                            "options": [
+                                "Australia",
+                                "New Zealand",
+                                "England",
+                                "Ireland"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many players are on a volleyball team on the court?",
+                            "options": [
+                                "5",
+                                "6",
+                                "7",
+                                "8"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In F1, which team has won the most Constructors' Championships?",
+                            "options": [
+                                "McLaren",
+                                "Williams",
+                                "Ferrari",
+                                "Mercedes"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "What is the name of the three-headed dog guarding the underworld in Greek mythology?",
+                            "options": [
+                                "Argos",
+                                "Chimera",
+                                "Cerberus",
+                                "Orthrus"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Norse mythology, what is the name of the ship made from dead men's nails?",
+                            "options": [
+                                "Sleipnir",
+                                "Naglfar",
+                                "Skidbladnir",
+                                "Draugen"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which Greek hero killed the Minotaur?",
+                            "options": [
+                                "Hercules",
+                                "Perseus",
+                                "Theseus",
+                                "Achilles"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Who invented the World Wide Web?",
+                            "options": [
+                                "Bill Gates",
+                                "Steve Jobs",
+                                "Tim Berners-Lee",
+                                "Vint Cerf"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Nelson Mandela was imprisoned on which island?",
+                            "options": [
+                                "Alcatraz",
+                                "Robben Island",
+                                "Devil's Island",
+                                "Elba"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which author created the detective Sherlock Holmes?",
+                            "options": [
+                                "Agatha Christie",
+                                "G.K. Chesterton",
+                                "Arthur Conan Doyle",
+                                "Edgar Allan Poe"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Which film won Best Picture at the 2020 Oscars?",
+                            "options": [
+                                "1917",
+                                "Joker",
+                                "Parasite",
+                                "The Irishman"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of the fictional country in 'Black Panther'?",
+                            "options": [
+                                "Zamunda",
+                                "Genosha",
+                                "Wakanda",
+                                "Latveria"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Cate Blanchett won an Oscar for playing which character?",
+                            "options": [
+                                "Galadriel",
+                                "Katharine Hepburn",
+                                "Hela",
+                                "Lydia Tár"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "The Spanish Armada was defeated in which year?",
+                            "options": [
+                                "1566",
+                                "1578",
+                                "1588",
+                                "1598"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who was the first emperor of China?",
+                            "options": [
+                                "Liu Bang",
+                                "Qin Shi Huang",
+                                "Wu Zetian",
+                                "Kublai Khan"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In which city was Archduke Franz Ferdinand assassinated, triggering WWI?",
+                            "options": [
+                                "Vienna",
+                                "Prague",
+                                "Sarajevo",
+                                "Belgrade"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the name of the force that keeps electrons bound to the nucleus?",
+                            "options": [
+                                "Gravity",
+                                "Weak nuclear",
+                                "Strong nuclear",
+                                "Electromagnetic"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which gas makes up the majority of the Sun?",
+                            "options": [
+                                "Oxygen",
+                                "Helium",
+                                "Hydrogen",
+                                "Neon"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the unit of electrical resistance?",
+                            "options": [
+                                "Ampere",
+                                "Volt",
+                                "Ohm",
+                                "Watt"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "What nationality was Frédéric Chopin?",
+                            "options": [
+                                "French",
+                                "German",
+                                "Polish",
+                                "Czech"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which singer is known as the 'Queen of Soul'?",
+                            "options": [
+                                "Tina Turner",
+                                "Diana Ross",
+                                "Aretha Franklin",
+                                "Whitney Houston"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many symphonies did Beethoven compose?",
+                            "options": [
+                                "7",
+                                "8",
+                                "9",
+                                "10"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is the chemical symbol for silver?",
+                            "options": [
+                                "Si",
+                                "Ag",
+                                "Au",
+                                "Sn"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "How many faces does a cube have?",
+                            "options": [
+                                "4",
+                                "5",
+                                "6",
+                                "8"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which planet is closest to the Sun?",
+                            "options": [
+                                "Venus",
+                                "Earth",
+                                "Mars",
+                                "Mercury"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Food & Drinks",
+                    "emoji": "🍕",
+                    "questions": [
+                        {
+                            "q": "What type of pasta is shaped like small rice grains?",
+                            "options": [
+                                "Orzo",
+                                "Farfalle",
+                                "Ditalini",
+                                "Conchiglie"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which country is the largest producer of wine?",
+                            "options": [
+                                "France",
+                                "Spain",
+                                "Italy",
+                                "United States"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the primary ingredient in the Japanese dish 'miso soup'?",
+                            "options": [
+                                "Soy sauce",
+                                "Dashi stock",
+                                "Fermented soybean paste",
+                                "Tofu"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "In 'Sherlock' (BBC), who plays the title role?",
+                            "options": [
+                                "Benedict Cumberbatch",
+                                "Tom Hiddleston",
+                                "Eddie Redmayne",
+                                "Andrew Scott"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which show is set in the fictional Westeros?",
+                            "options": [
+                                "The Witcher",
+                                "House of the Dragon",
+                                "Game of Thrones",
+                                "Both B and C"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is Walter White's occupation before becoming a drug lord?",
+                            "options": [
+                                "Engineer",
+                                "Chemistry Teacher",
+                                "Pharmacist",
+                                "Doctor"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Nature & Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Which gas do plants absorb from the atmosphere?",
+                            "options": [
+                                "Oxygen",
+                                "Nitrogen",
+                                "Carbon Dioxide",
+                                "Hydrogen"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the largest species of penguin?",
+                            "options": [
+                                "Adelie",
+                                "King",
+                                "Emperor",
+                                "Gentoo"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many chambers does a human heart have?",
+                            "options": [
+                                "2",
+                                "3",
+                                "4",
+                                "5"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which country has the most pyramids?",
+                            "options": [
+                                "Egypt",
+                                "Mexico",
+                                "Peru",
+                                "Sudan"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the capital of South Korea?",
+                            "options": [
+                                "Busan",
+                                "Incheon",
+                                "Seoul",
+                                "Daegu"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Lake Titicaca sits on the border of which two countries?",
+                            "options": [
+                                "Chile and Bolivia",
+                                "Bolivia and Peru",
+                                "Peru and Ecuador",
+                                "Ecuador and Colombia"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What is the name of Elon Musk's rocket company?",
+                            "options": [
+                                "Blue Origin",
+                                "Virgin Galactic",
+                                "SpaceX",
+                                "Rocket Lab"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which company created the ChatGPT AI?",
+                            "options": [
+                                "Google",
+                                "Meta",
+                                "OpenAI",
+                                "Microsoft"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What does 'RAM' stand for in computing?",
+                            "options": [
+                                "Rapid Access Memory",
+                                "Random Access Memory",
+                                "Read-only Addressable Memory",
+                                "Reconfigurable Array Module"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Who developed the polio vaccine?",
+                            "options": [
+                                "Alexander Fleming",
+                                "Jonas Salk",
+                                "Louis Pasteur",
+                                "Robert Koch"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which architect designed the Guggenheim Museum in Bilbao?",
+                            "options": [
+                                "Norman Foster",
+                                "Renzo Piano",
+                                "Frank Gehry",
+                                "Zaha Hadid"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In which city was Napoleon Bonaparte born?",
+                            "options": [
+                                "Paris",
+                                "Marseille",
+                                "Ajaccio",
+                                "Lyon"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Which ancient civilization built Machu Picchu?",
+                            "options": [
+                                "Maya",
+                                "Aztec",
+                                "Inca",
+                                "Olmec"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In which decade was the United Nations founded?",
+                            "options": [
+                                "1930s",
+                                "1940s",
+                                "1950s",
+                                "1960s"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What was the name of the first space station?",
+                            "options": [
+                                "Mir",
+                                "Salyut 1",
+                                "Skylab",
+                                "ISS"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "In which city is the Uffizi Gallery located?",
+                            "options": [
+                                "Rome",
+                                "Venice",
+                                "Florence",
+                                "Milan"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who wrote 'One Hundred Years of Solitude'?",
+                            "options": [
+                                "Mario Vargas Llosa",
+                                "Pablo Neruda",
+                                "Jorge Luis Borges",
+                                "Gabriel García Márquez"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What art movement did Claude Monet belong to?",
+                            "options": [
+                                "Cubism",
+                                "Expressionism",
+                                "Impressionism",
+                                "Surrealism"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Which player has scored the most goals in UEFA Champions League history?",
+                            "options": [
+                                "Lionel Messi",
+                                "Robert Lewandowski",
+                                "Cristiano Ronaldo",
+                                "Raúl"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How long is an Olympic swimming pool in meters?",
+                            "options": [
+                                "25m",
+                                "50m",
+                                "75m",
+                                "100m"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In which sport is a 'birdie' a score of one under par?",
+                            "options": [
+                                "Tennis",
+                                "Badminton",
+                                "Golf",
+                                "Squash"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What does a seismograph measure?",
+                            "options": [
+                                "Wind speed",
+                                "Tidal waves",
+                                "Earthquakes",
+                                "Magnetic fields"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which vitamin does sunlight help the body produce?",
+                            "options": [
+                                "Vitamin A",
+                                "Vitamin B12",
+                                "Vitamin C",
+                                "Vitamin D"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the name of the nearest star to Earth (besides the Sun)?",
+                            "options": [
+                                "Sirius",
+                                "Vega",
+                                "Proxima Centauri",
+                                "Alpha Centauri A"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Who was the last Tsar of Russia?",
+                            "options": [
+                                "Alexander III",
+                                "Nicholas I",
+                                "Nicholas II",
+                                "Alexander II"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The 'Hundred Years' War' was fought between which two countries?",
+                            "options": [
+                                "England and Spain",
+                                "France and England",
+                                "Germany and France",
+                                "England and Scotland"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In which year did India gain independence from Britain?",
+                            "options": [
+                                "1945",
+                                "1947",
+                                "1949",
+                                "1950"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "Which company makes the Pixel smartphone?",
+                            "options": [
+                                "Samsung",
+                                "Apple",
+                                "Google",
+                                "OnePlus"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What does 'CSS' stand for in web development?",
+                            "options": [
+                                "Computer Style Script",
+                                "Cascading Style Sheets",
+                                "Creative Styling Syntax",
+                                "Core Style System"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of the open-source browser engine developed by Google?",
+                            "options": [
+                                "Gecko",
+                                "WebKit",
+                                "Blink",
+                                "Trident"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "How many strings does a violin have?",
+                            "options": [
+                                "3",
+                                "4",
+                                "5",
+                                "6"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of the world's largest coral reef system?",
+                            "options": [
+                                "Mesoamerican Reef",
+                                "Red Sea Reef",
+                                "Great Barrier Reef",
+                                "New Caledonian Reef"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which language has the most native speakers in the world?",
+                            "options": [
+                                "Spanish",
+                                "English",
+                                "Hindi",
+                                "Mandarin Chinese"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
