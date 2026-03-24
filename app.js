@@ -47,7 +47,10 @@ const screens = {
 
 // ── UTILITIES ────────────────────────────────────────────
 function getTodayKey() {
-  const d = new Date();
+  // Force date calculation to Athens time (Europe/Athens)
+  const athensTimeStr = new Date().toLocaleString("en-US", { timeZone: "Europe/Athens" });
+  const d = new Date(athensTimeStr);
+
   const y = d.getFullYear();
   const m = String(d.getMonth() + 1).padStart(2, '0');
   const dd = String(d.getDate()).padStart(2, '0');
@@ -385,11 +388,16 @@ function renderAlreadyPlayedScreen() {
 }
 
 function updateCountdown() {
-  const now = new Date();
-  const next = new Date(now);
-  next.setDate(next.getDate() + 1);
-  next.setHours(0, 0, 0, 0);
-  const diff = next - now;
+  // Get current Athens time
+  const athensTimeStr = new Date().toLocaleString("en-US", { timeZone: "Europe/Athens" });
+  const athensNow = new Date(athensTimeStr);
+
+  // Next midnight in Athens
+  const athensNext = new Date(athensNow);
+  athensNext.setDate(athensNext.getDate() + 1);
+  athensNext.setHours(0, 0, 0, 0);
+
+  const diff = athensNext - athensNow;
   const h = Math.floor(diff / 3_600_000);
   const m = Math.floor((diff % 3_600_000) / 60_000);
   const s = Math.floor((diff % 60_000) / 1_000);

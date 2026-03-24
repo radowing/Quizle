@@ -21,16 +21,13 @@
       <div class="logo">
         <span class="logo-text">Quizle</span>
       </div>
-      <div class="header-meta">
-        <div class="date-badge" id="dateBadge"></div>
-        <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
-          <span id="themeIcon">◑</span>
-        </button>
-        <div class="streak-badge" id="streakBadge" title="Current streak">
-          <span class="streak-label">streak</span>
-          <span class="streak-count" id="streakCount">0</span>
-        </div>
+      <div class="streak-badge" id="streakBadge" title="Current streak">
+        <span class="streak-icon">🔥</span>
+        <span class="streak-count" id="streakCount">0</span>
       </div>
+      <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
+        <span id="themeIcon">◑</span>
+      </button>
     </div>
   </header>
 
@@ -133,6 +130,9 @@
     </div>
 
   </main>
+
+  <!-- ─── DATE FOOTER ─────────────────────────────────────────────────── -->
+  <div class="date-footer" id="dateBadge"></div>
 
   <!-- ─── TOAST NOTIFICATION ────────────────────────────────────────────── -->
   <div class="toast" id="toast"></div>
