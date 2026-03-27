@@ -39,7 +39,6 @@ const $ = id => document.getElementById(id);
 
 const screens = {
   loading: $('screenLoading'),
-  alreadyPlayed: $('screenAlreadyPlayed'),
   intro: $('screenIntro'),
   game: $('screenGame'),
   results: $('screenResults'),
@@ -352,45 +351,6 @@ function renderResults() {
   $('emojiText').textContent = emojiText;
 }
 
-// ── ALREADY PLAYED SCREEN ─────────────────────────────────
-function renderAlreadyPlayedScreen() {
-  const { answers, todayData } = state;
-  let totalCorrect = 0;
-  let emojiGrid = '';
-
-  todayData.categories.forEach((cat, ci) => {
-    const catAnswers = answers[ci] || [];
-    totalCorrect += catAnswers.filter(Boolean).length;
-    const row = catAnswers.map(a => a ? '🟩' : '🟥').join('');
-    emojiGrid += `${cat.emoji} ${cat.name}\n${row}\n\n`;
-  });
-
-  $('alreadyPlayedScore').textContent = `${totalCorrect} / 9`;
-  $('alreadyPlayedEmoji').textContent = emojiGrid.trim();
-
-  // Countdown timer
-  updateCountdown();
-  setInterval(updateCountdown, 1000);
-}
-
-function updateCountdown() {
-  // Get current Athens time
-  const athensTimeStr = new Date().toLocaleString("en-US", { timeZone: "Europe/Athens" });
-  const athensNow = new Date(athensTimeStr);
-
-  // Next midnight in Athens
-  const athensNext = new Date(athensNow);
-  athensNext.setDate(athensNext.getDate() + 1);
-  athensNext.setHours(0, 0, 0, 0);
-
-  const diff = athensNext - athensNow;
-  const h = Math.floor(diff / 3_600_000);
-  const m = Math.floor((diff % 3_600_000) / 60_000);
-  const s = Math.floor((diff % 60_000) / 1_000);
-  $('nextQuizCountdown').textContent =
-    `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
-}
-
 // ── SHARE / COPY ──────────────────────────────────────────
 async function shareResults(text) {
   if (navigator.share) {
@@ -448,8 +408,8 @@ async function init() {
   // Check if already played
   if (hasPlayedToday()) {
     loadProgress();
-    renderAlreadyPlayedScreen();
-    showScreen('alreadyPlayed');
+    renderResults();
+    showScreen('results');
     return;
   }
 
@@ -471,26 +431,20 @@ async function init() {
   // Show intro
   renderIntroScreen();
   showScreen('intro');
-
-  // Bind start button
-  $('btnStartQuiz').addEventListener('click', () => {
-    showScreen('game');
-    renderCategoryTabs();
-    renderCategoryBanner();
-    renderProgress();
-    renderQuestion();
-  });
-
-  // Bind share button (already-played)
-  $('btnShareAgain').addEventListener('click', () => {
-    shareResults(buildEmojiText());
-  });
-
-  // Bind copy button (results)
-  $('btnCopyShare').addEventListener('click', () => {
-    shareResults(buildEmojiText());
-  });
 }
+
+// ── BIND EVENTS ───────────────────────────────────────────
+$('btnStartQuiz').addEventListener('click', () => {
+  showScreen('game');
+  renderCategoryTabs();
+  renderCategoryBanner();
+  renderProgress();
+  renderQuestion();
+});
+
+$('btnCopyShare').addEventListener('click', () => {
+  shareResults(buildEmojiText());
+});
 
 // Kick off
 init();
