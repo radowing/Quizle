@@ -1,3 +1,4 @@
+# Workflow to generate weekly quiz questions
 name: Generate Weekly Questions
 
 on:
