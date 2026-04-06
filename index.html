@@ -28,9 +28,12 @@
         <span class="streak-icon">🔥</span>
         <span class="streak-count" id="streakCount">0</span>
       </div>
-      <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
-        <span id="themeIcon">◑</span>
-      </button>
+      <div class="header-right">
+        <button class="lb-btn hidden" id="leaderboardBtn" title="Leaderboard" aria-label="View Leaderboard">🏆</button>
+        <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
+          <span id="themeIcon">◑</span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -115,6 +118,36 @@
       </div>
     </div>
 
+    <!-- ── LEADERBOARD SCREEN ──────────────────────────────────────────── -->
+    <div id="screenLeaderboard" class="screen">
+      <div class="card lb-card">
+        <div class="lb-header">
+          <button class="lb-back-btn" id="lbBackBtn">← Results</button>
+          <h2 class="lb-title">🏆 Leaderboard</h2>
+          <div id="lbUserChip" class="lb-user-chip-wrap"></div>
+        </div>
+        <div class="lb-tabs" role="tablist">
+          <button class="lb-tab lb-tab--active" id="lbTabDay" role="tab">Today</button>
+          <button class="lb-tab" id="lbTabWeek" role="tab">This Week</button>
+        </div>
+        <div class="lb-body" id="lbBody">
+          <div class="lb-state" id="lbLoading">
+            <div class="loading-spinner"></div>
+            <p class="loading-text">Loading leaderboard…</p>
+          </div>
+          <ol class="lb-list hidden" id="lbList"></ol>
+          <p class="lb-empty-msg hidden" id="lbEmpty"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SAVE SCORE SCREEN ───────────────────────────────────────────── -->
+    <div id="screenSaveScore" class="screen">
+      <div class="card lb-card" id="saveFlowCard">
+        <!-- populated dynamically in Part 2 -->
+      </div>
+    </div>
+
   </main>
 
   <!-- ─── DATE FOOTER ─────────────────────────────────────────────────── -->
@@ -123,6 +156,7 @@
   <!-- ─── TOAST NOTIFICATION ────────────────────────────────────────────── -->
   <div class="toast" id="toast"></div>
 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="app.js"></script>
 
   <!-- ─── VERCEL ANALYTICS ───────────────────────────────────────────────── -->

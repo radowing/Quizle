@@ -5,6 +5,11 @@
 
 'use strict';
 
+// ── SUPABASE ──────────────────────────────────────────────
+const SUPABASE_URL = 'https://hdoikttjsbdtnbsinyxb.supabase.co';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imhkb2lrdHRqc2JkdG5ic2lueXhiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ0NDM0ODAsImV4cCI6MjA5MDAxOTQ4MH0.gyaxk7C9KwhB1VO2dXvp83d7w0ai2vs5q0dde6HD160';
+const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
 // ── THEME ────────────────────────────────────────────
 function initTheme() {
   const isDark = localStorage.getItem('quizle_dark') === '1';
@@ -42,6 +47,8 @@ const screens = {
   intro: $('screenIntro'),
   game: $('screenGame'),
   results: $('screenResults'),
+  leaderboard: $('screenLeaderboard'),
+  saveScore: $('screenSaveScore'),
 };
 
 // ── UTILITIES ────────────────────────────────────────────
@@ -96,6 +103,7 @@ const LS_ANSWERS_KEY = (key) => `${LS_PREFIX}answers_${key}`;
 const LS_FINISHED_KEY = (key) => `${LS_PREFIX}finished_${key}`;
 const LS_STREAK_KEY = 'quizle_streak';
 const LS_STREAK_LAST = 'quizle_streak_last';
+const LS_USER_KEY = 'quizle_user';
 
 function saveProgress() {
   localStorage.setItem(LS_ANSWERS_KEY(state.todayKey), JSON.stringify(state.answers));
@@ -141,6 +149,70 @@ function updateStreak() {
 
 function getStreak() {
   return parseInt(localStorage.getItem(LS_STREAK_KEY) || '0', 10);
+}
+
+// ── USER IDENTITY ─────────────────────────────────────────
+function getSavedUser() {
+  try {
+    const raw = localStorage.getItem(LS_USER_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch { return null; }
+}
+
+function saveUser(user) {
+  localStorage.setItem(LS_USER_KEY, JSON.stringify({ id: user.id, username: user.username }));
+}
+
+function clearUser() {
+  localStorage.removeItem(LS_USER_KEY);
+}
+
+// ── UTILITIES (HTML) ──────────────────────────────────────
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+// ── LEADERBOARD ───────────────────────────────────────────
+let currentLbTab = 'day';
+
+function openLeaderboard() {
+  renderLbUserChip();
+  switchLbTab('day');
+  showScreen('leaderboard');
+}
+
+function renderLbUserChip() {
+  const user = getSavedUser();
+  const chip = $('lbUserChip');
+  if (user) {
+    chip.innerHTML =
+      `<span class="lb-chip">👤 <strong>${escapeHtml(user.username)}</strong></span>`;
+  } else {
+    chip.innerHTML = '';
+  }
+}
+
+function showLbState(st, msg = '') {
+  $('lbLoading').classList.toggle('hidden', st !== 'loading');
+  $('lbList').classList.toggle('hidden', st !== 'list');
+  $('lbEmpty').classList.toggle('hidden', st !== 'empty');
+  if (msg) $('lbEmpty').textContent = msg;
+}
+
+function switchLbTab(tab) {
+  currentLbTab = tab;
+  $('lbTabDay').classList.toggle('lb-tab--active', tab === 'day');
+  $('lbTabWeek').classList.toggle('lb-tab--active', tab === 'week');
+  loadLeaderboardData(tab);
+}
+
+async function loadLeaderboardData(tab) {
+  // Full implementation in Part 3 — placeholder for now
+  showLbState('loading');
+  await new Promise(r => setTimeout(r, 400));
+  showLbState('empty', tab === 'day' ? 'No scores yet today.' : 'No scores this week yet.');
 }
 
 // ── EMOJI RESULT ─────────────────────────────────────────
@@ -349,6 +421,9 @@ function renderResults() {
   // Emoji text
   const emojiText = buildEmojiText();
   $('emojiText').textContent = emojiText;
+
+  // Reveal leaderboard button in header now that quiz is done
+  $('leaderboardBtn').classList.remove('hidden');
 }
 
 // ── SHARE / COPY ──────────────────────────────────────────
@@ -445,6 +520,11 @@ $('btnStartQuiz').addEventListener('click', () => {
 $('btnCopyShare').addEventListener('click', () => {
   shareResults(buildEmojiText());
 });
+
+$('leaderboardBtn').addEventListener('click', openLeaderboard);
+$('lbBackBtn').addEventListener('click', () => showScreen('results'));
+$('lbTabDay').addEventListener('click', () => switchLbTab('day'));
+$('lbTabWeek').addEventListener('click', () => switchLbTab('week'));
 
 // Kick off
 init();
