@@ -1145,6 +1145,17 @@ body.dark .lb-btn {
   border-bottom: 1px solid var(--clr-border);
 }
 
+.lb-header--centered {
+  position: relative;
+}
+
+.lb-header--centered .lb-title {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
 .lb-back-btn {
   font-size: 0.8rem;
   font-weight: 700;
@@ -1297,4 +1308,18 @@ body.dark .lb-row--me {
   font-weight: 800;
   color: var(--clr-accent);
   text-align: right;
+}
+
+.lb-you {
+  display: inline-block;
+  font-size: 0.62rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: var(--clr-accent);
+  color: #fff;
+  padding: 1px 6px;
+  border-radius: var(--radius-full);
+  margin-left: 4px;
+  vertical-align: middle;
 }

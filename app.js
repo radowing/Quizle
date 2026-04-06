@@ -213,11 +213,84 @@ function switchLbTab(tab) {
   loadLeaderboardData(tab);
 }
 
+function getThisMonday() {
+  const athensStr = new Date().toLocaleString('en-US', { timeZone: 'Europe/Athens' });
+  const d = new Date(athensStr);
+  const day = d.getDay(); // 0 = Sun
+  d.setDate(d.getDate() + (day === 0 ? -6 : 1 - day));
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const dd = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${dd}`;
+}
+
 async function loadLeaderboardData(tab) {
-  // Full implementation in Part 3 — placeholder for now
   showLbState('loading');
-  await new Promise(r => setTimeout(r, 400));
-  showLbState('empty', tab === 'day' ? 'No scores yet today.' : 'No scores this week yet.');
+  const currentUser = getSavedUser();
+  try {
+    if (tab === 'day') {
+      await loadDailyLeaderboard(currentUser);
+    } else {
+      await loadWeeklyLeaderboard(currentUser);
+    }
+  } catch {
+    showLbState('empty', 'Failed to load leaderboard. Try again.');
+  }
+}
+
+async function loadDailyLeaderboard(currentUser) {
+  const today = getTodayKey();
+  const { data, error } = await supabaseClient
+    .from('scores')
+    .select('score, users(id, username)')
+    .eq('played_at', today)
+    .order('score', { ascending: false });
+  if (error) throw error;
+  const rows = (data || [])
+    .filter(r => r.users)
+    .map(r => ({ id: r.users.id, username: r.users.username, score: r.score }));
+  renderLeaderboardRows(rows, 'score', currentUser?.id, 'day');
+}
+
+async function loadWeeklyLeaderboard(currentUser) {
+  const monday = getThisMonday();
+  const { data, error } = await supabaseClient
+    .from('scores')
+    .select('user_id, score, users(id, username)')
+    .gte('played_at', monday);
+  if (error) throw error;
+  const map = new Map();
+  for (const row of (data || [])) {
+    if (!row.users) continue;
+    if (!map.has(row.user_id))
+      map.set(row.user_id, { id: row.users.id, username: row.users.username, total: 0 });
+    map.get(row.user_id).total += row.score;
+  }
+  const rows = [...map.values()].sort((a, b) => b.total - a.total);
+  renderLeaderboardRows(rows, 'total', currentUser?.id, 'week');
+}
+
+function renderLeaderboardRows(rows, scoreKey, currentUserId, tab) {
+  if (!rows.length) {
+    showLbState('empty', tab === 'day' ? 'No scores yet today.' : 'No scores this week yet.');
+    return;
+  }
+  const medals = ['🥇', '🥈', '🥉'];
+  const list = $('lbList');
+  list.innerHTML = '';
+  rows.forEach((row, i) => {
+    const isMe = row.id === currentUserId;
+    const li = document.createElement('li');
+    li.className = `lb-row${isMe ? ' lb-row--me' : ''}`;
+    const rankStr = medals[i] ?? `#${i + 1}`;
+    const scoreStr = scoreKey === 'score' ? `${row[scoreKey]}/9` : `${row[scoreKey]} pts`;
+    li.innerHTML =
+      `<span class="lb-rank${i < 3 ? ' lb-rank--top' : ''}">${rankStr}</span>` +
+      `<span class="lb-username">${escapeHtml(row.username)}${isMe ? ' <span class="lb-you">you</span>' : ''}</span>` +
+      `<span class="lb-score">${scoreStr}</span>`;
+    list.appendChild(li);
+  });
+  showLbState('list');
 }
 
 // ── SAVE FLOW ─────────────────────────────────────────────
