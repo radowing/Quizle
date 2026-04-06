@@ -112,6 +112,9 @@
           <button class="btn btn--primary" id="btnCopyShare">
             <span class="btn-icon">↑</span> Share Results
           </button>
+          <button class="btn btn--gold" id="btnSaveScore">
+            <span class="btn-icon">🏆</span> Save to Leaderboard
+          </button>
         </div>
 
         <p class="results-comeback">Come back tomorrow for a new challenge!</p>
@@ -144,7 +147,92 @@
     <!-- ── SAVE SCORE SCREEN ───────────────────────────────────────────── -->
     <div id="screenSaveScore" class="screen">
       <div class="card lb-card" id="saveFlowCard">
-        <!-- populated dynamically in Part 2 -->
+        <div class="lb-header">
+          <button class="lb-back-btn" id="saveBackBtn">← Results</button>
+          <h2 class="lb-title">Save Score</h2>
+          <div></div>
+        </div>
+
+        <!-- Loading -->
+        <div class="save-panel" id="savePanelLoading">
+          <div class="lb-state">
+            <div class="loading-spinner"></div>
+            <p class="loading-text">Please wait…</p>
+          </div>
+        </div>
+
+        <!-- Identity: user already in localStorage -->
+        <div class="save-panel hidden" id="savePanelIdentity">
+          <div class="save-identity-wrap">
+            <div class="save-identity-icon">👤</div>
+            <p class="save-sub">Saving score as</p>
+            <strong class="save-identity-name" id="saveIdentityName"></strong>
+          </div>
+          <button class="btn btn--primary save-submit-btn" id="saveConfirmBtn">Save Score</button>
+          <button class="save-switch-link" id="saveSwitchBtn">Not you? Switch user</button>
+        </div>
+
+        <!-- User list -->
+        <div class="save-panel hidden" id="savePanelUsers">
+          <p class="save-sub">Who's playing?</p>
+          <div class="save-user-list" id="saveUserList"></div>
+          <div class="save-or-divider"><span>or</span></div>
+          <button class="save-create-btn" id="saveCreateBtn">+ Create new username</button>
+        </div>
+
+        <!-- PIN entry -->
+        <div class="save-panel hidden" id="savePanelPin">
+          <p class="save-sub">PIN for <strong id="pinUsername"></strong></p>
+          <div class="pin-inputs">
+            <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="pinD1">
+            <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="pinD2">
+            <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="pinD3">
+            <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="pinD4">
+          </div>
+          <p class="save-error hidden" id="pinError"></p>
+          <button class="btn btn--primary save-submit-btn" id="pinSubmitBtn">Confirm</button>
+          <button class="save-switch-link" id="pinBackBtn">↩ Choose different user</button>
+        </div>
+
+        <!-- Register -->
+        <div class="save-panel hidden" id="savePanelRegister">
+          <p class="save-sub">Create your account</p>
+          <div class="save-field">
+            <label class="save-label" for="regUsername">Username</label>
+            <input type="text" id="regUsername" class="save-input" maxlength="30" autocomplete="off" spellcheck="false" placeholder="e.g. QuizMaster">
+          </div>
+          <div class="save-field">
+            <label class="save-label">4-digit PIN</label>
+            <div class="pin-inputs">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regPinD1">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regPinD2">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regPinD3">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regPinD4">
+            </div>
+          </div>
+          <div class="save-field">
+            <label class="save-label">Confirm PIN</label>
+            <div class="pin-inputs">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regConD1">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regConD2">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regConD3">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regConD4">
+            </div>
+          </div>
+          <p class="save-error hidden" id="regError"></p>
+          <button class="btn btn--primary save-submit-btn" id="regSubmitBtn">Create &amp; Save Score</button>
+          <button class="save-switch-link" id="regBackBtn">↩ Choose existing user</button>
+        </div>
+
+        <!-- Done -->
+        <div class="save-panel hidden" id="savePanelDone">
+          <div class="save-done-wrap">
+            <div class="save-done-icon" id="saveDoneIcon"></div>
+            <p class="save-done-msg" id="saveDoneMsg"></p>
+          </div>
+          <button class="btn btn--primary save-submit-btn" id="saveDoneLbBtn">🏆 View Leaderboard</button>
+          <button class="save-switch-link" id="saveDoneResultsBtn">← Back to Results</button>
+        </div>
       </div>
     </div>
 

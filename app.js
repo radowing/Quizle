@@ -104,6 +104,7 @@ const LS_FINISHED_KEY = (key) => `${LS_PREFIX}finished_${key}`;
 const LS_STREAK_KEY = 'quizle_streak';
 const LS_STREAK_LAST = 'quizle_streak_last';
 const LS_USER_KEY = 'quizle_user';
+const LS_SAVED_KEY = (key) => `${LS_PREFIX}saved_${key}`;
 
 function saveProgress() {
   localStorage.setItem(LS_ANSWERS_KEY(state.todayKey), JSON.stringify(state.answers));
@@ -167,6 +168,10 @@ function clearUser() {
   localStorage.removeItem(LS_USER_KEY);
 }
 
+function hasSavedToday() {
+  return !!localStorage.getItem(LS_SAVED_KEY(state.todayKey));
+}
+
 // ── UTILITIES (HTML) ──────────────────────────────────────
 function escapeHtml(str) {
   return String(str)
@@ -213,6 +218,211 @@ async function loadLeaderboardData(tab) {
   showLbState('loading');
   await new Promise(r => setTimeout(r, 400));
   showLbState('empty', tab === 'day' ? 'No scores yet today.' : 'No scores this week yet.');
+}
+
+// ── SAVE FLOW ─────────────────────────────────────────────
+let saveFlowSelectedUser = null;
+
+async function hashPIN(pin) {
+  const msgBuffer = new TextEncoder().encode(pin);
+  const hashBuffer = await crypto.subtle.digest('SHA-256', msgBuffer);
+  const hashArray = Array.from(new Uint8Array(hashBuffer));
+  return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+}
+
+function getPinValue(ids) {
+  return ids.map(id => $(id).value).join('');
+}
+
+function clearPinInputs(ids) {
+  ids.forEach(id => { $(id).value = ''; });
+}
+
+function setupPinInputs(ids) {
+  ids.forEach((id, i) => {
+    const el = $(id);
+    el.addEventListener('input', () => {
+      el.value = el.value.replace(/\D/g, '').slice(-1);
+      if (el.value && i < ids.length - 1) $(ids[i + 1]).focus();
+    });
+    el.addEventListener('keydown', e => {
+      if (e.key === 'Backspace' && !el.value && i > 0) $(ids[i - 1]).focus();
+    });
+  });
+}
+
+function showSavePanel(name) {
+  ['Loading', 'Identity', 'Users', 'Pin', 'Register', 'Done'].forEach(p =>
+    $(`savePanel${p}`).classList.add('hidden')
+  );
+  $(`savePanel${name}`).classList.remove('hidden');
+}
+
+async function openSaveFlow() {
+  showScreen('saveScore');
+  // Block re-saving after a score is already locked in for today
+  if (hasSavedToday()) {
+    showSaveDone(false, getSavedUser() || { username: '' }, 0);
+    return;
+  }
+  const savedUser = getSavedUser();
+  if (savedUser) {
+    $('saveIdentityName').textContent = savedUser.username;
+    showSavePanel('Identity');
+    return;
+  }
+  await loadSaveUserList();
+}
+
+async function loadSaveUserList() {
+  showSavePanel('Loading');
+  try {
+    const users = await fetchActiveUsers();
+    renderUserList(users);
+    showSavePanel('Users');
+  } catch {
+    showToast('Failed to load users. Try again.', true);
+    showScreen('results');
+  }
+}
+
+async function fetchActiveUsers() {
+  const cutoff = new Date();
+  cutoff.setDate(cutoff.getDate() - 7);
+  const cutoffStr = cutoff.toISOString().slice(0, 10);
+  const { data, error } = await supabaseClient
+    .from('scores')
+    .select('user_id, played_at, users(id, username)')
+    .gte('played_at', cutoffStr);
+  if (error) throw error;
+  const map = new Map();
+  for (const row of (data || [])) {
+    if (row.users && !map.has(row.user_id))
+      map.set(row.user_id, { id: row.users.id, username: row.users.username });
+  }
+  return [...map.values()].sort((a, b) =>
+    a.username.localeCompare(b.username, undefined, { sensitivity: 'base' })
+  );
+}
+
+function renderUserList(users) {
+  const list = $('saveUserList');
+  list.innerHTML = '';
+  if (!users.length) {
+    list.innerHTML = '<p class="save-no-users">No active players yet.</p>';
+    return;
+  }
+  users.forEach(user => {
+    const btn = document.createElement('button');
+    btn.className = 'save-user-item';
+    btn.textContent = user.username;
+    btn.addEventListener('click', () => onSelectUser(user));
+    list.appendChild(btn);
+  });
+}
+
+function onSelectUser(user) {
+  saveFlowSelectedUser = user;
+  $('pinUsername').textContent = user.username;
+  clearPinInputs(['pinD1', 'pinD2', 'pinD3', 'pinD4']);
+  $('pinError').classList.add('hidden');
+  showSavePanel('Pin');
+  $('pinD1').focus();
+}
+
+async function onLoginSubmit() {
+  const pin = getPinValue(['pinD1', 'pinD2', 'pinD3', 'pinD4']);
+  const errEl = $('pinError');
+  if (pin.length < 4) {
+    errEl.textContent = 'Enter all 4 digits.';
+    errEl.classList.remove('hidden');
+    return;
+  }
+  const btn = $('pinSubmitBtn');
+  btn.disabled = true; btn.textContent = 'Checking…';
+  try {
+    const hashed = await hashPIN(pin);
+    const { data, error } = await supabaseClient
+      .from('users')
+      .select('id, username, pin_hash')
+      .eq('username_normalized', saveFlowSelectedUser.username.toLowerCase())
+      .single();
+    if (error || !data || data.pin_hash !== hashed) {
+      errEl.textContent = 'Wrong PIN.';
+      errEl.classList.remove('hidden');
+      clearPinInputs(['pinD1', 'pinD2', 'pinD3', 'pinD4']);
+      $('pinD1').focus();
+      return;
+    }
+    const user = { id: data.id, username: data.username };
+    saveUser(user);
+    await trySaveScore(user);
+  } catch {
+    showToast('Something went wrong. Try again.', true);
+  } finally {
+    btn.disabled = false; btn.textContent = 'Confirm';
+  }
+}
+
+async function onRegisterSubmit() {
+  const usernameRaw = $('regUsername').value.trim();
+  const pin = getPinValue(['regPinD1', 'regPinD2', 'regPinD3', 'regPinD4']);
+  const pinConfirm = getPinValue(['regConD1', 'regConD2', 'regConD3', 'regConD4']);
+  const errEl = $('regError');
+  errEl.classList.add('hidden');
+  const fail = msg => { errEl.textContent = msg; errEl.classList.remove('hidden'); };
+  if (!usernameRaw) return fail('Please enter a username.');
+  if (!/^\d{4}$/.test(pin)) return fail('PIN must be exactly 4 digits.');
+  if (pin !== pinConfirm) return fail("PINs don't match.");
+  const usernameNormalized = usernameRaw.toLowerCase();
+  const btn = $('regSubmitBtn');
+  btn.disabled = true; btn.textContent = 'Creating…';
+  try {
+    const { data: existing } = await supabaseClient
+      .from('users').select('id').eq('username_normalized', usernameNormalized).maybeSingle();
+    if (existing) return fail('Username already taken.');
+    const pin_hash = await hashPIN(pin);
+    const { data: newUser, error } = await supabaseClient
+      .from('users')
+      .insert({ username: usernameRaw, username_normalized: usernameNormalized, pin_hash, created_at: new Date().toISOString() })
+      .select('id, username').single();
+    if (error) throw error;
+    saveUser(newUser);
+    await trySaveScore(newUser);
+  } catch (e) {
+    if ($('regError').classList.contains('hidden')) showToast('Registration failed. Try again.', true);
+  } finally {
+    btn.disabled = false; btn.textContent = 'Create & Save Score';
+  }
+}
+
+async function trySaveScore(user) {
+  showSavePanel('Loading');
+  const today = getTodayKey();
+  try {
+    const { data: existing } = await supabaseClient
+      .from('scores').select('id').eq('user_id', user.id).eq('played_at', today).maybeSingle();
+    if (existing) { showSaveDone(false, user, 0); return; }
+    const totalCorrect = state.answers.reduce((s, arr) => s + arr.filter(Boolean).length, 0);
+    const { error } = await supabaseClient
+      .from('scores').insert({ user_id: user.id, score: totalCorrect, played_at: today });
+    if (error) throw error;
+    localStorage.setItem(LS_SAVED_KEY(today), '1');
+    showSaveDone(true, user, totalCorrect);
+  } catch {
+    showToast('Could not save score. Try again.', true);
+    showScreen('results');
+  }
+}
+
+function showSaveDone(success, user, score) {
+  $('saveDoneIcon').textContent = success ? '🎉' : '📋';
+  const nameHtml = user.username ? `, <strong>${escapeHtml(user.username)}</strong>` : '';
+  $('saveDoneMsg').innerHTML = success
+    ? `Score saved! <strong>${escapeHtml(user.username)}</strong> scored <strong>${score}/9</strong> today.`
+    : `You've already saved a score today${nameHtml}.`;
+  renderLbUserChip();
+  showSavePanel('Done');
 }
 
 // ── EMOJI RESULT ─────────────────────────────────────────
@@ -525,6 +735,31 @@ $('leaderboardBtn').addEventListener('click', openLeaderboard);
 $('lbBackBtn').addEventListener('click', () => showScreen('results'));
 $('lbTabDay').addEventListener('click', () => switchLbTab('day'));
 $('lbTabWeek').addEventListener('click', () => switchLbTab('week'));
+
+// Save flow
+$('btnSaveScore').addEventListener('click', openSaveFlow);
+$('saveBackBtn').addEventListener('click', () => showScreen('results'));
+$('saveConfirmBtn').addEventListener('click', () => trySaveScore(getSavedUser()));
+$('saveSwitchBtn').addEventListener('click', async () => { clearUser(); await loadSaveUserList(); });
+$('saveCreateBtn').addEventListener('click', () => {
+  $('regUsername').value = '';
+  clearPinInputs(['regPinD1','regPinD2','regPinD3','regPinD4']);
+  clearPinInputs(['regConD1','regConD2','regConD3','regConD4']);
+  $('regError').classList.add('hidden');
+  showSavePanel('Register');
+  $('regUsername').focus();
+});
+$('pinSubmitBtn').addEventListener('click', onLoginSubmit);
+$('pinBackBtn').addEventListener('click', () => showSavePanel('Users'));
+$('regSubmitBtn').addEventListener('click', onRegisterSubmit);
+$('regBackBtn').addEventListener('click', () => showSavePanel('Users'));
+$('saveDoneLbBtn').addEventListener('click', openLeaderboard);
+$('saveDoneResultsBtn').addEventListener('click', () => showScreen('results'));
+
+// PIN auto-advance
+setupPinInputs(['pinD1','pinD2','pinD3','pinD4']);
+setupPinInputs(['regPinD1','regPinD2','regPinD3','regPinD4']);
+setupPinInputs(['regConD1','regConD2','regConD3','regConD4']);
 
 // Kick off
 init();
