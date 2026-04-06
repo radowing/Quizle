@@ -4,7 +4,7 @@
 
 Players are given **9 questions** spread across **3 different categories** each day. You have one chance per day to test your knowledge, keep up your streak, and share your results with friends using a spoiler-free emoji grid.
 
-![image](https://github.com/user-attachments/assets/placeholder)
+![image]([https://github.com/user-attachments/assets/placeholder](https://github.com/radowing/Quizle/blob/main/favicon.png?raw=true))
 
 ## ✨ Key Features
 
