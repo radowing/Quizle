@@ -1,6 +1,6 @@
 # Quizle
 
-🎮 **Quizle** is a daily, minimalist trivia quiz game inspired by Wordle. 
+🎮 **[Quizle](https://quizle.me)** is a daily, minimalist trivia quiz game inspired by Wordle. 
 
 Players are given **9 questions** spread across **3 different categories** each day. You have one chance per day to test your knowledge, keep up your streak, and share your results with friends using a spoiler-free emoji grid.
 
@@ -21,7 +21,7 @@ Players are given **9 questions** spread across **3 different categories** each 
 - **Frontend:** Vanilla HTML5, CSS3, JavaScript (ES6+), mobile-first design.
 - **Backend/CI:** Node.js, GitHub Actions (for automated content pipelines).
 - **AI Integration:** Google Gemini API.
-- **Hosting:** Vercel.
+- **Hosting:** Vercel (https://quizle.me).
 
 ## 🚀 Running Locally
 
