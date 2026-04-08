@@ -105,6 +105,7 @@ const LS_STREAK_KEY = 'quizle_streak';
 const LS_STREAK_LAST = 'quizle_streak_last';
 const LS_USER_KEY = 'quizle_user';
 const LS_SAVED_KEY = (key) => `${LS_PREFIX}saved_${key}`;
+let supabaseStreak = null; // cached { streak, streak_last } for logged-in users
 
 function saveProgress() {
   localStorage.setItem(LS_ANSWERS_KEY(state.todayKey), JSON.stringify(state.answers));
@@ -126,6 +127,12 @@ function hasPlayedToday() {
 }
 
 function updateStreak() {
+  const user = getSavedUser();
+  if (user) {
+    updateStreakInSupabase(user); // async, fire-and-forget
+    return;
+  }
+  // Anonymous fallback: localStorage
   const lastKey = localStorage.getItem(LS_STREAK_LAST);
   let streak = parseInt(localStorage.getItem(LS_STREAK_KEY) || '0', 10);
   const todayKey = state.todayKey;
@@ -149,7 +156,67 @@ function updateStreak() {
 }
 
 function getStreak() {
+  if (supabaseStreak !== null) return supabaseStreak.streak;
   return parseInt(localStorage.getItem(LS_STREAK_KEY) || '0', 10);
+}
+
+async function fetchUserStreak(user) {
+  try {
+    const { data, error } = await supabaseClient
+      .from('users')
+      .select('streak, streak_last')
+      .eq('id', user.id)
+      .single();
+    if (error) throw error;
+    supabaseStreak = { streak: data.streak ?? 0, streak_last: data.streak_last };
+    renderStreak();
+  } catch (e) {
+    console.error('Failed to fetch streak from Supabase:', e);
+  }
+}
+
+async function updateStreakInSupabase(user) {
+  try {
+    const { data, error } = await supabaseClient
+      .from('users')
+      .select('streak, streak_last')
+      .eq('id', user.id)
+      .single();
+    if (error) throw error;
+
+    const todayKey = state.todayKey;
+    let streak = data.streak ?? 0;
+    const lastKey = data.streak_last;
+
+    if (!lastKey) {
+      streak = 1;
+    } else {
+      const [ly, lm, ld] = lastKey.split('-').map(Number);
+      const [ty, tm, td] = todayKey.split('-').map(Number);
+      const lastMs = Date.UTC(ly, lm - 1, ld);
+      const todayMs = Date.UTC(ty, tm - 1, td);
+      const diff = (todayMs - lastMs) / 86_400_000;
+      if (diff === 1) streak += 1;
+      else if (diff > 1) streak = 1;
+      // diff === 0: same day — update cache but skip the DB write
+      if (diff === 0) {
+        supabaseStreak = { streak, streak_last: lastKey };
+        renderStreak();
+        return;
+      }
+    }
+
+    const { error: updateError } = await supabaseClient
+      .from('users')
+      .update({ streak, streak_last: todayKey })
+      .eq('id', user.id);
+    if (updateError) throw updateError;
+
+    supabaseStreak = { streak, streak_last: todayKey };
+    renderStreak();
+  } catch (e) {
+    console.error('Failed to update streak in Supabase:', e);
+  }
 }
 
 // ── USER IDENTITY ─────────────────────────────────────────
@@ -481,6 +548,7 @@ async function trySaveScore(user) {
       .from('scores').insert({ user_id: user.id, score: totalCorrect, played_at: today });
     if (error) throw error;
     localStorage.setItem(LS_SAVED_KEY(today), '1');
+    await updateStreakInSupabase(user); // ensure streak is synced now that user is confirmed
     showSaveDone(true, user, totalCorrect);
   } catch {
     showToast('Could not save score. Try again.', true);
@@ -745,6 +813,10 @@ async function init() {
   state.todayKey = getTodayKey();
   initTheme();
   renderHeader();
+
+  // Fetch streak from Supabase for logged-in users (non-blocking)
+  const savedUser = getSavedUser();
+  if (savedUser) fetchUserStreak(savedUser);
 
   // Fetch questions
   let data;
