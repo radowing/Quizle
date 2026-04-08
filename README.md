@@ -4,6 +4,8 @@
 
 Players are given **9 questions** spread across **3 different categories** each day. You have one chance per day to test your knowledge, keep up your streak, and share your results with friends using a spoiler-free emoji grid.
 
+🌐 **Live at [quizle.me](https://quizle.me)**
+
 ![Logo](https://raw.githubusercontent.com/radowing/Quizle/refs/heads/main/favicon.png?token=GHSAT0AAAAAADYNEBPADF664Z7JDEVWOLWE2OUDBMA)
 
 ## ✨ Key Features
@@ -29,7 +31,7 @@ To test the application or run it locally on your computer:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/Quizle.git
+   git clone https://github.com/radowing/Quizle.git
    cd Quizle
    ```
 

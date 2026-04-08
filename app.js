@@ -515,7 +515,7 @@ function buildEmojiText() {
   });
 
   lines.push(`Score: ${correct}/9`);
-  lines.push('Play at quizle-rho.vercel.app');
+  lines.push('Play at quizle.me');
   return lines.join('\n');
 }
 
