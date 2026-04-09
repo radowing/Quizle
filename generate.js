@@ -62,17 +62,20 @@ function pickCategories(usedRecently = []) {
 }
 
 // ── Build the Gemini prompt ───────────────────────────────────────
-function buildPrompt(categories) {
+function buildPrompt(categories, existingQuestions = []) {
+    const blocklist = existingQuestions.length > 0
+        ? `\nDO NOT use any of the following questions or questions very similar to them (these have already been used in previous days):\n${existingQuestions.map((q, i) => `${i + 1}. ${q}`).join('\n')}\n`
+        : '';
+
     return `Generate trivia quiz questions for a daily quiz app. I need exactly 3 categories, each with exactly 3 multiple-choice questions.
 
 Categories for this day: ${categories.map(c => c.name).join(', ')}
-
+${blocklist}
 Rules:
 - Each question must have exactly 4 answer options (A, B, C, D).
 - The "answer" field is the 0-based index of the correct option.
 - Questions must be factually accurate and verifiable.
 - Vary difficulty: ~1 easy, 1 medium, 1 hard per category.
-- Do NOT repeat questions from common trivia.
 - Return ONLY valid JSON, no markdown, no explanation.
 
 Return this exact JSON structure:
@@ -141,6 +144,19 @@ function parseResponse(text, categories) {
 // ── Sleep helper ──────────────────────────────────────────────────
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
+// ── Extract all existing question texts for deduplication ────────
+function extractExistingQuestions(data) {
+    const questions = [];
+    for (const day of data.days || []) {
+        for (const category of day.categories || []) {
+            for (const q of category.questions || []) {
+                if (q.q) questions.push(q.q);
+            }
+        }
+    }
+    return questions;
+}
+
 // ── Main ──────────────────────────────────────────────────────────
 async function main() {
     console.log(`🧩  Quizle Question Generator`);
@@ -150,16 +166,26 @@ async function main() {
     const existing = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
     const recentCats = [];
 
+    // Build the blocklist once from the current file; grows as new days are added
+    const usedQuestions = extractExistingQuestions(existing);
+    console.log(`📋  Loaded ${usedQuestions.length} existing questions into blocklist.\n`);
+
     for (let i = 0; i < DAYS_TO_GENERATE; i++) {
         const cats = pickCategories(recentCats.slice(-6));
         console.log(`  Day ${i + 1}: ${cats.map(c => `${c.emoji} ${c.name}`).join(' · ')}`);
 
         try {
-            const prompt = buildPrompt(cats);
+            const prompt = buildPrompt(cats, usedQuestions);
             const response = await callGemini(prompt);
             const dayObj = parseResponse(response, cats);
             existing.days.push(dayObj);
             recentCats.push(...cats.map(c => c.name));
+            // Add newly generated questions to the blocklist for subsequent days in this run
+            for (const cat of dayObj.categories) {
+                for (const q of cat.questions) {
+                    if (q.q) usedQuestions.push(q.q);
+                }
+            }
             console.log(`  ✅  Day ${i + 1} added (total: ${existing.days.length} days)\n`);
         } catch (err) {
             console.error(`  ❌  Day ${i + 1} failed: ${err.message}`);
