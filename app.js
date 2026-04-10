@@ -189,9 +189,8 @@ async function updateStreakInSupabase(user) {
     const lastKey = data.streak_last;
 
     if (!lastKey) {
-      // No previous date recorded (e.g. first play after migration).
-      // Preserve the existing streak value; only treat 0 as a first-ever play.
-      streak = streak || 1;
+      // No previous date recorded — can't know if a gap occurred, so reset to 1.
+      streak = 1;
     } else {
       const [ly, lm, ld] = lastKey.split('-').map(Number);
       const [ty, tm, td] = todayKey.split('-').map(Number);
