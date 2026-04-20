@@ -177,21 +177,34 @@ async function main() {
         const cats = pickCategories(recentCats.slice(-6));
         console.log(`  Day ${i + 1}: ${cats.map(c => `${c.emoji} ${c.name}`).join(' · ')}`);
 
-        try {
-            const prompt = buildPrompt(cats, usedQuestions);
-            const response = await callGemini(prompt);
-            const dayObj = parseResponse(response, cats);
-            existing.days.push(dayObj);
-            recentCats.push(...cats.map(c => c.name));
-            // Add newly generated questions to the blocklist for subsequent days in this run
-            for (const cat of dayObj.categories) {
-                for (const q of cat.questions) {
-                    if (q.q) usedQuestions.push(q.q);
+        let success = false;
+        for (let attempt = 1; attempt <= 3; attempt++) {
+            try {
+                const prompt = buildPrompt(cats, usedQuestions);
+                const response = await callGemini(prompt);
+                const dayObj = parseResponse(response, cats);
+                existing.days.push(dayObj);
+                recentCats.push(...cats.map(c => c.name));
+                // Add newly generated questions to the blocklist for subsequent days in this run
+                for (const cat of dayObj.categories) {
+                    for (const q of cat.questions) {
+                        if (q.q) usedQuestions.push(q.q);
+                    }
+                }
+                console.log(`  ✅  Day ${i + 1} added (total: ${existing.days.length} days)\n`);
+                success = true;
+                break;
+            } catch (err) {
+                if (attempt < 3 && (err.message.includes('503') || err.message.includes('429'))) {
+                    console.log(`    ⚠️  API currently busy. Retrying in 15s... (Attempt ${attempt}/3)`);
+                    await sleep(15000);
+                } else {
+                    console.error(`  ❌  Day ${i + 1} failed: ${err.message}`);
+                    break;
                 }
             }
-            console.log(`  ✅  Day ${i + 1} added (total: ${existing.days.length} days)\n`);
-        } catch (err) {
-            console.error(`  ❌  Day ${i + 1} failed: ${err.message}`);
+        }
+        if (!success) {
             console.error('  Skipping this day and continuing...\n');
         }
 
