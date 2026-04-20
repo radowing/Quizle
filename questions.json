@@ -3135,6 +3135,118 @@
                     ]
                 }
             ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What planet is known as the Red Planet?",
+                            "options": [
+                                "Venus",
+                                "Mars",
+                                "Jupiter",
+                                "Saturn"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the chemical symbol for gold?",
+                            "options": [
+                                "Go",
+                                "Gd",
+                                "Au",
+                                "Ag"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which particle has a negative charge?",
+                            "options": [
+                                "Proton",
+                                "Neutron",
+                                "Electron",
+                                "Photon"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Who directed Jurassic Park?",
+                            "options": [
+                                "Steven Spielberg",
+                                "George Lucas",
+                                "James Cameron",
+                                "Christopher Nolan"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which movie features the song My Heart Will Go On?",
+                            "options": [
+                                "Titanic",
+                                "The Bodyguard",
+                                "Ghost",
+                                "Avatar"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the name of the hobbit played by Elijah Wood in the Lord of the Rings?",
+                            "options": [
+                                "Samwise",
+                                "Pippin",
+                                "Frodo",
+                                "Merry"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the capital of Japan?",
+                            "options": [
+                                "Seoul",
+                                "Beijing",
+                                "Tokyo",
+                                "Bangkok"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which is the longest river in the world?",
+                            "options": [
+                                "Amazon",
+                                "Nile",
+                                "Yangtze",
+                                "Mississippi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which country has the most islands?",
+                            "options": [
+                                "Indonesia",
+                                "Philippines",
+                                "Sweden",
+                                "Canada"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
