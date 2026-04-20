@@ -119,7 +119,10 @@ function callGemini(prompt) {
                         return reject(new Error(`API Error: ${errMsg} | Raw: ${JSON.stringify(json)}`));
                     }
                     resolve(text.trim());
-                } catch (e) { reject(e); }
+                } catch (e) {
+                    console.error('JSON Parse Error on payload. Dump:', data);
+                    reject(e);
+                }
             });
         });
 
