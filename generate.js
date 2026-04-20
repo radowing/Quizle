@@ -114,7 +114,10 @@ function callGemini(prompt) {
                 try {
                     const json = JSON.parse(data);
                     const text = json.candidates?.[0]?.content?.parts?.[0]?.text;
-                    if (!text) return reject(new Error('Empty response from Gemini'));
+                    if (!text) {
+                        const errMsg = json.error ? json.error.message : 'Unknown API format';
+                        return reject(new Error(`API Error: ${errMsg} | Raw: ${JSON.stringify(json)}`));
+                    }
                     resolve(text.trim());
                 } catch (e) { reject(e); }
             });
