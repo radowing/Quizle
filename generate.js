@@ -173,8 +173,11 @@ async function main() {
     const recentCats = [];
 
     // Build the blocklist once from the current file; grows as new days are added
-    const usedQuestions = extractExistingQuestions(existing);
-    console.log(`📋  Loaded ${usedQuestions.length} existing questions into blocklist.\n`);
+    let usedQuestions = extractExistingQuestions(existing);
+    if (usedQuestions.length > 100) {
+        usedQuestions = usedQuestions.slice(-100);
+    }
+    console.log(`📋  Loaded ${usedQuestions.length} most recent questions into blocklist.\n`);
 
     for (let i = 0; i < DAYS_TO_GENERATE; i++) {
         const cats = pickCategories(recentCats.slice(-6));
@@ -198,9 +201,9 @@ async function main() {
                 success = true;
                 break;
             } catch (err) {
-                if (attempt < 3 && (err.message.includes('503') || err.message.includes('429'))) {
-                    console.log(`    ⚠️  API currently busy. Retrying in 15s... (Attempt ${attempt}/3)`);
-                    await sleep(15000);
+                if (attempt < 5 && (err.message.includes('503') || err.message.includes('429') || err.message.includes('JSON') || err.message.includes('Unterminated'))) {
+                    console.log(`    ⚠️  Misfire (${err.message}). Retrying... (Attempt ${attempt}/5)`);
+                    await sleep(3000);
                 } else {
                     console.error(`  ❌  Day ${i + 1} failed: ${err.message}`);
                     break;
