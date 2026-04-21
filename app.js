@@ -67,27 +67,21 @@ function getDayIndex(totalDays) {
   const key = getTodayKey();
   const [y, m, d] = key.split('-').map(Number);
   const msPerDay = 86_400_000;
+
+  // Anchor: day index 0 = 2026-03-22 (the first day questions were generated)
+  const ANCHOR_EPOCH_DAY = 20534; // Math.floor(Date.UTC(2026, 2, 22) / 86_400_000)
   const epochDays = Math.floor(Date.UTC(y, m - 1, d) / msPerDay);
+  const daysSinceAnchor = epochDays - ANCHOR_EPOCH_DAY;
 
-  // Preserve the exact original index for today and past days
-  // so we do not break any mid-game progress saved in localStorage today.
-  if (epochDays <= 20564) {
-    return epochDays % totalDays;
+  // If we somehow have more days than questions, wrap around
+  if (daysSinceAnchor >= totalDays) {
+    return totalDays - 1; // serve the latest available day until new ones are generated
   }
 
-  // From tomorrow onwards (epoch 20565+), smoothly continue to newly
-  // generated questions starting at index 28 (the first new question).
-  const daysSinceTomorrow = epochDays - 20565;
-  const targetIndex = 28 + daysSinceTomorrow;
+  // Before the anchor (shouldn't happen in practice)
+  if (daysSinceAnchor < 0) return 0;
 
-  // Fallback: If you haven't generated enough new questions yet,
-  // do a pseudo-random shuffle so you at least don't get the same 
-  // exact questions in the identical order as last month.
-  if (targetIndex >= totalDays) {
-    return (targetIndex * 17 + 11) % totalDays;
-  }
-
-  return targetIndex;
+  return daysSinceAnchor;
 }
 
 function formatDateLabel(key) {
