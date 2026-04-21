@@ -97,7 +97,7 @@ function callGemini(prompt) {
     return new Promise((resolve, reject) => {
         const body = JSON.stringify({
             contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: { temperature: 0.7, maxOutputTokens: 2048 }
+            generationConfig: { temperature: 0.7, maxOutputTokens: 8192 }
         });
 
         const options = {
@@ -173,9 +173,10 @@ async function main() {
     const recentCats = [];
 
     // Build the blocklist once from the current file; grows as new days are added
+    // Cap at 50 to keep prompt size reasonable (fewer tokens = less truncation risk)
     let usedQuestions = extractExistingQuestions(existing);
-    if (usedQuestions.length > 100) {
-        usedQuestions = usedQuestions.slice(-100);
+    if (usedQuestions.length > 50) {
+        usedQuestions = usedQuestions.slice(-50);
     }
     console.log(`📋  Loaded ${usedQuestions.length} most recent questions into blocklist.\n`);
 
@@ -184,7 +185,7 @@ async function main() {
         console.log(`  Day ${i + 1}: ${cats.map(c => `${c.emoji} ${c.name}`).join(' · ')}`);
 
         let success = false;
-        for (let attempt = 1; attempt <= 3; attempt++) {
+        for (let attempt = 1; attempt <= 5; attempt++) {
             try {
                 const prompt = buildPrompt(cats, usedQuestions);
                 const response = await callGemini(prompt);
@@ -201,9 +202,9 @@ async function main() {
                 success = true;
                 break;
             } catch (err) {
-                if (attempt < 5 && (err.message.includes('503') || err.message.includes('429') || err.message.includes('JSON') || err.message.includes('Unterminated'))) {
+                if (attempt < 5 && (err.message.includes('503') || err.message.includes('429') || err.message.includes('JSON') || err.message.includes('Unterminated') || err.message.includes('end of JSON'))) {
                     console.log(`    ⚠️  Misfire (${err.message}). Retrying... (Attempt ${attempt}/5)`);
-                    await sleep(3000);
+                    await sleep(4000);
                 } else {
                     console.error(`  ❌  Day ${i + 1} failed: ${err.message}`);
                     break;
