@@ -3695,6 +3695,790 @@
                     ]
                 }
             ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What gas do plants absorb from the atmosphere for photosynthesis?",
+                            "options": [
+                                "Oxygen",
+                                "Nitrogen",
+                                "Carbon Dioxide",
+                                "Hydrogen"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the largest organ in the human body?",
+                            "options": [
+                                "Heart",
+                                "Brain",
+                                "Liver",
+                                "Skin"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the name of the theory that describes the origin of the universe?",
+                            "options": [
+                                "Quantum Theory",
+                                "Theory of Relativity",
+                                "Big Bang Theory",
+                                "String Theory"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Which Pixar movie features a robot named WALL-E?",
+                            "options": [
+                                "Up",
+                                "Toy Story",
+                                "WALL-E",
+                                "Coco"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the movie 'Forrest Gump', what famous line does Forrest say about life?",
+                            "options": [
+                                "May the Force be with you.",
+                                "Here's looking at you, kid.",
+                                "Life is like a box of chocolates.",
+                                "I'll be back."
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which director is known for his non-linear narratives and distinctive visual style in films like 'Pulp Fiction' and 'Kill Bill'?",
+                            "options": [
+                                "Martin Scorsese",
+                                "Quentin Tarantino",
+                                "Christopher Nolan",
+                                "Steven Spielberg"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "What is the name of the fictional city where Batman operates?",
+                            "options": [
+                                "Metropolis",
+                                "Star City",
+                                "Gotham City",
+                                "Central City"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the series 'Game of Thrones', what is the name of the continent where most of the story takes place?",
+                            "options": [
+                                "Essos",
+                                "Sothoryos",
+                                "Westeros",
+                                "Ulthos"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which British satirical science fiction anthology series explores dark and often unsettling themes about modern society and technology?",
+                            "options": [
+                                "Doctor Who",
+                                "Black Mirror",
+                                "The Twilight Zone",
+                                "Utopia"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "In Greek mythology, who was the goddess of wisdom and warfare, often associated with owls?",
+                            "options": [
+                                "Athena",
+                                "Aphrodite",
+                                "Hera",
+                                "Artemis"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which Norse god is associated with thunder, lightning, storms, and the protection of mankind, wielding the hammer Mjölnir?",
+                            "options": [
+                                "Odin",
+                                "Loki",
+                                "Thor",
+                                "Heimdall"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Japanese mythology, what is the name of the primordial kami (deity) who created the islands of Japan with his sister-wife Izanami?",
+                            "options": [
+                                "Susanoo",
+                                "Amaterasu",
+                                "Tsukuyomi",
+                                "Izanagi"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which European country is famous for its extensive system of fjords?",
+                            "options": [
+                                "Sweden",
+                                "Iceland",
+                                "Norway",
+                                "Finland"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of the narrow strip of land that connects North and South America?",
+                            "options": [
+                                "Isthmus of Panama",
+                                "Suez Isthmus",
+                                "Bering Strait",
+                                "Strait of Gibraltar"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these African countries is entirely landlocked?",
+                            "options": [
+                                "Nigeria",
+                                "Kenya",
+                                "Ethiopia",
+                                "Ghana"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is the largest land animal in the world?",
+                            "options": [
+                                "African Elephant",
+                                "Blue Whale",
+                                "Giraffe",
+                                "Rhinoceros"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which famous scientist developed the theory of relativity?",
+                            "options": [
+                                "Isaac Newton",
+                                "Albert Einstein",
+                                "Stephen Hawking",
+                                "Marie Curie"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In which year did the Berlin Wall fall, leading to the eventual reunification of Germany?",
+                            "options": [
+                                "1985",
+                                "1991",
+                                "1989",
+                                "1993"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Which English playwright is credited with writing 'Romeo and Juliet' and 'Hamlet'?",
+                            "options": [
+                                "William Shakespeare",
+                                "Charles Dickens",
+                                "Jane Austen",
+                                "Oscar Wilde"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which pioneering aviator was the first woman to fly solo across the Atlantic Ocean?",
+                            "options": [
+                                "Bessie Coleman",
+                                "Harriet Quimby",
+                                "Amelia Earhart",
+                                "Jacqueline Cochran"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which Renaissance artist is famous for sculpting 'David' and painting the ceiling of the Sistine Chapel?",
+                            "options": [
+                                "Leonardo da Vinci",
+                                "Michelangelo",
+                                "Raphael",
+                                "Donatello"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Nature & Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What is the common name for the large, flightless bird native to Australia known for its long neck and legs?",
+                            "options": [
+                                "Ostrich",
+                                "Emu",
+                                "Rhea",
+                                "Cassowary"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which natural phenomenon is characterized by a rotating column of air extending from a thunderstorm to the ground?",
+                            "options": [
+                                "Hurricane",
+                                "Typhoon",
+                                "Cyclone",
+                                "Tornado"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the scientific term for the process by which certain plants release water vapor through their leaves?",
+                            "options": [
+                                "Respiration",
+                                "Transpiration",
+                                "Evaporation",
+                                "Condensation"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What does 'Wi-Fi' primarily enable devices to do?",
+                            "options": [
+                                "Store data locally",
+                                "Connect to a wireless network",
+                                "Process complex calculations",
+                                "Display high-resolution images"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which programming language is often referred to as the 'mother of all languages' due to its influence on many others?",
+                            "options": [
+                                "Python",
+                                "Java",
+                                "C",
+                                "FORTRAN"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In computer science, what does 'API' stand for?",
+                            "options": [
+                                "Application Programming Interface",
+                                "Advanced Protocol Integration",
+                                "Automated Process Instruction",
+                                "Access Point Indicator"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Which popular sitcom follows the lives of six friends living in New York City, often meeting at Central Perk?",
+                            "options": [
+                                "Friends",
+                                "Seinfeld",
+                                "The Big Bang Theory",
+                                "How I Met Your Mother"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In the acclaimed series 'Breaking Bad', what is the alias adopted by high school chemistry teacher Walter White when he enters the drug trade?",
+                            "options": [
+                                "Scarface",
+                                "Heisenberg",
+                                "The Cook",
+                                "Blue Man"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which historical drama series, created by Julian Fellowes, is set in a fictional Yorkshire country estate between 1912 and 1926?",
+                            "options": [
+                                "The Crown",
+                                "Downton Abbey",
+                                "Bridgerton",
+                                "Poldark"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "How many players are on a standard soccer (football) team on the field at one time?",
+                            "options": [
+                                "9",
+                                "10",
+                                "11",
+                                "12"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which legendary basketball player is often referred to as 'Air Jordan'?",
+                            "options": [
+                                "LeBron James",
+                                "Kobe Bryant",
+                                "Shaquille O'Neal",
+                                "Michael Jordan"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the only Grand Slam tennis tournament that is played on a clay court?",
+                            "options": [
+                                "Wimbledon",
+                                "US Open",
+                                "Australian Open",
+                                "French Open"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Food & Drinks",
+                    "emoji": "🍕",
+                    "questions": [
+                        {
+                            "q": "Which fruit is famously associated with preventing scurvy for sailors on long voyages?",
+                            "options": [
+                                "Apple",
+                                "Banana",
+                                "Orange",
+                                "Lemon"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the main ingredient in the traditional Japanese soup, Miso Soup?",
+                            "options": [
+                                "Soy sauce",
+                                "Tofu",
+                                "Seaweed",
+                                "Miso paste"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which classic cocktail is traditionally made with gin, vermouth, and an olive or lemon twist?",
+                            "options": [
+                                "Old Fashioned",
+                                "Martini",
+                                "Manhattan",
+                                "Margarita"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "In what year did the United States declare its independence?",
+                            "options": [
+                                "1776",
+                                "1789",
+                                "1812",
+                                "1754"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which ancient Roman city was famously buried by the eruption of Mount Vesuvius in 79 AD?",
+                            "options": [
+                                "Ostia",
+                                "Pompeii",
+                                "Herculaneum",
+                                "Rome"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which Portuguese explorer led the first expedition to circumnavigate the Earth, though he died during the journey?",
+                            "options": [
+                                "Vasco da Gama",
+                                "Christopher Columbus",
+                                "Ferdinand Magellan",
+                                "Marco Polo"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which instrument is commonly associated with the genre of blues music and often has a distinct, twangy sound?",
+                            "options": [
+                                "Flute",
+                                "Trumpet",
+                                "Harmonica",
+                                "Violin"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which classical composer is famously known for composing the 'Moonlight Sonata'?",
+                            "options": [
+                                "Wolfgang Amadeus Mozart",
+                                "Ludwig van Beethoven",
+                                "Johann Sebastian Bach",
+                                "Frédéric Chopin"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which musical term describes a sudden, strong accent placed on a beat that is usually unaccented, creating a rhythmic surprise?",
+                            "options": [
+                                "Crescendo",
+                                "Staccato",
+                                "Syncopation",
+                                "Legato"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the capital city of Australia?",
+                            "options": [
+                                "Sydney",
+                                "Melbourne",
+                                "Canberra",
+                                "Perth"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which European country is famously shaped like a boot, extending into the Mediterranean Sea?",
+                            "options": [
+                                "Greece",
+                                "Spain",
+                                "Italy",
+                                "Portugal"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The vast Gobi Desert spans across parts of which two major Asian countries?",
+                            "options": [
+                                "China and Russia",
+                                "China and Mongolia",
+                                "Kazakhstan and Uzbekistan",
+                                "India and Pakistan"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Who painted the iconic post-impressionist work 'The Starry Night'?",
+                            "options": [
+                                "Vincent van Gogh",
+                                "Pablo Picasso",
+                                "Claude Monet",
+                                "Salvador Dalí"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which famous ancient Greek epic poem recounts the ten-year journey of the hero Odysseus back to his home on Ithaca after the Trojan War?",
+                            "options": [
+                                "The Aeneid",
+                                "The Odyssey",
+                                "The Iliad",
+                                "Oedipus Rex"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which early 20th-century Dutch art movement, co-founded by Piet Mondrian, advocated for pure abstraction through simplified geometric forms and primary colors?",
+                            "options": [
+                                "Surrealism",
+                                "Cubism",
+                                "De Stijl",
+                                "Art Nouveau"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "In Roman mythology, who is the goddess of love, beauty, pleasure, and procreation?",
+                            "options": [
+                                "Juno",
+                                "Minerva",
+                                "Ceres",
+                                "Venus"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which legendary Greek hero, famous for completing 'Twelve Labours', was the son of Zeus and Alcmene?",
+                            "options": [
+                                "Achilles",
+                                "Perseus",
+                                "Heracles",
+                                "Jason"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Norse mythology, what is the name of the immense, sacred ash tree that connects the nine worlds of the cosmos?",
+                            "options": [
+                                "Valhalla",
+                                "Bifrost",
+                                "Yggdrasil",
+                                "Asgard"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is the fastest land animal?",
+                            "options": [
+                                "Lion",
+                                "Cheetah",
+                                "Gazelle",
+                                "Peregrine Falcon"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which Scottish bacteriologist and Nobel Prize laureate is credited with the discovery of penicillin in 1928?",
+                            "options": [
+                                "Louis Pasteur",
+                                "Marie Curie",
+                                "Alexander Fleming",
+                                "Robert Koch"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which landmark treaty, signed in 1648, is often considered the foundation of modern international law and the concept of state sovereignty?",
+                            "options": [
+                                "Treaty of Versailles",
+                                "Treaty of Westphalia",
+                                "Treaty of Tordesillas",
+                                "Treaty of Ghent"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "What is the name of the magical school Harry Potter attends?",
+                            "options": [
+                                "Hogwarts",
+                                "Beauxbatons",
+                                "Durmstrang",
+                                "Ilvermorny"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which actress won an Academy Award for Best Actress for her role as Queen Elizabeth II in 'The Queen'?",
+                            "options": [
+                                "Judi Dench",
+                                "Meryl Streep",
+                                "Helen Mirren",
+                                "Cate Blanchett"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the film 'Casablanca', what is Rick Blaine's full first name?",
+                            "options": [
+                                "Richard",
+                                "Rickard",
+                                "Frederick",
+                                "Ricardo"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What does 'GPS' stand for?",
+                            "options": [
+                                "Global Positioning System",
+                                "General Public Satellite",
+                                "Geographic Pointing System",
+                                "Global Protocol Standard"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which company is known for developing the 'Ryzen' line of processors?",
+                            "options": [
+                                "Intel",
+                                "Qualcomm",
+                                "AMD",
+                                "Nvidia"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the primary function of a 'firewall' in computer networking?",
+                            "options": [
+                                "To boost internet speed",
+                                "To block unauthorized access",
+                                "To store data backups",
+                                "To create wireless networks"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Food & Drinks",
+                    "emoji": "🍕",
+                    "questions": [
+                        {
+                            "q": "Which popular breakfast food is made from mashed potatoes, often fried until crispy?",
+                            "options": [
+                                "Pancakes",
+                                "Waffles",
+                                "Hash Browns",
+                                "Oatmeal"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the main grain used to make traditional Japanese sake?",
+                            "options": [
+                                "Wheat",
+                                "Barley",
+                                "Rice",
+                                "Corn"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which type of pasta is shaped like small ears, commonly associated with the Puglia region of Italy?",
+                            "options": [
+                                "Farfalle",
+                                "Orecchiette",
+                                "Rigatoni",
+                                "Linguine"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
