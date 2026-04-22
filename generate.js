@@ -97,7 +97,7 @@ function callGemini(prompt) {
     return new Promise((resolve, reject) => {
         const body = JSON.stringify({
             contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: { temperature: 0.7, maxOutputTokens: 8192 }
+            generationConfig: { temperature: 0.7, maxOutputTokens: 8192, thinkingConfig: { thinkingBudget: 0 } }
         });
 
         const options = {
