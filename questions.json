@@ -4479,6 +4479,790 @@
                     ]
                 }
             ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Which sport uses terms like 'birdie', 'eagle', and 'bogey'?",
+                            "options": [
+                                "Tennis",
+                                "Golf",
+                                "Badminton",
+                                "Bowling"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In which Olympic event would you find competitors performing a 'triple axel'?",
+                            "options": [
+                                "Gymnastics",
+                                "Diving",
+                                "Figure Skating",
+                                "Ski Jumping"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which country has won the most FIFA World Cups?",
+                            "options": [
+                                "Germany",
+                                "Italy",
+                                "Argentina",
+                                "Brazil"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Nature & Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What is the primary food source for giant pandas?",
+                            "options": [
+                                "Fish",
+                                "Bamboo",
+                                "Berries",
+                                "Small Mammals"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of these is a type of cloud known for producing thunderstorms?",
+                            "options": [
+                                "Cirrus",
+                                "Stratus",
+                                "Cumulonimbus",
+                                "Altocumulus"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The process by which plants convert light energy into chemical energy is called what?",
+                            "options": [
+                                "Respiration",
+                                "Transpiration",
+                                "Photosynthesis",
+                                "Germination"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the chemical symbol for gold?",
+                            "options": [
+                                "Ag",
+                                "Au",
+                                "Fe",
+                                "Pb"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which planet is known as the 'Red Planet'?",
+                            "options": [
+                                "Venus",
+                                "Mars",
+                                "Jupiter",
+                                "Saturn"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the smallest unit of matter that retains an element's chemical identity?",
+                            "options": [
+                                "Molecule",
+                                "Proton",
+                                "Atom",
+                                "Electron"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Which animated film features a character named Simba?",
+                            "options": [
+                                "The Lion King",
+                                "Aladdin",
+                                "Toy Story",
+                                "Finding Nemo"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who directed the critically acclaimed film 'Pulp Fiction'?",
+                            "options": [
+                                "Steven Spielberg",
+                                "Martin Scorsese",
+                                "Quentin Tarantino",
+                                "Christopher Nolan"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which film was the first to win an Academy Award for Best Picture?",
+                            "options": [
+                                "Wings",
+                                "Sunrise: A Song of Two Humans",
+                                "The Jazz Singer",
+                                "All Quiet on the Western Front"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which ocean is the largest and deepest on Earth?",
+                            "options": [
+                                "Atlantic Ocean",
+                                "Indian Ocean",
+                                "Pacific Ocean",
+                                "Arctic Ocean"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Mount Everest, the world's highest peak, is located in which mountain range?",
+                            "options": [
+                                "Andes",
+                                "Rockies",
+                                "Himalayas",
+                                "Alps"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which country is home to the most time zones?",
+                            "options": [
+                                "Russia",
+                                "China",
+                                "United States",
+                                "France"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What does 'URL' stand for in web browsing?",
+                            "options": [
+                                "Universal Resource Locator",
+                                "Uniform Resource Link",
+                                "Unified Remote Login",
+                                "User Response Log"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which company developed the first commercially successful graphical user interface (GUI) for personal computers?",
+                            "options": [
+                                "IBM",
+                                "Microsoft",
+                                "Apple",
+                                "Xerox"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the primary function of an 'operating system'?",
+                            "options": [
+                                "To run web browsers",
+                                "To manage computer hardware and software resources",
+                                "To create documents",
+                                "To connect to the internet"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which Japanese art form involves the cultivation of miniature trees in containers?",
+                            "options": [
+                                "Ikebana",
+                                "Origami",
+                                "Bonsai",
+                                "Ukiyo-e"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which literary device involves a character speaking their thoughts aloud, often when alone on stage?",
+                            "options": [
+                                "Monologue",
+                                "Dialogue",
+                                "Soliloquy",
+                                "Aside"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The ancient city of Petra, famous for its rock-cut architecture, is located in which modern-day country?",
+                            "options": [
+                                "Egypt",
+                                "Jordan",
+                                "Syria",
+                                "Turkey"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which instrument is a common feature in mariachi music?",
+                            "options": [
+                                "Accordion",
+                                "Bagpipes",
+                                "Trumpet",
+                                "Sitar"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which American singer is known as the 'Queen of Soul'?",
+                            "options": [
+                                "Tina Turner",
+                                "Diana Ross",
+                                "Aretha Franklin",
+                                "Whitney Houston"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the term for a musical composition for a solo instrument or a small ensemble, typically in several movements?",
+                            "options": [
+                                "Symphony",
+                                "Concerto",
+                                "Sonata",
+                                "Oratorio"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is the chemical symbol for water?",
+                            "options": [
+                                "O2",
+                                "CO2",
+                                "H2O",
+                                "NaCl"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which continent is home to the Amazon Rainforest?",
+                            "options": [
+                                "Africa",
+                                "Asia",
+                                "South America",
+                                "North America"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which famous oceanographer and filmmaker co-invented the Aqua-Lung?",
+                            "options": [
+                                "Sylvia Earle",
+                                "Jacques Cousteau",
+                                "Robert Ballard",
+                                "James Cameron"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Nature & Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Which large flightless bird is native to Africa and known for laying the largest eggs of any living bird?",
+                            "options": [
+                                "Emu",
+                                "Ostrich",
+                                "Rhea",
+                                "Cassowary"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the collective noun for a group of owls?",
+                            "options": [
+                                "A parliament",
+                                "A wisdom",
+                                "A hoot",
+                                "A congress"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these is a type of carnivorous plant that traps insects with sticky leaves?",
+                            "options": [
+                                "Venus Flytrap",
+                                "Pitcher Plant",
+                                "Sundew",
+                                "Bladderwort"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "In Greek mythology, who was the god of the sea, earthquakes, and horses?",
+                            "options": [
+                                "Zeus",
+                                "Hades",
+                                "Poseidon",
+                                "Apollo"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which mythical creature is a hybrid of a lion, goat, and serpent?",
+                            "options": [
+                                "Griffin",
+                                "Sphinx",
+                                "Minotaur",
+                                "Chimera"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the name of the ferryman who transports the souls of the dead across the river Styx in Greek mythology?",
+                            "options": [
+                                "Cerberus",
+                                "Charon",
+                                "Hades",
+                                "Orpheus"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Which popular animated sitcom is set in the fictional city of Springfield?",
+                            "options": [
+                                "Family Guy",
+                                "South Park",
+                                "The Simpsons",
+                                "Futurama"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the TV series 'The Office' (US), what is the name of the paper company where the characters work?",
+                            "options": [
+                                "Staples",
+                                "Dunder Mifflin",
+                                "Paper Street",
+                                "Office Depot"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which critically acclaimed historical drama series follows Queen Elizabeth II's reign from the 1940s to the present day?",
+                            "options": [
+                                "Victoria",
+                                "The Tudors",
+                                "Downton Abbey",
+                                "The Crown"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Which ancient civilization constructed the Great Pyramid of Giza?",
+                            "options": [
+                                "Roman",
+                                "Egyptian",
+                                "Greek",
+                                "Mesopotamian"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Who was the last Empress of China, known for her powerful influence during the late Qing Dynasty?",
+                            "options": [
+                                "Empress Wu Zetian",
+                                "Empress Dowager Cixi",
+                                "Empress Xiaocigao",
+                                "Empress Longyu"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "The 'War of Jenkins' Ear' was a conflict primarily between which two European powers in the 18th century?",
+                            "options": [
+                                "France and Spain",
+                                "Britain and France",
+                                "Spain and Portugal",
+                                "Britain and Spain"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "In which sport would you perform a 'slam dunk'?",
+                            "options": [
+                                "Tennis",
+                                "Basketball",
+                                "Volleyball",
+                                "Handball"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which country hosted the first modern Olympic Games in 1896?",
+                            "options": [
+                                "France",
+                                "United States",
+                                "Greece",
+                                "United Kingdom"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many squares are on a standard chessboard?",
+                            "options": [
+                                "32",
+                                "64",
+                                "100",
+                                "81"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Food & Drinks",
+                    "emoji": "🍕",
+                    "questions": [
+                        {
+                            "q": "Which popular Italian dish consists of a thin, round base topped with tomato sauce, cheese, and other ingredients?",
+                            "options": [
+                                "Pasta",
+                                "Risotto",
+                                "Pizza",
+                                "Lasagna"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the primary ingredient in guacamole?",
+                            "options": [
+                                "Tomato",
+                                "Onion",
+                                "Avocado",
+                                "Lime"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which type of tea is traditionally oxidized for a short period, falling between green and black tea in terms of oxidation?",
+                            "options": [
+                                "White Tea",
+                                "Oolong Tea",
+                                "Herbal Tea",
+                                "Pu-erh Tea"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Which American civil rights leader delivered the iconic 'I Have a Dream' speech?",
+                            "options": [
+                                "Martin Luther King Jr.",
+                                "Malcolm X",
+                                "Rosa Parks",
+                                "Thurgood Marshall"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which British Prime Minister was known as the 'Iron Lady'?",
+                            "options": [
+                                "Theresa May",
+                                "Margaret Thatcher",
+                                "Liz Truss",
+                                "Jacinda Ardern"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which renowned theoretical physicist, known for his work on black holes and general relativity, authored 'A Brief History of Time'?",
+                            "options": [
+                                "Neil deGrasse Tyson",
+                                "Michio Kaku",
+                                "Stephen Hawking",
+                                "Brian Cox"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which pop superstar is known for hits like 'Bad Romance' and 'Poker Face'?",
+                            "options": [
+                                "Rihanna",
+                                "Beyoncé",
+                                "Lady Gaga",
+                                "Taylor Swift"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which band released the album 'The Dark Side of the Moon'?",
+                            "options": [
+                                "Led Zeppelin",
+                                "The Rolling Stones",
+                                "Pink Floyd",
+                                "Queen"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which legendary jazz musician was known for his trumpet playing and improvisational skills, earning the nickname 'Satchmo'?",
+                            "options": [
+                                "Miles Davis",
+                                "Louis Armstrong",
+                                "John Coltrane",
+                                "Dizzy Gillespie"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is the capital of Canada?",
+                            "options": [
+                                "Toronto",
+                                "Vancouver",
+                                "Ottawa",
+                                "Montreal"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which planet is known for its prominent ring system?",
+                            "options": [
+                                "Jupiter",
+                                "Mars",
+                                "Saturn",
+                                "Uranus"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which historical event is often considered the start of World War I?",
+                            "options": [
+                                "The assassination of Archduke Franz Ferdinand",
+                                "The sinking of the Lusitania",
+                                "Germany's invasion of Poland",
+                                "The attack on Pearl Harbor"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which distinctive architectural style, characterized by pointed arches, ribbed vaults, and flying buttresses, dominated European cathedrals from the 12th to the 16th centuries?",
+                            "options": [
+                                "Gothic",
+                                "Romanesque",
+                                "Baroque",
+                                "Renaissance"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which Japanese theatrical art form, known for its elaborate costumes, stylized movements, and male actors playing all roles, originated in the early 17th century?",
+                            "options": [
+                                "Noh",
+                                "Bunraku",
+                                "Kabuki",
+                                "Kyogen"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The literary movement known as Magical Realism, which blends realistic settings with fantastical elements, is most closely associated with authors from which continent?",
+                            "options": [
+                                "Europe",
+                                "Asia",
+                                "South America",
+                                "Africa"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "In ancient Greek mythology, who was the goddess of wisdom, warfare, and handicrafts, often depicted with an owl?",
+                            "options": [
+                                "Hera",
+                                "Artemis",
+                                "Athena",
+                                "Aphrodite"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which legendary creature from Egyptian mythology has the body of a lion and the head of a human, often guarding sacred sites?",
+                            "options": [
+                                "Griffin",
+                                "Chimera",
+                                "Sphinx",
+                                "Minotaur"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Hindu mythology, which deity is known as the Preserver of the universe, often depicted with four arms holding a conch, discus, mace, and lotus?",
+                            "options": [
+                                "Brahma",
+                                "Shiva",
+                                "Vishnu",
+                                "Indra"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the name of the process by which a star, after exhausting its nuclear fuel, collapses under its own gravity to form an extremely dense object?",
+                            "options": [
+                                "Fusion",
+                                "Fission",
+                                "Supernova",
+                                "Gravitational Collapse"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which element is the most abundant in Earth's atmosphere?",
+                            "options": [
+                                "Oxygen",
+                                "Nitrogen",
+                                "Carbon Dioxide",
+                                "Argon"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the term for the phenomenon where light bends as it passes from one medium to another, such as from air to water?",
+                            "options": [
+                                "Reflection",
+                                "Refraction",
+                                "Diffraction",
+                                "Absorption"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
