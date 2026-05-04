@@ -6047,6 +6047,790 @@
                     ]
                 }
             ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What does 'RAM' stand for in computing?",
+                            "options": [
+                                "Random Access Memory",
+                                "Read-Only Access Module",
+                                "Rapid Application Method",
+                                "Remote Access Management"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which programming language is often used for developing mobile apps on Apple's iOS platform?",
+                            "options": [
+                                "Java",
+                                "Python",
+                                "Swift",
+                                "C#"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The 'Internet of Things' (IoT) refers to what concept?",
+                            "options": [
+                                "A global network of supercomputers",
+                                "A system of interconnected computing devices, mechanical and digital machines, objects, animals or people that are provided with unique identifiers",
+                                "A new type of artificial intelligence",
+                                "A secure network for government communication"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "In Greek mythology, who was the king of the gods?",
+                            "options": [
+                                "Hades",
+                                "Poseidon",
+                                "Zeus",
+                                "Apollo"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which Egyptian goddess was often depicted with the head of a cat?",
+                            "options": [
+                                "Isis",
+                                "Hathor",
+                                "Bastet",
+                                "Sekhmet"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Hinduism, who is the preserver god, often depicted with four arms holding a conch, discus, mace, and lotus?",
+                            "options": [
+                                "Shiva",
+                                "Brahma",
+                                "Vishnu",
+                                "Indra"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which continent is home to the Amazon Rainforest?",
+                            "options": [
+                                "Africa",
+                                "Asia",
+                                "South America",
+                                "Australia"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the capital city of Canada?",
+                            "options": [
+                                "Toronto",
+                                "Vancouver",
+                                "Ottawa",
+                                "Montreal"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The Gobi Desert spans across which two major countries?",
+                            "options": [
+                                "China and India",
+                                "Mongolia and Russia",
+                                "China and Mongolia",
+                                "Kazakhstan and Uzbekistan"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Nature & Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Which large flightless bird is native to Australia and is known for its long, powerful legs?",
+                            "options": [
+                                "Ostrich",
+                                "Emu",
+                                "Rhea",
+                                "Cassowary"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the collective term for a group of owls?",
+                            "options": [
+                                "Flight",
+                                "Parliament",
+                                "Hoot",
+                                "Nest"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of the following is the only marsupial native to North America?",
+                            "options": [
+                                "Kangaroo",
+                                "Koala",
+                                "Opossum",
+                                "Wombat"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which Renaissance artist painted the 'Mona Lisa'?",
+                            "options": [
+                                "Michelangelo",
+                                "Raphael",
+                                "Leonardo da Vinci",
+                                "Donatello"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The ancient city of Petra, famous for its rock-cut architecture, is located in which modern-day country?",
+                            "options": [
+                                "Egypt",
+                                "Jordan",
+                                "Greece",
+                                "Turkey"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which literary work features the character 'Odysseus' and his long journey home?",
+                            "options": [
+                                "The Iliad",
+                                "The Aeneid",
+                                "The Odyssey",
+                                "Oedipus Rex"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Food & Drinks",
+                    "emoji": "🍕",
+                    "questions": [
+                        {
+                            "q": "Which type of cheese is traditionally used in a Margherita pizza?",
+                            "options": [
+                                "Cheddar",
+                                "Parmesan",
+                                "Mozzarella",
+                                "Gouda"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the main ingredient in the Japanese alcoholic beverage 'sake'?",
+                            "options": [
+                                "Barley",
+                                "Rice",
+                                "Grapes",
+                                "Potatoes"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which popular spice is derived from the dried berries of a flowering vine and is commonly used to season food?",
+                            "options": [
+                                "Cinnamon",
+                                "Nutmeg",
+                                "Black Pepper",
+                                "Cumin"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Which ancient civilization built the pyramids of Giza?",
+                            "options": [
+                                "Roman",
+                                "Greek",
+                                "Egyptian",
+                                "Mesopotamian"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The Treaty of Versailles officially ended which major global conflict?",
+                            "options": [
+                                "American Civil War",
+                                "World War I",
+                                "Napoleonic Wars",
+                                "Korean War"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which queen ruled England for over 63 years, during a period known as the Victorian era?",
+                            "options": [
+                                "Elizabeth I",
+                                "Mary, Queen of Scots",
+                                "Victoria",
+                                "Anne Boleyn"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the chemical symbol for water?",
+                            "options": [
+                                "O2",
+                                "CO2",
+                                "H2O",
+                                "NACL"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which planet is known as the 'Red Planet'?",
+                            "options": [
+                                "Jupiter",
+                                "Venus",
+                                "Mars",
+                                "Saturn"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the study of earthquakes and seismic phenomena called?",
+                            "options": [
+                                "Meteorology",
+                                "Volcanology",
+                                "Seismology",
+                                "Geology"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "How many players are on a soccer team (excluding substitutes) at the start of a match?",
+                            "options": [
+                                "9",
+                                "10",
+                                "11",
+                                "12"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which country is credited with inventing the sport of basketball?",
+                            "options": [
+                                "Canada",
+                                "United States",
+                                "United Kingdom",
+                                "Australia"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In which sport would you perform a 'slam dunk'?",
+                            "options": [
+                                "Volleyball",
+                                "Tennis",
+                                "Basketball",
+                                "Handball"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "Which company is known for its 'ThinkPad' line of laptop computers?",
+                            "options": [
+                                "HP",
+                                "Dell",
+                                "Lenovo",
+                                "Acer"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What does 'HTTP' stand for in web addresses?",
+                            "options": [
+                                "HyperText Transfer Protocol",
+                                "High-Tech Terminal Program",
+                                "Home Tool Transfer Process",
+                                "Hyperlink Texting Technology"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which type of computer memory is volatile and loses its data when the power is turned off?",
+                            "options": [
+                                "ROM",
+                                "SSD",
+                                "RAM",
+                                "Hard Drive"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Mount Everest, the world's highest peak, is located in which mountain range?",
+                            "options": [
+                                "Andes",
+                                "Rockies",
+                                "Himalayas",
+                                "Alps"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which African country is completely surrounded by South Africa?",
+                            "options": [
+                                "Zimbabwe",
+                                "Namibia",
+                                "Lesotho",
+                                "Botswana"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of the narrow strip of land that connects North and South America?",
+                            "options": [
+                                "Isthmus of Suez",
+                                "Bering Strait",
+                                "Isthmus of Panama",
+                                "Strait of Gibraltar"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which instrument is typically at the front of an orchestra and leads the string section?",
+                            "options": [
+                                "Cello",
+                                "Viola",
+                                "Violin",
+                                "Double Bass"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who wrote the opera 'The Magic Flute'?",
+                            "options": [
+                                "Ludwig van Beethoven",
+                                "Wolfgang Amadeus Mozart",
+                                "Johann Sebastian Bach",
+                                "Giuseppe Verdi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which genre of music originated in the late 1960s and is characterized by heavy guitar riffs and powerful vocals?",
+                            "options": [
+                                "Jazz",
+                                "Blues",
+                                "Heavy Metal",
+                                "Reggae"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Which influential civil rights leader delivered the 'I Have a Dream' speech?",
+                            "options": [
+                                "Martin Luther King Jr.",
+                                "Malcolm X",
+                                "Rosa Parks",
+                                "Thurgood Marshall"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who was the first woman to win a Nobel Prize?",
+                            "options": [
+                                "Marie Curie",
+                                "Rosalind Franklin",
+                                "Ada Lovelace",
+                                "Jane Goodall"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which British mathematician is often considered the 'father of theoretical computer science and artificial intelligence'?",
+                            "options": [
+                                "Charles Babbage",
+                                "Alan Turing",
+                                "John von Neumann",
+                                "Claude Shannon"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Food & Drinks",
+                    "emoji": "🍕",
+                    "questions": [
+                        {
+                            "q": "Which fruit is known for being rich in Vitamin C and often associated with scurvy prevention?",
+                            "options": [
+                                "Banana",
+                                "Orange",
+                                "Apple",
+                                "Grape"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the primary ingredient in guacamole?",
+                            "options": [
+                                "Tomato",
+                                "Avocado",
+                                "Onion",
+                                "Lime"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which type of mushroom is highly prized for its earthy aroma and is often shaved over pasta or risotto?",
+                            "options": [
+                                "Shiitake",
+                                "Portobello",
+                                "Truffle",
+                                "Cremini"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is the chemical symbol for gold?",
+                            "options": [
+                                "Au",
+                                "Ag",
+                                "Fe",
+                                "Pb"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which planet in our solar system is known for its prominent ring system?",
+                            "options": [
+                                "Mars",
+                                "Jupiter",
+                                "Saturn",
+                                "Uranus"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which famous ancient library was located in Egypt and was one of the largest and most significant libraries of the ancient world?",
+                            "options": [
+                                "Library of Pergamum",
+                                "Library of Alexandria",
+                                "Library of Nineveh",
+                                "Library of Timbuktu"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the largest organ in the human body?",
+                            "options": [
+                                "Heart",
+                                "Brain",
+                                "Skin",
+                                "Liver"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which subatomic particle carries a negative electric charge?",
+                            "options": [
+                                "Proton",
+                                "Neutron",
+                                "Electron",
+                                "Photon"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of the process by which a star much more massive than the Sun ends its life in a catastrophic explosion?",
+                            "options": [
+                                "Red giant expansion",
+                                "Planetary nebula formation",
+                                "Supernova",
+                                "White dwarf collapse"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which art movement is characterized by its use of bright colors, distorted figures, and emotional expression, with artists like Vincent van Gogh?",
+                            "options": [
+                                "Cubism",
+                                "Impressionism",
+                                "Expressionism",
+                                "Surrealism"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In which city would you find the Uffizi Gallery, home to masterpieces like Botticelli's 'The Birth of Venus'?",
+                            "options": [
+                                "Rome",
+                                "Venice",
+                                "Florence",
+                                "Milan"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which ancient civilization created the Epic of Gilgamesh, one of the earliest surviving works of literature?",
+                            "options": [
+                                "Ancient Egypt",
+                                "Indus Valley Civilization",
+                                "Mesopotamia",
+                                "Ancient Greece"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Which popular sitcom features a family with a talking dog named Brian?",
+                            "options": [
+                                "The Simpsons",
+                                "Family Guy",
+                                "American Dad!",
+                                "Bob's Burgers"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In 'The Office' (US), what is the name of the paper company where the characters work?",
+                            "options": [
+                                "Staples",
+                                "Dunder Mifflin",
+                                "Office Depot",
+                                "Paper & Co."
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which critically acclaimed Netflix series, set in the 1980s, focuses on a group of kids encountering supernatural events in Hawkins, Indiana?",
+                            "options": [
+                                "Dark",
+                                "The Haunting of Hill House",
+                                "Stranger Things",
+                                "Ozark"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "In Greek mythology, who was the winged messenger of the gods, often depicted with winged sandals?",
+                            "options": [
+                                "Hermes",
+                                "Apollo",
+                                "Ares",
+                                "Hephaestus"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which mythical creature, part human and part horse, is known for its wisdom and skill with a bow?",
+                            "options": [
+                                "Minotaur",
+                                "Centaur",
+                                "Gorgon",
+                                "Sphinx"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In Egyptian mythology, which god of chaos, storms, and deserts was responsible for the murder of Osiris?",
+                            "options": [
+                                "Ra",
+                                "Horus",
+                                "Set",
+                                "Anubis"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What does 'Wi-Fi' primarily stand for, though it's often used as a standalone term?",
+                            "options": [
+                                "Wireless Fidelity",
+                                "Wired Fiber",
+                                "Web Interconnect",
+                                "Wide-band Frequency"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which company introduced the first widely successful graphical web browser, 'Mosaic', in the early 1990s?",
+                            "options": [
+                                "Microsoft",
+                                "Netscape",
+                                "IBM",
+                                "Silicon Graphics"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of the programming paradigm that structures software as a collection of 'objects' that contain both data and methods?",
+                            "options": [
+                                "Procedural Programming",
+                                "Functional Programming",
+                                "Object-Oriented Programming",
+                                "Declarative Programming"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Nature & Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Which large cat is native to the Americas and is known for its solitary nature and powerful bite?",
+                            "options": [
+                                "Jaguar",
+                                "Leopard",
+                                "Tiger",
+                                "Lion"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the process by which a plant releases water vapor through its leaves?",
+                            "options": [
+                                "Photosynthesis",
+                                "Respiration",
+                                "Transpiration",
+                                "Germination"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of these is a type of symbiotic relationship where both organisms benefit from the interaction?",
+                            "options": [
+                                "Parasitism",
+                                "Commensalism",
+                                "Mutualism",
+                                "Predation"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
