@@ -191,6 +191,10 @@ async function fetchUserStreak(user) {
       .single();
     if (error) throw error;
     supabaseStreak = { streak: data.streak ?? 0, streak_last: data.streak_last };
+    // Mirror the authoritative DB value to localStorage so the next page load
+    // starts with the correct number, avoiding the visible counter flicker.
+    localStorage.setItem(LS_STREAK_KEY, String(supabaseStreak.streak));
+    if (data.streak_last) localStorage.setItem(LS_STREAK_LAST, data.streak_last);
     renderStreak();
   } catch (e) {
     console.error('Failed to fetch streak from Supabase:', e);
