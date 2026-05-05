@@ -129,23 +129,43 @@
     <!-- ── LEADERBOARD SCREEN ──────────────────────────────────────────── -->
     <div id="screenLeaderboard" class="screen">
       <div class="card lb-card">
-        <div class="lb-header">
-          <button class="lb-back-btn" id="lbBackBtn">← Results</button>
-          <h2 class="lb-title">🏆 Leaderboard</h2>
-          <div id="lbUserChip" class="lb-user-chip-wrap"></div>
-        </div>
-        <div class="lb-tabs" role="tablist">
-          <button class="lb-tab lb-tab--active" id="lbTabDay" role="tab">Today</button>
-          <button class="lb-tab" id="lbTabWeek" role="tab">This Week</button>
-        </div>
-        <div class="lb-body" id="lbBody">
-          <div class="lb-state" id="lbLoading">
-            <div class="loading-spinner"></div>
-            <p class="loading-text">Loading leaderboard…</p>
+
+        <!-- Main leaderboard view -->
+        <div id="lbMainView">
+          <div class="lb-header">
+            <button class="lb-back-btn" id="lbBackBtn">← Results</button>
+            <h2 class="lb-title">🏆 Leaderboard</h2>
+            <div id="lbUserChip" class="lb-user-chip-wrap"></div>
           </div>
-          <ol class="lb-list hidden" id="lbList"></ol>
-          <p class="lb-empty-msg hidden" id="lbEmpty"></p>
+          <div class="lb-tabs" role="tablist">
+            <button class="lb-tab lb-tab--active" id="lbTabDay" role="tab">Today</button>
+            <button class="lb-tab" id="lbTabWeek" role="tab">This Week</button>
+          </div>
+          <div class="lb-body" id="lbBody">
+            <div class="lb-state" id="lbLoading">
+              <div class="loading-spinner"></div>
+              <p class="loading-text">Loading leaderboard…</p>
+            </div>
+            <ol class="lb-list hidden" id="lbList"></ol>
+            <p class="lb-empty-msg hidden" id="lbEmpty"></p>
+          </div>
+          <div class="lb-footer">
+            <button class="btn btn--ghost lb-past-btn" id="lbPastBtn">
+              <span class="btn-icon">🕐</span> Past Leaderboards
+            </button>
+          </div>
         </div>
+
+        <!-- Past leaderboards panel -->
+        <div id="lbPastPanel" class="hidden">
+          <div class="lb-header lb-header--centered">
+            <button class="lb-back-btn" id="lbPastBackBtn">← Back</button>
+            <h2 class="lb-title" id="lbPastTitle">Past Leaderboards</h2>
+            <div></div>
+          </div>
+          <div class="lb-past-body" id="lbPastBody"></div>
+        </div>
+
       </div>
     </div>
 

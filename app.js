@@ -382,6 +382,172 @@ function renderLeaderboardRows(rows, scoreKey, currentUserId, tab) {
   showLbState('list');
 }
 
+// ── PAST LEADERBOARDS ─────────────────────────────────────
+let pastPanelView = 'list'; // 'list' | 'week'
+
+function getMondayOfDateStr(dateStr) {
+  const [y, m, d] = dateStr.split('-').map(Number);
+  const date = new Date(Date.UTC(y, m - 1, d));
+  const day = date.getUTCDay(); // 0 = Sun
+  date.setUTCDate(date.getUTCDate() + (day === 0 ? -6 : 1 - day));
+  return date.toISOString().slice(0, 10);
+}
+
+function addDaysToDateStr(dateStr, days) {
+  const [y, m, d] = dateStr.split('-').map(Number);
+  const date = new Date(Date.UTC(y, m - 1, d));
+  date.setUTCDate(date.getUTCDate() + days);
+  return date.toISOString().slice(0, 10);
+}
+
+function formatWeekRange(mondayStr, sundayStr) {
+  const fmt = str => {
+    const [y, m, d] = str.split('-').map(Number);
+    return new Date(y, m - 1, d).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  };
+  return `${fmt(mondayStr)} – ${fmt(sundayStr)}`;
+}
+
+function computePastWeeks(firstDateStr, currentMondayStr) {
+  const firstMonday = getMondayOfDateStr(firstDateStr);
+  const weeks = [];
+  let monday = firstMonday;
+  let weekNum = 1;
+  while (monday < currentMondayStr) { // exclude current week
+    const sunday = addDaysToDateStr(monday, 6);
+    weeks.push({ weekNum, monday, sunday });
+    monday = addDaysToDateStr(monday, 7);
+    weekNum++;
+  }
+  return weeks;
+}
+
+async function openPastLeaderboards() {
+  pastPanelView = 'list';
+  $('lbMainView').classList.add('hidden');
+  $('lbPastPanel').classList.remove('hidden');
+  $('lbPastTitle').textContent = 'Past Leaderboards';
+
+  const body = $('lbPastBody');
+  body.innerHTML = '<div class="lb-state"><div class="loading-spinner"></div><p class="loading-text">Loading weeks…</p></div>';
+
+  try {
+    const { data, error } = await supabaseClient
+      .from('scores')
+      .select('played_at')
+      .order('played_at', { ascending: true })
+      .limit(1)
+      .single();
+    if (error) throw error;
+
+    const currentMonday = getThisMonday();
+    const pastWeeks = computePastWeeks(data.played_at, currentMonday);
+
+    if (!pastWeeks.length) {
+      body.innerHTML = '<p class="lb-empty-msg">No past weeks yet.</p>';
+      return;
+    }
+
+    renderPastWeekList(pastWeeks, body);
+  } catch {
+    body.innerHTML = '<p class="lb-empty-msg">Failed to load. Try again.</p>';
+  }
+}
+
+function renderPastWeekList(pastWeeks, body) {
+  pastPanelView = 'list';
+  $('lbPastTitle').textContent = 'Past Leaderboards';
+
+  const container = document.createElement('div');
+  container.className = 'lb-week-list';
+
+  // Show most recent week first
+  [...pastWeeks].reverse().forEach(week => {
+    const btn = document.createElement('button');
+    btn.className = 'lb-week-item';
+    btn.innerHTML =
+      `<span class="lb-week-num">Week ${week.weekNum}</span>` +
+      `<span class="lb-week-range">${formatWeekRange(week.monday, week.sunday)}</span>` +
+      `<span class="lb-week-arrow">›</span>`;
+    btn.addEventListener('click', () => openPastWeekScores(week, pastWeeks));
+    container.appendChild(btn);
+  });
+
+  body.innerHTML = '';
+  body.appendChild(container);
+}
+
+async function openPastWeekScores(week, pastWeeks) {
+  pastPanelView = 'week';
+  $('lbPastTitle').textContent = `Week ${week.weekNum}`;
+
+  const body = $('lbPastBody');
+  body.innerHTML = '<div class="lb-state"><div class="loading-spinner"></div><p class="loading-text">Loading…</p></div>';
+
+  // Store for back navigation
+  $('lbPastBackBtn')._pastWeeks = pastWeeks;
+
+  try {
+    const { data, error } = await supabaseClient
+      .from('scores')
+      .select('user_id, score, users(id, username)')
+      .gte('played_at', week.monday)
+      .lte('played_at', week.sunday);
+    if (error) throw error;
+
+    const currentUser = getSavedUser();
+    const map = new Map();
+    for (const row of (data || [])) {
+      if (!row.users) continue;
+      if (!map.has(row.user_id))
+        map.set(row.user_id, { id: row.users.id, username: row.users.username, total: 0 });
+      map.get(row.user_id).total += row.score;
+    }
+    const rows = [...map.values()].sort((a, b) => b.total - a.total);
+
+    if (!rows.length) {
+      body.innerHTML = '<p class="lb-empty-msg">No scores for this week.</p>';
+      return;
+    }
+
+    const medals = ['🥇', '🥈', '🥉'];
+    const ol = document.createElement('ol');
+    ol.className = 'lb-list';
+
+    let currentRank = 1, prevScore = null;
+    rows.forEach((row, i) => {
+      if (prevScore !== null && row.total < prevScore) currentRank = i + 1;
+      prevScore = row.total;
+      const isMe = currentUser && row.id === currentUser.id;
+      const li = document.createElement('li');
+      li.className = `lb-row${isMe ? ' lb-row--me' : ''}`;
+      const rankStr = currentRank <= 3 ? medals[currentRank - 1] : `#${currentRank}`;
+      li.innerHTML =
+        `<span class="lb-rank${currentRank <= 3 ? ' lb-rank--top' : ''}">${rankStr}</span>` +
+        `<span class="lb-username">${escapeHtml(row.username)}${isMe ? ' <span class="lb-you">you</span>' : ''}</span>` +
+        `<span class="lb-score">${row.total} pts</span>`;
+      ol.appendChild(li);
+    });
+
+    body.innerHTML = '';
+    body.appendChild(ol);
+  } catch {
+    body.innerHTML = '<p class="lb-empty-msg">Failed to load. Try again.</p>';
+  }
+}
+
+function onPastBackBtn() {
+  if (pastPanelView === 'week') {
+    // Return to week list using stored data
+    const pastWeeks = $('lbPastBackBtn')._pastWeeks;
+    renderPastWeekList(pastWeeks, $('lbPastBody'));
+  } else {
+    // Return to main leaderboard
+    $('lbPastPanel').classList.add('hidden');
+    $('lbMainView').classList.remove('hidden');
+  }
+}
+
 // ── SAVE FLOW ─────────────────────────────────────────────
 let saveFlowSelectedUser = null;
 
@@ -902,6 +1068,8 @@ $('leaderboardBtn').addEventListener('click', openLeaderboard);
 $('lbBackBtn').addEventListener('click', () => showScreen('results'));
 $('lbTabDay').addEventListener('click', () => switchLbTab('day'));
 $('lbTabWeek').addEventListener('click', () => switchLbTab('week'));
+$('lbPastBtn').addEventListener('click', openPastLeaderboards);
+$('lbPastBackBtn').addEventListener('click', onPastBackBtn);
 
 // Save flow
 $('btnSaveScore').addEventListener('click', openSaveFlow);
