@@ -432,29 +432,61 @@ async function openPastLeaderboards() {
   body.innerHTML = '<div class="lb-state"><div class="loading-spinner"></div><p class="loading-text">Loading weeks…</p></div>';
 
   try {
-    const { data, error } = await supabaseClient
+    // Fetch the earliest score date
+    const { data: firstRow, error: firstErr } = await supabaseClient
       .from('scores')
       .select('played_at')
       .order('played_at', { ascending: true })
       .limit(1)
       .single();
-    if (error) throw error;
+    if (firstErr) throw firstErr;
 
     const currentMonday = getThisMonday();
-    const pastWeeks = computePastWeeks(data.played_at, currentMonday);
+    const pastWeeks = computePastWeeks(firstRow.played_at, currentMonday);
 
     if (!pastWeeks.length) {
       body.innerHTML = '<p class="lb-empty-msg">No past weeks yet.</p>';
       return;
     }
 
-    renderPastWeekList(pastWeeks, body);
+    // Fetch all scores for past weeks in one query to determine winners
+    const firstMonday = pastWeeks[0].monday;
+    const lastSunday = pastWeeks[pastWeeks.length - 1].sunday;
+    const { data: allScores, error: scoresErr } = await supabaseClient
+      .from('scores')
+      .select('user_id, score, played_at, users(id, username)')
+      .gte('played_at', firstMonday)
+      .lte('played_at', lastSunday);
+    if (scoresErr) throw scoresErr;
+
+    // Compute winner per week
+    const weekWinners = new Map(); // weekNum → username
+    for (const week of pastWeeks) {
+      const weekScores = (allScores || []).filter(r =>
+        r.played_at >= week.monday && r.played_at <= week.sunday && r.users
+      );
+      const totals = new Map();
+      for (const r of weekScores) {
+        totals.set(r.user_id, {
+          username: r.users.username,
+          total: (totals.get(r.user_id)?.total ?? 0) + r.score
+        });
+      }
+      if (totals.size) {
+        const sorted = [...totals.values()].sort((a, b) => b.total - a.total);
+        const topScore = sorted[0].total;
+        const winners = sorted.filter(u => u.total === topScore).map(u => u.username);
+        weekWinners.set(week.weekNum, winners);
+      }
+    }
+
+    renderPastWeekList(pastWeeks, body, weekWinners);
   } catch {
     body.innerHTML = '<p class="lb-empty-msg">Failed to load. Try again.</p>';
   }
 }
 
-function renderPastWeekList(pastWeeks, body) {
+function renderPastWeekList(pastWeeks, body, weekWinners = new Map()) {
   pastPanelView = 'list';
   $('lbPastTitle').textContent = 'Past Leaderboards';
 
@@ -465,11 +497,18 @@ function renderPastWeekList(pastWeeks, body) {
   [...pastWeeks].reverse().forEach(week => {
     const btn = document.createElement('button');
     btn.className = 'lb-week-item';
+    const winners = weekWinners.get(week.weekNum); // string[] | undefined
+    const winnerChips = winners && winners.length
+      ? winners.map(name =>
+          `<span class="lb-week-winner">🏆 <strong>${escapeHtml(name)}</strong></span>`
+        ).join('')
+      : '';
     btn.innerHTML =
       `<span class="lb-week-num">Week ${week.weekNum}</span>` +
       `<span class="lb-week-range">${formatWeekRange(week.monday, week.sunday)}</span>` +
+      winnerChips +
       `<span class="lb-week-arrow">›</span>`;
-    btn.addEventListener('click', () => openPastWeekScores(week, pastWeeks));
+    btn.addEventListener('click', () => openPastWeekScores(week, pastWeeks, weekWinners));
     container.appendChild(btn);
   });
 
@@ -477,7 +516,7 @@ function renderPastWeekList(pastWeeks, body) {
   body.appendChild(container);
 }
 
-async function openPastWeekScores(week, pastWeeks) {
+async function openPastWeekScores(week, pastWeeks, weekWinners = new Map()) {
   pastPanelView = 'week';
   $('lbPastTitle').textContent = `Week ${week.weekNum}`;
 
@@ -486,6 +525,7 @@ async function openPastWeekScores(week, pastWeeks) {
 
   // Store for back navigation
   $('lbPastBackBtn')._pastWeeks = pastWeeks;
+  $('lbPastBackBtn')._weekWinners = weekWinners;
 
   try {
     const { data, error } = await supabaseClient
@@ -540,7 +580,8 @@ function onPastBackBtn() {
   if (pastPanelView === 'week') {
     // Return to week list using stored data
     const pastWeeks = $('lbPastBackBtn')._pastWeeks;
-    renderPastWeekList(pastWeeks, $('lbPastBody'));
+    const weekWinners = $('lbPastBackBtn')._weekWinners || new Map();
+    renderPastWeekList(pastWeeks, $('lbPastBody'), weekWinners);
   } else {
     // Return to main leaderboard
     $('lbPastPanel').classList.add('hidden');
