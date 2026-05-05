@@ -128,10 +128,10 @@
 
     <!-- ── LEADERBOARD SCREEN ──────────────────────────────────────────── -->
     <div id="screenLeaderboard" class="screen">
-      <div class="card lb-card">
 
-        <!-- Main leaderboard view -->
-        <div id="lbMainView">
+      <!-- Main leaderboard view -->
+      <div id="lbMainView">
+        <div class="card lb-card">
           <div class="lb-header">
             <button class="lb-back-btn" id="lbBackBtn">← Results</button>
             <h2 class="lb-title">🏆 Leaderboard</h2>
@@ -149,15 +149,15 @@
             <ol class="lb-list hidden" id="lbList"></ol>
             <p class="lb-empty-msg hidden" id="lbEmpty"></p>
           </div>
-          <div class="lb-footer">
-            <button class="btn btn--ghost lb-past-btn" id="lbPastBtn">
-              <span class="btn-icon">🕐</span> Past Leaderboards
-            </button>
-          </div>
         </div>
+        <div class="lb-footer">
+          <button class="lb-past-btn" id="lbPastBtn">Past Leaderboards</button>
+        </div>
+      </div>
 
-        <!-- Past leaderboards panel -->
-        <div id="lbPastPanel" class="hidden">
+      <!-- Past leaderboards panel -->
+      <div id="lbPastPanel" class="hidden">
+        <div class="card lb-card">
           <div class="lb-header lb-header--centered">
             <button class="lb-back-btn" id="lbPastBackBtn">← Back</button>
             <h2 class="lb-title" id="lbPastTitle">Past Leaderboards</h2>
@@ -165,8 +165,8 @@
           </div>
           <div class="lb-past-body" id="lbPastBody"></div>
         </div>
-
       </div>
+
     </div>
 
     <!-- ── SAVE SCORE SCREEN ───────────────────────────────────────────── -->
