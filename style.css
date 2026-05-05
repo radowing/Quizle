@@ -128,7 +128,7 @@ button {
   justify-content: center;
   width: 32px;
   height: 32px;
-  background: var(--clr-bg);
+  background: var(--clr-surface);
   border: 1px solid var(--clr-border);
   border-radius: var(--radius-full);
   font-size: 0.9rem;
@@ -1113,21 +1113,15 @@ hr {
   height: 32px;
   border-radius: var(--radius-full);
   font-size: 1rem;
-  background: var(--clr-accent-lt);
-  border: 1px solid #c4b5fd;
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border);
   transition: var(--transition);
   cursor: pointer;
   animation: fadeUp 0.3s ease;
 }
 
 .lb-btn:hover {
-  background: var(--clr-accent);
-  border-color: var(--clr-accent);
-  transform: scale(1.08);
-}
-
-body.dark .lb-btn {
-  border-color: #6366f1;
+  border-color: var(--clr-border-hv);
 }
 
 /* ── LEADERBOARD CARD ──────────────────────────────────── */
