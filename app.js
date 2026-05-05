@@ -96,6 +96,16 @@ function showScreen(name) {
   screens[name].classList.add('screen--active');
 }
 
+function goHome() {
+  if (hasPlayedToday()) {
+    renderResults();
+    showScreen('results');
+  } else {
+    renderIntroScreen();
+    showScreen('intro');
+  }
+}
+
 function showToast(msg, isError = false) {
   const t = $('toast');
   t.textContent = msg;
@@ -1093,6 +1103,7 @@ async function init() {
 }
 
 // ── BIND EVENTS ───────────────────────────────────────────
+document.querySelector('.logo-text').addEventListener('click', goHome);
 $('btnStartQuiz').addEventListener('click', () => {
   showScreen('game');
   renderCategoryTabs();
