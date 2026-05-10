@@ -1,4 +1,7 @@
 # Workflow to generate weekly quiz questions
+# Source: Open Trivia Database (opentdb.com) — no API key required
+# To switch back to Gemini: change the run step below to call generate.js
+#   and restore the GEMINI_API_KEY env var from repo secrets.
 name: Generate Weekly Questions
 
 on:
@@ -29,11 +32,9 @@ jobs:
           node-version: '20'
 
       - name: Generate questions
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           DAYS="${{ github.event.inputs.days || '7' }}"
-          node generate.js --days $DAYS
+          node generate-opentdb.js --days $DAYS
 
       - name: Commit and push if changed
         run: |
