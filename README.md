@@ -14,15 +14,15 @@ Players are given **9 questions** spread across **3 different categories** each 
 - **Progress Persistence:** Answers and streaks are securely saved to your browser's `localStorage`. You can leave the page and come back without losing your progress.
 - **Emoji Sharing:** Built-in sharing feature generates a Wordle-style spoiler-free emoji grid, utilizing Native Web Share API with a clipboard fallback.
 - **Themes:** Sleek light and dark modes that remember your preferences.
-- **AI-Powered Question Generation:** A custom Node.js script (`generate.js`) leverages the **Google Gemini API** to procedurally create diverse puzzle categories and trivia questions.
-- **Automated Workflows:** A scheduled GitHub Action runs weekly to append a new batch of AI-generated questions to the dataset.
+- **Question Generation:** A custom Node.js script (`generate-opentdb.js`) fetches trivia from the **Open Trivia Database** (free, no API key required), shuffles answer options, and appends them to the dataset in the correct format.
+- **Automated Workflows:** A scheduled GitHub Action runs every Monday to append a fresh week of questions. Can also be triggered manually from any branch via `workflow_dispatch`.
 - **Vercel Analytics:** Built-in integration for simple, privacy-friendly site analytics.
 
 ## 🛠️ Tech Stack
 
 - **Frontend:** Vanilla HTML5, CSS3, JavaScript (ES6+), mobile-first design.
 - **Backend/CI:** Node.js, GitHub Actions (for automated content pipelines).
-- **AI Integration:** Google Gemini API.
+- **Question Source:** [Open Trivia Database](https://opentdb.com) (free, CC BY-SA 4.0).
 - **Hosting:** Vercel.
 
 ## 🚀 Running Locally
@@ -50,19 +50,25 @@ http://localhost:3000/?reset=1
 
 ## 🧠 Generating Questions
 
-Questions are dynamically persisted in `questions.json`.
-To manually generate a new batch of questions using the Gemini AI script:
+Questions are persisted in `questions.json` and sourced from the [Open Trivia Database](https://opentdb.com).
 
-1. Obtain a **Google Gemini API Key**.
-2. Set it as an environment variable in your terminal:
-   ```bash
-   export GEMINI_API_KEY="your_api_key_here"
-   ```
-3. Run the generation script (Node.js 18+ required):
-   ```bash
-   node generate.js --days 7
-   ```
-   *This will securely fetch, format, and push newly generated topics and questions to the local `questions.json` file in a deterministic manner.*
+### Automatic (GitHub Action)
+The workflow in `.github/workflows/generate-questions.yml` runs every **Monday at 06:00 UTC** and appends 7 new days of questions. It can also be triggered manually from the **Actions** tab on any branch via `workflow_dispatch`.
+
+### Manual (local)
+No API key needed. Node.js 18+ required.
+```bash
+node generate-opentdb.js           # generates 7 days (default)
+node generate-opentdb.js --days 14 # generates 14 days
+```
+The script fetches a session token from OpenTDB to prevent duplicate questions within the same run, requests only multiple-choice questions, and stores everything in the same format as the existing dataset.
+
+### Legacy: Gemini AI generator
+The original AI-powered script (`generate.js`) is kept intact and can still be used if you prefer AI-generated questions:
+```bash
+export GEMINI_API_KEY="your_api_key_here"
+node generate.js --days 7
+```
 
 ## 🤖 About this Project
 
