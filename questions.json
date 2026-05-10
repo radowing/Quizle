@@ -6831,6 +6831,118 @@
                     ]
                 }
             ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What is the name of Layer 7 of the OSI model?",
+                            "options": [
+                                "Present",
+                                "Session",
+                                "Network",
+                                "Application"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "The computer OEM manufacturer Clevo, known for its Sager notebook line, is based in which country?",
+                            "options": [
+                                "Germany",
+                                "China (People's Republic of)",
+                                "Taiwan",
+                                "United States"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many bits are commonly in a single byte?",
+                            "options": [
+                                " Fifteen bits",
+                                "Six bits",
+                                "Twelve bits",
+                                "Eight bits"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "What year was the Mona Lisa finished?",
+                            "options": [
+                                "1504",
+                                "1511",
+                                "1523",
+                                "1487"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Painter Piet Mondrian (1872 - 1944) was a part of what movement?",
+                            "options": [
+                                "Neoplasticism",
+                                "Cubism",
+                                "Impressionism",
+                                "Precisionism"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which one of these paintings is not by Caspar David Friedrich?",
+                            "options": [
+                                "The Sea of Ice",
+                                "The Monk by the Sea",
+                                "Wanderer above the Sea of Fog",
+                                "The Black Sea"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "The Andaman and Nicobar Islands in South East Asia are controlled by which country?",
+                            "options": [
+                                "Indonesia",
+                                "Vietnam",
+                                "India",
+                                "Thailand"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The prefix Sino- (As in Sino-American) is used to refer to what nationality?",
+                            "options": [
+                                "Indian",
+                                "Japanese",
+                                "Chinese",
+                                "Russian"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the capital of Brazil?",
+                            "options": [
+                                "Rio de Janeiro",
+                                "Brasilia",
+                                "Curitiba",
+                                "Sao Paolo"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
