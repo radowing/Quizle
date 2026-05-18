@@ -7727,6 +7727,790 @@
                     ]
                 }
             ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In Terraria, what does the Wall of Flesh not drop upon defeat?",
+                            "options": [
+                                "Picksaw",
+                                "Pwnhammer",
+                                "Breaker Blade",
+                                "Laser Rifle"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "How many Wii consoles were sold worldwide?",
+                            "options": [
+                                "67,000,000",
+                                "148,000,000",
+                                "80,000,000",
+                                "101,630,000"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of these weapons is NOT available to the Terrorist team in the game, \"Counter-Strike: Global Offensive\"?",
+                            "options": [
+                                "SCAR-20",
+                                "CZ-75",
+                                "XM1014",
+                                "SG 550"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "The Bohemian Revolt (1618-1620) started after Protestants in Prague did what to their Catholic Lords Regents?",
+                            "options": [
+                                "Threw them out of a window",
+                                "Insulted their mothers",
+                                "Hung them.",
+                                "Locked them in stockades"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The collapse of the Soviet Union took place in which year?",
+                            "options": [
+                                "1891",
+                                "1992",
+                                "1990",
+                                "1991"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "America's Strategic Defense System during the Cold War was nicknamed after this famous movie.",
+                            "options": [
+                                "Star Wars",
+                                "Blade Runner",
+                                "Jaws",
+                                "Alien"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which band released songs suchs as \"Rio\", \"Girls on Film\", and \"The Reflex\"?",
+                            "options": [
+                                "New Order",
+                                "The Cure",
+                                "Duran Duran",
+                                "Depeche Mode"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The song \"Feel Good Inc.\" by British band Gorillaz features which hip hop group?",
+                            "options": [
+                                "OutKast",
+                                "Public Enemy",
+                                "De La Soul",
+                                "Cypress Hill"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which band released songs such as \"Electric Feel\", \"Kids\", and \"Time to Pretend\"?",
+                            "options": [
+                                "Passion Pit",
+                                "Franz Ferdinand",
+                                "Phoenix",
+                                "MGMT"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the scientific name for the extinct hominin known as \"Lucy\"?",
+                            "options": [
+                                "Australopithecus Antaris",
+                                "Australopithecus Architeuthis",
+                                "Australopithecus Afarensis",
+                                "Australopithecus Africanus"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is isobutylphenylpropanoic acid more commonly known as?",
+                            "options": [
+                                "Aspirin",
+                                "Morphine",
+                                "Ketamine",
+                                "Ibuprofen"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "To the nearest minute, how long does it take for light to travel from the Sun to the Earth?",
+                            "options": [
+                                "2 Minutes",
+                                "8 Minutes",
+                                "12 Minutes",
+                                "6 Minutes"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which of these countries is not a United Nations member state?",
+                            "options": [
+                                "Tuvalu",
+                                "Montenegro",
+                                "South Sudan",
+                                "Niue"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which is not a country in Africa?",
+                            "options": [
+                                "Guyana",
+                                "Senegal",
+                                "Somalia",
+                                "Liberia"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the only state in the United States that does not have a flag in a shape with 4 edges?",
+                            "options": [
+                                "New Mexico",
+                                "Idaho",
+                                "Florida",
+                                "Ohio"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "What is generally considered to be William Shakespeare's birth date?",
+                            "options": [
+                                "April 23rd, 1564",
+                                "December 1st, 1750",
+                                "September 29th, 1699",
+                                "July 4th, 1409"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which American celebrity died in 1977 playing golf in La Moraleja, Madrid?",
+                            "options": [
+                                "Bing Crosby",
+                                "Elvis Presley",
+                                "Charlie Chaplin",
+                                "Groucho Marx"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What was the cause of Marilyn Monroes suicide?",
+                            "options": [
+                                "Knife Attack",
+                                "Gunshot",
+                                "Drug Overdose",
+                                "House Fire"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "What is the correct phrase for the Latin saying \"Romanes Eunt Domus\" in Monty Python's Life of Brian?",
+                            "options": [
+                                "Romani Ite Domum",
+                                "Romans Go Home",
+                                "Tomate Ite Domum",
+                                "Roxani Ite Domum"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In what Disney movie can you spot the character \"Pac-Man\" in if you look closely enough in some scenes?",
+                            "options": [
+                                "Fantasia",
+                                "Monsters, Inc.",
+                                "Tron",
+                                "Big Hero 6"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Ed Koch, the Mayor of New York in 1984, played himself in which Muppets movie?",
+                            "options": [
+                                "The Great Muppet Caper",
+                                "The Muppet Christmas Carol",
+                                "The Muppet Movie",
+                                "The Muppets Take Manhattan"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Who was the original voice actor of Shaggy Rogers in Scooby-Doo?",
+                            "options": [
+                                "Billy West",
+                                "Frank Welker",
+                                "Casey Kasem",
+                                "Dante Basco"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In season one of the Netflix political drama \"House of Cards\", what government position does Frank Underwood hold?",
+                            "options": [
+                                "Chief of Staff",
+                                "President",
+                                "Attorney General",
+                                "House Majority Whip"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "The HBO series \"Game of Thrones\" is based on which series of books?",
+                            "options": [
+                                "The Notebook",
+                                "A Song of Ice and Fire",
+                                "Harry Potter",
+                                "The Wheel of Time"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "In computing, how many bits are in a nibble?",
+                            "options": [
+                                "4",
+                                "16",
+                                "32",
+                                "2"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "On a standard American QWERTY keyboard, what symbol will you enter if you hold the shift key and press 1?",
+                            "options": [
+                                "Exclamation Mark",
+                                "Percent Sign",
+                                "Dollar Sign",
+                                "Asterisk"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the name given to layer 4 of the Open Systems Interconnection (ISO) model?",
+                            "options": [
+                                "Network",
+                                "Data link",
+                                "Transport",
+                                "Session"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Rolex is a company that specializes in what type of product?",
+                            "options": [
+                                "Computers",
+                                "Watches",
+                                "Cars",
+                                "Sports equipment"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the Zodiac symbol for Gemini?",
+                            "options": [
+                                "Scales",
+                                "Fish",
+                                "Maiden",
+                                "Twins"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "\"Gum arabic\" is a natural gum consisting of the hardened sap of which tree species?",
+                            "options": [
+                                "Palm",
+                                "Acacia",
+                                "Ficus",
+                                "Eucalyptus"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Which animal was part of an Russian domestication experiment in 1959?",
+                            "options": [
+                                "Alligators",
+                                "Pigeons",
+                                "Foxes",
+                                "Bears"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of these animals are not real?",
+                            "options": [
+                                "Giant Squid",
+                                "Tasmanian Devil",
+                                "Nemean Lion",
+                                "Sea Dragon"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Wombats are native to which Country?",
+                            "options": [
+                                "Palau",
+                                "Papua New Guinea",
+                                "New Zealand",
+                                "Australia"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Who painted the epic mural Guernica?",
+                            "options": [
+                                "Francisco Goya",
+                                "Henri Matisse",
+                                "Leonardo da Vinci",
+                                "Pablo Picasso"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What year was the Mona Lisa finished?",
+                            "options": [
+                                "1511",
+                                "1504",
+                                "1487",
+                                "1523"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of these paintings did Johannes Vermeer not paint?",
+                            "options": [
+                                "Bacchus",
+                                "Girl with a Pearl Earring",
+                                "The Milkmaid",
+                                "The Lacemaker"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "The default playermodel of Garry's Mod is this Half Life 2 character.",
+                            "options": [
+                                "Alyx Vance",
+                                "Isaac Kleiner",
+                                "G-Man",
+                                "Gordon Freeman"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which pop singer was brought in by SEGA to produce the music for \"Sonic the Hedgehog 3\"?",
+                            "options": [
+                                "Prince",
+                                "George Michael",
+                                "Michael Jackson ",
+                                "Vanilla Ice "
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who is the English voice actor for Sora from the Kingdom Hearts series?",
+                            "options": [
+                                "Jesse McCartney",
+                                "Kōki Uchiyama",
+                                "Miyu Irino",
+                                "Haley Joel Osment"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "What tool lends it's name to a last-stone advantage in an end in Curling?",
+                            "options": [
+                                "Drill",
+                                "Screwdriver",
+                                "Hammer",
+                                "Wrench"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which female player won the gold medal of table tennis singles in 2016 Olympics Games?",
+                            "options": [
+                                "Song KIM (North Korea)",
+                                "LI Xiaoxia (China)",
+                                "Ai FUKUHARA (Japan)",
+                                "DING Ning (China)"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What was Sir Donald Bradman's batting average in test matches?",
+                            "options": [
+                                "44.78",
+                                "69.51",
+                                "99.94",
+                                "100"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "The Panama Canal was finished under the administration of which U.S. president?",
+                            "options": [
+                                "Franklin Delano Roosevelt",
+                                "Woodrow Wilson",
+                                "Theodore Roosevelt",
+                                "Herbert Hoover"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What was the name of the national hero of the Philippines who inspired and lead the Philippine Revolution against colonial Spain?",
+                            "options": [
+                                "Benito Juárez",
+                                "José Rizal",
+                                "José de San Martín",
+                                "Simón Bolívar"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Who was the last emperor of Mexico?",
+                            "options": [
+                                "Ferdinand Maximilian",
+                                "Agustín de Iturbide",
+                                "Andrés Manuel López Obrador",
+                                "Napoleon III"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which year was the album \"Year of the Snitch\" by Death Grips released?",
+                            "options": [
+                                "2018",
+                                "2017",
+                                "2013",
+                                "2011"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who is the lead singer of The Lumineers?",
+                            "options": [
+                                "Jay Van Dyke",
+                                "Jeremiah Fraites",
+                                "Wesley Schultz",
+                                "Neyla Pekarek"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was David Bowie's real surname?",
+                            "options": [
+                                "Jones",
+                                "Johnson",
+                                "Edwards",
+                                "Carter"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Where was the ancient city of Pompeii?",
+                            "options": [
+                                "South America",
+                                "Italy",
+                                "East Africa",
+                                "Pompilanus"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which country features a maple leaf on its flag?",
+                            "options": [
+                                "Mexico",
+                                "India",
+                                "Brazil",
+                                "Canada"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the capital of Spain?",
+                            "options": [
+                                "Toledo",
+                                "Sevilla",
+                                "Madrid",
+                                "Barcelona"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "An Ankh is the Egyptian Hieroglyph for what?",
+                            "options": [
+                                "Hatred",
+                                "Poison",
+                                "Life",
+                                "Love"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of the following is not true about the life of Tiresias?",
+                            "options": [
+                                "Hera blinded him after he agreed with Zeus in an argument",
+                                "Athena turned him into a woman, and then years later back into a man",
+                                "Sailed with the Argonauts to find the golden fleece",
+                                "Revealed to Oedipus that Oedipus had married his own mother"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Greek Mythology, who killed Achilles?",
+                            "options": [
+                                "Helen",
+                                "Hector",
+                                "Paris",
+                                "Pericles"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Which of the three astronauts of the Apollo 11 spaceflight did NOT walk on the moon?",
+                            "options": [
+                                "Neil Armstrong",
+                                "None of them",
+                                "Buzz Aldrin",
+                                "Michael Collins"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What geometric shape is generally used for stop signs?",
+                            "options": [
+                                "Hexagon",
+                                "Triangle",
+                                "Octagon",
+                                "Circle"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What direction does the Statue of Liberty face?",
+                            "options": [
+                                "Southwest",
+                                "Southeast",
+                                "Northeast",
+                                "Northwest"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "The eccentric natural philosopher Tycho Brahe kept what as a pet?",
+                            "options": [
+                                "Goat",
+                                "Dog",
+                                "Moose",
+                                "Bear"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "When was Elvis Presley born?",
+                            "options": [
+                                "July 18, 1940",
+                                "December 13, 1931",
+                                "January 8, 1935",
+                                "April 17, 1938"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was the name of Marilyn Monroe's first husband?",
+                            "options": [
+                                "James Dougherty",
+                                "Arthur Miller",
+                                "Joe Dimaggio",
+                                "Kirk Douglas"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Which of the following actors portrayed the Ninth Doctor in the British television show \"Doctor Who\"?",
+                            "options": [
+                                "Tom Baker",
+                                "Matt Smith",
+                                "Christopher Eccleston",
+                                "David Tennant"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was the name of the teenage witch played by Melisa Joan Hart who lives with her witch aunts Hilda and Zelda?",
+                            "options": [
+                                "Dahlia",
+                                "Hermione",
+                                "Sabrina",
+                                "Dorothy"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Out of the 3 Tots in Tots TV, who speaks French in the UK Version and Spanish in the US Version?",
+                            "options": [
+                                "None of the Above",
+                                "Tom",
+                                "Tiny",
+                                "Tilly"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
