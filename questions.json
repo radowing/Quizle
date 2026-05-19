@@ -6607,6 +6607,790 @@
                     ]
                 }
             ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Who released the song \"Photograph\" in 2005?",
+                            "options": [
+                                "Coldplay",
+                                "Green Day",
+                                "Fall Out Boy",
+                                "Nickelback"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which rock band released the album \"The Bends\" in March 1995?",
+                            "options": [
+                                "Radiohead",
+                                "U2",
+                                "Coldplay",
+                                "Nirvana"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The Red Hot Chili Pepper song \"Give It Away\" is from what album?",
+                            "options": [
+                                "Stadium Arcadium",
+                                "By the Way",
+                                "Blood Sugar Sex Magik",
+                                "One Hot Minute"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "In Greek mythology, who is the god of wine?",
+                            "options": [
+                                "Dionysus",
+                                "Demeter",
+                                "Hephaestus",
+                                "Apollo"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The ancient Roman god of war was commonly known as which of the following?",
+                            "options": [
+                                "Juno",
+                                "Ares",
+                                "Jupiter",
+                                "Mars"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "The greek god Poseidon was the god of what?",
+                            "options": [
+                                "Fire",
+                                "War",
+                                "The Sea",
+                                "Sun"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Who is considered the \"Father of Modern Philosophy\"?",
+                            "options": [
+                                "René Descartes",
+                                "Plato",
+                                "Albert Einstein",
+                                "Antoine Lavoiser"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The American company \"Campbell's\" is most well known for making what food product?",
+                            "options": [
+                                "Soft drinks",
+                                "Sausages",
+                                "Canned soups",
+                                "Chocolate"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What direction does the Statue of Liberty face?",
+                            "options": [
+                                "Northwest",
+                                "Southeast",
+                                "Southwest",
+                                "Northeast"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "In what year did Neil Armstrong and Buzz Aldrin land on the moon?",
+                            "options": [
+                                "1973",
+                                "1965",
+                                "1966",
+                                "1969"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "When was the United States National Security Agency established?",
+                            "options": [
+                                "July 26, 1908",
+                                " November 25, 2002",
+                                "November 4, 1952",
+                                " July 1, 1973"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which one of these tanks was designed and operated by the United Kingdom?",
+                            "options": [
+                                "M4 Sherman",
+                                "T-34",
+                                "Tog II",
+                                "Tiger H1"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Which TV chef wrote an autobiography titled \"Humble Pie\"?",
+                            "options": [
+                                "Gordon Ramsay",
+                                "Jamie Oliver",
+                                "Ainsley Harriott",
+                                "Antony Worrall Thompson"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Named after a character he played in a 1969 film, what is the name of the ski resort in Utah that Robert Redford bought in 1968?",
+                            "options": [
+                                "Turner",
+                                "Woodward",
+                                "Booker",
+                                "Sundance"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is Doug Walker's YouTube name?",
+                            "options": [
+                                "The Cinema Snob",
+                                "The Angry Video Game Nerd",
+                                "AngryJoeShow",
+                                "The Nostalgia Critic"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "In what year did Steaua București win the European Cup, actual UEFA Champions League, against FC Barcelona?",
+                            "options": [
+                                "1982",
+                                "1986",
+                                "1990",
+                                "1989"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which nation hosted the FIFA World Cup in 2006?",
+                            "options": [
+                                "South Africa",
+                                "United Kingdom",
+                                "Germany",
+                                "Brazil"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who won the 2016 Formula 1 World Driver's Championship?",
+                            "options": [
+                                "Kimi Raikkonen",
+                                "Nico Rosberg",
+                                "Max Verstappen",
+                                "Lewis Hamilton"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "What is the name of the fictional retro-mod band starring Austin Powers as the lead vocalist?",
+                            "options": [
+                                "Cough Fi",
+                                "Ming Tea",
+                                "Mister E",
+                                "Spear Mint"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What Queen song plays during the final fight scene of the film \"Hardcore Henry\"?",
+                            "options": [
+                                "Brighton Rock",
+                                "Another Bites the Dust",
+                                "Don't Stop Me Now",
+                                "We Will Rock You"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of the assassin in the first \"Hellboy\" movie?",
+                            "options": [
+                                "Klaus Werner von Krupt",
+                                "Ilsa Haupstein",
+                                "Karl Ruprecht Kroenen",
+                                "Grigori Efimovich Rasputin"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Hippocampus is the Latin name for which marine creature?",
+                            "options": [
+                                "Dolphin",
+                                "Whale",
+                                "Octopus",
+                                "Seahorse"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of these species is not extinct?",
+                            "options": [
+                                "Komodo dragon",
+                                "Tasmanian tiger",
+                                "Japanese sea lion",
+                                "Saudi gazelle"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "\"Decapods\" are an order of ten-footed crustaceans.  Which of these are NOT decapods?",
+                            "options": [
+                                "Krill",
+                                "Lobsters",
+                                "Crabs",
+                                "Shrimp"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What causes the sound of a heartbeat?",
+                            "options": [
+                                "Relaxation of the heart chambers",
+                                "Contraction of the heart chambers",
+                                "Blood exiting the heart",
+                                "Closure of the heart valves"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Coulrophobia is the irrational fear of what?",
+                            "options": [
+                                "Clowns",
+                                "Tunnels",
+                                "Needles",
+                                "Cemeteries"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In human biology, a circadium rhythm relates to a period of roughly how many hours?",
+                            "options": [
+                                "8",
+                                "24",
+                                "16",
+                                "32"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Neptune's greek name was...",
+                            "options": [
+                                "Apollo",
+                                "Poseidon",
+                                "Ares",
+                                "Zeus"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "The Norse god Odin has two pet crows named \"Huginn\" and \"Muninn\".  What do their names mean?",
+                            "options": [
+                                "War & Learning",
+                                "Power & Peace",
+                                "Thought & Memory",
+                                "Sleeping & Waking"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In African mythology, Anansi is a trickster and storyteller who takes the shape of which animal?",
+                            "options": [
+                                "Wild dog",
+                                "Monkey",
+                                "Spider",
+                                "Crocodile"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "What TV show featured older women named Blanche, Rose, Dorothy and Sophia?",
+                            "options": [
+                                "The Wonder Years",
+                                "Family Ties",
+                                "Cheers",
+                                "The Golden Girls"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In season one of the Netflix political drama \"House of Cards\", what government position does Frank Underwood hold?",
+                            "options": [
+                                "Attorney General",
+                                "Chief of Staff",
+                                "House Majority Whip",
+                                "President"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Star Trek: The Next Generation, what is the name of Data's cat?",
+                            "options": [
+                                "Spot",
+                                "Kitty",
+                                "Tom",
+                                "Mittens"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which country has three capital cities?",
+                            "options": [
+                                "China",
+                                "United Kingdom",
+                                "South Africa",
+                                "Somalia"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In what part of Wales will you find the village Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch?",
+                            "options": [
+                                "Wrexham",
+                                "Pembrokeshire",
+                                "Anglesey",
+                                "Bridgend"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many counties in the Republic of Ireland.",
+                            "options": [
+                                "32",
+                                "26",
+                                "28",
+                                "30"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Which actress married Michael Douglas in 2000?",
+                            "options": [
+                                "Pam Ferris",
+                                "Sara Sugarman",
+                                "Ruth Jones",
+                                "Catherine Zeta-Jones"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In 2014, this new top 100 rapper who featured in \"Computers\" and \"Body Dance\" was arrested in a NYPD sting for murder.",
+                            "options": [
+                                "Bobby Shmurda",
+                                "DJ Snake",
+                                "Swae Lee",
+                                "Young Thug"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "When was Elvis Presley born?",
+                            "options": [
+                                "April 17, 1938",
+                                "January 8, 1935",
+                                "July 18, 1940",
+                                "December 13, 1931"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "Who is the founder of Palantir?",
+                            "options": [
+                                "Peter Thiel",
+                                "Mark Zuckerberg",
+                                "Jack Dorsey",
+                                "Marc Benioff"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In the programming language \"Python\", which of these statements would display the string \"Hello World\" correctly?",
+                            "options": [
+                                "console.log(\"Hello World\")",
+                                "echo \"Hello World\"",
+                                "print(\"Hello World\")",
+                                "printf(\"Hello World\")"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Whistler was the codename of this Microsoft Operating System.",
+                            "options": [
+                                "Windows 7",
+                                "Windows XP",
+                                "Windows 95",
+                                "Windows 2000"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "The ancient city of Chichén Itzá was built by which civilization?",
+                            "options": [
+                                "Mayans",
+                                "Aztecs",
+                                "Toltecs",
+                                "Incas"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What was the total length of the Titanic?",
+                            "options": [
+                                "882 ft | 268.8 m",
+                                "825 ft | 251.5 m",
+                                "759 ft | 231.3 m",
+                                "1042 ft | 317.6 m"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The Tsar Bomba, the most powerful nuclear bomb ever tested, had a yield of 50 megatons but theoretically had a maximum yield of how much?",
+                            "options": [
+                                "100 Megatons",
+                                "75 Megatons",
+                                "150 Megatons",
+                                "200 Megatons"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Johnny Depp made his big-screen acting debut in which film?",
+                            "options": [
+                                "My Bloody Valentine",
+                                "A Nightmare on Elm Street",
+                                "Halloween",
+                                "Friday the 13th"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In the 2014 film \"Birdman\", what is the primary instrument in the score?",
+                            "options": [
+                                "Saxophone",
+                                "Actual Live Birds Singing",
+                                "Violin",
+                                "Drums"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who played the female lead in the 1933 film \"King Kong\"?",
+                            "options": [
+                                "Mae West",
+                                "Jean Harlow",
+                                "Fay Wray",
+                                "Vivien Leigh"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What scientific suborder does the family Hyaenidae belong to?",
+                            "options": [
+                                "Haplorhini",
+                                "Ciconiiformes",
+                                "Caniformia",
+                                "Feliformia"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "The now extinct species \"Thylacine\" was native to where?",
+                            "options": [
+                                "Wallachia, Romania",
+                                "Baluchistan, Pakistan",
+                                "Tasmania, Australia",
+                                "Oregon, United States"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which animal was part of an Russian domestication experiment in 1959?",
+                            "options": [
+                                "Bears",
+                                "Foxes",
+                                "Pigeons",
+                                "Alligators"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What do sailors call the front of a boat?",
+                            "options": [
+                                "Starboard",
+                                "Port",
+                                "Bow",
+                                "Stern"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of the following is not the host of a program on NPR?",
+                            "options": [
+                                "Ben Shapiro",
+                                "Peter Sagal",
+                                "Terry Gross",
+                                "Ira Glass"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which language is most widely spoken in Switzerland?",
+                            "options": [
+                                "Swiss",
+                                "French",
+                                "Italian",
+                                "German"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the only state in the United States that does not have a flag in a shape with 4 edges?",
+                            "options": [
+                                "Florida",
+                                "New Mexico",
+                                "Idaho",
+                                "Ohio"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which Oceanian nation is known in Māori as Aotearoa?",
+                            "options": [
+                                "New Caledonia",
+                                "Australia",
+                                "Solomon Islands",
+                                "New Zealand"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "How many time zones does China have?",
+                            "options": [
+                                "1",
+                                "2",
+                                "4",
+                                "3"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "This Greek goddess's name was chosen for the dwarf planet responsible for discord on Pluto's classification amongst astronomers.",
+                            "options": [
+                                "Eris",
+                                "Dysnomia",
+                                "Ceres",
+                                "Charon"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which figure from Greek mythology traveled to the underworld to return his wife Eurydice to the land of the living?",
+                            "options": [
+                                "Orpheus",
+                                "Hercules",
+                                "Perseus",
+                                "Daedalus"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The Maori hold that which island nation was founded by Kupe, who discovered it under a long white cloud?",
+                            "options": [
+                                "Hawaii",
+                                "Vanuatu",
+                                "New Zealand",
+                                "Fiji"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In \"Phantasy Star Online 2\", which is the first area that you are granted access to?",
+                            "options": [
+                                "Plains",
+                                "Swamp",
+                                "Caves",
+                                "Forest"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What does IWHBYD stand for on the skull in the Halo series?",
+                            "options": [
+                                "I Would Have Been Your Daddy",
+                                "I Would Hate Being Your Driver",
+                                "I Would Have Bought Your Dog",
+                                "I Wanna Have Babies You Down"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In \"Call Of Duty: Zombies\", completing which map's main easter egg will reward you with the achievement, \"Little Lost Girl\"?",
+                            "options": [
+                                "Moon",
+                                "Tranzit",
+                                "Revelations",
+                                "Origins"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
