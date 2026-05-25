@@ -7391,6 +7391,790 @@
                     ]
                 }
             ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "How many colors are there in a rainbow?",
+                            "options": [
+                                "10",
+                                "9",
+                                "8",
+                                "7"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which product did Nokia, the telecommunications company, originally sell?",
+                            "options": [
+                                "Paper",
+                                "Processors",
+                                "Phones",
+                                "Computers"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What fruit is a traditional ingredient of a Black Forest Gateau?",
+                            "options": [
+                                "Apples",
+                                "Apricots",
+                                "Raisins",
+                                "Cherries"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Which actor plays the character \"Tommy Jarvis\" in \"Friday the 13th: The Final Chapter\" (1984)?",
+                            "options": [
+                                "Mark Hamill",
+                                "Corey Feldman",
+                                "Macaulay Culkin",
+                                "Mel Gibson"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which actor played the main character in the 1990 film \"Edward Scissorhands\"?",
+                            "options": [
+                                "Ben Stiller",
+                                " Clint Eastwood",
+                                "Leonardo DiCaprio",
+                                "Johnny Depp"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the name of the supercomputer located in the control room in \"Jurassic Park\" (1993)?",
+                            "options": [
+                                "IBM Blue Gene/Q",
+                                "Thinking Machines CM-5",
+                                "Cray X-MP",
+                                "Cray XK7"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Kanye West at 2009 VMA's interrupted which celebrity?",
+                            "options": [
+                                "MF DOOM",
+                                "Taylor Swift",
+                                "Beck",
+                                "Beyonce"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which brass instrument has the lowest pitch in an orchestra?",
+                            "options": [
+                                "Trombone",
+                                "Tuba",
+                                "Saxophone",
+                                "Trumpet"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of the following songs did Elton John perform following Princess Diane's passing?",
+                            "options": [
+                                "I Guess That's Why They Call It The Blues",
+                                "Candles in the Wind",
+                                "Your Song",
+                                "Island Girl"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "If he was still alive, in what year would Elvis Presley celebrate his 100th birthday?",
+                            "options": [
+                                "2035",
+                                "2030",
+                                "2045",
+                                "2040"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What was the cause of Marilyn Monroes suicide?",
+                            "options": [
+                                "Gunshot",
+                                "Knife Attack",
+                                "Drug Overdose",
+                                "House Fire"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What does film maker Dan Bell typically focus his films on?",
+                            "options": [
+                                "Action Films",
+                                "Abandoned Buildings and Dead Malls",
+                                "Documentaries ",
+                                "Historic Landmarks"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "In \"Last Supper\" by Leonardo Da Vinci, what two colors were the robes worn by Jesus?",
+                            "options": [
+                                "Red and White",
+                                "Red and Blue",
+                                "Red and Black",
+                                "Red and Yellow"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Albrecht Dürer's birthplace and place of death were in...",
+                            "options": [
+                                "Augsburg",
+                                "Berlin",
+                                "Nürnberg",
+                                "Bamberg"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which painting was not made by Vincent Van Gogh?",
+                            "options": [
+                                "The Ninth Wave",
+                                "Bedroom In Arles",
+                                "Café Terrace at Night",
+                                "Starry Night"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Talos, the mythical giant bronze man, was the protector of which island?",
+                            "options": [
+                                "Sardinia",
+                                "Sicily",
+                                "Cyprus",
+                                "Crete"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who is the god of war in Polynesian mythology?",
+                            "options": [
+                                "'Oro",
+                                "Kohara",
+                                "Hina",
+                                "Māui"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Nidhogg is a mythical creature from what mythology?",
+                            "options": [
+                                "Hindu",
+                                "Norse",
+                                "Egyptian",
+                                "Greek"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What is the codename of the eighth generation Intel Core micro-architecture launched in October 2017?",
+                            "options": [
+                                "Coffee Lake",
+                                "Skylake",
+                                "Broadwell",
+                                "Sandy Bridge"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the domain name for the country Tuvalu?",
+                            "options": [
+                                ".tv",
+                                ".tu",
+                                ".tt",
+                                ".tl"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who is the original author of the realtime physics engine called PhysX?",
+                            "options": [
+                                "Nvidia",
+                                "Ageia",
+                                "AMD",
+                                "NovodeX"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "What was the code name for the \"Nintendo Gamecube\"?",
+                            "options": [
+                                "Atlantis",
+                                "Nitro",
+                                "Revolution",
+                                "Dolphin"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In Yakuza 4 who is the first character you play as?",
+                            "options": [
+                                "Shun Akiyama",
+                                "Taiga Saejima",
+                                "Goro Majima",
+                                "Kazuma Kiryu"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of the following is NOT one of the main characters in Grand Theft Auto V’s story mode?",
+                            "options": [
+                                "Trevor Phillips",
+                                "Tommy Vercetti",
+                                "Michael de Santa",
+                                "Franklin Clinton"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the region conjoining Pakistan, India, and China with unknown leadership called?",
+                            "options": [
+                                "Andorra",
+                                "Kashmir",
+                                "Quin",
+                                "Gibraltar"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "How many independent countries are there within the continent of South America?",
+                            "options": [
+                                "12",
+                                "8",
+                                "10",
+                                "9"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "How many states are in Australia?",
+                            "options": [
+                                "8",
+                                "6",
+                                "7",
+                                "5"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Who won the \"Champions League\" in 1999?",
+                            "options": [
+                                "Barcelona",
+                                "Liverpool",
+                                "Manchester United",
+                                "Bayern Munich"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What national team won the first UEFA Nations League?",
+                            "options": [
+                                "Switzerland",
+                                "Netherlands",
+                                "Portugal",
+                                "England"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which English football team is nicknamed 'The Tigers'?",
+                            "options": [
+                                "Bristol City",
+                                "Manchester City",
+                                "Hull City",
+                                "Cardiff City"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which of the Beatles band members is barefoot on the front cover of the 'Abbey Road' album?",
+                            "options": [
+                                "John Lennon",
+                                "Paul McCartney",
+                                "George Harrison",
+                                "Ringo Starr"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Where was Nicki Minaj born?",
+                            "options": [
+                                "Haiti",
+                                "Grenada",
+                                "Trinidad and Tobago",
+                                "Saint Lucia"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who is the bassist of the British rock band Queen?",
+                            "options": [
+                                "John Mayer",
+                                "John Deacon",
+                                "John Major",
+                                "John Barrowman"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "The creator of the Enigma Cypher and Machine was of what nationality?",
+                            "options": [
+                                "British",
+                                "American",
+                                "Polish",
+                                "German"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of these 1900s tanks were designed and built BEFORE the others?",
+                            "options": [
+                                " Panzer IV",
+                                "Renault FT",
+                                "Cromwell ",
+                                "M4 Sherman"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of the famous Apache leader who died in 1909 at the age of 70?",
+                            "options": [
+                                "Red Cloud",
+                                "Geronimo",
+                                "Crazy Horse",
+                                "Sitting Bull"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "The eccentric natural philosopher Tycho Brahe kept what as a pet?",
+                            "options": [
+                                "Goat",
+                                "Dog",
+                                "Moose",
+                                "Bear"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was James Coburn's last film role before his death?",
+                            "options": [
+                                "Snow Dogs",
+                                "Monsters Inc",
+                                "American Gun",
+                                "Texas Rangers"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Billy Herrington is from which US state?",
+                            "options": [
+                                "New York",
+                                "California",
+                                "Arizona",
+                                "Georgia"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Who painted the Mona Lisa?",
+                            "options": [
+                                "Leonardo da Vinci ",
+                                "Michelangelo",
+                                " Vincent van Gogh",
+                                "Pablo Picasso"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which artist is famous for cutting off his ear?",
+                            "options": [
+                                "Salvador Dali",
+                                "Michelangelo",
+                                "Vincent van Gogh",
+                                "Rembrandt"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which artist painted “The Treachery of Images,” a painting of a pipe with the description \"this is not a pipe\"?",
+                            "options": [
+                                "Munch ",
+                                "Modigliani",
+                                "Magritte",
+                                "Matisse"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What is the fastest  land animal?",
+                            "options": [
+                                "Lion",
+                                "Thomson’s Gazelle",
+                                "Cheetah",
+                                "Pronghorn Antelope"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was the name of the Ethiopian Wolf before they knew it was related to wolves?",
+                            "options": [
+                                "Canis Simiensis",
+                                "Ethiopian Coyote",
+                                "Simien Jackel",
+                                "Amharic Fox"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What are rhino's horn made of?",
+                            "options": [
+                                "Bone",
+                                "Keratin",
+                                "Ivory",
+                                "Skin"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the capital of Peru?",
+                            "options": [
+                                "Buenos Aires",
+                                "Santiago",
+                                "Montevideo",
+                                "Lima"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the capital of the US state Nevada?",
+                            "options": [
+                                "Henderson",
+                                "Reno",
+                                "Las Vegas",
+                                "Carson City"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "How tall is One World Trade Center in New York City?",
+                            "options": [
+                                "1,960 ft",
+                                "1,776 ft",
+                                "1,225 ft",
+                                "1,888 ft"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "In 2012, which movie won every category in the 32nd \"Golden Raspberry Awards\"?",
+                            "options": [
+                                "The King's Speech",
+                                "Thor",
+                                "Jack and Jill",
+                                "The Girl with the Dragon Tattoo"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who is revealed to be the villain at the end of the first live action Scooby Doo movie?",
+                            "options": [
+                                "Fred",
+                                "Scrappy Doo",
+                                "Old Man Mason",
+                                "The Local News Team"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which musical artist had a prominent role in the 2017 film \"Kingsman: The Golden Circle\"?",
+                            "options": [
+                                "Lady Gaga",
+                                "Justin Bieber",
+                                "Elton John",
+                                "Rihanna"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "According to Japanese folklore, what is the favorite food of the Kappa.",
+                            "options": [
+                                "Soba",
+                                "Nasu",
+                                "Cucumbers",
+                                "Kabocha"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which Greek & Roman god was known as the god of music, truth and prophecy, healing, the sun and light, plague, poetry, and more?",
+                            "options": [
+                                "Aphrodite",
+                                "Athena",
+                                "Artemis",
+                                "Apollo"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who in Greek mythology, who led the Argonauts in search of the Golden Fleece?",
+                            "options": [
+                                "Odysseus",
+                                "Castor",
+                                "Daedalus",
+                                "Jason"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Which of these positions did the astronomer and physicist Isaac Newton not hold?",
+                            "options": [
+                                "Member of Parliament",
+                                "Warden of the Royal Mint",
+                                "Professor of Mathematics",
+                                "Surveyor to the City of London"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "When did construction of the Suez Canal finish?",
+                            "options": [
+                                "1860",
+                                "1850",
+                                "1869",
+                                "1859"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was the transfer of disease, crops, and people across the Atlantic shortly after the discovery of the Americas called?",
+                            "options": [
+                                "Triangle Trade",
+                                "The Columbian Exchange",
+                                "The Silk Road",
+                                "Transatlantic Slave Trade"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In the Animal Crossing series, which flower is erroneously called the \"Jacob's Ladder\"?",
+                            "options": [
+                                "Yarrow",
+                                "Harebell",
+                                "Hydrangea",
+                                "Lily of the Valley"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "\"Exile\" and \"Revelations\" were the third and fourth installments of which PC game series?",
+                            "options": [
+                                "Shivers",
+                                "Tropico",
+                                "Doom",
+                                "Myst"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which one of the following titles by Valve is not based on a Community Mod?",
+                            "options": [
+                                "Ricochet",
+                                "Alien Swarm",
+                                "Day of Defeat",
+                                "Counter-Strike"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "All the following metal elements are liquids at or near room temperature EXCEPT:",
+                            "options": [
+                                "Beryllium",
+                                "Mercury",
+                                "Gallium",
+                                "Caesium"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is an example of a bacterial pathogen?",
+                            "options": [
+                                "Cholera",
+                                "Measles ",
+                                "AIDS",
+                                "Ringworm"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of the following is NOT a real element?",
+                            "options": [
+                                "Praseodymium",
+                                "Hassium",
+                                "Lutetium",
+                                "Vitrainium"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
