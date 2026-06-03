@@ -102,11 +102,12 @@ async function resetSessionToken(token) {
     return token;
 }
 
-// ── Fetch 3 multiple-choice questions for one category ───────────
+// ── Fetch a single question for one category with a given difficulty ─
 // Uses base64 encoding to sidestep HTML entity issues entirely.
 // type=multiple ensures no True/False questions are returned.
-async function fetchQuestions(category, token) {
-    let url = `https://opentdb.com/api.php?amount=3&category=${category.id}&type=multiple&encode=base64`;
+async function fetchOneQuestion(category, token) {
+    const difficulty = Math.random() < 0.5 ? 'easy' : 'medium';
+    let url = `https://opentdb.com/api.php?amount=1&category=${category.id}&difficulty=${difficulty}&type=multiple&encode=base64`;
     if (token) url += `&token=${token}`;
 
     const result = await httpsGet(url);
@@ -115,7 +116,7 @@ async function fetchQuestions(category, token) {
     if (result.response_code === 4 && token) {
         token = await resetSessionToken(token);
         await sleep(5500);
-        return fetchQuestions(category, token);
+        return fetchOneQuestion(category, token);
     }
 
     if (result.response_code === 1) {
@@ -124,24 +125,30 @@ async function fetchQuestions(category, token) {
     if (result.response_code !== 0) {
         throw new Error(`OpenTDB error for "${category.name}": response_code ${result.response_code}`);
     }
-    if (!result.results || result.results.length < 3) {
-        throw new Error(`Fewer than 3 questions returned for "${category.name}"`);
+    if (!result.results || result.results.length < 1) {
+        throw new Error(`No question returned for "${category.name}"`);
     }
 
-    return result.results.map(q => {
-        const correct = decodeB64(q.correct_answer);
-        const incorrects = q.incorrect_answers.map(decodeB64);
+    const q = result.results[0];
+    const correct = decodeB64(q.correct_answer);
+    const incorrects = q.incorrect_answers.map(decodeB64);
+    const options = shuffle([correct, ...incorrects]);
+    const answer  = options.indexOf(correct);
 
-        // Shuffle all 4 options; record where the correct answer lands
-        const options = shuffle([correct, ...incorrects]);
-        const answer  = options.indexOf(correct);
+    return { q: decodeB64(q.question), options, answer };
+}
 
-        return {
-            q: decodeB64(q.question),
-            options,
-            answer
-        };
-    });
+// ── Fetch 3 questions for one category, each with an independent difficulty ─
+async function fetchQuestions(category, token, totalApiCallsRef) {
+    const questions = [];
+    for (let i = 0; i < 3; i++) {
+        // Respect OpenTDB rate limit between every individual API call
+        if (totalApiCallsRef.count > 0) await sleep(5500);
+        const q = await fetchOneQuestion(category, token);
+        totalApiCallsRef.count++;
+        questions.push(q);
+    }
+    return questions;
 }
 
 // ── Sleep helper ──────────────────────────────────────────────────
@@ -165,7 +172,7 @@ async function main() {
     const existing = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
 
     const recentCats = [];
-    let totalApiCalls = 0;
+    const totalApiCallsRef = { count: 0 };
 
     for (let i = 0; i < DAYS_TO_GENERATE; i++) {
         const cats = pickCategories(recentCats.slice(-6));
@@ -177,21 +184,14 @@ async function main() {
             let success = false;
 
             for (let attempt = 1; attempt <= 3; attempt++) {
-                // Respect OpenTDB rate limit: max 1 request per 5 seconds per IP
-                // Skip the sleep only on the very first API call of the whole run
-                if (totalApiCalls > 0 || attempt > 1) {
-                    await sleep(5500);
-                }
-
                 try {
-                    const questions = await fetchQuestions(cat, token);
-                    totalApiCalls++;
+                    const questions = await fetchQuestions(cat, token, totalApiCallsRef);
                     dayCategories.push({ name: cat.name, emoji: cat.emoji, questions });
                     console.log(`    ✅  ${cat.emoji} ${cat.name}`);
                     success = true;
                     break;
                 } catch (err) {
-                    totalApiCalls++;
+                    totalApiCallsRef.count++;
                     console.warn(`    ⚠️  ${cat.name} attempt ${attempt}/3 failed: ${err.message}`);
                 }
             }
