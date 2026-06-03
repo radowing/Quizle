@@ -8474,6 +8474,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-06-05",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "What was the final score of the Germany vs. Brazil 2014 FIFA World Cup match?",
+                            "options": [
+                                "3 - 4",
+                                "16 - 0",
+                                "0 - 1",
+                                "7 - 1"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who won the premier league title in the 2015-2016 season following a fairy tale run?",
+                            "options": [
+                                "Watford",
+                                "Stoke City",
+                                "Leicester City",
+                                "Tottenham Hotspur"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many players are there in an association football/soccer team?",
+                            "options": [
+                                "9",
+                                "8",
+                                "10",
+                                "11"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Who was the only god from Greece who did not get a name change in Rome?",
+                            "options": [
+                                "Zeus",
+                                "Apollo",
+                                "Demeter",
+                                "Athena"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of the Greek god of blacksmiths?",
+                            "options": [
+                                "Hephaestus",
+                                "Dyntos",
+                                "Artagatus",
+                                "Vulcan"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the name of the Greek god of peaceful deaths?",
+                            "options": [
+                                "Moros",
+                                "Thanatos",
+                                "Hades",
+                                "Tartarus"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "When Donkey Kong died in the \"Donkey Kong Country\" episode \"It's a Wonderful Life\", who was his guardian angel?",
+                            "options": [
+                                "King K. Rool",
+                                "Kiddy Kong",
+                                "Diddy Kong",
+                                "Eddie the Mean Old Yeti"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In which year did the British television series \"The Bill\" end?",
+                            "options": [
+                                "2012",
+                                "2010",
+                                "2007",
+                                "2001"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "The first half-hour CGI cartoon, ReBoot, aired on which year?",
+                            "options": [
+                                "1999",
+                                "1994",
+                                "1993",
+                                "1998"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-06",
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which of these is NOT an Australian state or territory?",
+                            "options": [
+                                "Alberta",
+                                "Victoria",
+                                "New South Wales",
+                                "Queensland"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of the following is the longest river in Europe?",
+                            "options": [
+                                "Ural",
+                                "Volga",
+                                "Dnieper",
+                                "Danube"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "How many independent countries are there within the continent of South America?",
+                            "options": [
+                                "9",
+                                "10",
+                                "12",
+                                "8"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "Generally, which component of a computer draws the most power?",
+                            "options": [
+                                "Power Supply",
+                                "Hard Drive",
+                                "Processor",
+                                "Video Card"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "While Apple was formed in California, in which western state was Microsoft founded?",
+                            "options": [
+                                "New Mexico",
+                                "Washington",
+                                "Colorado",
+                                "Arizona"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The name of technology company HP stands for what?",
+                            "options": [
+                                "Hellman-Pohl",
+                                "Howard Packmann",
+                                "Hewlett-Packard",
+                                "Husker-Pollosk"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Joseph Stalin had a criminal past doing what?",
+                            "options": [
+                                "Murder for Hire",
+                                "Tax Evasion",
+                                "Identity Fraud",
+                                "Robbing Trains"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In what year was the M1911 pistol designed?",
+                            "options": [
+                                "1899",
+                                "1917",
+                                "1907",
+                                "1911"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "When did the Battle of the Somme begin?",
+                            "options": [
+                                "July 1st, 1916",
+                                "June 30th, 1916",
+                                "August 1st, 1916",
+                                "July 2nd, 1916"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-07",
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What step in cellular respiration forms ATP?",
+                            "options": [
+                                "Calvin Cycle",
+                                "Glycolysis",
+                                "Pyruvate Oxidation",
+                                "Oxidative Phosphorylation"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Out of these four buildings, which one is the tallest, with a height of 2,717 ft (828 m)?",
+                            "options": [
+                                "Shanghai Tower, China",
+                                "Burj Khalifa, United Arab Emirates",
+                                "Lotte World Tower, South Korea",
+                                "Ping An Finance Centre, China"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What was the nickname given to the Hughes H-4 Hercules, a heavy transport flying boat which achieved flight in 1947?",
+                            "options": [
+                                "Fat Man",
+                                "Trojan Horse",
+                                "Noah's Ark",
+                                "Spruce Goose"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In \"Overwatch\", which hero is able to wallride?",
+                            "options": [
+                                "Mercy",
+                                "Reinhardt",
+                                "Sombra",
+                                "Lucio"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of the following is not a faction in Tom Clancy's The Division?",
+                            "options": [
+                                "Rikers",
+                                "Last Man Batallion",
+                                "Cleaners",
+                                "CDC"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "The mobile game \"Jetpack Joyride\" was released in what year? ",
+                            "options": [
+                                "2011",
+                                "2014",
+                                "2009",
+                                "2012"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "In the  Rossini opera, what was the name of 'The Barber of Seville'?",
+                            "options": [
+                                "Angelo",
+                                "Figaro",
+                                "Fernando",
+                                "Dave"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the real name of Canadian electronic music producer deadmau5?",
+                            "options": [
+                                "Adam Richard Wiles",
+                                "Joel Zimmerman",
+                                "Thomas Wesley Pentz",
+                                "Sonny Moore"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Cryoshell, known for \"Creeping in My Soul\" did the advertising music for what Lego Theme?",
+                            "options": [
+                                "Star Wars",
+                                "Hero Factory",
+                                "Ben 10 Alien Force",
+                                "Bionicle"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-08",
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Max Schreck, a famous German silent film actor, plays a famous monster in which 1922 film?",
+                            "options": [
+                                "Häxan",
+                                "The Headless Horseman",
+                                "Nosferatu",
+                                "Frankenstein "
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which actor plays Obi-Wan Kenobi in Star Wars Episodes I-III?",
+                            "options": [
+                                "Alec Guinness",
+                                "Liam Neeson",
+                                "Hayden Christensen",
+                                "Ewan McGregor"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What superhero has been played in film by actors Michael Keaton, Val Kilmer, George Clooney and Christian Bale?",
+                            "options": [
+                                "Spiderman",
+                                "Superman",
+                                "Batman",
+                                "Iron Man"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "Which desert is the only desert in the world where the \"Saguaro\" cactus grows indigenously?",
+                            "options": [
+                                "The Sonoran Desert",
+                                "The Gobi Desert",
+                                "The Arabian Desert",
+                                "The Yuma Desert"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the speed of light in a vacuum?",
+                            "options": [
+                                "751,665,014,151 m/s",
+                                "308,215,043 m/s",
+                                "50,461 m/s",
+                                "299,792,458 m/s"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What does the yellow diamond on the NFPA 704 fire diamond represent?",
+                            "options": [
+                                "Flammability",
+                                "Health",
+                                "Radioactivity",
+                                "Reactivity"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Which of the following is not one of the Greek Fates?",
+                            "options": [
+                                "Narcissus",
+                                "Clotho",
+                                "Lachesis",
+                                "Atropos"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Hera is god of...",
+                            "options": [
+                                "Sea",
+                                "Agriculture",
+                                "War",
+                                "Marriage"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "The Norse god Odin has two pet crows named \"Huginn\" and \"Muninn\".  What do their names mean?",
+                            "options": [
+                                "Power & Peace",
+                                "Sleeping & Waking",
+                                "Thought & Memory",
+                                "War & Learning"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-09",
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "In what year did \"Bob Ross\" die?",
+                            "options": [
+                                "1989",
+                                "1986",
+                                "1995",
+                                "1997"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "By which name is Ramon Estevez better known as?",
+                            "options": [
+                                "Emilio Estevez",
+                                "Martin Sheen",
+                                "Charlie Sheen",
+                                "Ramon Sheen"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Donald J. Trump's Middle Name is...",
+                            "options": [
+                                "Jerald",
+                                "John",
+                                "Jason",
+                                "Jeff"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "The 1985 Toyota Corolla \"AE86\" was the hero car for what anime? ",
+                            "options": [
+                                "Initial D",
+                                "Ghost MF",
+                                "Ex Driver",
+                                "Wangan Midnight"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who won Big Brother 2014 UK?",
+                            "options": [
+                                "Pauline Bennett",
+                                "Pavandeep \"Pav\" Paul",
+                                "Helen Wood",
+                                "Christopher Hall"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who was the star of the TV series \"24\"?",
+                            "options": [
+                                "Kiefer Sutherland",
+                                "Kevin Bacon",
+                                "Hugh Laurie",
+                                "Rob Lowe"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the capital of the US state Nevada?",
+                            "options": [
+                                "Henderson",
+                                "Carson City",
+                                "Reno",
+                                "Las Vegas"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "How many counties in the Republic of Ireland.",
+                            "options": [
+                                "26",
+                                "28",
+                                "30",
+                                "32"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these American cities has fewer than 1,000,000 people?",
+                            "options": [
+                                "Phoenix, Arizona",
+                                "Philadelphia, Pennsylvania",
+                                "San Francisco, California",
+                                "San Antonio, Texas"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-10",
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "The Ottoman Empire was dissolved after their loss in which war?",
+                            "options": [
+                                "Serbian Revolution",
+                                "World War I",
+                                "Second Balkan War",
+                                "Crimean War"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which one of these tanks was designed and operated by the United Kingdom?",
+                            "options": [
+                                "T-34",
+                                "Tiger H1",
+                                "M4 Sherman",
+                                "Tog II"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "When did the British hand-over sovereignty of Hong Kong back to China?",
+                            "options": [
+                                "1997",
+                                "1999",
+                                "1900",
+                                "1841"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "Which of the following languages is used as a scripting language in the Unity 3D game engine?",
+                            "options": [
+                                "Objective-C",
+                                "Java",
+                                "C#",
+                                "C++"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was the name given to Android 4.3?",
+                            "options": [
+                                "Froyo",
+                                "Nutella",
+                                "Jelly Bean",
+                                "Lollipop"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Moore's law originally stated that the number of transistors on a microprocessor chip would double every...",
+                            "options": [
+                                "Year",
+                                "Two Years",
+                                "Eight Years",
+                                "Four Years"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What is the collective noun for rats?",
+                            "options": [
+                                "Race",
+                                "Mischief",
+                                "Pack",
+                                "Drift"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the world's longest venomous snake?",
+                            "options": [
+                                "King Cobra",
+                                "Green Anaconda",
+                                "Yellow Bellied Sea Snake",
+                                "Inland Taipan"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "For what reason would a spotted hyena \"laugh\"?",
+                            "options": [
+                                "Aggression",
+                                "Nervousness",
+                                "Exhaustion",
+                                "Excitement"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-11",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "In golf, what name is given to a hole score of two under par?",
+                            "options": [
+                                "Eagle",
+                                "Albatross",
+                                "Birdie",
+                                "Bogey"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who has played the most tournaments on the Brazilian national soccer team?",
+                            "options": [
+                                "Kaká",
+                                "Cafu",
+                                "Roberto Carlos",
+                                "Ronaldo"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which football manager won more trophies than any other during his tenure at English football club Manchester United?",
+                            "options": [
+                                "Sir Alex Ferguson",
+                                "David Moyes",
+                                "Louis van Gaal",
+                                "José Mourinho"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Who invented Pastafarianism?",
+                            "options": [
+                                "Bobby Henderson",
+                                "Eric Tignor",
+                                "Zach Soldi",
+                                "Bill Nye"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The new One World Trade Center in Manhattan, New York City was designed by which architect? ",
+                            "options": [
+                                "Michael Arad",
+                                "Fumihiko Maki",
+                                "Bjarke Ingels",
+                                "David Childs"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of these companies does NOT manufacture automobiles?",
+                            "options": [
+                                "Ducati",
+                                "GMC",
+                                "Nissan",
+                                "Fiat"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "What is not a playable race in \"Final Fantasy XIV: A Realm Reborn\"?",
+                            "options": [
+                                "Lalafell",
+                                "Miqo'te",
+                                "Hume",
+                                "Roegadyn"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the main character of Metal Gear Solid 2?",
+                            "options": [
+                                "Venom Snake",
+                                "Big Boss",
+                                "Solidus Snake",
+                                "Raiden"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who voices GLaDOS in the Portal games?",
+                            "options": [
+                                "Michelle Forbes ",
+                                "Mary Kae Irvin ",
+                                "Ellen McLain",
+                                "Natasha Radski"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
