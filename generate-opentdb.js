@@ -43,6 +43,18 @@ const DAYS_TO_GENERATE = parseInt(
     10
 );
 
+// ── Anchor: day index 0 = 2026-03-22 ─────────────────────────────
+const ANCHOR_DATE = new Date(Date.UTC(2026, 2, 22)); // months are 0-indexed
+
+// Return "YYYY-MM-DD" for a given day index relative to the anchor
+function indexToDate(index) {
+    const d = new Date(ANCHOR_DATE.getTime() + index * 86_400_000);
+    const y = d.getUTCFullYear();
+    const m = String(d.getUTCMonth() + 1).padStart(2, '0');
+    const dd = String(d.getUTCDate()).padStart(2, '0');
+    return `${y}-${m}-${dd}`;
+}
+
 // ── Fisher-Yates shuffle ──────────────────────────────────────────
 function shuffle(array) {
     const arr = [...array];
@@ -202,9 +214,10 @@ async function main() {
         }
 
         if (dayCategories.length > 0) {
-            existing.days.push({ categories: dayCategories });
+            const dayDate = indexToDate(existing.days.length); // index = current length before push
+            existing.days.push({ date: dayDate, categories: dayCategories });
             recentCats.push(...cats.map(c => c.name));
-            console.log(`  ✅  Day ${i + 1} added (total: ${existing.days.length} days)\n`);
+            console.log(`  ✅  Day ${i + 1} (${dayDate}) added (total: ${existing.days.length} days)\n`);
         } else {
             console.error(`  ❌  Day ${i + 1} had no successful categories — skipped.\n`);
         }
