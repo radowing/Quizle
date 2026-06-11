@@ -127,6 +127,7 @@ const LS_STREAK_KEY = 'quizle_streak';
 const LS_STREAK_LAST = 'quizle_streak_last';
 const LS_USER_KEY = 'quizle_user';
 const LS_SAVED_KEY = (key) => `${LS_PREFIX}saved_${key}`;
+const LS_CROSSDEVICE_KEY = (key) => `${LS_PREFIX}crossdevice_${key}`;
 let supabaseStreak = null; // cached { streak, streak_last } for logged-in users
 
 function saveProgress() {
@@ -784,8 +785,19 @@ async function trySaveScore(user) {
   const today = getTodayKey();
   try {
     const { data: existing } = await supabaseClient
-      .from('scores').select('id').eq('user_id', user.id).eq('played_at', today).maybeSingle();
-    if (existing) { showSaveDone(false, user, 0); return; }
+      .from('scores').select('id, score').eq('user_id', user.id).eq('played_at', today).maybeSingle();
+    if (existing) {
+      // Sync the real DB score to localStorage AND in-memory state so that
+      // navigating back to the results screen shows the correct score immediately,
+      // not whatever the user scored in a re-play on this device.
+      const syncedAnswers = buildAnswersFromScore(existing.score);
+      state.answers = syncedAnswers;
+      localStorage.setItem(LS_SAVED_KEY(today), '1');
+      localStorage.setItem(LS_CROSSDEVICE_KEY(today), '1');
+      localStorage.setItem(LS_ANSWERS_KEY(today), JSON.stringify(syncedAnswers));
+      showSaveDone(false, user, 0);
+      return;
+    }
     const totalCorrect = state.answers.reduce((s, arr) => s + arr.filter(Boolean).length, 0);
     const { error } = await supabaseClient
       .from('scores').insert({ user_id: user.id, score: totalCorrect, played_at: today });
@@ -813,19 +825,30 @@ function showSaveDone(success, user, score) {
 function buildEmojiText() {
   const { todayData, answers, todayKey } = state;
   const dateLabel = formatDateLabel(todayKey);
-  let total = 0, correct = 0;
+  let correct = 0;
   let lines = [`🧩 Quizle – ${dateLabel}`, ''];
 
-  todayData.categories.forEach((cat, ci) => {
-    const row = (answers[ci] || []).map(a => a ? '🟩' : '🟥').join('');
-    const catCorrect = (answers[ci] || []).filter(Boolean).length;
-    correct += catCorrect; total += (answers[ci] || []).length;
-    lines.push(`${cat.emoji} ${cat.name}`);
-    lines.push(`${row}`);
+  if (localStorage.getItem(LS_CROSSDEVICE_KEY(todayKey))) {
+    // Score was saved from another device — per-question data unavailable.
+    todayData.categories.forEach(cat => lines.push(`${cat.emoji} ${cat.name}`));
     lines.push('');
-  });
+    todayData.categories.forEach((cat, ci) => {
+      correct += (answers[ci] || []).filter(Boolean).length;
+    });
+    lines.push(`Score: ${correct}/9`);
+    lines.push('📱 Played on another device');
+  } else {
+    todayData.categories.forEach((cat, ci) => {
+      const row = (answers[ci] || []).map(a => a ? '🟩' : '🟥').join('');
+      const catCorrect = (answers[ci] || []).filter(Boolean).length;
+      correct += catCorrect;
+      lines.push(`${cat.emoji} ${cat.name}`);
+      lines.push(`${row}`);
+      lines.push('');
+    });
+    lines.push(`Score: ${correct}/9`);
+  }
 
-  lines.push(`Score: ${correct}/9`);
   lines.push('Play at quizle.me');
   return lines.join('\n');
 }
@@ -980,6 +1003,7 @@ function onNext() {
 // ── RESULTS SCREEN ────────────────────────────────────────
 function renderResults() {
   const { answers, todayData } = state;
+  const crossDevice = !!localStorage.getItem(LS_CROSSDEVICE_KEY(state.todayKey));
   let totalCorrect = 0;
   const catResults = todayData.categories.map((cat, ci) => {
     const catAnswers = answers[ci] || [];
@@ -996,25 +1020,47 @@ function renderResults() {
   // Per-category breakdown
   const catEl = $('resultsCategories');
   catEl.innerHTML = '';
-  catResults.forEach(({ cat, catAnswers, cc }) => {
-    const row = document.createElement('div');
-    row.className = 'result-category-row';
-    const dotsHtml = catAnswers.map(a =>
-      `<div class="result-dot">${a ? '🟩' : '🟥'}</div>`
-    ).join('');
-    row.innerHTML = `
-      <div class="result-cat-label">
-        <span>${cat.emoji}</span>
-        <span>${cat.name}</span>
-      </div>
-      <div class="result-cat-dots">${dotsHtml}</div>
-      <span style="font-size:0.8rem;color:var(--clr-text-muted);font-weight:600;justify-self:end;text-align:right">${cc}/3</span>`;
-    catEl.appendChild(row);
-  });
 
-  // Emoji text
-  const emojiText = buildEmojiText();
-  $('emojiText').textContent = emojiText;
+  if (crossDevice) {
+    // Detailed per-question data is only stored locally — it wasn't available
+    // on this device. Show category names + total only, no dot grid.
+    todayData.categories.forEach(cat => {
+      const row = document.createElement('div');
+      row.className = 'result-category-row';
+      row.innerHTML = `
+        <div class="result-cat-label">
+          <span>${cat.emoji}</span>
+          <span>${cat.name}</span>
+        </div>
+        <div class="result-cat-dots"></div>
+        <span style="font-size:0.8rem;color:var(--clr-text-muted);font-weight:600;justify-self:end;text-align:right">—</span>`;
+      catEl.appendChild(row);
+    });
+    // Disclaimer note
+    const note = document.createElement('p');
+    note.className = 'cross-device-note';
+    note.textContent = '📱 Detailed breakdown unavailable — this score was saved from another device.';
+    catEl.appendChild(note);
+  } else {
+    catResults.forEach(({ cat, catAnswers, cc }) => {
+      const row = document.createElement('div');
+      row.className = 'result-category-row';
+      const dotsHtml = catAnswers.map(a =>
+        `<div class="result-dot">${a ? '🟩' : '🟥'}</div>`
+      ).join('');
+      row.innerHTML = `
+        <div class="result-cat-label">
+          <span>${cat.emoji}</span>
+          <span>${cat.name}</span>
+        </div>
+        <div class="result-cat-dots">${dotsHtml}</div>
+        <span style="font-size:0.8rem;color:var(--clr-text-muted);font-weight:600;justify-self:end;text-align:right">${cc}/3</span>`;
+      catEl.appendChild(row);
+    });
+  }
+
+  // Share button — hidden when score came from another device.
+  $('btnCopyShare').classList.toggle('hidden', crossDevice);
 
   // Reveal leaderboard button in header now that quiz is done
   $('leaderboardBtn').classList.remove('hidden');
@@ -1043,6 +1089,27 @@ async function shareResults(text) {
     document.body.removeChild(ta);
     showToast('Copied to clipboard! 🎉');
   }
+}
+
+// ── MULTI-DEVICE HELPERS ──────────────────────────────────
+/**
+ * Reconstructs a 3×3 answers array from just the stored total score (0–9).
+ * Since per-question data isn't saved in the DB we distribute correct answers
+ * left-to-right across categories so that the displayed total is accurate.
+ * e.g. score=7 → [[T,T,T],[T,T,T],[T,F,F]]
+ */
+function buildAnswersFromScore(score) {
+  const total = Math.max(0, Math.min(9, score || 0));
+  const answers = [];
+  let remaining = total;
+  for (let ci = 0; ci < 3; ci++) {
+    const catCorrect = Math.min(3, remaining);
+    remaining -= catCorrect;
+    const row = [];
+    for (let qi = 0; qi < 3; qi++) row.push(qi < catCorrect);
+    answers.push(row);
+  }
+  return answers;
 }
 
 // ── INIT ──────────────────────────────────────────────────
@@ -1078,13 +1145,51 @@ async function init() {
   // Initialize answers structure
   state.answers = [[], [], []];
 
-  // Check if already played
+  // Check if already played locally
   if (hasPlayedToday()) {
     loadProgress();
     renderResults();
     showScreen('results');
     return;
   }
+
+  // ── Multi-device check ────────────────────────────────────
+  // If the user is logged in but hasn't finished on THIS device yet, check
+  // whether they already saved a score today from another device. If so,
+  // jump straight to the results screen with the leaderboard button visible
+  // so they don't have to play through the quiz just to see the leaderboard.
+  if (savedUser) {
+    try {
+      const { data: existingScore } = await supabaseClient
+        .from('scores')
+        .select('score, played_at')
+        .eq('user_id', savedUser.id)
+        .eq('played_at', state.todayKey)
+        .maybeSingle();
+
+      if (existingScore) {
+        // Mark locally as finished so subsequent page loads skip this check
+        localStorage.setItem(LS_FINISHED_KEY(state.todayKey), '1');
+        localStorage.setItem(LS_SAVED_KEY(state.todayKey), '1');
+        localStorage.setItem(LS_CROSSDEVICE_KEY(state.todayKey), '1');
+        // Build a best-effort answer grid from the stored total score.
+        // Individual question answers aren't in the DB, so we distribute the
+        // correct answers across categories (fills from the front).
+        state.answers = buildAnswersFromScore(existingScore.score);
+        // Persist answers so subsequent page loads (hasPlayedToday → loadProgress)
+        // find the data and don't fall back to the empty [[], [], []] default.
+        localStorage.setItem(LS_ANSWERS_KEY(state.todayKey), JSON.stringify(state.answers));
+        state.isFinished = true;
+        renderResults();
+        showScreen('results');
+        return;
+      }
+    } catch (e) {
+      // Network / Supabase error — silently continue to normal intro flow.
+      console.warn('Multi-device score check failed, continuing normally:', e);
+    }
+  }
+  // ─────────────────────────────────────────────────────────
 
   // Load partial progress (if page was refreshed mid-game)
   loadProgress();
@@ -1121,7 +1226,7 @@ $('btnCopyShare').addEventListener('click', () => {
 });
 
 $('leaderboardBtn').addEventListener('click', openLeaderboard);
-$('lbBackBtn').addEventListener('click', () => showScreen('results'));
+$('lbBackBtn').addEventListener('click', () => { renderResults(); showScreen('results'); });
 $('lbTabDay').addEventListener('click', () => switchLbTab('day'));
 $('lbTabWeek').addEventListener('click', () => switchLbTab('week'));
 $('lbPastBtn').addEventListener('click', openPastLeaderboards);
@@ -1145,7 +1250,7 @@ $('pinBackBtn').addEventListener('click', () => showSavePanel('Users'));
 $('regSubmitBtn').addEventListener('click', onRegisterSubmit);
 $('regBackBtn').addEventListener('click', () => showSavePanel('Users'));
 $('saveDoneLbBtn').addEventListener('click', openLeaderboard);
-$('saveDoneResultsBtn').addEventListener('click', () => showScreen('results'));
+$('saveDoneResultsBtn').addEventListener('click', () => { renderResults(); showScreen('results'); });
 
 // PIN auto-advance
 setupPinInputs(['pinD1','pinD2','pinD3','pinD4']);
