@@ -9265,6 +9265,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-06-12",
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In \"A Hat In Time\" who is the final boss?",
+                            "options": [
+                                "Mafia Boss",
+                                "Snatcher",
+                                "Mustache Girl",
+                                "Conductor"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In \"The Binding of Isaac\", what is the name of the final boss that you fight in The Void?",
+                            "options": [
+                                "Delirium",
+                                "The Lamb",
+                                "Hush",
+                                "Mega Satan"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the name of the game developer who created \"Call Of Duty: Zombies\"?",
+                            "options": [
+                                "Sledgehammer Games",
+                                "Treyarch",
+                                "Infinity Ward",
+                                "Naughty Dog"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Who painted the Mona Lisa?",
+                            "options": [
+                                "Pablo Picasso",
+                                "Michelangelo",
+                                " Vincent van Gogh",
+                                "Leonardo da Vinci "
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which artist’s studio was known as 'The Factory'?",
+                            "options": [
+                                "Roy Lichtenstein",
+                                "Andy Warhol",
+                                "Peter Blake",
+                                "David Hockney"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Who painted The Starry Night?",
+                            "options": [
+                                "Pablo Picasso",
+                                "Michelangelo",
+                                "Leonardo da Vinci",
+                                "Vincent van Gogh"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What English word means to \"think deeply\"?",
+                            "options": [
+                                "Condensate",
+                                "Constipate",
+                                "Contemplate",
+                                "Confiscate"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Computer manufacturer Compaq was acquired for $25 billion dollars in 2002 by which company?",
+                            "options": [
+                                "Hewlett-Packard",
+                                "Asus",
+                                "Toshiba",
+                                "Dell"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What do sailors call the back of a boat?",
+                            "options": [
+                                "Port",
+                                "Bow",
+                                "Starboard",
+                                "Stern"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-13",
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Who is the father of Icarus, who flew too close to the sun?",
+                            "options": [
+                                "Perseus",
+                                "Minos",
+                                "Zeus",
+                                "Daedalus"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "The Nike apparel and footwear brand takes it's name from the Greek goddess of what?",
+                            "options": [
+                                "Strength",
+                                "Courage",
+                                "Victory",
+                                "Honor"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who was the only god from Greece who did not get a name change in Rome?",
+                            "options": [
+                                "Apollo",
+                                "Athena",
+                                "Demeter",
+                                "Zeus"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Pat Cashman, the announcer for Super Smash Brothers: Brawl, also featured prominently in what famous TV show?",
+                            "options": [
+                                "The Muppet Show",
+                                "Bill Nye the Science Guy",
+                                "Seinfeld",
+                                "Scooby-Doo"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In Star Trek: The Next Generation, what is the name of Data's cat?",
+                            "options": [
+                                "Mittens",
+                                "Kitty",
+                                "Tom",
+                                "Spot"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In \"The Big Bang Theory\", what is Howard Wolowitz's nickname in World of Warcraft?",
+                            "options": [
+                                "Rajesh",
+                                "Wolowizard",
+                                "Sheldor",
+                                "Priya"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "In an orchestra, what is the lowest member of the brass family?",
+                            "options": [
+                                "Contrabass",
+                                "Trombone",
+                                "Tuba",
+                                "Bassoon"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of the following is an album by punk rock band Anti-Flag?",
+                            "options": [
+                                "For Blood And Empire",
+                                "21st Century Breakdown",
+                                "Infinity On High",
+                                "No Pads, No Helmets...Just Balls"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What are the first few words in the lyrics of A-Ha's 'Take On Me'?",
+                            "options": [
+                                "We're talking away",
+                                "We're finding a way",
+                                "We're dreaming today",
+                                "We're blocking the way"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-14",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Which football manager won more trophies than any other during his tenure at English football club Manchester United?",
+                            "options": [
+                                "Louis van Gaal",
+                                "David Moyes",
+                                "José Mourinho",
+                                "Sir Alex Ferguson"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which boxer was banned for taking a bite out of Evander Holyfield's ear in 1997?",
+                            "options": [
+                                "Lennox Lewis",
+                                "Mike Tyson",
+                                "Roy Jones Jr.",
+                                "Evander Holyfield"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the nickname of Northampton town's rugby union club?",
+                            "options": [
+                                "Harlequins",
+                                "Wasps",
+                                "Saracens",
+                                "Saints"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "When did the Battle of the Bulge end?",
+                            "options": [
+                                "December 7, 1941",
+                                "August 6, 1945",
+                                "December 16, 1944",
+                                "January 25, 1945"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In which year was Nelson Mandela released from prison",
+                            "options": [
+                                "1990",
+                                "1980",
+                                "1994",
+                                "1992"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What was Manfred von Richthofen's nickname?",
+                            "options": [
+                                "The Blue Serpent ",
+                                "The Germany Gunner",
+                                "The Red Baron",
+                                "The High Flying Ace"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Which animal was part of an Russian domestication experiment in 1959?",
+                            "options": [
+                                "Alligators",
+                                "Foxes",
+                                "Bears",
+                                "Pigeons"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the common term for bovine spongiform encephalopathy (BSE)?",
+                            "options": [
+                                "Weil's disease",
+                                "Mad Cow disease",
+                                "Foot-and-mouth disease",
+                                "Milk fever"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the scientific name for the \"Polar Bear\"?",
+                            "options": [
+                                "Ursus Spelaeus",
+                                "Ursus Arctos",
+                                "Polar Bear",
+                                "Ursus Maritimus"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-15",
+            "categories": [
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "Which NASA Space Shuttle broke apart during atmospheric re-entry on February 1, 2003? ",
+                            "options": [
+                                "Columbia",
+                                "Discovery",
+                                "Endeavour",
+                                "Challenger"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What produces the green colour of most plant leaves?",
+                            "options": [
+                                "UV radiation",
+                                "Natural pigments",
+                                "Light refraction",
+                                "Chlorophyll"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": " What is the chemical symbol for Helium?",
+                            "options": [
+                                "Hs",
+                                "Hg",
+                                "He",
+                                "H"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": " What color is produced by mixing black and white?",
+                            "options": [
+                                "Black",
+                                "Brown",
+                                "Grey",
+                                "White"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who painted \"The Scream\"?",
+                            "options": [
+                                "Edvard Munch",
+                                "Picasso",
+                                "Vincent Van Gogh",
+                                "Henri Matisse"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which one of these paintings is not by Caspar David Friedrich?",
+                            "options": [
+                                "Wanderer above the Sea of Fog",
+                                "The Monk by the Sea",
+                                "The Sea of Ice",
+                                "The Black Sea"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Who voices Max Payne in the 2001 game \"Max Payne\"?",
+                            "options": [
+                                "Troy Baker",
+                                "Hideo Kojima",
+                                "James McCaffrey",
+                                "Sam Lake"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The acronym DOTA stands for",
+                            "options": [
+                                "Defense of the Animated",
+                                "Defense of the Antiques",
+                                "Defense of the Artifacts",
+                                "Defense of the Ancients"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of the following characters from the game \"Overwatch\" was revealed to be homosexual in December of 2016?",
+                            "options": [
+                                "Sombra",
+                                "Tracer",
+                                "Symmetra",
+                                "Widowmaker"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-16",
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "What weakpoint of Achilles was expoited by the Trojan prince, Paris?",
+                            "options": [
+                                "Heel",
+                                "Neck",
+                                "Calf",
+                                "Back"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In most traditions, who was the wife of Zeus?",
+                            "options": [
+                                "Hestia",
+                                "Hera",
+                                "Athena",
+                                "Aphrodite"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In Greek mythology, Persephone must return to the underworld because she had eaten what kind of seeds?",
+                            "options": [
+                                "Sunflower",
+                                "Fig",
+                                "Orange",
+                                "Pomegranate"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "In which year did Ghana gain independence?",
+                            "options": [
+                                "1958",
+                                "1947",
+                                "1960",
+                                "1957"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What are Panama hats made out of?",
+                            "options": [
+                                "Hemp",
+                                "Straw",
+                                "Flax",
+                                "Silk"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of the following nations was NOT a belligerent in World War I?",
+                            "options": [
+                                "Romania",
+                                "Portugal",
+                                "Denmark",
+                                "Greece"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "Linus Torvalds created which of these?",
+                            "options": [
+                                "Wikipedia",
+                                "Linux",
+                                "Microsoft Windows",
+                                "Python"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "The numbering system with a radix of 16 is more commonly referred to as ",
+                            "options": [
+                                "Duodecimal",
+                                "Octal",
+                                "Binary",
+                                "Hexidecimal"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In computing, what does LAN stand for?",
+                            "options": [
+                                "Light Access Node",
+                                "Local Area Network",
+                                "Land Address Navigation",
+                                "Long Antenna Node"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-17",
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "In the 1995 film \"Balto\", who are Steele's accomplices?",
+                            "options": [
+                                "Jenna, Sylvie, and Dixie",
+                                "Dusty, Kirby, and Ralph",
+                                "Nuk, Yak, and Sumac",
+                                "Kaltag, Nikki, and Star"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which DC superhero was NOT included in the 2017 movie \"Justice League\"?",
+                            "options": [
+                                "Wonder Woman",
+                                "Cyborg",
+                                "Green Arrow",
+                                "Batman"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which star actor was in \"Top Gun\", \"Jerry Maguire\" and \"Born on the Fourth of July\"?",
+                            "options": [
+                                "John Travolta",
+                                "Kelly McGillis",
+                                "Tom Cruise",
+                                "George Clooney"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What is the average lifespan of a domestic rabbit?",
+                            "options": [
+                                "8-12 years",
+                                "14-20 years",
+                                "4-7 years",
+                                "1-2 years"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the national bird of Bahrain?",
+                            "options": [
+                                "Hummingbird",
+                                "Sparrow",
+                                "Bulbul",
+                                "Falcon"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of the following is NOT a venomous snake?",
+                            "options": [
+                                "Black mamba",
+                                "Yellow bellied sea snake",
+                                "Malayan Krait",
+                                "Reticulated python"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "How many members are there in the band Nirvana?",
+                            "options": [
+                                "Two",
+                                "Four",
+                                "Three",
+                                "Five"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who was \"Kung Fu Fighting\" in 1974?",
+                            "options": [
+                                "Heatwave",
+                                "The Bee Gees",
+                                "Kool & the Gang",
+                                "Carl Douglas"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "The 2023 Beatles song \"Now and Then\" originated from an unfinished demo recorded by which Beatle?",
+                            "options": [
+                                "Ringo Starr",
+                                "John Lennon",
+                                "Paul McCartney",
+                                "George Harrison"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-18",
+            "categories": [
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which of these are the name of a famous marker brand?",
+                            "options": [
+                                "Cofix",
+                                "Dopix",
+                                "Marx",
+                                "Copic"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What nationality was the surrealist painter Salvador Dali?",
+                            "options": [
+                                "Spanish",
+                                "Portuguese",
+                                "French",
+                                "Italian"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which Greek sculptor designed the Athena Parthenos statue inside the Parthenon?",
+                            "options": [
+                                "Scopas",
+                                "Praxiteles",
+                                "Hesiod",
+                                "Phidias"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Kuala Lumpur is the capital of which country?",
+                            "options": [
+                                "Indonesia",
+                                "Thailand",
+                                "Singapore",
+                                "Malaysia"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the nickname for the US state Delaware?",
+                            "options": [
+                                "The Second State",
+                                "The Fiftieth State",
+                                "The Sixteenth State",
+                                "The First State"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of these Mediterranian islands is under the sovereign rule of France?",
+                            "options": [
+                                "Sardinia",
+                                "Corsica",
+                                "Malta",
+                                "Majorca"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "How many laws of thermodynamics are there?",
+                            "options": [
+                                "Three",
+                                "Four",
+                                "Two",
+                                "Five"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "After which Danish city is the 72th element on the periodic table named?",
+                            "options": [
+                                "Odense",
+                                "Copenhagen",
+                                "Skagen",
+                                "Herning"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which Apollo mission was the first one to land on the Moon?",
+                            "options": [
+                                "Apollo 10",
+                                "Apollo 13",
+                                "Apollo 9",
+                                "Apollo 11"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
