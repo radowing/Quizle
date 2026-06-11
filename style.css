@@ -694,6 +694,14 @@ body.dark .category-tab.tab--active {
   justify-content: center;
 }
 
+.cross-device-note {
+  font-size: 0.75rem;
+  color: var(--clr-text-dim);
+  text-align: center;
+  padding: 6px 0 2px;
+  letter-spacing: 0.01em;
+}
+
 /* Emoji block */
 .emoji-block {
   background: var(--clr-bg);
