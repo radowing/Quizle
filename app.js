@@ -1033,7 +1033,7 @@ function renderResults() {
           <span>${cat.name}</span>
         </div>
         <div class="result-cat-dots"></div>
-        <span style="font-size:0.8rem;color:var(--clr-text-muted);font-weight:600;justify-self:end;text-align:right">—</span>`;
+        <span class="result-cat-score">—</span>`;
       catEl.appendChild(row);
     });
     // Disclaimer note
@@ -1054,7 +1054,7 @@ function renderResults() {
           <span>${cat.name}</span>
         </div>
         <div class="result-cat-dots">${dotsHtml}</div>
-        <span style="font-size:0.8rem;color:var(--clr-text-muted);font-weight:600;justify-self:end;text-align:right">${cc}/3</span>`;
+        <span class="result-cat-score">${cc}/3</span>`;
       catEl.appendChild(row);
     });
   }

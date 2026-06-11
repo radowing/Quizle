@@ -661,9 +661,9 @@ body.dark .category-tab.tab--active {
 }
 
 .result-category-row {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  display: flex;
   align-items: center;
+  gap: 8px;
   background: var(--clr-bg);
   border: 1px solid var(--clr-border);
   border-radius: var(--radius-md);
@@ -676,12 +676,30 @@ body.dark .category-tab.tab--active {
   gap: 8px;
   font-weight: 600;
   font-size: 0.85rem;
+  flex: 1;
+  min-width: 0;       /* allows the flex child to shrink below content size */
+  overflow: hidden;   /* needed for text-overflow to work on the name span */
+}
+
+/* Truncate long category names instead of wrapping */
+.result-cat-label > span:last-child {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .result-cat-dots {
   display: flex;
   gap: 4px;
-  justify-self: center;
+  flex-shrink: 0;
+}
+
+.result-cat-score {
+  flex: 1;
+  font-size: 0.8rem;
+  color: var(--clr-text-muted);
+  font-weight: 600;
+  text-align: right;
 }
 
 .result-dot {
