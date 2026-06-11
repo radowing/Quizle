@@ -1022,21 +1022,16 @@ function renderResults() {
   catEl.innerHTML = '';
 
   if (crossDevice) {
-    // Detailed per-question data is only stored locally — it wasn't available
-    // on this device. Show category names + total only, no dot grid.
     todayData.categories.forEach(cat => {
       const row = document.createElement('div');
       row.className = 'result-category-row';
       row.innerHTML = `
-        <div class="result-cat-label">
-          <span>${cat.emoji}</span>
-          <span>${cat.name}</span>
-        </div>
+        <span class="result-cat-emoji">${cat.emoji}</span>
+        <span class="result-cat-name">${cat.name}</span>
         <div class="result-cat-dots"></div>
         <span class="result-cat-score">—</span>`;
       catEl.appendChild(row);
     });
-    // Disclaimer note
     const note = document.createElement('p');
     note.className = 'cross-device-note';
     note.textContent = '📱 Detailed breakdown unavailable — this score was saved from another device.';
@@ -1049,15 +1044,14 @@ function renderResults() {
         `<div class="result-dot">${a ? '🟩' : '🟥'}</div>`
       ).join('');
       row.innerHTML = `
-        <div class="result-cat-label">
-          <span>${cat.emoji}</span>
-          <span>${cat.name}</span>
-        </div>
+        <span class="result-cat-emoji">${cat.emoji}</span>
+        <span class="result-cat-name">${cat.name}</span>
         <div class="result-cat-dots">${dotsHtml}</div>
         <span class="result-cat-score">${cc}/3</span>`;
       catEl.appendChild(row);
     });
   }
+
 
   // Share button — hidden when score came from another device.
   $('btnCopyShare').classList.toggle('hidden', crossDevice);
