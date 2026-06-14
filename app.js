@@ -514,14 +514,14 @@ function renderPastWeekList(pastWeeks, body, weekWinners = new Map()) {
     btn.className = 'lb-week-item';
     const winners = weekWinners.get(week.weekNum); // string[] | undefined
     const winnerChips = winners && winners.length
-      ? winners.map(name =>
+      ? winners.slice().sort((a, b) => a.length - b.length).map(name =>
           `<span class="lb-week-winner">🏆 <strong>${escapeHtml(name)}</strong></span>`
         ).join('')
       : '';
     btn.innerHTML =
       `<span class="lb-week-num">Week ${week.weekNum}</span>` +
       `<span class="lb-week-range">${formatWeekRange(week.monday, week.sunday)}</span>` +
-      winnerChips +
+      `<span class="lb-week-winners-wrap"><span class="lb-week-winners-inner">${winnerChips}</span></span>` +
       `<span class="lb-week-arrow">›</span>`;
     btn.addEventListener('click', () => openPastWeekScores(week, pastWeeks, weekWinners));
     container.appendChild(btn);

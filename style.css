@@ -1382,7 +1382,7 @@ body.dark .lb-row--me {
 .lb-week-item {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   width: 100%;
   padding: 10px 14px;
   border-radius: var(--radius-md);
@@ -1410,10 +1410,25 @@ body.dark .lb-row--me {
 }
 
 .lb-week-range {
-  flex: 1;
   font-size: 0.78rem;
   color: var(--clr-text-muted);
   font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.lb-week-winners-wrap {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.lb-week-winners-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
 }
 
 .lb-week-item:hover .lb-week-range {
@@ -1425,6 +1440,7 @@ body.dark .lb-row--me {
   font-size: 1.1rem;
   color: var(--clr-text-dim);
   line-height: 1;
+  flex-shrink: 0;
 }
 
 .lb-week-item:hover .lb-week-arrow {
@@ -1457,4 +1473,12 @@ body.dark .lb-week-winner {
 .lb-week-item:hover .lb-week-winner {
   background: rgba(180, 155, 100, 0.18);
   border-color: rgba(160, 135, 80, 0.55);
+}
+
+/* ── DESKTOP: winners stay in a row (no column stacking needed) ── */
+@media (min-width: 600px) {
+  .lb-week-winners-inner {
+    flex-direction: row;
+    align-items: center;
+  }
 }
