@@ -1034,7 +1034,7 @@ function renderResults() {
     });
     const note = document.createElement('p');
     note.className = 'cross-device-note';
-    note.textContent = '📱 Detailed breakdown unavailable — this score was saved from another device.';
+    note.textContent = 'Detailed breakdown unavailable (saved from another device).';
     catEl.appendChild(note);
   } else {
     catResults.forEach(({ cat, catAnswers, cc }) => {
