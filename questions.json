@@ -10056,6 +10056,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-06-19",
+            "categories": [
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "Which is the most abundant element in the universe?",
+                            "options": [
+                                "Helium",
+                                "Oxygen",
+                                "Lithium",
+                                "Hydrogen"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Approximately what percentage of Earth's atmosphere is Oxygen?",
+                            "options": [
+                                "21%",
+                                "7%",
+                                "78%",
+                                "54%"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Gannymede is the largest moon of which planet?",
+                            "options": [
+                                "Mars",
+                                "Uranus",
+                                "Jupiter",
+                                "Neptune"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which of these paintings did Johannes Vermeer not paint?",
+                            "options": [
+                                "The Milkmaid",
+                                "The Lacemaker",
+                                "Girl with a Pearl Earring",
+                                "Bacchus"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who painted \"The Scream\"?",
+                            "options": [
+                                "Vincent Van Gogh",
+                                "Picasso",
+                                "Henri Matisse",
+                                "Edvard Munch"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which artist painted “The Treachery of Images,” a painting of a pipe with the description \"this is not a pipe\"?",
+                            "options": [
+                                "Magritte",
+                                "Matisse",
+                                "Munch ",
+                                "Modigliani"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Who has played the most tournaments in the German national soccer team?",
+                            "options": [
+                                "Lothar Matthäus",
+                                "Philipp Lahm",
+                                "Oliver Kahn",
+                                "Miroslav Klose"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which professional wrestler fell from the rafters to his death during a live Pay-Per-View event in 1999?",
+                            "options": [
+                                "Lex Luger",
+                                "Al Snow",
+                                "Chris Benoit",
+                                "Owen Hart"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In 2016, who won the Formula 1 World Constructor's Championship for the third time in a row?",
+                            "options": [
+                                "McLaren Honda",
+                                "Mercedes-AMG Petronas",
+                                "Scuderia Ferrari",
+                                "Red Bull Racing Renault"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-20",
+            "categories": [
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Who is the lead singer of the British pop rock band Coldplay?",
+                            "options": [
+                                "Guy Berryman",
+                                "Will Champion",
+                                "Jonny Buckland",
+                                "Chris Martin"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which Iron Maiden album did the song \"Dream of Mirrors\" feature in?",
+                            "options": [
+                                "A Matter of Life and Death",
+                                "Somewhere in Time",
+                                "Brave New World",
+                                "Dance of Death"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Madonna's song \"Hung Up\" includes a piece from which popular 70s song?",
+                            "options": [
+                                "Gimmie! Gimmie! Gimme! (A Man After Midnight)",
+                                "Staying Alive",
+                                "Night Fever",
+                                "The Chain"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "What was Nickelodeon's original name?",
+                            "options": [
+                                "Splat!",
+                                "Pinwheel",
+                                "KidsTV",
+                                "MTVKids"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In which state of America was the Fresh Prince of Bel-Air born and raised in?",
+                            "options": [
+                                "Pennsylvania",
+                                "New Jersey",
+                                "California",
+                                "Florida"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In \"Star Trek: Voyager\", which episode did Voyager establish real-time communication with Starfleet Headquarters?",
+                            "options": [
+                                "Counterpoint",
+                                "Pathfinder",
+                                "Someone To Watch Over Me",
+                                "Message In A Bottle"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "A criminal who has “cooked the books” has engaged in what kind of illegal behavior?",
+                            "options": [
+                                "Money Laundering",
+                                "Blackmail",
+                                "Extortion",
+                                "Accounting Fraud"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of the following is not the host of a program on NPR?",
+                            "options": [
+                                "Peter Sagal",
+                                "Terry Gross",
+                                "Ira Glass",
+                                "Ben Shapiro"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is a Burgee?",
+                            "options": [
+                                "A rope",
+                                "A type of food",
+                                "A window",
+                                "A flag"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-21",
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which of these countries is located the FURTHEST away from the South China Sea?",
+                            "options": [
+                                "Bangladesh",
+                                "Malaysia",
+                                "Philippines",
+                                "Vietnam"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the right way to spell the capital of Hungary?",
+                            "options": [
+                                "Budapest",
+                                "Boodapest",
+                                "Budapast",
+                                "Bhudapest"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which European city has the highest mileage of canals in the world?",
+                            "options": [
+                                "Venice",
+                                "Birmingham",
+                                "Berlin",
+                                "Amsterdam"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "How many carbon cars are there in Burnout Paradise?",
+                            "options": [
+                                "3",
+                                "6",
+                                "5",
+                                "4"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "How many Chaos Emeralds are there in the \"Sonic the Hedgehog\" universe?",
+                            "options": [
+                                "8",
+                                "7",
+                                "14",
+                                "6"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "The character Wario was first introduced in which game of the Mario video game franchise?",
+                            "options": [
+                                "Super Mario Land 2: 6 Golden Coins (1992)",
+                                "Super Mario Bros. 3 (1988)",
+                                "Mario Party (1998)",
+                                "Wario Land: Super Mario Land 3 (1994)"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Which of these Roman gods doesn't have a counterpart in Greek mythology?",
+                            "options": [
+                                "Janus",
+                                "Vulcan",
+                                "Mars",
+                                "Juno"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "How many heads does Cerberus have?",
+                            "options": [
+                                "2",
+                                "1",
+                                "5",
+                                "3"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of the following is not true about the life of Tiresias?",
+                            "options": [
+                                "Revealed to Oedipus that Oedipus had married his own mother",
+                                "Hera blinded him after he agreed with Zeus in an argument",
+                                "Athena turned him into a woman, and then years later back into a man",
+                                "Sailed with the Argonauts to find the golden fleece"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-22",
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "What year did Australia become a federation?",
+                            "options": [
+                                "1910",
+                                "1911",
+                                "1901",
+                                "1899"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is widely considered to be the oldest civilization known to mankind?",
+                            "options": [
+                                "Babylon",
+                                "Phoenicia",
+                                "Sumeria",
+                                "Assyria"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who was the first president of the United States?",
+                            "options": [
+                                "James Madison",
+                                "Thomas Jefferson",
+                                "James K. Polk",
+                                "George Washington"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "What is the name of the dog that played Toto in the 1939 film \"The Wizard of Oz\"?",
+                            "options": [
+                                "Teddy",
+                                "Terry",
+                                "Toto",
+                                "Tommy"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which actress danced the twist with John Travolta in 'Pulp Fiction'?",
+                            "options": [
+                                "Uma Thurman",
+                                "Kathy Griffin",
+                                "Pam Grier",
+                                "Bridget Fonda"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who was the director of \"Scott Pilgrim vs. the World (2010)\"?",
+                            "options": [
+                                "Phil Lord",
+                                "Edgar Wright",
+                                "Chris Miller",
+                                "Seth Rogan"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "How many teeth does an adult rabbit have?",
+                            "options": [
+                                "24",
+                                "30",
+                                "28",
+                                "26"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of the family that the domestic cat is a member of?",
+                            "options": [
+                                "Felidae",
+                                "Cat",
+                                "Felinae",
+                                "Felis"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is Grumpy Cat's real name?",
+                            "options": [
+                                "Broccoli",
+                                "Minnie",
+                                "Sauce",
+                                "Tardar Sauce"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-23",
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Foie gras is a French delicacy typically made from what part of a duck or goose?",
+                            "options": [
+                                "Liver",
+                                "Heart",
+                                "Intestines",
+                                "Stomach"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The Fields Medal, one of the most sought after awards in mathematics, is awarded every how many years?",
+                            "options": [
+                                "3",
+                                "6",
+                                "4",
+                                "5"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of these colours is NOT featured in the logo for Google?",
+                            "options": [
+                                "Green",
+                                "Yellow",
+                                "Pink",
+                                "Blue"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What was Bitcoin's block size limit in 2010?",
+                            "options": [
+                                "1 MB",
+                                "1 TB",
+                                "1GB",
+                                "1 KB"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The name of technology company HP stands for what?",
+                            "options": [
+                                "Husker-Pollosk",
+                                "Hellman-Pohl",
+                                "Hewlett-Packard",
+                                "Howard Packmann"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which SQL keyword is used to fetch data from a database?",
+                            "options": [
+                                "EXEC",
+                                "VALUES",
+                                "SELECT",
+                                "INDEX"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "What was James Coburn's last film role before his death?",
+                            "options": [
+                                "Monsters Inc",
+                                "Texas Rangers",
+                                "Snow Dogs",
+                                "American Gun"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who is \"James Rolfe\" better known as?",
+                            "options": [
+                                "PewDiePie",
+                                "TotalBiscuit",
+                                "The Angry Video Game Nerd",
+                                "PeanutButterGamer"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "By what name is Carlos Estevez better known? ",
+                            "options": [
+                                "Ricky Martin",
+                                "Bruno Mars",
+                                "Joaquin Phoenix",
+                                "Charlie Sheen"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-24",
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Which \"Call Of Duty: Zombies\" map introduced the \"Staffs Of The Ancients\"?",
+                            "options": [
+                                "Shangri-La",
+                                "Origins",
+                                "Revelations",
+                                "Nuketown"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which Touhou character is a Hell Raven?",
+                            "options": [
+                                "Flandre Scarlet",
+                                "Utsuho Reiuji",
+                                "Marisa Kirisame",
+                                "Aya Shameimaru"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Who is the creator of the free, open-source rhythm game 'osu!'?",
+                            "options": [
+                                "Eric 'ConcernedApe' Barone",
+                                "Dean 'Peppy' Herbert",
+                                "Daisuke 'Pixel' Amaya",
+                                "Toby 'FwugRadiation' Fox"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What mountain range lines the border between Spain and France?",
+                            "options": [
+                                "Alps",
+                                "Pyrenees",
+                                "Carpathians",
+                                "Urals"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What colour is the circle on the Japanese flag?",
+                            "options": [
+                                "Red",
+                                "Black",
+                                "White",
+                                "Yellow"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which ocean borders the west coast of the United States?",
+                            "options": [
+                                "Indian",
+                                "Atlantic",
+                                "Pacific",
+                                "Arctic"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "From which country did the song \"Gangnam Style\" originate from?",
+                            "options": [
+                                "China",
+                                "South Korea",
+                                "North Korea",
+                                "Japan"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which Canadian reggae musician had a 1993 hit with the song 'Informer'?",
+                            "options": [
+                                "Snow",
+                                "Rain",
+                                "Hail",
+                                "Sleet"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which country does the band Rammstein hail from?",
+                            "options": [
+                                "Germany",
+                                "Belgium",
+                                "Austria",
+                                "Armenia"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-25",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "How many premier league trophies did Sir Alex Ferguson win during his time at Manchester United?",
+                            "options": [
+                                "13",
+                                "22",
+                                "20",
+                                "11"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What team won the 2016 MLS Cup?",
+                            "options": [
+                                "Colorado Rapids",
+                                "Toronto FC",
+                                "Montreal Impact",
+                                "Seattle Sounders"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which team has won the most Stanley Cups in the NHL?",
+                            "options": [
+                                "Montreal Canadians",
+                                "Chicago Blackhawks",
+                                "Toronto Maple Leafs",
+                                "Detroit Red Wings"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Who painted the epic mural Guernica?",
+                            "options": [
+                                "Pablo Picasso",
+                                "Henri Matisse",
+                                "Francisco Goya",
+                                "Leonardo da Vinci"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": " What color is produced by mixing black and white?",
+                            "options": [
+                                "White",
+                                "Black",
+                                "Grey",
+                                "Brown"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which Greek sculptor designed the Athena Parthenos statue inside the Parthenon?",
+                            "options": [
+                                "Scopas",
+                                "Praxiteles",
+                                "Hesiod",
+                                "Phidias"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "Which of these stars is the largest?",
+                            "options": [
+                                "VY Canis Majoris",
+                                "Betelgeuse",
+                                "UY Scuti",
+                                "RW Cephei"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What animal takes part in Schrödinger's most famous thought experiment?",
+                            "options": [
+                                "Bat",
+                                "Dog",
+                                "Butterfly",
+                                "Cat"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which noble gas has the lowest atomic number?",
+                            "options": [
+                                "Argon",
+                                "Helium",
+                                "Krypton",
+                                "Neon"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
