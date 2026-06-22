@@ -10847,6 +10847,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-06-26",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Who won the premier league title in the 2015-2016 season following a fairy tale run?",
+                            "options": [
+                                "Tottenham Hotspur",
+                                "Stoke City",
+                                "Leicester City",
+                                "Watford"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was Sir Donald Bradman's batting average in test matches?",
+                            "options": [
+                                "44.78",
+                                "100",
+                                "99.94",
+                                "69.51"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which year did Jenson Button won his first ever Formula One World Drivers' Championship?",
+                            "options": [
+                                "2007",
+                                "2006",
+                                "2010",
+                                "2009"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is the name of the poker hand containing three of a kind and a pair?",
+                            "options": [
+                                "Full House",
+                                "High card",
+                                "Flush",
+                                "Straight"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these Marvel games was released on the Playstation 2?",
+                            "options": [
+                                "Silver Surfer",
+                                "Wolverine: Adamantium Rage",
+                                "Howard the Duck",
+                                "Spider-Man 2"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the defining characteristic of someone who is described as hirsute?",
+                            "options": [
+                                "Tall",
+                                "Hairy",
+                                "Rude",
+                                "Funny"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Which of the following is not in the Indo-European language family?",
+                            "options": [
+                                "Russian",
+                                "Finnish",
+                                "English",
+                                "Hindi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "All of the following are names of the Seven Warring States EXCEPT:",
+                            "options": [
+                                "Zhai (翟)",
+                                "Zhao (趙)",
+                                "Qi (齊)",
+                                "Qin (秦)"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In 1453, which important city fell?",
+                            "options": [
+                                "Rome",
+                                "Constantinople",
+                                "Athens",
+                                "Hamburg"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-27",
+            "categories": [
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Who designed the Chupa Chups logo?",
+                            "options": [
+                                "Andy Warhol",
+                                "Vincent van Gogh",
+                                "Salvador Dali",
+                                "Pablo Picasso"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": " What color is produced by mixing black and white?",
+                            "options": [
+                                "Brown",
+                                "Black",
+                                "Grey",
+                                "White"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is a fundamental element of the Gothic style of architecture?",
+                            "options": [
+                                "coffered ceilings",
+                                "façades surmounted by a pediment ",
+                                "pointed arch",
+                                "internal frescoes"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "After which Danish city is the 72th element on the periodic table named?",
+                            "options": [
+                                "Herning",
+                                "Skagen",
+                                "Odense",
+                                "Copenhagen"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "The moons, Miranda, Ariel, Umbriel, Titania and Oberon orbit which planet?",
+                            "options": [
+                                "Uranus",
+                                "Neptune",
+                                "Venus",
+                                "Jupiter"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "At what temperature does water boil?",
+                            "options": [
+                                "200°F",
+                                "181°F",
+                                "178°F",
+                                "212°F"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "Which of these programming languages is a low-level language?",
+                            "options": [
+                                "C#",
+                                "Python",
+                                "Pascal",
+                                "Assembly"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What was the first commerically available computer processor?",
+                            "options": [
+                                "Intel 4004",
+                                "TMS 1000",
+                                "AMD AM386",
+                                "Intel 486SX"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The programming language 'Swift' was created to replace what other programming language?",
+                            "options": [
+                                "C++",
+                                "C#",
+                                "Ruby",
+                                "Objective-C"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-28",
+            "categories": [
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "In the Sci-Fi television show Doctor Who, who plays the Tenth Doctor?",
+                            "options": [
+                                "Peter Capaldi",
+                                "Peter Davison",
+                                "David Tennant",
+                                "William Hartnell"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who played Agent Fox Mulder in the TV sci-fi drama \"The X-Files\"?",
+                            "options": [
+                                "Gillian Anderson",
+                                "Robert Patrick",
+                                "Mitch Pileggi",
+                                "David Duchovny"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In the show \"Futurama\" what is Fry's full name?",
+                            "options": [
+                                "Fry Rodríguez",
+                                "Fry Philip",
+                                "Philip J. Fry",
+                                "Fry J. Philip"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "\"The first rule is: you don't talk about it\" is a reference to which movie?",
+                            "options": [
+                                "Fight Club",
+                                "The Island",
+                                "Unthinkable",
+                                "American Pie"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In the movie “The Iron Giant,” this character is the protagonist.",
+                            "options": [
+                                "Hogarth Hughes",
+                                "Dean McCoppin",
+                                "Kent Mansley",
+                                "Annie Hughes"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In the Lord of the Rings: The Two Towers, where are the party of orcs taking the hobbits?",
+                            "options": [
+                                "Mordor",
+                                "Isengard",
+                                "Rivendell",
+                                "Moria"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In the video game franchise \"Halo\", what is the UNSC's main opposing faction called?",
+                            "options": [
+                                "The Peoples",
+                                "The Slaughterers",
+                                "The Covenant",
+                                "The Reckoning"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Five Nights at Freddy's 1, how can you make Golden Freddy disappear?",
+                            "options": [
+                                "Shut the door",
+                                "Turn on the light",
+                                "Enable cameras",
+                                "Do nothing"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Phil Fish was the designer of which game?",
+                            "options": [
+                                "FTL",
+                                "Hotline Miami",
+                                "Fez",
+                                "Super Meat Boy"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-29",
+            "categories": [
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Who released the 1991 album \"Out of Time\"?",
+                            "options": [
+                                "U2",
+                                "The Rolling Stones",
+                                "R.E.M.",
+                                "Coldplay"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which one of the following musical instruments is NOT a part of the Woodwind section?",
+                            "options": [
+                                "Clarinet",
+                                "Trumpet",
+                                "Oboe",
+                                "Alto Saxophone"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which Canadian reggae musician had a 1993 hit with the song 'Informer'?",
+                            "options": [
+                                "Hail",
+                                "Rain",
+                                "Snow",
+                                "Sleet"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which country claims ownership of the disputed state Kosovo?",
+                            "options": [
+                                "Albania",
+                                "Serbia",
+                                "Croatia",
+                                "Macedonia"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "How many US states start with the letter K?",
+                            "options": [
+                                "None",
+                                "Two",
+                                "One",
+                                "Three"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of the following countries is an island?",
+                            "options": [
+                                "Cyprus",
+                                "Djibouti",
+                                "El Salvador",
+                                "Azerbaijan"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Who won the UEFA Champions League in 2017?",
+                            "options": [
+                                "Juventus F.C.",
+                                "AS Monaco FC",
+                                "Atletico Madrid",
+                                "Real Madrid C.F."
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "\"Stadium of Light\" is the home stadium for which soccer team?",
+                            "options": [
+                                "Paris Saints-Germain",
+                                "Sunderland FC",
+                                "Barcelona FC",
+                                "Manchester United"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the oldest team in Major League Baseball?",
+                            "options": [
+                                "St. Louis Cardinals",
+                                "Cincinnati Reds",
+                                "Chicago Cubs",
+                                "Atlanta Braves"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-06-30",
+            "categories": [
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "What is the name of the Japanese art of folding paper into decorative shapes and figures?",
+                            "options": [
+                                "Sumi-e",
+                                "Ukiyo-e",
+                                "Haiku",
+                                "Origami"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of these are the name of a famous marker brand?",
+                            "options": [
+                                "Marx",
+                                "Cofix",
+                                "Copic",
+                                "Dopix"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which artist's style was to use small different colored dots to create a picture?",
+                            "options": [
+                                "Georges Seurat",
+                                "Henri Rousseau",
+                                "Paul Cézanne",
+                                "Vincent Van Gogh"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "How many moons does Pluto have?",
+                            "options": [
+                                "Five",
+                                "Three",
+                                "Two",
+                                "One"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of the following blood vessels carries deoxygenated blood?",
+                            "options": [
+                                "Pulmonary Vein",
+                                "Pulmonary Artery",
+                                "Aorta",
+                                "Coronary Artery"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the largest living organism currently known to man?",
+                            "options": [
+                                "Honey Fungus",
+                                "Blue Whale",
+                                "Redwood Tree",
+                                "The Coral Reef"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What was the nickname given to the Hughes H-4 Hercules, a heavy transport flying boat which achieved flight in 1947?",
+                            "options": [
+                                "Spruce Goose",
+                                "Trojan Horse",
+                                "Fat Man",
+                                "Noah's Ark"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The new One World Trade Center in Manhattan, New York City was designed by which architect? ",
+                            "options": [
+                                "David Childs",
+                                "Bjarke Ingels",
+                                "Michael Arad",
+                                "Fumihiko Maki"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Apple co-founder Steve Jobs died from complications of which form of cancer?",
+                            "options": [
+                                "Stomach",
+                                "Liver",
+                                "Pancreatic",
+                                "Bone"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-01",
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "What mythology did the god \"Apollo\" come from?",
+                            "options": [
+                                "Greek and Roman",
+                                "Roman and Spanish",
+                                "Greek, Roman and Norse",
+                                "Greek and Chinese"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these Roman gods doesn't have a counterpart in Greek mythology?",
+                            "options": [
+                                "Janus",
+                                "Juno",
+                                "Vulcan",
+                                "Mars"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What mytological creatures have women's faces and vultures' bodies?",
+                            "options": [
+                                "Harpies",
+                                "Lilith",
+                                "Nymph",
+                                "Mermaids"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Who led the Communist Revolution of Russia?",
+                            "options": [
+                                "Vladimir Putin",
+                                "Joseph Stalin",
+                                "Vladimir Lenin",
+                                "Mikhail Gorbachev"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was the official German currency until 2002?",
+                            "options": [
+                                "Mark",
+                                "Pound sterling",
+                                "Frank",
+                                "Reichtoken"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is widely considered to be the oldest civilization known to mankind?",
+                            "options": [
+                                "Sumeria",
+                                "Phoenicia",
+                                "Babylon",
+                                "Assyria"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In Need for Speed: Most Wanted (2005), what was the name of the main antagonist?",
+                            "options": [
+                                "Clarence \"Razor\" Callahan",
+                                "Karl \"Baron\" Smit",
+                                "Toru \"Bull\" Sato",
+                                "Hector \"Ming\" Domingo"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In Call Of Duty: Black Ops II, who is the main antagonist?",
+                            "options": [
+                                "DeFalco",
+                                "Raul Menéndez ",
+                                "Vladimir Makarov ",
+                                "Frank Woods"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In Forza Motorsport 6, which of these track-exclusive cars was NOT featured in the game, either originally with the game or added as DLC?",
+                            "options": [
+                                "McLaren P1 GTR",
+                                "Ferrari FXX-K",
+                                "Aston Martin Vulcan",
+                                "Lotus E23"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-02",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Which boxer was banned for taking a bite out of Evander Holyfield's ear in 1997?",
+                            "options": [
+                                "Mike Tyson",
+                                "Lennox Lewis",
+                                "Evander Holyfield",
+                                "Roy Jones Jr."
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What team did England beat to win in the 1966 World Cup final?",
+                            "options": [
+                                "Portugal",
+                                "Brazil",
+                                "West Germany",
+                                "Soviet Union"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who won the 2017 Formula One World Drivers' Championship?",
+                            "options": [
+                                "Sebastian Vettel",
+                                "Max Verstappen",
+                                "Nico Rosberg",
+                                "Lewis Hamilton"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "In the comedy series \"Trailer Park Boys\", which of the following characters takes care of stray cats?",
+                            "options": [
+                                "Ricky",
+                                "Julian",
+                                "Randy",
+                                "Bubbles"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In DuckTales, what is the name of the city where all the main characters live?",
+                            "options": [
+                                "Tailspin",
+                                "Duckburg",
+                                "Wingford",
+                                "Duckwing"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In the episode of SpongeBob SquarePants, \"Survival of the Idiots\", Spongebob called Patrick which nickname?",
+                            "options": [
+                                "Dirty Dan",
+                                "Larry",
+                                "Starfish",
+                                "Pinhead"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Before voicing Pearl in Steven Universe, Deedee Magno Hall was part of which American band?",
+                            "options": [
+                                "The Weather Girls",
+                                "The Cheetah Girls",
+                                "The Party",
+                                "The Pussycat Dolls"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In which of these TV shows did the chef Gordon Ramsay not appear?",
+                            "options": [
+                                "Auction Hunters",
+                                "Hotel Hell",
+                                "Ramsay's Kitchen Nightmares",
+                                "Hell's Kitchen"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What was James Coburn's last film role before his death?",
+                            "options": [
+                                "Texas Rangers",
+                                "American Gun",
+                                "Snow Dogs",
+                                "Monsters Inc"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
