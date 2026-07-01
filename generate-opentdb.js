@@ -107,28 +107,31 @@ async function fetchSessionToken() {
 }
 
 // ── Reset a session token when its pool is exhausted ─────────────
-async function resetSessionToken(token) {
-    const result = await httpsGet(`https://opentdb.com/api_token.php?command=reset&token=${token}`);
+// Accepts a tokenRef object { value } and mutates it so all callers
+// automatically see the refreshed token without needing a return value.
+async function resetSessionToken(tokenRef) {
+    const result = await httpsGet(`https://opentdb.com/api_token.php?command=reset&token=${tokenRef.value}`);
     if (result.response_code !== 0) throw new Error(`Token reset failed: code ${result.response_code}`);
     console.log('    🔄  Session token reset (pool exhausted — questions may repeat).');
-    return token;
+    // token string stays the same after a reset; the server just clears its memory
 }
 
 // ── Fetch a single question for one category with a given difficulty ─
 // Uses base64 encoding to sidestep HTML entity issues entirely.
 // type=multiple ensures no True/False questions are returned.
-async function fetchOneQuestion(category, token) {
+// tokenRef is a { value: string|null } object so callers see token resets.
+async function fetchOneQuestion(category, tokenRef) {
     const difficulty = Math.random() < 0.5 ? 'easy' : 'medium';
     let url = `https://opentdb.com/api.php?amount=1&category=${category.id}&difficulty=${difficulty}&type=multiple&encode=base64`;
-    if (token) url += `&token=${token}`;
+    if (tokenRef.value) url += `&token=${tokenRef.value}`;
 
     const result = await httpsGet(url);
 
     // Code 4: session token has returned all possible questions → reset and retry once
-    if (result.response_code === 4 && token) {
-        token = await resetSessionToken(token);
+    if (result.response_code === 4 && tokenRef.value) {
+        await resetSessionToken(tokenRef); // mutates tokenRef.value in place
         await sleep(5500);
-        return fetchOneQuestion(category, token);
+        return fetchOneQuestion(category, tokenRef);
     }
 
     if (result.response_code === 1) {
@@ -150,31 +153,67 @@ async function fetchOneQuestion(category, token) {
     return { q: decodeB64(q.question), options, answer };
 }
 
-// ── Fetch 3 questions for one category, each with an independent difficulty ─
-async function fetchQuestions(category, token, totalApiCallsRef) {
+// ── Fetch 3 questions for one category, deduplicating against usedQs ─
+async function fetchQuestions(category, tokenRef, totalApiCallsRef, usedQs) {
     const questions = [];
     for (let i = 0; i < 3; i++) {
-        // Respect OpenTDB rate limit between every individual API call
-        if (totalApiCallsRef.count > 0) await sleep(5500);
-        const q = await fetchOneQuestion(category, token);
-        totalApiCallsRef.count++;
-        questions.push(q);
+        let q = null;
+        for (let dedupAttempt = 1; dedupAttempt <= 5; dedupAttempt++) {
+            // Respect OpenTDB rate limit between every individual API call
+            if (totalApiCallsRef.count > 0) await sleep(5500);
+            const candidate = await fetchOneQuestion(category, tokenRef);
+            totalApiCallsRef.count++;
+            const key = candidate.q.trim().toLowerCase();
+            if (!usedQs.has(key)) {
+                usedQs.add(key); // mark as used immediately
+                q = candidate;
+                break;
+            }
+            console.log(`    ♻️  Duplicate detected, retrying (attempt ${dedupAttempt}/5): "${candidate.q.slice(0, 60)}…"`);
+        }
+        if (q) {
+            questions.push(q);
+        } else {
+            console.warn(`    ⚠️  Could not find a non-duplicate question for "${category.name}" after 5 attempts — using last candidate.`);
+            // Fetch one more time without the dedup guard (better than crashing or short-circuiting)
+            if (totalApiCallsRef.count > 0) await sleep(5500);
+            const fallback = await fetchOneQuestion(category, tokenRef);
+            totalApiCallsRef.count++;
+            usedQs.add(fallback.q.trim().toLowerCase()); // ← Bug 2 fix: track fallback too
+            questions.push(fallback);
+        }
     }
     return questions;
 }
 
+
 // ── Sleep helper ──────────────────────────────────────────────────
 const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+// ── Build a set of all question texts already in questions.json ──
+function buildUsedQuestionsSet(data) {
+    const used = new Set();
+    for (const day of data.days || []) {
+        for (const cat of day.categories || []) {
+            for (const q of cat.questions || []) {
+                if (q.q) used.add(q.q.trim().toLowerCase());
+            }
+        }
+    }
+    return used;
+}
 
 // ── Main ──────────────────────────────────────────────────────────
 async function main() {
     console.log('🧩  Quizle Question Generator (OpenTDB)');
     console.log(`📅  Generating ${DAYS_TO_GENERATE} day(s)...\n`);
 
-    // Obtain a session token to avoid duplicate questions within this run
-    let token = null;
+    // Obtain a session token to avoid duplicate questions within this run.
+    // Stored as a ref object { value } so that resetSessionToken() can mutate
+    // it in place and all callers automatically see the updated value (Bug 1 fix).
+    const tokenRef = { value: null };
     try {
-        token = await fetchSessionToken();
+        tokenRef.value = await fetchSessionToken();
         console.log('🎫  Session token obtained.\n');
     } catch (err) {
         console.warn(`⚠️  Could not obtain session token (${err.message}). Proceeding without one.\n`);
@@ -182,6 +221,10 @@ async function main() {
 
     const filePath = path.join(__dirname, 'questions.json');
     const existing = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+
+    // Build a cross-run deduplication set from all questions already in the file
+    const usedQs = buildUsedQuestionsSet(existing);
+    console.log(`📋  Loaded ${usedQs.size} existing questions into deduplication set.\n`);
 
     const recentCats = [];
     const totalApiCallsRef = { count: 0 };
@@ -197,12 +240,15 @@ async function main() {
 
             for (let attempt = 1; attempt <= 3; attempt++) {
                 try {
-                    const questions = await fetchQuestions(cat, token, totalApiCallsRef);
+                    const questions = await fetchQuestions(cat, tokenRef, totalApiCallsRef, usedQs);
                     dayCategories.push({ name: cat.name, emoji: cat.emoji, questions });
                     console.log(`    ✅  ${cat.emoji} ${cat.name}`);
                     success = true;
                     break;
                 } catch (err) {
+                    // Increment even on failure so the next retry respects the rate limit.
+                    // fetchQuestions increments for successful calls; on a throw it may not
+                    // have reached that line, so we ensure at least one count here.
                     totalApiCallsRef.count++;
                     console.warn(`    ⚠️  ${cat.name} attempt ${attempt}/3 failed: ${err.message}`);
                 }
