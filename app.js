@@ -73,9 +73,9 @@ function getDayIndex(totalDays) {
   const epochDays = Math.floor(Date.UTC(y, m - 1, d) / msPerDay);
   const daysSinceAnchor = epochDays - ANCHOR_EPOCH_DAY;
 
-  // If we somehow have more days than questions, wrap around
+  // If we somehow have more days than questions, wrap around cyclically
   if (daysSinceAnchor >= totalDays) {
-    return totalDays - 1; // serve the latest available day until new ones are generated
+    return daysSinceAnchor % totalDays;
   }
 
   // Before the anchor (shouldn't happen in practice)

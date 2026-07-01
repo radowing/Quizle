@@ -11530,108 +11530,108 @@
             "date": "2026-07-02",
             "categories": [
                 {
-                    "name": "Sports",
-                    "emoji": "⚽",
-                    "questions": [
-                        {
-                            "q": "Which boxer was banned for taking a bite out of Evander Holyfield's ear in 1997?",
-                            "options": [
-                                "Mike Tyson",
-                                "Lennox Lewis",
-                                "Evander Holyfield",
-                                "Roy Jones Jr."
-                            ],
-                            "answer": 0
-                        },
-                        {
-                            "q": "What team did England beat to win in the 1966 World Cup final?",
-                            "options": [
-                                "Portugal",
-                                "Brazil",
-                                "West Germany",
-                                "Soviet Union"
-                            ],
-                            "answer": 2
-                        },
-                        {
-                            "q": "Who won the 2017 Formula One World Drivers' Championship?",
-                            "options": [
-                                "Sebastian Vettel",
-                                "Max Verstappen",
-                                "Nico Rosberg",
-                                "Lewis Hamilton"
-                            ],
-                            "answer": 3
-                        }
-                    ]
-                },
-                {
                     "name": "TV & Series",
                     "emoji": "📺",
                     "questions": [
                         {
-                            "q": "In the comedy series \"Trailer Park Boys\", which of the following characters takes care of stray cats?",
+                            "q": "What was the name of the the first episode of Doctor Who to air in 1963?",
                             "options": [
-                                "Ricky",
-                                "Julian",
-                                "Randy",
-                                "Bubbles"
-                            ],
-                            "answer": 3
-                        },
-                        {
-                            "q": "In DuckTales, what is the name of the city where all the main characters live?",
-                            "options": [
-                                "Tailspin",
-                                "Duckburg",
-                                "Wingford",
-                                "Duckwing"
-                            ],
-                            "answer": 1
-                        },
-                        {
-                            "q": "In the episode of SpongeBob SquarePants, \"Survival of the Idiots\", Spongebob called Patrick which nickname?",
-                            "options": [
-                                "Dirty Dan",
-                                "Larry",
-                                "Starfish",
-                                "Pinhead"
-                            ],
-                            "answer": 3
-                        }
-                    ]
-                },
-                {
-                    "name": "Famous People",
-                    "emoji": "🌟",
-                    "questions": [
-                        {
-                            "q": "Before voicing Pearl in Steven Universe, Deedee Magno Hall was part of which American band?",
-                            "options": [
-                                "The Weather Girls",
-                                "The Cheetah Girls",
-                                "The Party",
-                                "The Pussycat Dolls"
-                            ],
-                            "answer": 2
-                        },
-                        {
-                            "q": "In which of these TV shows did the chef Gordon Ramsay not appear?",
-                            "options": [
-                                "Auction Hunters",
-                                "Hotel Hell",
-                                "Ramsay's Kitchen Nightmares",
-                                "Hell's Kitchen"
+                                "An Unearthly Child",
+                                "The Daleks",
+                                "The Aztecs",
+                                "The Edge of Destruction"
                             ],
                             "answer": 0
                         },
                         {
-                            "q": "What was James Coburn's last film role before his death?",
+                            "q": "Guy's Grocery Games is hosted by which presenter?",
                             "options": [
-                                "Texas Rangers",
-                                "American Gun",
-                                "Snow Dogs",
-                                "Monsters Inc"
+                                "Guy Ritchie",
+                                "Ainsley Harriott",
+                                "Guy Fieri",
+                                "Guy Martin"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the cartoon 'SpongeBob SquarePants', what did the acronym E.V.I.L stand for?",
+                            "options": [
+                                "Every Villain Is Limes",
+                                "Every Villain Is Lemonade",
+                                "Every Villain Is Lemons",
+                                "Each Villain Is Lemonade"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In the Yakuza series who is the Dragon of Dojima?",
+                            "options": [
+                                "Ryuji Goda",
+                                "Kazuma Kiryu",
+                                "Sohei Dojima",
+                                "Haruka Sawamura"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In the beginning of the game \"Sonic Adventure\", what color Chaos Emerald does Tails own?",
+                            "options": [
+                                "Blue",
+                                "Purple",
+                                "Red",
+                                "Green"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In which game did the Konami Code make its first appearance?",
+                            "options": [
+                                "Castlevania",
+                                "Gradius",
+                                "Dance Dance Revolution",
+                                "Contra"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "When did Norway get its constitution?",
+                            "options": [
+                                "1905",
+                                "1932",
+                                "1854",
+                                "1814"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who succeded Josef Stalin as the leader of the Soviet Union?",
+                            "options": [
+                                "Nikita Krushchev",
+                                "Vyacheslav Molotov",
+                                "Lavrentiy Beria",
+                                "Georgy Malenkov"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "How did the Vikings call their short-lived colony in today's Canada?",
+                            "options": [
+                                "Skåne",
+                                "Vínland",
+                                "Hålogaland",
+                                "Føroyar"
                             ],
                             "answer": 1
                         }
@@ -11643,41 +11643,457 @@
             "date": "2026-07-03",
             "categories": [
                 {
-                    "name": "Animals",
-                    "emoji": "🦁",
+                    "name": "Famous People",
+                    "emoji": "🌟",
                     "questions": [
                         {
-                            "q": "What type of animal is a natterjack?",
+                            "q": "What caused Jake Lloyd who played Anakin Skywalker in The Phantom Menace to quit acting?",
                             "options": [
-                                "Toad",
-                                "Insect",
-                                "Fish",
-                                "Bird"
+                                "Criminal Record",
+                                "Nomination for Worst Actor",
+                                "Racism",
+                                "Bullying"
                             ],
-                            "answer": 0
+                            "answer": 3
                         },
                         {
-                            "q": "Which of the following is true when alligators are behaving territorially?",
+                            "q": "Gwyneth Paltrow has a daughter named...?",
                             "options": [
-                                "Open their jaws while making a clicking noise",
-                                "Slap their tails on the ground",
-                                "They bellow while showing their tail and neck",
-                                "They run full force at the threat"
+                                "Lily",
+                                "French",
+                                "Apple",
+                                "Dakota"
                             ],
                             "answer": 2
                         },
                         {
-                            "q": "Snakes and lizards are known to flick their tongue, this behavior is to?",
+                            "q": "Aubrey Graham is better known as",
                             "options": [
-                                "Taste the sweet air",
-                                "Attract female mates",
-                                "Threaten other species",
-                                "Capture scent particles"
+                                "Lil Wayne",
+                                "Travis Scott",
+                                "Drake",
+                                "2 Chainz"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "In which 1955 film does Frank Sinatra play Nathan Detroit?",
+                            "options": [
+                                "Guys and Dolls",
+                                "High Society",
+                                "From Here to Eternity",
+                                "Anchors Aweigh"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "This movie contains the quote, \"Houston, we have a problem.\"",
+                            "options": [
+                                "Marooned",
+                                "The Right Stuff",
+                                "Apollo 13",
+                                "Capricorn One"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of these actors/actresses is NOT a part of the cast for the 2016 movie \"Suicide Squad\"?",
+                            "options": [
+                                "Margot Robbie",
+                                "Scarlett Johansson",
+                                "Jared Leto",
+                                "Will Smith"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Who won the 2015 Formula 1 World Championship?",
+                            "options": [
+                                "Jenson Button",
+                                "Sebastian Vettel",
+                                "Nico Rosberg",
+                                "Lewis Hamilton"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which player holds the NHL record of 2,857 points?",
+                            "options": [
+                                "Mario Lemieux ",
+                                "Wayne Gretzky",
+                                "Sidney Crosby",
+                                "Gordie Howe"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "At which bridge does the annual Oxford and Cambridge boat race start?",
+                            "options": [
+                                "Hammersmith",
+                                "Battersea",
+                                "Putney",
+                                "Vauxhall "
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-04",
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Which type of cutlery is most suited for eating soup?",
+                            "options": [
+                                "Fork",
+                                "Spoon",
+                                "Knife",
+                                "Chopsticks"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which candy is NOT made by Mars?",
+                            "options": [
+                                "Snickers",
+                                "Twix",
+                                "Almond Joy",
+                                "M&M's"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the nickname of the US state of California?",
+                            "options": [
+                                "Treasure State",
+                                "Sunshine State",
+                                "Bay State",
+                                "Golden State"
                             ],
                             "answer": 3
                         }
                     ]
                 },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "In music theory, how many notes are in a seventh chord?",
+                            "options": [
+                                "7",
+                                "4",
+                                "2",
+                                "3"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Prior to going solo in 1982, Lionel Richie was a member of which Motown group?",
+                            "options": [
+                                "The Commodores",
+                                "The Miracles",
+                                "The Temptations",
+                                "The Supremes"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which member of the Foo Fighters was previously the drummer for Nirvana?",
+                            "options": [
+                                "Taylor Hawkins",
+                                "Chris Shiflett",
+                                "Dave Grohl",
+                                "Nate Mendel"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What is the commonly used keyboard shortcut for the 'Copy' function on Windows OS?",
+                            "options": [
+                                "Ctrl + C",
+                                "Ctrl + X",
+                                "Alt + C",
+                                "Alt + X"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "On which day did the World Wide Web go online?",
+                            "options": [
+                                "December 20, 1990",
+                                "December 17, 1996",
+                                "November 12, 1990",
+                                "November 24, 1995"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In any programming language, what is the most common way to iterate through an array?",
+                            "options": [
+                                "'For' loops",
+                                "'Do-while' loops",
+                                "'If' Statements",
+                                "'While' loops"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-05",
+            "categories": [
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What is the collective noun for a group of crows?",
+                            "options": [
+                                "Gaggle",
+                                "Herd",
+                                "Murder",
+                                "Pack"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "By definition, where does an abyssopelagic animal live?",
+                            "options": [
+                                "At the bottom of the ocean",
+                                "In the desert",
+                                "On top of a mountain",
+                                "Inside a tree"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Cashmere is the wool from which kind of animal?",
+                            "options": [
+                                "Camel",
+                                "Sheep",
+                                "Goat",
+                                "Llama"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Who was the first ever actor to play \"The Doctor\" on \"Doctor Who\"?",
+                            "options": [
+                                "William Hartnell",
+                                "David Tennant",
+                                "Tom Baker",
+                                "Peter Capaldi"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which character does voice actress Tara Strong NOT voice?",
+                            "options": [
+                                "Twilight Sparkle",
+                                "Timmy Turner",
+                                "Harley Quinn",
+                                "Bubbles (2016)"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "The HBO series \"Game of Thrones\" is based on which series of books?",
+                            "options": [
+                                "Harry Potter",
+                                "The Notebook",
+                                "A Song of Ice and Fire",
+                                "The Wheel of Time"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the atomic number of Uranium ",
+                            "options": [
+                                "167",
+                                "235",
+                                "92",
+                                "17"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The medical condition osteoporosis affects which part of the body?",
+                            "options": [
+                                "Bones",
+                                "Brain",
+                                "Heart",
+                                "Skin"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the mathematical formula of Ohm's law?",
+                            "options": [
+                                "V = I*R",
+                                "V = I / R",
+                                "R = V*I",
+                                "I = V*R"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-06",
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Which member of the Velvet Room is not a playable character in Persona 4 Arena Ultimax?",
+                            "options": [
+                                "Margaret",
+                                "Marie",
+                                "Elizabeth",
+                                "Theodore"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of the following Terran units from the RTS game Starcraft was first introduced in the expansion Brood War?",
+                            "options": [
+                                "SCV",
+                                "Wraith",
+                                "Medic",
+                                "Science Vessel"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was Frank West's job in \"Dead Rising\"?",
+                            "options": [
+                                "Chef",
+                                "Taxi Driver",
+                                "Janitor",
+                                "Photojournalist"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Which of the following countries was not an axis power during World War II?",
+                            "options": [
+                                "Italy",
+                                " Soviet Union",
+                                "Japan",
+                                "Germany"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "America's Strategic Defense System during the Cold War was nicknamed after this famous movie.",
+                            "options": [
+                                "Blade Runner",
+                                "Jaws",
+                                "Star Wars",
+                                "Alien"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The \"Trail of Tears\" was a result of which United States President's Indian Removal Policy?",
+                            "options": [
+                                "Martin Van Buren",
+                                "Harry S. Truman",
+                                "Andrew Jackson",
+                                "John Quincy Adams"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Which American celebrity died in 1977 playing golf in La Moraleja, Madrid?",
+                            "options": [
+                                "Charlie Chaplin",
+                                "Elvis Presley",
+                                "Bing Crosby",
+                                "Groucho Marx"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Paul McCartney has always used his middle name. What is his real first name? ",
+                            "options": [
+                                "Justin",
+                                "John",
+                                "James",
+                                "Jack"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How much weight did Chris Pratt lose for his role as Star-Lord in \"Guardians of the Galaxy\"?",
+                            "options": [
+                                "30 lbs",
+                                "50 lbs",
+                                "60 lbs",
+                                "70 lbs"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-07",
+            "categories": [
                 {
                     "name": "Technology",
                     "emoji": "💻",
@@ -11693,512 +12109,96 @@
                             "answer": 0
                         },
                         {
-                            "q": "What does the DOS in Microsoft's first operating system \"MS-DOS\" stand for?",
+                            "q": "What language does Node.js use?",
                             "options": [
-                                "Disk Operating System",
-                                "Driver Oriented System",
-                                "Dumb Operating System",
-                                "Diskless Operating System"
-                            ],
-                            "answer": 0
-                        },
-                        {
-                            "q": "What kind of memory is used on memory cache?",
-                            "options": [
-                                "ROM",
-                                "Flash",
-                                "DRAM",
-                                "SRAM"
-                            ],
-                            "answer": 3
-                        }
-                    ]
-                },
-                {
-                    "name": "Science",
-                    "emoji": "🔬",
-                    "questions": [
-                        {
-                            "q": "What produces the green colour of most plant leaves?",
-                            "options": [
-                                "Natural pigments",
-                                "Chlorophyll",
-                                "Light refraction",
-                                "UV radiation"
-                            ],
-                            "answer": 1
-                        },
-                        {
-                            "q": "Which part of the body does glaucoma affect?",
-                            "options": [
-                                "Stomach",
-                                "Blood",
-                                "Eyes",
-                                "Throat"
+                                "Java Source",
+                                "Java",
+                                "JavaScript",
+                                "Joomla Source Code"
                             ],
                             "answer": 2
                         },
                         {
-                            "q": "Who developed the first successful polio vaccine in the 1950s?",
+                            "q": "What amount of bits commonly equals one byte?",
                             "options": [
-                                "Frederick Robbins",
-                                "Jonas Salk",
-                                "Thomas Weller",
-                                "John F. Enders"
+                                "64",
+                                "8",
+                                "1",
+                                "2"
                             ],
                             "answer": 1
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "date": "2026-07-04",
-            "categories": [
+                },
                 {
                     "name": "Movies",
                     "emoji": "🎬",
                     "questions": [
                         {
-                            "q": "Who plays protagonist Ethan Hunt in the \"Mission: Impossible\" film-series?",
+                            "q": "In Back to the Future Part II, Marty and Dr. Emmett Brown go to which future date?",
                             "options": [
-                                "Sean Connery",
-                                "Pierce Brosnan",
-                                "Johnny Depp",
-                                "Tom Cruise"
+                                "January 25, 2015",
+                                "October 21, 2015",
+                                "July 20, 2015",
+                                "August 28, 2015"
                             ],
-                            "answer": 3
+                            "answer": 1
                         },
                         {
-                            "q": "This movie contains the quote, \"I feel the need ... the need for speed!\"",
+                            "q": "What is the correct phrase for the Latin saying \"Romanes Eunt Domus\" in Monty Python's Life of Brian?",
                             "options": [
-                                "Top Gun",
-                                "Days of Thunder",
-                                "Cocktail",
-                                "The Color of Money"
+                                "Tomate Ite Domum",
+                                "Romani Ite Domum",
+                                "Romans Go Home",
+                                "Roxani Ite Domum"
                             ],
-                            "answer": 0
+                            "answer": 1
                         },
                         {
-                            "q": "Who is the protagonist of the 2002 film \"Kung Pow! Enter the Fist\"?",
+                            "q": "What is the correct spelling of the protagonist of the book in The NeverEnding Story (1984)?",
                             "options": [
-                                "Iron Monkey",
-                                "Dragon King",
-                                "Master Tang",
-                                "Chosen One"
-                            ],
-                            "answer": 3
-                        }
-                    ]
-                },
-                {
-                    "name": "General Knowledge",
-                    "emoji": "🧠",
-                    "questions": [
-                        {
-                            "q": "What is the currency of Poland?",
-                            "options": [
-                                "Krone",
-                                "Euro",
-                                "Ruble",
-                                "Złoty"
-                            ],
-                            "answer": 3
-                        },
-                        {
-                            "q": "What is the name given to Indian food cooked over charcoal in a clay oven?",
-                            "options": [
-                                "Tandoori",
-                                "Biryani",
-                                "Pani puri",
-                                "Tiki masala"
-                            ],
-                            "answer": 0
-                        },
-                        {
-                            "q": "Which mountain has the highest peak in Australia?",
-                            "options": [
-                                "Mount Zeil, Northern Territory",
-                                "Mount Ossa, Tasmania",
-                                "Mount Kosciuszko, New South Wales",
-                                "Mount Bartle Frere, Queensland"
+                                "Atrayu",
+                                "Atraiyu",
+                                "Atreyu",
+                                "Atraeyu"
                             ],
                             "answer": 2
                         }
                     ]
                 },
                 {
-                    "name": "Music",
-                    "emoji": "🎵",
+                    "name": "Sports",
+                    "emoji": "⚽",
                     "questions": [
                         {
-                            "q": "\"Grande Valse\" is a phrase from the song \"Gran Vals\". What is that song segment known as?",
+                            "q": "Which soccer team won the Copa América Centenario 2016?",
                             "options": [
-                                "Hello Moto [Motorola Ringtone]",
-                                "Nokia Tune",
-                                "Microsoft Ringtone",
-                                "Droid Ringtone"
-                            ],
-                            "answer": 1
-                        },
-                        {
-                            "q": "Typically, how many keys are on a piano?",
-                            "options": [
-                                "24",
-                                "88",
-                                "12",
-                                "96"
-                            ],
-                            "answer": 1
-                        },
-                        {
-                            "q": "Which band released the album \"Sonic Highways\" in 2014?",
-                            "options": [
-                                "Foo Fighters",
-                                "The Flaming Lips",
-                                "Coldplay",
-                                "Nickelback"
-                            ],
-                            "answer": 0
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "date": "2026-07-05",
-            "categories": [
-                {
-                    "name": "Art & Culture",
-                    "emoji": "🎨",
-                    "questions": [
-                        {
-                            "q": "Who painted the biblical fresco The Creation of Adam?",
-                            "options": [
-                                "Leonardo da Vinci",
-                                "Michelangelo",
-                                "Rembrandt",
-                                "Caravaggio"
-                            ],
-                            "answer": 1
-                        },
-                        {
-                            "q": "What is a fundamental element of the Gothic style of architecture?",
-                            "options": [
-                                "façades surmounted by a pediment ",
-                                "coffered ceilings",
-                                "internal frescoes",
-                                "pointed arch"
-                            ],
-                            "answer": 3
-                        },
-                        {
-                            "q": "Who designed the Chupa Chups logo?",
-                            "options": [
-                                "Andy Warhol",
-                                "Salvador Dali",
-                                "Vincent van Gogh",
-                                "Pablo Picasso"
-                            ],
-                            "answer": 1
-                        }
-                    ]
-                },
-                {
-                    "name": "History",
-                    "emoji": "📜",
-                    "questions": [
-                        {
-                            "q": "When was \"The Gadget\", the first nuclear device to be detonated, tested?",
-                            "options": [
-                                "April 5, 1945",
-                                "June 22, 1945",
-                                "July 16, 1945",
-                                "August 6, 1945"
-                            ],
-                            "answer": 2
-                        },
-                        {
-                            "q": "What is the name of the ship which was only a few miles away from the RMS Titanic when it struck an iceberg on April 14, 1912?",
-                            "options": [
-                                "Commerce",
-                                "Cristol",
-                                "Carpathia",
-                                "Californian"
-                            ],
-                            "answer": 3
-                        },
-                        {
-                            "q": "Which South American country fought Great Britain over the Falkland Islands in 1982?",
-                            "options": [
-                                "Venezuela",
-                                "Chile",
+                                "Colombia",
+                                "Brazil",
                                 "Argentina",
-                                "Brazil"
-                            ],
-                            "answer": 2
-                        }
-                    ]
-                },
-                {
-                    "name": "Geography",
-                    "emoji": "🌍",
-                    "questions": [
-                        {
-                            "q": "The longest shared border in the world can be found between which two nations?",
-                            "options": [
-                                "Chile and Argentina",
-                                "India and Pakistan",
-                                "Russia and China",
-                                "Canada and the United States"
+                                "Chile"
                             ],
                             "answer": 3
                         },
                         {
-                            "q": "Which of the following countries does NOT recognize Armenia as an independent country?",
+                            "q": "The Rio 2016 Summer Olympics held it's closing ceremony on what date?",
                             "options": [
-                                "Azerbaijan",
-                                "Iran",
-                                "Pakistan",
-                                "Turkey"
-                            ],
-                            "answer": 2
-                        },
-                        {
-                            "q": "What is the smallest country in the world?",
-                            "options": [
-                                "Monaco",
-                                "Vatican City",
-                                "Maldives",
-                                "Malta"
-                            ],
-                            "answer": 1
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "date": "2026-07-06",
-            "categories": [
-                {
-                    "name": "Technology",
-                    "emoji": "💻",
-                    "questions": [
-                        {
-                            "q": "How fast is USB 3.1 Gen 2 theoretically?",
-                            "options": [
-                                "5 Gb/s",
-                                "8 Gb/s",
-                                "10 Gb/s",
-                                "1 Gb/s"
-                            ],
-                            "answer": 2
-                        },
-                        {
-                            "q": "In the server hosting industry IaaS stands for...",
-                            "options": [
-                                "Infrastructure as a Server",
-                                "Internet and a Server",
-                                "Infrastructure as a Service",
-                                "Internet as a Service"
-                            ],
-                            "answer": 2
-                        },
-                        {
-                            "q": "Which of these people was NOT a founder of Apple Inc?",
-                            "options": [
-                                "Steve Wozniak",
-                                "Steve Jobs",
-                                "Jonathan Ive",
-                                "Ronald Wayne"
-                            ],
-                            "answer": 2
-                        }
-                    ]
-                },
-                {
-                    "name": "Mythology",
-                    "emoji": "⚡",
-                    "questions": [
-                        {
-                            "q": "What mythology did the god \"Apollo\" come from?",
-                            "options": [
-                                "Greek and Roman",
-                                "Roman and Spanish",
-                                "Greek, Roman and Norse",
-                                "Greek and Chinese"
-                            ],
-                            "answer": 0
-                        },
-                        {
-                            "q": "What animal did Queen Pasipahe sleep with before she gave birth to the Minotaur in Greek Mythology?",
-                            "options": [
-                                "Horse",
-                                "Bull",
-                                "Ox",
-                                "Pig"
-                            ],
-                            "answer": 1
-                        },
-                        {
-                            "q": "In Greek mythology, Persephone must return to the underworld because she had eaten what kind of seeds?",
-                            "options": [
-                                "Fig",
-                                "Pomegranate",
-                                "Sunflower",
-                                "Orange"
-                            ],
-                            "answer": 1
-                        }
-                    ]
-                },
-                {
-                    "name": "Famous People",
-                    "emoji": "🌟",
-                    "questions": [
-                        {
-                            "q": "Who is \"James Rolfe\" better known as?",
-                            "options": [
-                                "TotalBiscuit",
-                                "The Angry Video Game Nerd",
-                                "PeanutButterGamer",
-                                "PewDiePie"
-                            ],
-                            "answer": 1
-                        },
-                        {
-                            "q": "What was the cause of Marilyn Monroes suicide?",
-                            "options": [
-                                "House Fire",
-                                "Knife Attack",
-                                "Drug Overdose",
-                                "Gunshot"
-                            ],
-                            "answer": 2
-                        },
-                        {
-                            "q": "By which name is Ramon Estevez better known as?",
-                            "options": [
-                                "Emilio Estevez",
-                                "Ramon Sheen",
-                                "Martin Sheen",
-                                "Charlie Sheen"
-                            ],
-                            "answer": 2
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "date": "2026-07-07",
-            "categories": [
-                {
-                    "name": "Science",
-                    "emoji": "🔬",
-                    "questions": [
-                        {
-                            "q": "What is the speed of light in a vacuum?",
-                            "options": [
-                                "50,461 m/s",
-                                "299,792,458 m/s",
-                                "308,215,043 m/s",
-                                "751,665,014,151 m/s"
-                            ],
-                            "answer": 1
-                        },
-                        {
-                            "q": "How many degrees Fahrenheit is 100 degrees Celsius? ",
-                            "options": [
-                                "100",
-                                "451",
-                                "212",
-                                "326"
-                            ],
-                            "answer": 2
-                        },
-                        {
-                            "q": "What is the largest planet in the Solar System?",
-                            "options": [
-                                "Earth",
-                                "Jupiter",
-                                "Mars",
-                                "Saturn"
-                            ],
-                            "answer": 1
-                        }
-                    ]
-                },
-                {
-                    "name": "Music",
-                    "emoji": "🎵",
-                    "questions": [
-                        {
-                            "q": "What is Fergie's debut album called?",
-                            "options": [
-                                "The Sweet Escape",
-                                "Fergalicious ",
-                                "The Dutchess",
-                                "Loose"
-                            ],
-                            "answer": 2
-                        },
-                        {
-                            "q": "Who had hits in the 70s with the songs \"Lonely Boy\" and \"Never Let Her Slip Away\"?",
-                            "options": [
-                                "Elton John",
-                                "Andrew Gold",
-                                "Barry White ",
-                                "Leo Sayer"
-                            ],
-                            "answer": 1
-                        },
-                        {
-                            "q": "Which country does the band Rammstein hail from?",
-                            "options": [
-                                "Armenia",
-                                "Germany",
-                                "Belgium",
-                                "Austria"
-                            ],
-                            "answer": 1
-                        }
-                    ]
-                },
-                {
-                    "name": "Movies",
-                    "emoji": "🎬",
-                    "questions": [
-                        {
-                            "q": "In the 1986 film \"The Wraith\", what concept car is used for the Turbo Interceptor?",
-                            "options": [
-                                "Dodge M4S",
-                                "Dodge Copperhead",
-                                "Pontiac Banshee",
-                                "General Motors Firebird"
-                            ],
-                            "answer": 0
-                        },
-                        {
-                            "q": "In \"Jurassic World\", what is the name of the dinosaur that is a genetic hybrid?",
-                            "options": [
-                                "Tyrannosaurus Rex ",
-                                "Mosasaurus",
-                                "Pteranodon",
-                                "Indominus Rex"
+                                "August 19",
+                                "August 17",
+                                "August 23",
+                                "August 21"
                             ],
                             "answer": 3
                         },
                         {
-                            "q": "Which one of these films are shot entirely in one-take?",
+                            "q": "What is the most common type of pitch thrown by pitchers in baseball?",
                             "options": [
-                                "Birdman",
-                                "Schindler's List",
-                                "Russian Ark",
-                                "Good Will Hunting"
+                                "Slowball",
+                                "Screwball",
+                                "Palmball",
+                                "Fastball"
                             ],
-                            "answer": 2
+                            "answer": 3
                         }
                     ]
                 }
@@ -12208,187 +12208,74 @@
             "date": "2026-07-08",
             "categories": [
                 {
-                    "name": "Animals",
-                    "emoji": "🦁",
+                    "name": "Music",
+                    "emoji": "🎵",
                     "questions": [
                         {
-                            "q": "What is the common term for bovine spongiform encephalopathy (BSE)?",
+                            "q": "Which rapper had an album that went double platinum with no features?",
                             "options": [
-                                "Weil's disease",
-                                "Mad Cow disease",
-                                "Foot-and-mouth disease",
-                                "Milk fever"
-                            ],
-                            "answer": 1
-                        },
-                        {
-                            "q": "What is the scientific name for modern day humans?",
-                            "options": [
-                                "Homo Erectus",
-                                "Homo Neanderthalensis",
-                                "Homo Sapiens",
-                                "Homo Ergaster"
-                            ],
-                            "answer": 2
-                        },
-                        {
-                            "q": "What do you call a baby bat?",
-                            "options": [
-                                "Cub",
-                                "Pup",
-                                "Kid",
-                                "Chick"
-                            ],
-                            "answer": 1
-                        }
-                    ]
-                },
-                {
-                    "name": "Art & Culture",
-                    "emoji": "🎨",
-                    "questions": [
-                        {
-                            "q": "Who sculpted the statue of David?",
-                            "options": [
-                                "Gian Lorenzo Bernini",
-                                "Donatello",
-                                "Michelangelo",
-                                "Auguste Rodin"
-                            ],
-                            "answer": 2
-                        },
-                        {
-                            "q": " What color is produced by mixing black and white?",
-                            "options": [
-                                "Brown",
-                                "Black",
-                                "White",
-                                "Grey"
+                                "Big Sean",
+                                "Drake",
+                                "Kendrick Lamar",
+                                "J. Cole"
                             ],
                             "answer": 3
                         },
                         {
-                            "q": "Who painted the epic mural Guernica?",
+                            "q": "Which of the following songs was not originally released by Sir Elton John? ",
                             "options": [
-                                "Francisco Goya",
-                                "Henri Matisse",
-                                "Pablo Picasso",
-                                "Leonardo da Vinci"
+                                "Crocodile Rock",
+                                "I Don't Wanna Go On With You Like That",
+                                "Candle in the Wind",
+                                "You'll Be In My Heart"
                             ],
-                            "answer": 2
-                        }
-                    ]
-                },
-                {
-                    "name": "TV & Series",
-                    "emoji": "📺",
-                    "questions": [
-                        {
-                            "q": "The \"Psycho\" series of videos on YouTube was created by which of the following?",
-                            "options": [
-                                "Billy Familia",
-                                "Dan Bell",
-                                "RiDGiD STUDiOS",
-                                "VeganGainz"
-                            ],
-                            "answer": 2
+                            "answer": 3
                         },
                         {
-                            "q": "In the show Stranger Things, what is Eleven's favorite breakfast food?",
+                            "q": "Which of these artists has Lil A collaborated with?",
                             "options": [
-                                "Toast",
-                                "Captain Crunch",
-                                "Eggo Waffles",
-                                "Bacon and Eggs"
-                            ],
-                            "answer": 2
-                        },
-                        {
-                            "q": "What actor portrays Hogan \"Wash\" Washburne in the TV Show Firefly?",
-                            "options": [
-                                "Alan Tudyk",
-                                "Nathan Fillion",
-                                "Sean Maher",
-                                "Adam Baldwin"
-                            ],
-                            "answer": 0
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "date": "2026-07-09",
-            "categories": [
-                {
-                    "name": "Geography",
-                    "emoji": "🌍",
-                    "questions": [
-                        {
-                            "q": "What is the largest Muslim country in the world?",
-                            "options": [
-                                "Indonesia",
-                                "Iran",
-                                "Pakistan",
-                                "Saudi Arabia"
-                            ],
-                            "answer": 0
-                        },
-                        {
-                            "q": "What is the largest lake in the African continent?",
-                            "options": [
-                                "Lake Tanganyika",
-                                "Lake Victoria",
-                                "Lake Malawi",
-                                "Lake Turkana"
+                                "Boonk Gang",
+                                "Lil Fortnite",
+                                "6ix9ine",
+                                "Lil Pump"
                             ],
                             "answer": 1
-                        },
-                        {
-                            "q": "What is the region conjoining Pakistan, India, and China with unknown leadership called?",
-                            "options": [
-                                "Kashmir",
-                                "Quin",
-                                "Gibraltar",
-                                "Andorra"
-                            ],
-                            "answer": 0
                         }
                     ]
                 },
                 {
-                    "name": "Sports",
-                    "emoji": "⚽",
+                    "name": "Science",
+                    "emoji": "🔬",
                     "questions": [
                         {
-                            "q": "In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?",
+                            "q": "Which one of these scientists conducted the Gold Foil Experiment which concluded that atoms are mostly made of empty space?",
                             "options": [
-                                "1",
-                                "3",
-                                "4",
-                                "2"
+                                "Niels Henrik David Bohr",
+                                "Joseph John Thomson",
+                                "Ernest Rutherford",
+                                "Archimedes"
                             ],
                             "answer": 2
                         },
                         {
-                            "q": "What is the name of the \"tool\" used to hit the white ball in snooker or billiards?",
+                            "q": "What is the largest planet in the Solar System?",
                             "options": [
-                                "Cue",
-                                "Racquet",
-                                "Mallet",
-                                "Bat"
+                                "Saturn",
+                                "Earth",
+                                "Mars",
+                                "Jupiter"
                             ],
-                            "answer": 0
+                            "answer": 3
                         },
                         {
-                            "q": "Which year did Jenson Button won his first ever Formula One World Drivers' Championship?",
+                            "q": "Which of these is a type of stretch/deep tendon reflex?",
                             "options": [
-                                "2007",
-                                "2010",
-                                "2009",
-                                "2006"
+                                "Gag reflex",
+                                "Ankle jerk reflex",
+                                "Pupillary light reflex",
+                                "Scratch reflex"
                             ],
-                            "answer": 2
+                            "answer": 1
                         }
                     ]
                 },
@@ -12397,32 +12284,32 @@
                     "emoji": "⚡",
                     "questions": [
                         {
-                            "q": "This Greek goddess's name was chosen for the dwarf planet responsible for discord on Pluto's classification amongst astronomers.",
+                            "q": "This Greek mythological figure is the god/goddess of battle strategy (among other things).",
                             "options": [
-                                "Charon",
-                                "Eris",
-                                "Ceres",
-                                "Dysnomia"
+                                "Artemis",
+                                "Athena",
+                                "Apollo",
+                                "Ares"
                             ],
                             "answer": 1
                         },
                         {
-                            "q": "What is the name of the Greek god of blacksmiths?",
+                            "q": "Which of the following Mesopotamian mythological figures was NOT a deity?",
                             "options": [
-                                "Dyntos",
-                                "Hephaestus",
-                                "Vulcan",
-                                "Artagatus"
+                                "Enki",
+                                "Enlil",
+                                "Enkidu",
+                                "Enkimdu"
                             ],
-                            "answer": 1
+                            "answer": 2
                         },
                         {
-                            "q": "What is the name of the wildman that Gilgamesh befriends and goes on adventures with?",
+                            "q": "Who was the King of Gods in Ancient Greek mythology?",
                             "options": [
-                                "Inanna",
-                                "Agga",
-                                "Ishtar",
-                                "Enkidu"
+                                "Hermes",
+                                "Apollo",
+                                "Poseidon",
+                                "Zeus"
                             ],
                             "answer": 3
                         }
