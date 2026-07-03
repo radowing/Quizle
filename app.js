@@ -35,7 +35,6 @@ const state = {
   catIndex: 0,       // 0, 1, 2  (current category)
   qIndex: 0,         // 0, 1, 2  (current question within category)
   answers: [],       // [[true, false, true], [true, true, false], [...]]
-  answeredCount: 0,  // total answered so far
   isFinished: false,
 };
 
@@ -843,7 +842,7 @@ function buildEmojiText() {
       const catCorrect = (answers[ci] || []).filter(Boolean).length;
       correct += catCorrect;
       lines.push(`${cat.emoji} ${cat.name}`);
-      lines.push(`${row}`);
+      lines.push(row);
       lines.push('');
     });
     lines.push(`Score: ${correct}/9`);
@@ -959,7 +958,6 @@ function onOptionClick(selectedIdx, correctIdx, clickedBtn) {
   // Save answer to state
   if (!state.answers[state.catIndex]) state.answers[state.catIndex] = [];
   state.answers[state.catIndex].push(isCorrect);
-  state.answeredCount++;
 
   // Update tab dots live
   renderCategoryTabs();

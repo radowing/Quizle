@@ -116,6 +116,9 @@ async function resetSessionToken(tokenRef) {
     // token string stays the same after a reset; the server just clears its memory
 }
 
+// ── Sleep helper ──────────────────────────────────────────────────
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
 // ── Fetch a single question for one category with a given difficulty ─
 // Uses base64 encoding to sidestep HTML entity issues entirely.
 // type=multiple ensures no True/False questions are returned.
@@ -186,9 +189,6 @@ async function fetchQuestions(category, tokenRef, totalApiCallsRef, usedQs) {
     return questions;
 }
 
-
-// ── Sleep helper ──────────────────────────────────────────────────
-const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 // ── Build a set of all question texts already in questions.json ──
 function buildUsedQuestionsSet(data) {
