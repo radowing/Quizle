@@ -18,6 +18,17 @@ Players are given **9 questions** spread across **3 different categories** each 
 - **Automated Workflows:** A scheduled GitHub Action runs every Monday to append a fresh week of questions. Can also be triggered manually from any branch via `workflow_dispatch`.
 - **Vercel Analytics:** Built-in integration for simple, privacy-friendly site analytics.
 
+## 🎉 Special Editions
+
+Quizle supports custom theme-decorated editions for milestone celebrations and special events.
+
+### ✦ 100-Day Celebration Edition
+To celebrate the milestone of 100 days of daily trivia, a special edition is active on **July 4, 2026**:
+- **Expanded Gameplay:** Answer **14 questions** across **14 distinct categories** (all categories in the system) with exactly **1 question per category**.
+- **Celebratory Skin:** A warm, elegant gold and amber color scheme, custom header badge, and intro banner.
+- **Compact Sharing:** Displays final scores with an ultra-compact emoji sharing grid (3 categories per row).
+- **Preview Parameter:** During local testing, you can preview this layout on any date by appending `?edition100day=1` (add `&reset=1` to clear previous test progress).
+
 ## 🛠️ Tech Stack
 
 - **Frontend:** Vanilla HTML5, CSS3, JavaScript (ES6+), mobile-first design.
