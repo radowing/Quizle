@@ -1423,3 +1423,133 @@ body.dark .lb-week-winner {
     align-items: center;
   }
 }
+
+/* =========================================================
+   100-DAY EDITION STYLES
+   All rules scoped to body.edition-100day — zero impact on
+   regular days. Future editions get their own block below.
+   ========================================================= */
+
+/* ── Edition variables (amber/gold palette) ─────────────── */
+body.edition-100day {
+  --clr-edition-gold:     #c9982a;
+  --clr-edition-gold-lt:  #fef3c7;
+  --clr-edition-gold-bd:  #fcd34d;
+  --clr-edition-gold-dk:  #92400e;
+}
+
+body.edition-100day.dark {
+  --clr-edition-gold:     #fbbf24;
+  --clr-edition-gold-lt:  rgba(251, 191, 36, 0.12);
+  --clr-edition-gold-bd:  rgba(251, 191, 36, 0.35);
+  --clr-edition-gold-dk:  #fde68a;
+}
+
+/* ── Header badge: "✦ 100 Days" pill ───────────────────── */
+.edition-100day-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--clr-edition-gold);
+  background: var(--clr-edition-gold-lt);
+  border: 1px solid var(--clr-edition-gold-bd);
+  border-radius: var(--radius-full);
+  padding: 2px 8px;
+  margin-left: 6px;
+  white-space: nowrap;
+  animation: edition100dayShimmer 2.4s ease forwards;
+}
+
+@keyframes edition100dayShimmer {
+  0%   { opacity: 0; transform: translateY(-2px); }
+  40%  { opacity: 1; transform: translateY(0); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Intro banner ───────────────────────────────────────── */
+.edition-100day-intro-banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: var(--clr-edition-gold-lt);
+  border: 1px solid var(--clr-edition-gold-bd);
+  border-radius: var(--radius-md);
+  padding: 10px 16px;
+  margin-bottom: 20px;
+  animation: fadeUp 0.3s ease;
+}
+
+.edition-100day-intro-label {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--clr-edition-gold);
+  letter-spacing: -0.01em;
+}
+
+body.edition-100day.dark .edition-100day-intro-label {
+  color: var(--clr-edition-gold-dk);
+}
+
+.edition-100day-intro-sub {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--clr-edition-gold-dk);
+  opacity: 0.85;
+}
+
+body.edition-100day.dark .edition-100day-intro-sub {
+  color: var(--clr-edition-gold);
+  opacity: 0.75;
+}
+
+/* ── Category tabs: scrollable row for 14 tabs ──────────── */
+body.edition-100day .category-tabs {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+  gap: 6px;
+}
+
+body.edition-100day .category-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+body.edition-100day .category-tab {
+  min-width: 68px;
+  flex: 0 0 auto;
+}
+
+/* ── Accent colour override: gold for active tabs ───────── */
+body.edition-100day .category-tab.tab--active {
+  background: var(--clr-edition-gold-lt);
+  border-color: var(--clr-edition-gold-bd);
+  color: var(--clr-edition-gold);
+}
+
+body.edition-100day.dark .category-tab.tab--active {
+  border-color: var(--clr-edition-gold-bd);
+  color: var(--clr-edition-gold);
+}
+
+/* ── Results banner ─────────────────────────────────────── */
+.edition-100day-results-banner {
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--clr-edition-gold);
+  background: var(--clr-edition-gold-lt);
+  border: 1px solid var(--clr-edition-gold-bd);
+  border-radius: var(--radius-full);
+  padding: 5px 16px;
+  width: auto;
+  animation: fadeUp 0.3s ease;
+}
+
+body.edition-100day.dark .edition-100day-results-banner {
+  color: var(--clr-edition-gold-dk);
+}

@@ -27,15 +27,31 @@ function updateThemeButton(isDark) {
   document.getElementById('themeIcon').textContent = isDark ? '○' : '◑';
 }
 
+// ── 100-DAY EDITION ───────────────────────────────────────
+// Questions are fetched from questions.json via generate-edition-100day.js.
+// Only the date constant and the helper live here.
+// Future special editions follow the same pattern with their own block.
+const EDITION_100DAY_DATE = '2026-07-04';
+
+function isEdition100Day() {
+  // Allow ?edition100day=1 in the URL to force-activate for local demo/preview
+  if (window.location.search.includes('edition100day=1')) return true;
+  return getTodayKey() === EDITION_100DAY_DATE;
+}
+
 // ── STATE ────────────────────────────────────────────────
 const state = {
   days: [],          // Loaded from questions.json
   todayData: null,   // { categories: [...] } for today
   todayKey: '',      // 'YYYY-MM-DD'
-  catIndex: 0,       // 0, 1, 2  (current category)
-  qIndex: 0,         // 0, 1, 2  (current question within category)
-  answers: [],       // [[true, false, true], [true, true, false], [...]]
+  catIndex: 0,       // 0, 1, 2 … (current category)
+  qIndex: 0,         // current question within category
+  answers: [],       // [[true, false, true], ...]
   isFinished: false,
+  // Edition-specific dimensions (set in init based on today's data structure)
+  totalCats: 3,      // number of categories today
+  qPerCat: 3,        // questions per category
+  totalQ: 9,         // totalCats * qPerCat
 };
 
 // ── DOM REFS ─────────────────────────────────────────────
@@ -825,27 +841,63 @@ function buildEmojiText() {
   const { todayData, answers, todayKey } = state;
   const dateLabel = formatDateLabel(todayKey);
   let correct = 0;
-  let lines = [`🧩 Quizle – ${dateLabel}`, ''];
+  const header = isEdition100Day()
+    ? `🎉 Quizle · 100 Day Edition – ${dateLabel}`
+    : `🧩 Quizle – ${dateLabel}`;
+  let lines = [header, ''];
 
   if (localStorage.getItem(LS_CROSSDEVICE_KEY(todayKey))) {
     // Score was saved from another device — per-question data unavailable.
-    todayData.categories.forEach(cat => lines.push(`${cat.emoji} ${cat.name}`));
-    lines.push('');
-    todayData.categories.forEach((cat, ci) => {
-      correct += (answers[ci] || []).filter(Boolean).length;
-    });
-    lines.push(`Score: ${correct}/9`);
-    lines.push('📱 Played on another device');
-  } else {
-    todayData.categories.forEach((cat, ci) => {
-      const row = (answers[ci] || []).map(a => a ? '🟩' : '🟥').join('');
-      const catCorrect = (answers[ci] || []).filter(Boolean).length;
-      correct += catCorrect;
-      lines.push(`${cat.emoji} ${cat.name}`);
-      lines.push(row);
+    if (isEdition100Day()) {
+      const items = [];
+      todayData.categories.forEach(cat => {
+        items.push(`${cat.emoji}⬛`);
+      });
+      const chunkSize = 5;
+      for (let i = 0; i < items.length; i += chunkSize) {
+        lines.push(items.slice(i, i + chunkSize).join('  '));
+      }
       lines.push('');
-    });
-    lines.push(`Score: ${correct}/9`);
+      todayData.categories.forEach((cat, ci) => {
+        correct += (answers[ci] || []).filter(Boolean).length;
+      });
+      lines.push(`Score: ${correct}/${state.totalQ}`);
+      lines.push('📱 Played on another device');
+    } else {
+      todayData.categories.forEach(cat => lines.push(`${cat.emoji} ${cat.name}`));
+      lines.push('');
+      todayData.categories.forEach((cat, ci) => {
+        correct += (answers[ci] || []).filter(Boolean).length;
+      });
+      lines.push(`Score: ${correct}/${state.totalQ}`);
+      lines.push('📱 Played on another device');
+    }
+  } else {
+    if (isEdition100Day()) {
+      const items = [];
+      todayData.categories.forEach((cat, ci) => {
+        const catCorrect = (answers[ci] || []).filter(Boolean).length;
+        correct += catCorrect;
+        const resultEmoji = (answers[ci] || [])[0] ? '🟩' : '🟥';
+        items.push(`${cat.emoji}${resultEmoji}`);
+      });
+      const chunkSize = 5;
+      for (let i = 0; i < items.length; i += chunkSize) {
+        lines.push(items.slice(i, i + chunkSize).join('  '));
+      }
+      lines.push('');
+      lines.push(`Score: ${correct}/${state.totalQ}`);
+    } else {
+      todayData.categories.forEach((cat, ci) => {
+        const row = (answers[ci] || []).map(a => a ? '🟩' : '🟥').join('');
+        const catCorrect = (answers[ci] || []).filter(Boolean).length;
+        correct += catCorrect;
+        lines.push(`${cat.emoji} ${cat.name}`);
+        lines.push(row);
+        lines.push('');
+      });
+      lines.push(`Score: ${correct}/${state.totalQ}`);
+    }
   }
 
   lines.push('Play at quizle.me');
@@ -864,6 +916,12 @@ function renderHeader() {
 }
 
 function renderIntroScreen() {
+  // Update subtitle for edition-specific format
+  const subLabel = $('introSubLabel');
+  if (subLabel && isEdition100Day()) {
+    subLabel.textContent = `${state.totalCats} categories · 1 question each · 1 special day`;
+  }
+
   const preview = $('introCategoryPreview');
   preview.innerHTML = '';
   state.todayData.categories.forEach(cat => {
@@ -883,9 +941,9 @@ function renderCategoryTabs() {
     if (ci === state.catIndex) tab.classList.add('tab--active');
     if (ci < state.catIndex) tab.classList.add('tab--done');
 
-    // Dots for questions
+    // Dots for questions — 1 per question in this category
     const catAnswers = state.answers[ci] || [];
-    const dotsHtml = [0, 1, 2].map(qi => {
+    const dotsHtml = Array.from({ length: state.qPerCat }, (_, qi) => {
       let cls = 'tab-dot dot--pending';
       if (qi < catAnswers.length) {
         cls = catAnswers[qi] ? 'tab-dot dot--correct' : 'tab-dot dot--wrong';
@@ -899,17 +957,23 @@ function renderCategoryTabs() {
       <div class="tab-dots">${dotsHtml}</div>`;
     tabsEl.appendChild(tab);
   });
+
+  // On the 100-day edition, scroll the active tab into view (14 tabs)
+  if (isEdition100Day()) {
+    const activeTab = tabsEl.querySelector('.tab--active');
+    if (activeTab) activeTab.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+  }
 }
 
 function renderCategoryBanner() {
   const cat = state.todayData.categories[state.catIndex];
   $('catEmoji').textContent = cat.emoji;
   $('catName').textContent = cat.name;
-  $('catQCount').textContent = `Question ${state.qIndex + 1} of 3`;
+  $('catQCount').textContent = `Question ${state.qIndex + 1} of ${state.qPerCat}`;
 }
 
 function renderProgress() {
-  const total = 9;
+  const total = state.totalQ;
   const done = state.answers.reduce((s, arr) => s + arr.length, 0);
   const pct = (done / total) * 100;
   $('progressFill').style.width = `${pct}%`;
@@ -924,7 +988,7 @@ function renderQuestion() {
   $('questionNumber').textContent =
     `Category ${state.catIndex + 1} · Question ${state.qIndex + 1}`;
   $('questionText').textContent = q.q;
-  $('catQCount').textContent = `Question ${state.qIndex + 1} of 3`;
+  $('catQCount').textContent = `Question ${state.qIndex + 1} of ${state.qPerCat}`;
 
   const grid = $('optionsGrid');
   grid.innerHTML = '';
@@ -972,8 +1036,8 @@ function onOptionClick(selectedIdx, correctIdx, clickedBtn) {
 }
 
 function onNext() {
-  const isLastQ = state.qIndex === 2;
-  const isLastCat = state.catIndex === 2;
+  const isLastQ = state.qIndex === state.qPerCat - 1;
+  const isLastCat = state.catIndex === state.totalCats - 1;
 
   if (isLastQ && isLastCat) {
     // Finished all questions!
@@ -1010,10 +1074,15 @@ function renderResults() {
     return { cat, catAnswers, cc };
   });
 
+  // 100-Day Edition results banner
+  const edition100dayResultsBanner = $('edition100dayResultsBanner');
+  if (edition100dayResultsBanner)
+    edition100dayResultsBanner.classList.toggle('hidden', !isEdition100Day());
+
   // Trophy
-  const pct = totalCorrect / 9;
+  const pct = totalCorrect / state.totalQ;
   $('resultsTrophy').textContent = pct === 1 ? '◆' : pct >= 0.7 ? '◈' : pct >= 0.4 ? '◇' : '○';
-  $('resultsScore').textContent = `${totalCorrect} / 9`;
+  $('resultsScore').textContent = `${totalCorrect} / ${state.totalQ}`;
 
   // Per-category breakdown
   const catEl = $('resultsCategories');
@@ -1045,7 +1114,7 @@ function renderResults() {
         <span class="result-cat-emoji">${cat.emoji}</span>
         <span class="result-cat-name">${cat.name}</span>
         <div class="result-cat-dots">${dotsHtml}</div>
-        <span class="result-cat-score">${cc}/3</span>`;
+        <span class="result-cat-score">${cc}/${state.qPerCat}</span>`;
       catEl.appendChild(row);
     });
   }
@@ -1109,7 +1178,9 @@ async function init() {
   // Utility: appending ?reset=1 to the URL clears all quiz progress and refreshes
   if (window.location.search.includes('reset=1')) {
     localStorage.clear();
-    window.location.href = window.location.pathname;
+    const url = new URL(window.location.href);
+    url.searchParams.delete('reset');
+    window.location.href = url.toString();
     return;
   }
   state.todayKey = getTodayKey();
@@ -1123,7 +1194,7 @@ async function init() {
   // Fetch questions
   let data;
   try {
-    const res = await fetch('questions.json');
+    const res = await fetch('questions.json?v=100day');
     data = await res.json();
   } catch (e) {
     showToast('Failed to load questions. Please refresh.', true);
@@ -1134,8 +1205,30 @@ async function init() {
   const dayIdx = getDayIndex(state.days.length);
   state.todayData = state.days[dayIdx];
 
-  // Initialize answers structure
-  state.answers = [[], [], []];
+  // ── 100-Day Edition ────────────────────────────────────
+  // Questions come from questions.json (generate-celebration.js).
+  // This block only activates the visual/UI layer for this edition.
+  if (isEdition100Day()) {
+    state.todayKey = EDITION_100DAY_DATE;
+    const celebDay = state.days.find(d => d.date === EDITION_100DAY_DATE);
+    if (celebDay) {
+      state.todayData = celebDay;
+    }
+    document.body.classList.add('edition-100day');
+    const badge = $('edition100dayBadge');
+    const banner = $('edition100dayBanner');
+    if (badge) badge.classList.remove('hidden');
+    if (banner) banner.classList.remove('hidden');
+  }
+  // ──────────────────────────────────────────────────────
+
+  // Set game dimensions from today's data
+  state.totalCats = state.todayData.categories.length;
+  state.qPerCat   = state.todayData.categories[0].questions.length;
+  state.totalQ    = state.totalCats * state.qPerCat;
+
+  // Initialize answers structure (one empty array per category)
+  state.answers = Array.from({ length: state.totalCats }, () => []);
 
   // Check if already played locally
   if (hasPlayedToday()) {
@@ -1188,9 +1281,9 @@ async function init() {
 
   // Restore state from partial progress
   if (state.answers.some(arr => arr.length > 0)) {
-    // Figure out where we are
-    for (let ci = 0; ci < 3; ci++) {
-      if ((state.answers[ci] || []).length < 3) {
+    // Figure out where we left off
+    for (let ci = 0; ci < state.totalCats; ci++) {
+      if ((state.answers[ci] || []).length < state.qPerCat) {
         state.catIndex = ci;
         state.qIndex = state.answers[ci]?.length || 0;
         break;
