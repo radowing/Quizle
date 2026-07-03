@@ -853,7 +853,7 @@ function buildEmojiText() {
       todayData.categories.forEach(cat => {
         items.push(`${cat.emoji}⬛`);
       });
-      const chunkSize = 5;
+      const chunkSize = 3;
       for (let i = 0; i < items.length; i += chunkSize) {
         lines.push(items.slice(i, i + chunkSize).join('  '));
       }
@@ -881,7 +881,7 @@ function buildEmojiText() {
         const resultEmoji = (answers[ci] || [])[0] ? '🟩' : '🟥';
         items.push(`${cat.emoji}${resultEmoji}`);
       });
-      const chunkSize = 5;
+      const chunkSize = 3;
       for (let i = 0; i < items.length; i += chunkSize) {
         lines.push(items.slice(i, i + chunkSize).join('  '));
       }
