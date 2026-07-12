@@ -858,7 +858,7 @@ function buildEmojiText() {
   const header = isEdition100Day()
     ? `🎉 Quizle · 100 Day Edition – ${dateLabel}`
     : isWorldCup()
-      ? `⚽ Quizle – World Cup Edition · ${dateLabel}`
+      ? `⚽ Quizle · WC 2026 · ${dateLabel}`
       : `🧩 Quizle – ${dateLabel}`;
   let lines = [header, ''];
 
@@ -905,7 +905,7 @@ function buildEmojiText() {
       lines.push(`Score: ${correct}/${state.totalQ}`);
     } else {
       const hit = isWorldCup() ? '⚽' : '🟩';
-      const miss = isWorldCup() ? '❌' : '🟥';
+      const miss = isWorldCup() ? '🧤' : '🟥';
       todayData.categories.forEach((cat, ci) => {
         const row = (answers[ci] || []).map(a => a ? hit : miss).join('');
         const catCorrect = (answers[ci] || []).filter(Boolean).length;
@@ -1127,7 +1127,7 @@ function renderResults() {
     catEl.appendChild(note);
   } else {
     const hitDot  = isWorldCup() ? '⚽' : '🟩';
-    const missDot = isWorldCup() ? '❌' : '🟥';
+    const missDot = isWorldCup() ? '🧤' : '🟥';
     catResults.forEach(({ cat, catAnswers, cc }) => {
       const row = document.createElement('div');
       row.className = 'result-category-row';
