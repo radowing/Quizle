@@ -1247,10 +1247,29 @@ async function init() {
   // ──────────────────────────────────────────────────────
 
   // ── World Cup Skin ─────────────────────────────────────
-  // Visual-only overlay: green accent, football emojis, themed share text.
+  // Visual-only overlay: gradient bg, football emojis, themed share text.
   // No question or gameplay changes.
   if (isWorldCup()) {
     document.body.classList.add('world-cup');
+
+    // Swap favicon + apple-touch-icon to the WC version
+    const WC_ICON = 'favicon-worldcup.png';
+    document.querySelectorAll('link[rel="icon"], link[rel="apple-touch-icon"]')
+      .forEach(el => { el.href = WC_ICON; });
+
+    // Update the PWA manifest icon paths so installed app icons refresh
+    const manifestLink = document.querySelector('link[rel="manifest"]');
+    if (manifestLink) {
+      fetch(manifestLink.href)
+        .then(r => r.json())
+        .then(manifest => {
+          manifest.icons = manifest.icons.map(ic => ({ ...ic, src: WC_ICON }));
+          const blob = new Blob([JSON.stringify(manifest)], { type: 'application/json' });
+          manifestLink.href = URL.createObjectURL(blob);
+        })
+        .catch(() => {}); // non-critical — silently ignore if manifest unavailable
+    }
+
     const lbBtn = $('leaderboardBtn');
     if (lbBtn) lbBtn.textContent = '⚽';
   }

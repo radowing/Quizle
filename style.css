@@ -59,18 +59,18 @@ body.dark {
 /* Active 2026-07-13 → 2026-07-20. Visual-only overlay.    */
 /* Controlled via .world-cup class set by app.js.           */
 /*                                                          */
-/* Tri-nation radial mesh (Canada · Mexico · USA):          */
-/*   Green blob  bottom-left  → 🇲🇽 Mexico                  */
-/*   Red blob    top-center   → 🇨🇦 Canada                   */
-/*   Blue blob   right-edge   → 🇺🇸 USA                      */
-/* --clr-bg stays flat for in-card components               */
+/* Background: tri-nation radial mesh (Mexico green /       */
+/* Canada red / USA blue) on deep navy.                     */
+/* Accent: pulled from the dominant USA blue blob —         */
+/* doesn't clash with the existing green/red feedback.      */
 
 body.world-cup {
-  /* flat token used by option buttons, banners, rows */
-  --clr-bg:        #f0f7f2;
-  --clr-accent:    #1d4ed8;       /* USA blue — readable anchor            */
-  --clr-accent-lt: #dbeafe;       /* blue-100 hover wash                  */
-  /* page bg: same cinematic tri-nation mesh as dark mode */
+  --clr-accent:    #1d4ed8;       /* blue-700 — readable on navy cards    */
+  --clr-accent-lt: #bfdbfe;       /* blue-200 hover wash on navy surface  */
+  --clr-surface:   #dce6f8;       /* Old Glory Blue family, lightened     */
+  --clr-bg:        #cdd9f4;       /* slightly deeper navy for nested bg   */
+  --clr-border:    #7ba3e0;       /* medium navy border                   */
+  --clr-border-hv: #2a5cbf;       /* deeper navy on hover                 */
   background:
     radial-gradient(ellipse at 5% 95%,  rgba(0, 104, 71,  0.55) 0%, transparent 50%),
     radial-gradient(ellipse at 70% 8%,  rgba(185, 28, 28, 0.45) 0%, transparent 48%),
@@ -79,11 +79,13 @@ body.world-cup {
 }
 
 body.world-cup.dark {
-  /* flat token used by option buttons, banners, rows */
-  --clr-bg:        #0b0f14;
-  --clr-accent:    #60a5fa;       /* blue-400 on dark                     */
+  /* Reset surface/bg/border to dark theme — light-mode navy must not bleed in */
+  --clr-surface:   #1c1c1a;
+  --clr-bg:        #111110;
+  --clr-border:    #2e2e2b;
+  --clr-border-hv: #3e3e3a;
+  --clr-accent:    #60a5fa;       /* blue-400 — bright on dark cards      */
   --clr-accent-lt: #1e3a5f;       /* deep navy hover wash                 */
-  /* page bg: cinematic three-colour mesh — matches FIFA WC 2026 visual */
   background:
     radial-gradient(ellipse at 5% 95%,  rgba(0, 104, 71,  0.55) 0%, transparent 50%),
     radial-gradient(ellipse at 70% 8%,  rgba(185, 28, 28, 0.45) 0%, transparent 48%),
@@ -91,9 +93,9 @@ body.world-cup.dark {
     #0b0f14;
 }
 
-/* btn--primary remap */
+/* btn--primary uses a hardcoded hex — remap to match the blue accent */
 body.world-cup .btn--primary {
-  background:   #1e40af;
+  background:   #1e40af;          /* blue-800 — high contrast on white    */
   border-color: #1e40af;
 }
 
@@ -103,7 +105,7 @@ body.world-cup .btn--primary:hover {
 }
 
 body.world-cup.dark .btn--primary {
-  background:   #2563eb;
+  background:   #2563eb;          /* blue-600 — solid on dark cards       */
   border-color: #2563eb;
 }
 
@@ -111,19 +113,6 @@ body.world-cup.dark .btn--primary:hover {
   background:   var(--clr-accent);
   border-color: var(--clr-accent);
 }
-
-/* Canada red — sparingly, only on intro category pills */
-body.world-cup .intro-cat-pill {
-  border-color: #dc2626;
-  color:        #991b1b;
-}
-
-body.world-cup.dark .intro-cat-pill {
-  border-color: #ef4444;
-  color:        var(--clr-accent);
-}
-
-
 
 /* ── RESET ─────────────────────────────────────────────── */
 *,
