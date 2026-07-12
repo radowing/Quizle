@@ -55,6 +55,76 @@ body.dark {
   --clr-text-dim: #52524e;
 }
 
+/* ── WORLD CUP SKIN ────────────────────────────────────── */
+/* Active 2026-07-13 → 2026-07-20. Visual-only overlay.    */
+/* Controlled via .world-cup class set by app.js.           */
+/*                                                          */
+/* Tri-nation radial mesh (Canada · Mexico · USA):          */
+/*   Green blob  bottom-left  → 🇲🇽 Mexico                  */
+/*   Red blob    top-center   → 🇨🇦 Canada                   */
+/*   Blue blob   right-edge   → 🇺🇸 USA                      */
+/* --clr-bg stays flat for in-card components               */
+
+body.world-cup {
+  /* flat token used by option buttons, banners, rows */
+  --clr-bg:        #f0f7f2;
+  --clr-accent:    #1d4ed8;       /* USA blue — readable anchor            */
+  --clr-accent-lt: #dbeafe;       /* blue-100 hover wash                  */
+  /* page bg: subtle three-colour mesh on a near-white base */
+  background:
+    radial-gradient(ellipse at 5% 95%,  rgba(0, 104, 71,  0.10) 0%, transparent 55%),
+    radial-gradient(ellipse at 70% 5%,  rgba(220, 38, 38, 0.07) 0%, transparent 50%),
+    radial-gradient(ellipse at 100% 55%,rgba(29, 78, 216, 0.06) 0%, transparent 45%),
+    #f0f7f2;
+}
+
+body.world-cup.dark {
+  /* flat token used by option buttons, banners, rows */
+  --clr-bg:        #0b0f14;
+  --clr-accent:    #60a5fa;       /* blue-400 on dark                     */
+  --clr-accent-lt: #1e3a5f;       /* deep navy hover wash                 */
+  /* page bg: cinematic three-colour mesh — matches FIFA WC 2026 visual */
+  background:
+    radial-gradient(ellipse at 5% 95%,  rgba(0, 104, 71,  0.55) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 8%,  rgba(185, 28, 28, 0.45) 0%, transparent 48%),
+    radial-gradient(ellipse at 100% 60%,rgba(29, 78, 216, 0.35) 0%, transparent 45%),
+    #0b0f14;
+}
+
+/* btn--primary remap */
+body.world-cup .btn--primary {
+  background:   #1e40af;
+  border-color: #1e40af;
+}
+
+body.world-cup .btn--primary:hover {
+  background:   var(--clr-accent);
+  border-color: var(--clr-accent);
+}
+
+body.world-cup.dark .btn--primary {
+  background:   #2563eb;
+  border-color: #2563eb;
+}
+
+body.world-cup.dark .btn--primary:hover {
+  background:   var(--clr-accent);
+  border-color: var(--clr-accent);
+}
+
+/* Canada red — sparingly, only on intro category pills */
+body.world-cup .intro-cat-pill {
+  border-color: #dc2626;
+  color:        #991b1b;
+}
+
+body.world-cup.dark .intro-cat-pill {
+  border-color: #ef4444;
+  color:        var(--clr-accent);
+}
+
+
+
 /* ── RESET ─────────────────────────────────────────────── */
 *,
 *::before,
