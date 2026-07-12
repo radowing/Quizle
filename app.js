@@ -857,9 +857,7 @@ function buildEmojiText() {
   let correct = 0;
   const header = isEdition100Day()
     ? `🎉 Quizle · 100 Day Edition – ${dateLabel}`
-    : isWorldCup()
-      ? `⚽ Quizle · WC 2026 · ${dateLabel}`
-      : `🧩 Quizle – ${dateLabel}`;
+    : `🧩 Quizle – ${dateLabel}`;
   let lines = [header, ''];
 
   if (localStorage.getItem(LS_CROSSDEVICE_KEY(todayKey))) {
@@ -906,14 +904,19 @@ function buildEmojiText() {
     } else {
       const hit = isWorldCup() ? '⚽' : '🟩';
       const miss = isWorldCup() ? '🧤' : '🟥';
+      let hatTricks = 0;
       todayData.categories.forEach((cat, ci) => {
         const row = (answers[ci] || []).map(a => a ? hit : miss).join('');
         const catCorrect = (answers[ci] || []).filter(Boolean).length;
         correct += catCorrect;
+        if (catCorrect === 3) hatTricks++;
         lines.push(`${cat.emoji} ${cat.name}`);
         lines.push(row);
         lines.push('');
       });
+      if (isWorldCup() && hatTricks > 0) {
+        lines.push(`Hat-tricks: ${'🎩'.repeat(hatTricks)}`);
+      }
       lines.push(`Score: ${correct}/${state.totalQ}`);
     }
   }
