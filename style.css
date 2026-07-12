@@ -70,12 +70,12 @@ body.world-cup {
   --clr-bg:        #f0f7f2;
   --clr-accent:    #1d4ed8;       /* USA blue — readable anchor            */
   --clr-accent-lt: #dbeafe;       /* blue-100 hover wash                  */
-  /* page bg: subtle three-colour mesh on a near-white base */
+  /* page bg: same cinematic tri-nation mesh as dark mode */
   background:
-    radial-gradient(ellipse at 5% 95%,  rgba(0, 104, 71,  0.10) 0%, transparent 55%),
-    radial-gradient(ellipse at 70% 5%,  rgba(220, 38, 38, 0.07) 0%, transparent 50%),
-    radial-gradient(ellipse at 100% 55%,rgba(29, 78, 216, 0.06) 0%, transparent 45%),
-    #f0f7f2;
+    radial-gradient(ellipse at 5% 95%,  rgba(0, 104, 71,  0.55) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 8%,  rgba(185, 28, 28, 0.45) 0%, transparent 48%),
+    radial-gradient(ellipse at 100% 60%,rgba(29, 78, 216, 0.35) 0%, transparent 45%),
+    #0b0f14;
 }
 
 body.world-cup.dark {
