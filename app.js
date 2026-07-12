@@ -1199,6 +1199,22 @@ function buildAnswersFromScore(score) {
 
 // ── INIT ──────────────────────────────────────────────────
 async function init() {
+  // Check for updates to bypass stubborn PWA caches
+  try {
+    const verRes = await fetch(`version.json?t=${Date.now()}`);
+    if (verRes.ok) {
+      const verData = await verRes.json();
+      const CURRENT_VERSION = 'worldcup_v2';
+      if (verData.version && verData.version !== CURRENT_VERSION) {
+        console.log('New version detected. Force reloading...');
+        window.location.reload();
+        return;
+      }
+    }
+  } catch (e) {
+    // Silently ignore if offline
+  }
+
   // Utility: appending ?reset=1 to the URL clears all quiz progress and refreshes
   if (window.location.search.includes('reset=1')) {
     localStorage.clear();
