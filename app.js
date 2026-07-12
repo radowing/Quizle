@@ -39,6 +39,19 @@ function isEdition100Day() {
   return getTodayKey() === EDITION_100DAY_DATE;
 }
 
+// ── WORLD CUP SKIN ────────────────────────────────────────
+// Pure visual overlay — no gameplay or question changes.
+// Active from 2026-07-13 through 2026-07-20 (one day after the WC final).
+const WC_START_DATE = '2026-07-13';
+const WC_END_DATE   = '2026-07-20'; // inclusive — day after the final (Jul 19)
+
+function isWorldCup() {
+  // Allow ?worldcup=1 in the URL to force-activate for local demo/preview
+  if (window.location.search.includes('worldcup=1')) return true;
+  const today = getTodayKey();
+  return today >= WC_START_DATE && today <= WC_END_DATE;
+}
+
 // ── STATE ────────────────────────────────────────────────
 const state = {
   days: [],          // Loaded from questions.json
@@ -844,7 +857,9 @@ function buildEmojiText() {
   let correct = 0;
   const header = isEdition100Day()
     ? `🎉 Quizle · 100 Day Edition – ${dateLabel}`
-    : `🧩 Quizle – ${dateLabel}`;
+    : isWorldCup()
+      ? `⚽ Quizle – World Cup Edition · ${dateLabel}`
+      : `🧩 Quizle – ${dateLabel}`;
   let lines = [header, ''];
 
   if (localStorage.getItem(LS_CROSSDEVICE_KEY(todayKey))) {
@@ -889,8 +904,10 @@ function buildEmojiText() {
       lines.push('');
       lines.push(`Score: ${correct}/${state.totalQ}`);
     } else {
+      const hit = isWorldCup() ? '⚽' : '🟩';
+      const miss = isWorldCup() ? '❌' : '🟥';
       todayData.categories.forEach((cat, ci) => {
-        const row = (answers[ci] || []).map(a => a ? '🟩' : '🟥').join('');
+        const row = (answers[ci] || []).map(a => a ? hit : miss).join('');
         const catCorrect = (answers[ci] || []).filter(Boolean).length;
         correct += catCorrect;
         lines.push(`${cat.emoji} ${cat.name}`);
@@ -1080,9 +1097,13 @@ function renderResults() {
   if (edition100dayResultsBanner)
     edition100dayResultsBanner.classList.toggle('hidden', !isEdition100Day());
 
-  // Trophy
+  // Trophy — World Cup skin swaps geometric symbols for football-themed ones
   const pct = totalCorrect / state.totalQ;
-  $('resultsTrophy').textContent = pct === 1 ? '◆' : pct >= 0.7 ? '◈' : pct >= 0.4 ? '◇' : '○';
+  if (isWorldCup()) {
+    $('resultsTrophy').textContent = pct === 1 ? '🏆' : pct >= 0.7 ? '⚽' : pct >= 0.4 ? '🌍' : '🥅';
+  } else {
+    $('resultsTrophy').textContent = pct === 1 ? '◆' : pct >= 0.7 ? '◈' : pct >= 0.4 ? '◇' : '○';
+  }
   $('resultsScore').textContent = `${totalCorrect} / ${state.totalQ}`;
 
   // Per-category breakdown
@@ -1105,11 +1126,13 @@ function renderResults() {
     note.textContent = 'Detailed breakdown unavailable (saved from another device).';
     catEl.appendChild(note);
   } else {
+    const hitDot  = isWorldCup() ? '⚽' : '🟩';
+    const missDot = isWorldCup() ? '❌' : '🟥';
     catResults.forEach(({ cat, catAnswers, cc }) => {
       const row = document.createElement('div');
       row.className = 'result-category-row';
       const dotsHtml = catAnswers.map(a =>
-        `<div class="result-dot">${a ? '🟩' : '🟥'}</div>`
+        `<div class="result-dot">${a ? hitDot : missDot}</div>`
       ).join('');
       row.innerHTML = `
         <span class="result-cat-emoji">${cat.emoji}</span>
@@ -1220,6 +1243,35 @@ async function init() {
     const banner = $('edition100dayBanner');
     if (badge) badge.classList.remove('hidden');
     if (banner) banner.classList.remove('hidden');
+  }
+  // ──────────────────────────────────────────────────────
+
+  // ── World Cup Skin ─────────────────────────────────────
+  // Visual-only overlay: gradient bg, football emojis, themed share text.
+  // No question or gameplay changes.
+  if (isWorldCup()) {
+    document.body.classList.add('world-cup');
+
+    // Swap favicon + apple-touch-icon to the WC version
+    const WC_ICON = 'favicon-worldcup.png';
+    document.querySelectorAll('link[rel="icon"], link[rel="apple-touch-icon"]')
+      .forEach(el => { el.href = WC_ICON; });
+
+    // Update the PWA manifest icon paths so installed app icons refresh
+    const manifestLink = document.querySelector('link[rel="manifest"]');
+    if (manifestLink) {
+      fetch(manifestLink.href)
+        .then(r => r.json())
+        .then(manifest => {
+          manifest.icons = manifest.icons.map(ic => ({ ...ic, src: WC_ICON }));
+          const blob = new Blob([JSON.stringify(manifest)], { type: 'application/json' });
+          manifestLink.href = URL.createObjectURL(blob);
+        })
+        .catch(() => {}); // non-critical — silently ignore if manifest unavailable
+    }
+
+    const lbBtn = $('leaderboardBtn');
+    if (lbBtn) lbBtn.textContent = '⚽';
   }
   // ──────────────────────────────────────────────────────
 

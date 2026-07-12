@@ -55,6 +55,65 @@ body.dark {
   --clr-text-dim: #52524e;
 }
 
+/* ── WORLD CUP SKIN ────────────────────────────────────── */
+/* Active 2026-07-13 → 2026-07-20. Visual-only overlay.    */
+/* Controlled via .world-cup class set by app.js.           */
+/*                                                          */
+/* Background: tri-nation radial mesh (Mexico green /       */
+/* Canada red / USA blue) on deep navy.                     */
+/* Accent: pulled from the dominant USA blue blob —         */
+/* doesn't clash with the existing green/red feedback.      */
+
+body.world-cup {
+  --clr-accent:    #1d4ed8;       /* blue-700 — readable on navy cards    */
+  --clr-accent-lt: #bfdbfe;       /* blue-200 hover wash on navy surface  */
+  --clr-surface:   #dce6f8;       /* Old Glory Blue family, lightened     */
+  --clr-bg:        #cdd9f4;       /* slightly deeper navy for nested bg   */
+  --clr-border:    #7ba3e0;       /* medium navy border                   */
+  --clr-border-hv: #2a5cbf;       /* deeper navy on hover                 */
+  background:
+    radial-gradient(ellipse at 5% 95%,  rgba(0, 104, 71,  0.55) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 8%,  rgba(185, 28, 28, 0.45) 0%, transparent 48%),
+    radial-gradient(ellipse at 100% 60%,rgba(29, 78, 216, 0.35) 0%, transparent 45%),
+    #0b0f14;
+}
+
+body.world-cup.dark {
+  /* Reset surface/bg/border to dark theme — light-mode navy must not bleed in */
+  --clr-surface:   #1c1c1a;
+  --clr-bg:        #111110;
+  --clr-border:    #2e2e2b;
+  --clr-border-hv: #3e3e3a;
+  --clr-accent:    #60a5fa;       /* blue-400 — bright on dark cards      */
+  --clr-accent-lt: #1e3a5f;       /* deep navy hover wash                 */
+  background:
+    radial-gradient(ellipse at 5% 95%,  rgba(0, 104, 71,  0.55) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 8%,  rgba(185, 28, 28, 0.45) 0%, transparent 48%),
+    radial-gradient(ellipse at 100% 60%,rgba(29, 78, 216, 0.35) 0%, transparent 45%),
+    #0b0f14;
+}
+
+/* btn--primary uses a hardcoded hex — remap to match the blue accent */
+body.world-cup .btn--primary {
+  background:   #1e40af;          /* blue-800 — high contrast on white    */
+  border-color: #1e40af;
+}
+
+body.world-cup .btn--primary:hover {
+  background:   var(--clr-accent);
+  border-color: var(--clr-accent);
+}
+
+body.world-cup.dark .btn--primary {
+  background:   #2563eb;          /* blue-600 — solid on dark cards       */
+  border-color: #2563eb;
+}
+
+body.world-cup.dark .btn--primary:hover {
+  background:   var(--clr-accent);
+  border-color: var(--clr-accent);
+}
+
 /* ── RESET ─────────────────────────────────────────────── */
 *,
 *::before,
