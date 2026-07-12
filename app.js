@@ -1218,7 +1218,7 @@ async function init() {
   // Fetch questions
   let data;
   try {
-    const res = await fetch('questions.json?v=100day');
+    const res = await fetch('questions.json?v=worldcup');
     data = await res.json();
   } catch (e) {
     showToast('Failed to load questions. Please refresh.', true);
