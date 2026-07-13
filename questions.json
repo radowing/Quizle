@@ -13223,6 +13223,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-07-16",
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Actress Susan Sarandon caught pneumonia during filming of which movie?",
+                            "options": [
+                                "Enchanted",
+                                "Thelma and Louise",
+                                "The Rocky Horror Picture Show",
+                                "Dead Man Walking"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the movie \"Spaceballs\", what are the Spaceballs attempting to steal from Planet Druidia?",
+                            "options": [
+                                "The Schwartz",
+                                "Princess Lonestar",
+                                "Air",
+                                "Meatballs"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of the Artificial Intelligence system in the 1983 film, \"WarGames\"?",
+                            "options": [
+                                "War Operation Plan Response",
+                                "Master Control Program",
+                                "West Campus Analog Computer",
+                                "Self Evolving Thought Helix"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "What was the name of the police officer in the cartoon \"Top Cat\"?",
+                            "options": [
+                                "Murphy",
+                                "Dibble",
+                                "Mahoney",
+                                "Barbrady"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In Breaking Bad, the initials W.W. refer to which of the following?",
+                            "options": [
+                                "Walter White",
+                                "Wally Walrus",
+                                "Willy Wonka",
+                                "William Wolf"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In the Star Trek universe, what color is Vulcan blood?",
+                            "options": [
+                                "Green",
+                                "Blue",
+                                "Purple",
+                                "Red"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In \"Call of Duty: Zombies\", what group does Doctor Maxis work for?",
+                            "options": [
+                                "Division 9",
+                                "Group Reanimate",
+                                "Group Rezurrection",
+                                "Group 935"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which was the first video game to be produced by development company Rare?",
+                            "options": [
+                                "Battletoads",
+                                "Slalom",
+                                "Donkey Kong Country",
+                                "R.C. Pro-Am"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Who was the first female protagonist in a video game?",
+                            "options": [
+                                "Lara Croft",
+                                "Samus Aran",
+                                "Alis Landale",
+                                "Chell"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-17",
+            "categories": [
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which artist painted the late 15th century mural 'The Last Supper'?",
+                            "options": [
+                                "Piero della Francesca",
+                                "Paolo Uccello",
+                                "Leonardo da Vinci",
+                                "Luca Pacioli"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who painted \"The Starry Night\"?",
+                            "options": [
+                                "Edvard Munch",
+                                "Claude Monet",
+                                "Vincent van Gogh",
+                                "Pablo Picasso"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which one of these colors are not featured in Mondrian's Broadway Boogie-Woogie?",
+                            "options": [
+                                "Blue",
+                                "Yellow",
+                                "Green",
+                                "Red"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What five letter word is the motto of the IBM Computer company?",
+                            "options": [
+                                "Logic",
+                                "Think",
+                                "Pixel",
+                                "Click"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "How fast is USB 3.1 Gen 2 theoretically?",
+                            "options": [
+                                "1 Gb/s",
+                                "10 Gb/s",
+                                "5 Gb/s",
+                                "8 Gb/s"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "The C programming language was created by this American computer scientist. ",
+                            "options": [
+                                "al-Khwārizmī",
+                                "Willis Ware",
+                                "Tim Berners Lee",
+                                "Dennis Ritchie"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which of the following Arab countries does NOT have a flag containing only Pan-Arab colours?",
+                            "options": [
+                                "Jordan",
+                                "Kuwait",
+                                "United Arab Emirates",
+                                "Qatar"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the name of New Zealand's indigenous people?",
+                            "options": [
+                                "Samoans",
+                                "Vikings",
+                                "Maori",
+                                "Polynesians"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Where is the \"Sonoran Desert\" located?",
+                            "options": [
+                                "South America",
+                                "Asia",
+                                "Africa",
+                                "North America"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-18",
+            "categories": [
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Who performed the hit single 'Call Me' for the 1980 film 'American Gigolo'?",
+                            "options": [
+                                "Janet Jackson",
+                                "Madonna",
+                                "Blondie",
+                                "Tina Turner"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The letters in the name of the band \"TWRP\" stand for what?",
+                            "options": [
+                                "Tupperware Remix Party",
+                                "Taiwan Roleplay",
+                                "Team Wild and the Radio Pirates",
+                                "Totally Wicked Robot Performers"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Swedish DJ Tim Bergling, who produced songs such as \"Levels\" and \"Wake Me Up\", is better known under what alias?",
+                            "options": [
+                                "deadmau5",
+                                "Avicii",
+                                "Alesso",
+                                "Skrillex"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What is the name for a male bee that comes from an unfertilized egg?",
+                            "options": [
+                                "Drone",
+                                "Worker",
+                                "Male",
+                                "Soldier"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the fastest animal?",
+                            "options": [
+                                "Golden Eagle",
+                                "Horsefly",
+                                "Peregrine Falcon",
+                                "Cheetah"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of these species is not extinct?",
+                            "options": [
+                                "Japanese sea lion",
+                                "Saudi gazelle",
+                                "Komodo dragon",
+                                "Tasmanian tiger"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Which of these teams has Jaromir Jagr not played for?",
+                            "options": [
+                                "New Jersey Devils",
+                                "Dallas Stars",
+                                "Calgary Flames",
+                                "New York Islanders"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "This Canadian television sportscaster is known for his \"Hockey Night in Canada\" role, a commentary show during hockey games.",
+                            "options": [
+                                "Don Cherry",
+                                "Donald Sutherland",
+                                "Don Taylor ",
+                                "Don McKellar"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who won the UEFA Champions League in 2016?",
+                            "options": [
+                                "Atletico Madrid",
+                                "FC Bayern Munich",
+                                "Manchester City F.C.",
+                                "Real Madrid C.F."
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-19",
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "How old was Muhammad Ali when he died?",
+                            "options": [
+                                "56",
+                                "61",
+                                "74",
+                                "He's still alive"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What does film maker Dan Bell typically focus his films on?",
+                            "options": [
+                                "Historic Landmarks",
+                                "Action Films",
+                                "Abandoned Buildings and Dead Malls",
+                                "Documentaries "
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What year did radio icon Howard Stern start a job at radio station WNBC?",
+                            "options": [
+                                "1995",
+                                "1984",
+                                "1982",
+                                "1985"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In which year did the orignal Sims game release?",
+                            "options": [
+                                "2001",
+                                "1998",
+                                "1999",
+                                "2000"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who is the villain company in \"Stardew Valley\"?",
+                            "options": [
+                                "Joja Co ",
+                                "Ronin",
+                                "Empire",
+                                "Robotnik Industry's "
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In the game Minecraft, how many iron ingots are required to make an iron golem?",
+                            "options": [
+                                "40",
+                                "32",
+                                "46",
+                                "36"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What Latin phrase roughly translates to \"seize the day\"?",
+                            "options": [
+                                "Sic semper tyrannis",
+                                "Memento mori",
+                                "Plus ultra",
+                                "Carpe diem"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which mountain has the highest peak in Australia?",
+                            "options": [
+                                "Mount Zeil, Northern Territory",
+                                "Mount Bartle Frere, Queensland",
+                                "Mount Kosciuszko, New South Wales",
+                                "Mount Ossa, Tasmania"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which mountain has the highest peak in Africa?",
+                            "options": [
+                                "Mount Kenya, Kenya",
+                                "Mount Stanley, DR Congo/Uganda",
+                                "Mount Speke, Uganda",
+                                "Mount Kilimanjaro, Tanzania"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-20",
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Which WWII tank ace is credited with having destroyed the most tanks?",
+                            "options": [
+                                "Kurt Knispel",
+                                "Otto Carius",
+                                "Walter Kniep",
+                                "Michael Wittmann"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which German field marshal was known as the `Desert Fox`?",
+                            "options": [
+                                "Wolfram Freiherr von Richthofen",
+                                "Wilhelm List",
+                                "Ernst Busch",
+                                "Erwin Rommel"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In the War of the Pacific (1879 - 1883), Bolivia lost its access to the Pacific Ocean after being defeated by which South American country?",
+                            "options": [
+                                "Brazil",
+                                "Peru",
+                                "Argentina",
+                                "Chile"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "On the periodic table of elements, what is the symbol for Tin?",
+                            "options": [
+                                "Na",
+                                "Ni",
+                                "Sn",
+                                "Ti"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of the following bones is not in the leg?",
+                            "options": [
+                                "Radius",
+                                "Patella",
+                                "Tibia",
+                                "Fibula "
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these bones is hardest to break?",
+                            "options": [
+                                "Cranium",
+                                "Humerus",
+                                "Tibia",
+                                "Femur"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Who painted the painting \"Nighthawks\"?",
+                            "options": [
+                                "Salvador Dali",
+                                "Edward Hopper",
+                                "Johannes Vermeer",
+                                "Vincent van Gogh"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which one of these paintings is not by Caspar David Friedrich?",
+                            "options": [
+                                "The Monk by the Sea",
+                                "Wanderer above the Sea of Fog",
+                                "The Black Sea",
+                                "The Sea of Ice"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the world's oldest known piece of fiction?",
+                            "options": [
+                                "Code of Hammurabi",
+                                "Epic of Gilgamesh",
+                                "Rosetta Stone",
+                                "Papyrus of Ani"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-21",
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the smallest country in the world?",
+                            "options": [
+                                "Malta",
+                                "Monaco",
+                                "Vatican City",
+                                "Maldives"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Guyana is in which continent?",
+                            "options": [
+                                "Asia",
+                                "North America",
+                                "Africa",
+                                "South America"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In which ocean is the Réunion island?",
+                            "options": [
+                                "North Pacific Ocean",
+                                "South Pacific Ocean",
+                                "Indian Ocean",
+                                "Atlantic Ocean"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Which of these television shows makes everyone look under their chair?",
+                            "options": [
+                                "Larry Rubert",
+                                "Saturday Night Live",
+                                "Jimmy Fallon",
+                                "Oprah"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "From what show is the character \"James Doakes\"? ",
+                            "options": [
+                                "Boardwalk Empire",
+                                "The Walking Dead",
+                                "Dexter",
+                                "Marvel's Daredevil"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Game of Thrones, what is Littlefinger's real name?",
+                            "options": [
+                                "Lancel Lannister",
+                                "Petyr Baelish",
+                                "Torrhen Karstark",
+                                "Podrick Payne"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "The dish Fugu, is made from what family of fish?",
+                            "options": [
+                                "Salmon",
+                                "Mackerel",
+                                "Pufferfish",
+                                "Bass"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of a rabbit's abode?",
+                            "options": [
+                                "Dray",
+                                "Nest",
+                                "Den",
+                                "Burrow"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What color is a Steller's Jay?",
+                            "options": [
+                                "blue and grey",
+                                "grey and black",
+                                "blue and white",
+                                "blue and black"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-22",
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Nikki Diamond portrayed which Gladiator in the 1992 TV show \"Gladiators\"?",
+                            "options": [
+                                "Scorpio",
+                                "Jet",
+                                "Nightshade",
+                                "Falcon"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who out of these actresses is the youngest?",
+                            "options": [
+                                "Bonnie Wright",
+                                "Ariel Winter",
+                                "Kiernan Shipka",
+                                "Emma Watson"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "By which name is Ramon Estevez better known as?",
+                            "options": [
+                                "Martin Sheen",
+                                "Emilio Estevez",
+                                "Charlie Sheen",
+                                "Ramon Sheen"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What are the three starter Pokemon available in Pokemon Black and White?",
+                            "options": [
+                                "Chespin, Tepig, Froakie",
+                                "Snivy, Fennekin, Froakie",
+                                "Chespin, Fennekin, Oshawott",
+                                "Snivy, Tepig, Oshawott"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which country, not including Japan, has the most people of Japanese descent?",
+                            "options": [
+                                "Brazil",
+                                "United States of America",
+                                "China",
+                                "South Korea"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The Canadian $1 coin is colloquially known as a what?",
+                            "options": [
+                                "Foolie",
+                                "Loonie",
+                                "Moodie",
+                                "Boolie"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "What animal did Queen Pasipahe sleep with before she gave birth to the Minotaur in Greek Mythology?",
+                            "options": [
+                                "Horse",
+                                "Bull",
+                                "Pig",
+                                "Ox"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "A minotaur is half human half what?",
+                            "options": [
+                                "Cow",
+                                "Horse",
+                                "Eagle",
+                                "Bull"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of the following is not one of the Greek Fates?",
+                            "options": [
+                                "Atropos",
+                                "Lachesis",
+                                "Clotho",
+                                "Narcissus"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
