@@ -14014,6 +14014,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-07-23",
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "The likeness of which president is featured on the rare $2 bill of USA currency?",
+                            "options": [
+                                "John Quincy Adams",
+                                "Thomas Jefferson",
+                                "Martin Van Buren",
+                                "Ulysses Grant"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is a dead mall?",
+                            "options": [
+                                "A mall with no stores",
+                                "A mall after business hours",
+                                "A mall with high vacancy rates or low consumer foot traffic",
+                                "A mall that has been condemed"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How would one say goodbye in Spanish?",
+                            "options": [
+                                "Salir",
+                                "Au Revoir",
+                                "Adiós",
+                                " Hola"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Which game did \"Sonic The Hedgehog\" make his first appearance in?",
+                            "options": [
+                                "Super Mario 64",
+                                "Sonic The Hedgehog",
+                                "Rad Mobile",
+                                "Mega Man"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "League of Legends, DOTA 2, Smite and Heroes of the Storm are all part of which game genre?",
+                            "options": [
+                                "Role Playing Game (RPG)",
+                                "First Person Shooter (FPS)",
+                                "Multiplayer Online Battle Arena (MOBA)",
+                                "Real Time Strategy (RTS)"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who's the Captain of the S.T.A.R.S. Bravo Team in Resident Evil 1?",
+                            "options": [
+                                "Albert Wesker",
+                                "Rebecca Chambers",
+                                "Enrico Marini",
+                                "Richard Aiken"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which of these artists has NOT been a member of dancehall group Major Lazer?",
+                            "options": [
+                                "Skrillex",
+                                "Jillionaire",
+                                "Walshy Fire",
+                                "Diplo"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which member of the British pop group \"The Spice Girls\" was known as Ginger Spice?",
+                            "options": [
+                                "Geri Halliwell",
+                                "Victoria Beckham",
+                                "Emma Bunton",
+                                "Melanie Brown"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "\"Make You Feel My Love\" was originally written and performed by which singer-songwriter?",
+                            "options": [
+                                "Adele",
+                                "Bob Dylan",
+                                "Billy Joel",
+                                "Elvis"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-24",
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "The historical city Timbuktu is located in which West African country?",
+                            "options": [
+                                "Senegal",
+                                "Niger",
+                                "Mali",
+                                "Burkina Faso"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the highest mountain in the world?",
+                            "options": [
+                                "Mt. Everest",
+                                "Mount Godwin Austen",
+                                "Kangchenjunga",
+                                "Annapurna"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What European country is not a part of the EU?",
+                            "options": [
+                                "Norway",
+                                "Lithuania",
+                                "Ireland",
+                                "Czechia"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What does LTS stand for in the software market?",
+                            "options": [
+                                "Long Taco Service",
+                                "Ludicrous Transfer Speed",
+                                "Ludicrous Turbo Speed",
+                                "Long Term Support"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of the following is a personal computer made by the Japanese company Fujitsu?",
+                            "options": [
+                                "MSX",
+                                "PC-9801",
+                                "Xmillennium ",
+                                "FM-7"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "On which computer hardware device is the BIOS chip located?",
+                            "options": [
+                                "Graphics Processing Unit",
+                                "Hard Disk Drive",
+                                "Central Processing Unit",
+                                "Motherboard"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Which of these films is NOT set in Los Angeles?",
+                            "options": [
+                                "Blade Runner",
+                                "The Terminator",
+                                "Predator 2",
+                                "RoboCop"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who directed the movies \"Pulp Fiction\", \"Reservoir Dogs\" and \"Django Unchained\"?",
+                            "options": [
+                                "James Cameron",
+                                "Martin Scorcese",
+                                "Quentin Tarantino",
+                                "Steven Spielberg"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was the title of the first Bond movie, released in 1962?",
+                            "options": [
+                                "From Russia with Love",
+                                "Dr. No",
+                                "Goldfinger",
+                                "Thunderball"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-25",
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Where was Abraham Lincoln when he was assassinated by John Wilkes Booth in 1865?",
+                            "options": [
+                                "In bed",
+                                "At the theatre",
+                                "On a boat",
+                                "On his horse"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In what year did the Great Northern War, between Russia and Sweden, end?",
+                            "options": [
+                                "1726",
+                                "1724",
+                                "1727",
+                                "1721"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who was the first ruler of Haiti after the country had gained its independence?",
+                            "options": [
+                                "Jean-Jacques Dessalines",
+                                "Henri Christophe",
+                                "Toussaint Louverture",
+                                "Alexandre Petion"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Which show is known for the songs \"You are a Pirate\", \"Cooking by the Book\" and \"We Are Number One\"?",
+                            "options": [
+                                "LazyTown",
+                                "Tom and Jerry",
+                                "Sofia the First",
+                                "DuckTales"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "How long was Ken Jennings' win streak on Jeopardy?",
+                            "options": [
+                                "49",
+                                "62",
+                                "74",
+                                "88"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the Doctor Who universe, how many times can a time lord normally regenerate?",
+                            "options": [
+                                "11",
+                                "15",
+                                "12",
+                                "13"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Who is \"James Rolfe\" better known as?",
+                            "options": [
+                                "PeanutButterGamer",
+                                "The Angry Video Game Nerd",
+                                "TotalBiscuit",
+                                "PewDiePie"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of these celebrities was not a member of the Jackson 5?",
+                            "options": [
+                                "Marlon Jackson",
+                                "Jermaine Jackson",
+                                "Tito Jackson",
+                                "Bo Jackson"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is generally considered to be William Shakespeare's birth date?",
+                            "options": [
+                                "September 29th, 1699",
+                                "December 1st, 1750",
+                                "April 23rd, 1564",
+                                "July 4th, 1409"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-26",
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Who is the main villain of the Crash Bandicoot series?",
+                            "options": [
+                                "Sir Cartex",
+                                "Dr. Evo-Cortex",
+                                "Dr. Cortox",
+                                "Dr. Neo Cortex"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In which series of games do you collect souls to empower you and buy weaponry and armor with?",
+                            "options": [
+                                "The Legend of Zelda",
+                                "Final Fantasy ",
+                                "Souls ",
+                                "Monster Hunter"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Excluding their instructor, how many members of Class VII are there in the game \"Legend of Heroes: Trails of Cold Steel\"?",
+                            "options": [
+                                "10",
+                                "9",
+                                "3",
+                                "6"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "In Greek Mythology, who killed Achilles?",
+                            "options": [
+                                "Helen",
+                                "Hector",
+                                "Pericles",
+                                "Paris"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "A minotaur is half human half what?",
+                            "options": [
+                                "Bull",
+                                "Cow",
+                                "Horse",
+                                "Eagle"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these Roman gods doesn't have a counterpart in Greek mythology?",
+                            "options": [
+                                "Mars",
+                                "Vulcan",
+                                "Janus",
+                                "Juno"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "What were Marcel Duchamp's readymades?",
+                            "options": [
+                                "a group of identical steel boxes jutting from the wall ",
+                                "utilitarian objects elevated to the status of art",
+                                "paintings with a barely visible outlined square",
+                                "a series focused on color and light as opposed to line and shape"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Who sculpted the statue of David?",
+                            "options": [
+                                "Donatello",
+                                "Michelangelo",
+                                "Auguste Rodin",
+                                "Gian Lorenzo Bernini"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which painting was not made by Vincent Van Gogh?",
+                            "options": [
+                                "Starry Night",
+                                "Bedroom In Arles",
+                                "The Ninth Wave",
+                                "Café Terrace at Night"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-27",
+            "categories": [
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which of these artists do NOT originate from France?",
+                            "options": [
+                                "Air",
+                                "Justice",
+                                "The Chemical Brothers",
+                                "Daft Punk"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "When was the 3rd album \"Notes from the Underground\" of the band \"Hollywood Undead\" released?",
+                            "options": [
+                                "2014",
+                                "2013",
+                                "2011",
+                                "2009"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the first track on Kanye West's 808s & Heartbreak?",
+                            "options": [
+                                "Heartless",
+                                "Welcome to Heartbreak",
+                                "Street Lights",
+                                "Say You Will"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "How many legs do butterflies have?",
+                            "options": [
+                                "4",
+                                "6",
+                                "2",
+                                "0"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What does \"hippopotamus\" mean and in what langauge?",
+                            "options": [
+                                "Fat Pig (Greek)",
+                                "River Horse (Latin)",
+                                "River Horse (Greek)",
+                                "Fat Pig (Latin)"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which dog breed is named after a region in Croatia",
+                            "options": [
+                                "Dalmatian",
+                                "Pekingnese",
+                                "Chihuahua ",
+                                "Pomeranian"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the name of the peninsula containing Spain and Portugal?",
+                            "options": [
+                                "Scandinavian Peninsula",
+                                "European Peninsula",
+                                "Iberian Peninsula",
+                                "Peloponnesian Peninsula"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "All of the following are classified as Finno-Ugric languages EXCEPT:",
+                            "options": [
+                                "Finnish",
+                                "Hungarian",
+                                "Estonian",
+                                "Samoyedic"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "The country of Belize borders which country?",
+                            "options": [
+                                "Laos",
+                                "Guatemala",
+                                "Perú",
+                                "Kenya"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-28",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "What is the highest belt you can get in Taekwondo?",
+                            "options": [
+                                "White",
+                                "Red",
+                                "Black",
+                                "Green"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The 1988 Formula 1 season had McLaren win all but one race, what race did they not win?",
+                            "options": [
+                                "Monaco Grand Prix",
+                                "Italian Grand Prix",
+                                "Brazilian Grand Prix",
+                                "Japanese Grand Prix"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which two teams played in Super Bowl XLII?",
+                            "options": [
+                                "The Seattle Seahawks & The Denver Broncos",
+                                "The New York Giants & The New England Patriots",
+                                "The Green Bay Packers & The Pittsburgh Steelers",
+                                "The Philadelphia Eagles & The New England Patriots"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Who plays the character of Dennis Reynolds on It's Always Sunny in Philadelphia?",
+                            "options": [
+                                "Danny DeVito",
+                                "Glenn Howerton",
+                                "Rob McElhenney",
+                                "Charlie Day"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In the Black Mirror episode \"Bandersnatch\", PAC-MAN stands for:",
+                            "options": [
+                                "Program And Control Man",
+                                "Physics & Astronomy Classification Man",
+                                "Political Action Committee Man",
+                                "Postgraduate Aplications Centre Man"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which character was played by Dustin Diamond in the sitcom 'Saved by the Bell'?",
+                            "options": [
+                                "Screech",
+                                "Zack",
+                                "Mr. Belding",
+                                "A.C. Slater"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Who directed Marvel's Avengers Endgame?",
+                            "options": [
+                                "Kevin Feige",
+                                "Zack Synder",
+                                "Josh Whedon",
+                                "The Russo Brothers"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": " In what movie does Eddie Murphy swap identities with Dan Aykroyd?",
+                            "options": [
+                                "Coming to America",
+                                "Trading Places",
+                                "Ghostbusters",
+                                "The Blues Brothers"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What does TIE stand for in reference to the TIE Fighter in \"Star Wars\"?",
+                            "options": [
+                                "Twin Ion Engine",
+                                "Twin Inception Engine",
+                                "Twin Intercepter Engine",
+                                "Twin Iron Engine"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-29",
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Which of his six wives was Henry VIII married to the longest?",
+                            "options": [
+                                "Catherine of Aragon",
+                                "Catherine Parr",
+                                "Anne Boleyn",
+                                "Jane Seymour"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What were the first states to break away from Yugoslavia?",
+                            "options": [
+                                "Slovenia, Croatia",
+                                "Macedonia, Montenegro",
+                                "Slovenia, Macedonia",
+                                "Montenegro, Slovenia"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What number does the Roman numeral \"D\" stand for?",
+                            "options": [
+                                "500",
+                                "100",
+                                "50",
+                                "1000"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Who is the main character in the video game \"Just Cause 3\"?",
+                            "options": [
+                                "Mario Frigo",
+                                "Rico Rodriguez",
+                                "Tom Sheldon",
+                                "Marcus Holloway"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In \"Kingdom Hearts\", what mission are Donald and Goofy assigned by King Mickey?",
+                            "options": [
+                                "To find the Key bearer and kill him!",
+                                "To find the Key bearer and stick with him!",
+                                "To find the Key bearer and report back!",
+                                "To find the Key bearer and steal the key!"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In the original Spyro game who is the first villain?",
+                            "options": [
+                                "Ripto",
+                                "Cynder",
+                                "Sorceress",
+                                "Gnasty Gnorc"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "What is the name of the first human being in Norse mythology?",
+                            "options": [
+                                "Asger",
+                                "Asmund",
+                                "Ask",
+                                "Ake"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who is the God Loki's son? ",
+                            "options": [
+                                "Odin",
+                                "Hel",
+                                "Fenrir ",
+                                "Sigyn"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "An Ankh is the Egyptian Hieroglyph for what?",
+                            "options": [
+                                "Love",
+                                "Hatred",
+                                "Poison",
+                                "Life"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
