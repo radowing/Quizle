@@ -14805,6 +14805,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-07-30",
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "What name did Tom Hanks give to his volleyball companion in the film `Cast Away`?",
+                            "options": [
+                                "Friday",
+                                "Wilson",
+                                "Jones",
+                                "Billy"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which actor and martial artist starred as Colonel Guile in the 1994 action film adaptation of Street Fighter?",
+                            "options": [
+                                "Steven Seagal",
+                                "Scott Adkins",
+                                "Chuck Norris",
+                                "Jean-Claude Van Damme"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What was the name of the protagonist in the movie Commando (1985)?",
+                            "options": [
+                                "Ben Richards",
+                                "Douglas Quaid",
+                                "John Matrix",
+                                "Harry Tasker"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "In which country is the city of Rio de Janeiro?",
+                            "options": [
+                                "Venezuela",
+                                "Brazil",
+                                "Chile",
+                                "Peru"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In which Indian city can the Taj Mahal be found?",
+                            "options": [
+                                "Mumbai",
+                                "Thane",
+                                "Faridabad",
+                                "Agra"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "The land of Gotland is located in which European country?",
+                            "options": [
+                                "Norway",
+                                "Germany",
+                                "Sweden",
+                                "Denmark"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which of these is not an Ed Sheeran album?",
+                            "options": [
+                                "X",
+                                "÷",
+                                "-",
+                                "+"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What animal is featured on the cover of English electronic music group The Prodigy's album, \"The Fat of the Land\"?",
+                            "options": [
+                                "Fox",
+                                "Tiger",
+                                "Crab",
+                                "Elephant"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which song made by MAN WITH A MISSION was used as the opening for the anime \"Log Horizon\"?",
+                            "options": [
+                                "\"Database\"",
+                                "\"Raise Your Flag\"",
+                                "\"Dead End in Tokyo\"",
+                                "\"Out of Control\""
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-07-31",
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Which of the following buildings is example of a structure primarily built in the Art Deco architectural style?",
+                            "options": [
+                                "Niagara Mohawk Building",
+                                "Westendstrasse 1",
+                                "Taipei 101",
+                                "One Detroit Center"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What did the Spanish autonomous community of Catalonia ban in 2010, that took effect in 2012?",
+                            "options": [
+                                "Flamenco",
+                                "Mariachi",
+                                "Bullfighting",
+                                "Fiestas"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The lesser-known continuation of the saying \"Curiosity killed the cat...\" is:",
+                            "options": [
+                                "\"...which taught it not to do that.\"",
+                                "\"...but satisfaction brought it back.\"",
+                                "\"...but death by the truth is better than ignorance.\"",
+                                "\"...and the silent mouse remained thereat.\""
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "According to the International System of Units, how many bytes are in a kilobyte of RAM?",
+                            "options": [
+                                "1024",
+                                "512",
+                                "1000",
+                                "500"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "All of the following programs are classified as raster graphics editors EXCEPT:",
+                            "options": [
+                                "Adobe Photoshop",
+                                "GIMP",
+                                "Inkscape",
+                                "Paint.NET"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was the name of the image that features as the default background wallpaper for Windows XP?",
+                            "options": [
+                                "Red moon desert",
+                                "Azul",
+                                "Tulips",
+                                "Bliss"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the elemental symbol for mercury?",
+                            "options": [
+                                "Mc",
+                                "Hg",
+                                "Hy",
+                                "Me"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In Psychology, which need appears highest in the \"Maslow's hierarchy of needs\" pyramid?",
+                            "options": [
+                                "Esteem",
+                                "Physiological",
+                                "Love",
+                                "Safety"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the hottest planet in the solar system",
+                            "options": [
+                                "Jupiter",
+                                "Venus",
+                                "Mercury ",
+                                "Mars"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-01",
+            "categories": [
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Snakes and lizards are known to flick their tongue, this behavior is to?",
+                            "options": [
+                                "Threaten other species",
+                                "Attract female mates",
+                                "Taste the sweet air",
+                                "Capture scent particles"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the collective noun for bears?",
+                            "options": [
+                                "Husk",
+                                "Drove",
+                                "Tribe",
+                                "Sloth"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What dog breed is one of the oldest breeds of dog and has flourished since before 400 BCE.",
+                            "options": [
+                                "Chihuahua",
+                                "Bulldogs",
+                                "Pugs",
+                                "Boxers"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "What is the world's oldest known piece of fiction?",
+                            "options": [
+                                "Rosetta Stone",
+                                "Epic of Gilgamesh",
+                                "Papyrus of Ani",
+                                "Code of Hammurabi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which Van Gogh painting depicts the view from his asylum in Saint-Rémy-de-Provence in southern France?",
+                            "options": [
+                                "The Starry Night",
+                                "The Church at Auvers",
+                                "Wheatfields with Crows",
+                                "The Sower with Setting Sun"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which painting was not made by Vincent Van Gogh?",
+                            "options": [
+                                "Café Terrace at Night",
+                                "Bedroom In Arles",
+                                "Starry Night",
+                                "The Ninth Wave"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Which figure from Greek mythology traveled to the underworld to return his wife Eurydice to the land of the living?",
+                            "options": [
+                                "Hercules",
+                                "Daedalus",
+                                "Orpheus",
+                                "Perseus"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "According to the Egyptian Myth of Osiris, who murdered Osiris?",
+                            "options": [
+                                "Anhur",
+                                "Ra",
+                                "Set",
+                                "Horus"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which greek god/goddess tossed a golden apple with the words \"for the fairest\" into the middle of the feast of the gods?",
+                            "options": [
+                                "Hades",
+                                "Artemis",
+                                "Eris",
+                                "Ares"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-02",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Which country hosted the 2018 FIFA World Cup?",
+                            "options": [
+                                "Germany",
+                                "Russia",
+                                "United States",
+                                "Saudi Arabia"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In the 2014 FIFA World Cup, what was the final score in the match Brazil - Germany?",
+                            "options": [
+                                "1-5",
+                                "2-6",
+                                "1-6",
+                                "1-7"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Edson Arantes do Nascimento is the full name of which legendary football player?",
+                            "options": [
+                                "Ronaldinho",
+                                "Zico",
+                                "Romário",
+                                "Pelé"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Which weapon that was cut from the game \"Half Life 2\" was going to replace the crowbar?",
+                            "options": [
+                                "Ice Axe",
+                                "Hunting Knife",
+                                "Fire Axe",
+                                "Wrench"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In the game The World Ends With You, all of these characters act as a game partner with Neku for a week except:",
+                            "options": [
+                                "Beat",
+                                "Joshua",
+                                "Rhyme",
+                                "Shiki"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "\"Rollercoaster Tycoon\" was programmed mostly entirely in...",
+                            "options": [
+                                "C++",
+                                "C",
+                                "ALGOL",
+                                "x86 Assembly"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Who is the lead singer of the band Coldplay?",
+                            "options": [
+                                "Chris Connelly",
+                                "Chris Isaak",
+                                "Chris Wallace",
+                                "Chris Martin"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the frontman's name of the metal band Megadeth?",
+                            "options": [
+                                "Vince Neil",
+                                "James Hetfield",
+                                "Rob Halford",
+                                "Dave Mustaine"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What was the name of singer Frank Ocean's second studio album, which was released on August 20, 2016?",
+                            "options": [
+                                "Black",
+                                "Brunette",
+                                "Burgundy",
+                                "Blonde"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-03",
+            "categories": [
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What does the \"MP\" stand for in MP3?",
+                            "options": [
+                                "Music Player",
+                                "Multi Pass",
+                                "Micro Point",
+                                "Moving Picture"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In programming, the ternary operator is mostly defined with what symbol(s)?",
+                            "options": [
+                                "??",
+                                "?:",
+                                "?",
+                                "if then"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What does the term MIME stand for, in regards to computing?",
+                            "options": [
+                                "Multipurpose Interleave Mail Exchange",
+                                "Multipurpose Internet Mail Extensions",
+                                "Mail Interleave Method Exchange",
+                                "Mail Internet Mail Exchange"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Which company has exclusive rights to air episodes of the \"The Grand Tour\"?",
+                            "options": [
+                                "CCTV",
+                                "BBC",
+                                "Amazon",
+                                "Netflix"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "On the show \"Rick and Morty\", in episode \"Total Rickall\", who was a parasite?",
+                            "options": [
+                                "Pencilvester",
+                                "Beth Smith",
+                                "Summer Smith",
+                                "Mr. Poopy Butthole"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "How many seasons did the TV show \"Donkey Kong Country\" last?",
+                            "options": [
+                                "1",
+                                "4",
+                                "2",
+                                "5"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Which one of these countries was NOT in the Central Powers during WWI?",
+                            "options": [
+                                "Spain",
+                                "Germany",
+                                "Turkey",
+                                "Austria-Hungary"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Pol Pot was the former dictator of which country?",
+                            "options": [
+                                "Vietnam",
+                                "North Korea",
+                                "Laos",
+                                "Cambodia"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What war did George Orwell famously volunteer for and nearly died in?",
+                            "options": [
+                                "World War I",
+                                "World War II",
+                                "Spanish Civil War",
+                                "Russian Civil War"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-04",
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "In the 1992 film \"Army of Darkness\", what name does Ash give to his double-barreled shotgun?",
+                            "options": [
+                                "Bloomstick",
+                                "Boomstick",
+                                "2-Pump Chump",
+                                "Blastbranch"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What year did the movie \"Napoleon Dynamite\" come out?",
+                            "options": [
+                                "2003",
+                                "2005",
+                                "2004",
+                                "2002"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was the first James Bond film?",
+                            "options": [
+                                "Goldfinger",
+                                "From Russia With Love",
+                                "Thunderball",
+                                "Dr. No"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What is the scientific name for modern day humans?",
+                            "options": [
+                                "Homo Sapiens",
+                                "Homo Ergaster",
+                                "Homo Erectus",
+                                "Homo Neanderthalensis"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the fastest  land animal?",
+                            "options": [
+                                "Pronghorn Antelope",
+                                "Thomson’s Gazelle",
+                                "Cheetah",
+                                "Lion"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What type of animal is a natterjack?",
+                            "options": [
+                                "Toad",
+                                "Insect",
+                                "Fish",
+                                "Bird"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "The body of the Egyptian Sphinx was based on which animal?",
+                            "options": [
+                                "Dog",
+                                "Lion",
+                                "Bull",
+                                "Horse"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the state capital of South Dakota?",
+                            "options": [
+                                "Watertown",
+                                "Pierre",
+                                "Rapid City",
+                                "Sioux Falls"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of these places is a location in Cornwall?",
+                            "options": [
+                                "Lisbon",
+                                "Madrid",
+                                "Alicante",
+                                "Barcelona"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-05",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Who is regarded as the best Romanian footballer of all time?",
+                            "options": [
+                                "Gheorghe Popescu",
+                                "Gheorghe Hagi",
+                                "Nicolae Dobrin",
+                                "Cristian Chivu"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What year did the New Orleans Saints win the Super Bowl?",
+                            "options": [
+                                "2008",
+                                "2009",
+                                "2010",
+                                "2011"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "When was the first official international game played?",
+                            "options": [
+                                "1863",
+                                "1865",
+                                "1872",
+                                "1880"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In \"Overwatch\", what is the name of Mercy's \"ultimate ability\"?",
+                            "options": [
+                                "Earthshatter",
+                                "Molten Core",
+                                "Rocket Barrage",
+                                "Valkyrie"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the protagonist's title given by the demons in DOOM (2016)?",
+                            "options": [
+                                "Doom Slayer",
+                                "Doom Reaper",
+                                "Doom Guy",
+                                "Doom Marine"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who is the creator of Touhou project?",
+                            "options": [
+                                "Zun",
+                                "Tasofro",
+                                "Twilight Frontier",
+                                "Jun"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Who was the guitarist in the band \"The Doors\"?",
+                            "options": [
+                                "Jimi Hendrix",
+                                "Robby Krieger",
+                                "John Densmore",
+                                "Eric Clapton"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which musical group won the Brit Awards in 1985, with George Michael as a member?",
+                            "options": [
+                                "Frankie Goes to Hollywood",
+                                "U2",
+                                "Culture Club",
+                                "Wham!"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the name of the 2016 studio album by the French electronic music duo Justice?",
+                            "options": [
+                                "Woman",
+                                "Pleasure",
+                                "Randy",
+                                "Safe and Sound"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
