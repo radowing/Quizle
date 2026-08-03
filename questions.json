@@ -15596,6 +15596,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-08-06",
+            "categories": [
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Who co-founded the YouTube Let's Play channel \"Game Grumps\" alongside Newgrounds animator Egoraptor?",
+                            "options": [
+                                "Tobuscus",
+                                "Markiplier",
+                                "JonTron",
+                                "Pewdiepie"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of the main antagonists in Battlestar Galactica?",
+                            "options": [
+                                "The Collective",
+                                "The Cylons",
+                                "The Federation",
+                                "The Rebels"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In the comedy series \"Trailer Park Boys\", which of the following characters takes care of stray cats?",
+                            "options": [
+                                "Randy",
+                                "Bubbles",
+                                "Ricky",
+                                "Julian"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Which country hosted the 2020 Summer Olympics?",
+                            "options": [
+                                "Japan",
+                                "Germany",
+                                "Australia",
+                                "China"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which country won the 2018 FIFA World Cup hosted in Russia?",
+                            "options": [
+                                "Croatia",
+                                "France",
+                                "Belgium",
+                                "England"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which English football club has the nickname 'The Foxes'?",
+                            "options": [
+                                "Northampton Town",
+                                "West Bromwich Albion",
+                                "Bradford City",
+                                "Leicester City"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Who painted \"Swans Reflecting Elephants\", \"Sleep\", and \"The Persistence of Memory\"?",
+                            "options": [
+                                "Vincent van Gogh",
+                                "Jackson Pollock",
+                                "Edgar Degas",
+                                "Salvador Dali"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which artist’s studio was known as 'The Factory'?",
+                            "options": [
+                                "David Hockney",
+                                "Peter Blake",
+                                "Andy Warhol",
+                                "Roy Lichtenstein"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who painted the painting \"Nighthawks\"?",
+                            "options": [
+                                "Johannes Vermeer",
+                                "Salvador Dali",
+                                "Edward Hopper",
+                                "Vincent van Gogh"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-07",
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "In Norse Mythology, what is the name of the symbol commonly referred to as the \"Tree of Life\"?",
+                            "options": [
+                                "Yggdrasil",
+                                "Ymir",
+                                "Tree of the Earth",
+                                "Odin's Roots"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who was the King of Gods in Ancient Greek mythology?",
+                            "options": [
+                                "Hermes",
+                                "Poseidon",
+                                "Apollo",
+                                "Zeus"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "The Hippogriff, not to be confused with the Griffon, is a magical creature with the front half of an eagle, and the back half of what?",
+                            "options": [
+                                "A Lion",
+                                "A Tiger",
+                                "A Horse",
+                                "A Dragon"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Who published the 1998 video game Half-Life?",
+                            "options": [
+                                "EA",
+                                "Sierra On-Line",
+                                "Valve",
+                                "Blizzard"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In Cook, Serve, Delicious!, which food is NOT included in the game?",
+                            "options": [
+                                "Lasagna",
+                                "Hamburger",
+                                "Pie",
+                                "Shish Kabob"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of the main protagonist in \"Xenoblade Chronicles\"?",
+                            "options": [
+                                "Fiora",
+                                "Dunban",
+                                "Shulk",
+                                "Reyn"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the standard atomic weight of a Plutonium nucleus?",
+                            "options": [
+                                "244",
+                                "128",
+                                "481",
+                                "94"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which portion of the Marijuana plant produces the psychoactive substance known as THC?",
+                            "options": [
+                                "Root Ball",
+                                "Female Flower",
+                                "Leaves",
+                                "Male Flower"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "When was the first mammal successfully cloned?",
+                            "options": [
+                                "1996",
+                                "1999",
+                                "1985",
+                                "2009"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-08",
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which of the following former Yugoslavian states is landlocked?",
+                            "options": [
+                                "Bosnia and Herzegovina",
+                                "Serbia",
+                                "Montenegro",
+                                "Croatia"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the largest Muslim country in the world?",
+                            "options": [
+                                "Indonesia",
+                                "Pakistan",
+                                "Iran",
+                                "Saudi Arabia"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "If soccer is called football in England, what is American football called in England?",
+                            "options": [
+                                "Handball",
+                                "Combball",
+                                "Touchdown",
+                                "American football"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "In The Bangles' 'Manic Monday', what time is it already?",
+                            "options": [
+                                "Four o'clock",
+                                "Six o'clock",
+                                "Five o'clock",
+                                "Seven o'clock"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is rapper Drake's real name?",
+                            "options": [
+                                "Aubrey Graham",
+                                "Shaun Carter",
+                                "Dwayne Carter",
+                                "Andre Young"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these is NOT a song by Pegboard Nerds?",
+                            "options": [
+                                "BAMF",
+                                "Swamp Thing",
+                                "WiFi Tears",
+                                "Emoji"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Which is the national animal of India?",
+                            "options": [
+                                "Tiger",
+                                "Horse",
+                                "Lion",
+                                "Camel"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the common term for bovine spongiform encephalopathy (BSE)?",
+                            "options": [
+                                "Milk fever",
+                                "Weil's disease",
+                                "Foot-and-mouth disease",
+                                "Mad Cow disease"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the scientific name of the Common Chimpanzee?",
+                            "options": [
+                                "Panthera leo",
+                                "Gorilla gorilla",
+                                "Pan troglodytes",
+                                "Pan paniscus"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-09",
+            "categories": [
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "In \"Hexadecimal\", what color would be displayed from the color code? \"#00FF00\"?",
+                            "options": [
+                                "Green",
+                                "Blue",
+                                "Yellow",
+                                "Red"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "This mobile OS held the largest market share in 2012.",
+                            "options": [
+                                "iOS",
+                                "Android",
+                                "Symbian",
+                                "BlackBerry"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What does the computer software acronym JVM stand for?",
+                            "options": [
+                                "Java Virtual Machine",
+                                "Java Vendor Machine",
+                                "Java Visual Machine",
+                                "Just Virtual Machine"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Who played Batman in the 1997 film \"Batman and Robin\"?",
+                            "options": [
+                                "Val Kilmer",
+                                "Michael Keaton",
+                                "Christian Bale",
+                                "George Clooney"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In the movie Gremlins, after what time of day should you not feed Mogwai?",
+                            "options": [
+                                "Evening",
+                                "Morning",
+                                "Afternoon",
+                                "Midnight"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What historical time period was the center of the Assassin’s Creed movie (2016)?",
+                            "options": [
+                                "French Revolution",
+                                "Spanish Inquisition",
+                                "Victorian England",
+                                "Colonial America"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which Van Gogh painting depicts the view from his asylum in Saint-Rémy-de-Provence in southern France?",
+                            "options": [
+                                "The Sower with Setting Sun",
+                                "Wheatfields with Crows",
+                                "The Church at Auvers",
+                                "The Starry Night"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is a fundamental element of the Gothic style of architecture?",
+                            "options": [
+                                "coffered ceilings",
+                                "internal frescoes",
+                                "pointed arch",
+                                "façades surmounted by a pediment "
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": " What color is produced by mixing black and white?",
+                            "options": [
+                                "White",
+                                "Grey",
+                                "Black",
+                                "Brown"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-10",
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In Star Wars: Republic Commando (2005), what is the name of the squad that you play as?",
+                            "options": [
+                                "Delta Squad",
+                                "Alpha Squad",
+                                "Echo Squad",
+                                "Omega Squad"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these levels does NOT appear in the console/PC versions of the game \"Sonic Generations\"?",
+                            "options": [
+                                "Planet Wisp",
+                                "Sky Sanctuary",
+                                "City Escape",
+                                "Mushroom Hill"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In Divinity: Original Sin 2, who is the earliest companion you can acquire?",
+                            "options": [
+                                "Fane",
+                                "Beast",
+                                "The Red Prince",
+                                "Sebille"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "In what year did Halley's Comet, which will not appear again until the year 2061, previously approach Earth?",
+                            "options": [
+                                "2001",
+                                "1986",
+                                "1909",
+                                "1942"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which country drives on the left side of the road?",
+                            "options": [
+                                "Japan",
+                                "Germany",
+                                "Russia",
+                                "China"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "How many cards are there in a standard deck of playing cards?",
+                            "options": [
+                                "52",
+                                "40",
+                                "64",
+                                "32"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "In the television show \"Lazy Town\", who is the actor of Robbie Rotten?",
+                            "options": [
+                                "Stephen Carl",
+                                "Adam Sandler",
+                                "Magnús Scheving",
+                                "Stefán Stefánsson"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the name of the mad scientist who owns Planet Express in Futurama?",
+                            "options": [
+                                "Ogden Wernstrom",
+                                "Philip J. Fry",
+                                "Hubert J. Farnsworth",
+                                "Rick Sanchez"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What NBC sitcom once saw two of its characters try to pitch NBC on a sitcom about nothing?",
+                            "options": [
+                                "Friends",
+                                "Becker",
+                                "Frasier",
+                                "Seinfeld"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-11",
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Colchester Overpass, otherwise known as \"Bunny Man Bridge\", is located where?",
+                            "options": [
+                                "Fairfax County, Virginia",
+                                "Medford, Oregon",
+                                "Braxton County, Virgina",
+                                "Lemon Grove, California"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which nation claims ownership of Antarctica?",
+                            "options": [
+                                "Australia",
+                                "No one, but there are claims.",
+                                "United States of America",
+                                "United Nations"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the 15th letter of the Greek alphabet?",
+                            "options": [
+                                "Pi (Π)",
+                                "Omicron (Ο)",
+                                "Nu (Ν)",
+                                "Sigma (Σ)"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "In a game of snooker, what colour ball is worth 3 points?",
+                            "options": [
+                                "Yellow",
+                                "Blue",
+                                "Green",
+                                "Brown"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which city did the former NHL team \"The Nordiques\" originiate from?",
+                            "options": [
+                                "New York",
+                                "Montreal",
+                                "Quebec City",
+                                "Houston"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of these jersey numbers has Shaquille O'Neal never worn?",
+                            "options": [
+                                "32",
+                                "35",
+                                "33",
+                                "36"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "What is the name of the wildman that Gilgamesh befriends and goes on adventures with?",
+                            "options": [
+                                "Ishtar",
+                                "Enkidu",
+                                "Inanna",
+                                "Agga"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What mythology did the god \"Apollo\" come from?",
+                            "options": [
+                                "Greek, Roman and Norse",
+                                "Greek and Roman",
+                                "Roman and Spanish",
+                                "Greek and Chinese"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "The Maori hold that which island nation was founded by Kupe, who discovered it under a long white cloud?",
+                            "options": [
+                                "Fiji",
+                                "Vanuatu",
+                                "Hawaii",
+                                "New Zealand"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-12",
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "In 1720, England was in massive debt and became involved in the South Sea Bubble. Who was the main mastermind behind it?",
+                            "options": [
+                                "John Churchill",
+                                "John Blunt",
+                                "Robert Harley",
+                                "Daniel Defoe"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What was the name of the African-American cultural explosion centered in upper Manhattan during the 1920s and 1930s?",
+                            "options": [
+                                "Upper East Renaissance",
+                                "Bed-Stuy Renaissance",
+                                "Harlem Renaissance",
+                                "Inwood Renaissance"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What event marked the start of World War II?",
+                            "options": [
+                                "Invasion of Normandy (1944)",
+                                "Invasion of Russia (1942)",
+                                "Invasion of Poland (1939)",
+                                "Battle of Britain (1940)"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "Which element has the atomic number of 7?",
+                            "options": [
+                                "Hydrogen",
+                                "Oxygen",
+                                "Neon",
+                                "Nitrogen"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which is the longest bone in the human body? ",
+                            "options": [
+                                "Ulna",
+                                "Femur",
+                                "Fibula",
+                                "Scapula"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which part of the body does glaucoma affect?",
+                            "options": [
+                                "Eyes",
+                                "Blood",
+                                "Throat",
+                                "Stomach"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "The Queen song `A Kind Of Magic` is featured in which 1986 film?",
+                            "options": [
+                                "Highlander",
+                                "Labyrinth",
+                                "Howard the Duck",
+                                "Flash Gordon"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which Marvel superhero did Chris Evans play prior to his role as Captain America?",
+                            "options": [
+                                "Iceman",
+                                "Human Torch",
+                                "Cyclops",
+                                "Daredevil"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of the villian in the 2015 Russian-American Sci-Fi Movie \"Hardcore Henry\"?",
+                            "options": [
+                                "Henry",
+                                "Jimmy",
+                                "Estelle",
+                                "Akan"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
