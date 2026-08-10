@@ -16387,6 +16387,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-08-13",
+            "categories": [
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the unit of electrical capacitance?",
+                            "options": [
+                                "Farad",
+                                "Watt",
+                                "Gauss",
+                                "Henry"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who developed the first successful polio vaccine in the 1950s?",
+                            "options": [
+                                "Thomas Weller",
+                                "John F. Enders",
+                                "Jonas Salk",
+                                "Frederick Robbins"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of the following spacecraft never touched the moon?",
+                            "options": [
+                                "SMART-1",
+                                "Mariner 4",
+                                "Apollo 11",
+                                "Luna 2"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the capital of Jamaica?",
+                            "options": [
+                                "Kingston",
+                                "San Juan",
+                                "Bridgetown",
+                                "Port-au-Prince"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the capital of Chile?",
+                            "options": [
+                                "Copiapó",
+                                "Santiago",
+                                "Antofagasta",
+                                "Valparaíso"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Where was the ancient city of Pompeii?",
+                            "options": [
+                                "South America",
+                                "Pompilanus",
+                                "East Africa",
+                                "Italy"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Aubrey Graham is better known as",
+                            "options": [
+                                "2 Chainz",
+                                "Travis Scott",
+                                "Lil Wayne",
+                                "Drake"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "By what name is Carlos Estevez better known? ",
+                            "options": [
+                                "Charlie Sheen",
+                                "Joaquin Phoenix",
+                                "Bruno Mars",
+                                "Ricky Martin"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the real name of \"moot\", founder of the imageboard 4chan?",
+                            "options": [
+                                "Catie Wayne",
+                                "Christopher Poole",
+                                "Mark Zuckerberg",
+                                "Allison Harvard"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-14",
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Which of these actors does NOT appear in the 1998 movie \"Saving Private Ryan\"?",
+                            "options": [
+                                "Vin Diesel",
+                                "Tom Hanks",
+                                "Ralph Fiennes",
+                                "Matt Damon"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In which film does Humphrey Bogart say the famous line, \"Here's looking at you, kid\"?",
+                            "options": [
+                                "The Maltese Falcon",
+                                "The Treasure of the Sierra Madre",
+                                "Casablanca",
+                                "Citizen Kane"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the \"Jurassic Park\" universe, what is the name of the island that contains InGen's Site B?",
+                            "options": [
+                                "Isla Muerta",
+                                "Isla Pena",
+                                "Isla Nublar",
+                                "Isla Sorna"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is the most-visited website out of these options?",
+                            "options": [
+                                "Facebook",
+                                "YouTube",
+                                "Google",
+                                "Wikipedia"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which company did Valve cooperate with in the creation of the Vive?",
+                            "options": [
+                                "HTC",
+                                "Google",
+                                "Razer",
+                                "Oculus"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the name of the popular animatronic singing fish prop, singing such hits such as \"Don't Worry, Be Happy\"?",
+                            "options": [
+                                "Singing Fish",
+                                "Sardeen",
+                                "Big Mouth Billy Bass",
+                                "Big Billy Bass"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "In what year was the video game company Electronic Arts founded?",
+                            "options": [
+                                "1981",
+                                "2005",
+                                "1999",
+                                "1982"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of these countries remained neutral during World War II?",
+                            "options": [
+                                "Switzerland",
+                                "Italy",
+                                "United Kingdom",
+                                "France"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "When did L. L. Zamenhof first publish \"Unua Libro\", the first publication describing his international language Esperanto?",
+                            "options": [
+                                "1915",
+                                "1887",
+                                "1905",
+                                "1897"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-15",
+            "categories": [
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Who was the first Big Brother US winner to win with a perfect game?",
+                            "options": [
+                                "Ian Terry",
+                                "Rachael Reilly",
+                                "Jordan Lloyd",
+                                "Dan Gheesling"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the title of The Allman Brothers Band instrumental used as the theme to the BBC motoring show, 'Top Gear'?",
+                            "options": [
+                                "Jessica",
+                                "Erica",
+                                "Sandra",
+                                "Angela"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the surname of the character Daryl in AMC's show The Walking Dead?",
+                            "options": [
+                                "Dickinson",
+                                "Grimes",
+                                "Dixon",
+                                "Dicketson"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which artist's style was to use small different colored dots to create a picture?",
+                            "options": [
+                                "Henri Rousseau",
+                                "Vincent Van Gogh",
+                                "Georges Seurat",
+                                "Paul Cézanne"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What nationality was the surrealist painter Salvador Dali?",
+                            "options": [
+                                "Portuguese",
+                                "French",
+                                "Italian",
+                                "Spanish"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who painted The Starry Night?",
+                            "options": [
+                                "Vincent van Gogh",
+                                "Pablo Picasso",
+                                "Leonardo da Vinci",
+                                "Michelangelo"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Which greek god/goddess tossed a golden apple with the words \"for the fairest\" into the middle of the feast of the gods?",
+                            "options": [
+                                "Ares",
+                                "Eris",
+                                "Artemis",
+                                "Hades"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of the wildman that Gilgamesh befriends and goes on adventures with?",
+                            "options": [
+                                "Inanna",
+                                "Agga",
+                                "Enkidu",
+                                "Ishtar"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many heads does Cerberus have?",
+                            "options": [
+                                "3",
+                                "1",
+                                "5",
+                                "2"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-16",
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Where was Kanye West born?",
+                            "options": [
+                                "Detroit, Michigan",
+                                "Los Angeles, California",
+                                "Chicago, Illinois",
+                                "Atlanta, Georgia"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Before voicing Pearl in Steven Universe, Deedee Magno Hall was part of which American band?",
+                            "options": [
+                                "The Pussycat Dolls",
+                                "The Weather Girls",
+                                "The Party",
+                                "The Cheetah Girls"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which actress married Michael Douglas in 2000?",
+                            "options": [
+                                "Ruth Jones",
+                                "Pam Ferris",
+                                "Catherine Zeta-Jones",
+                                "Sara Sugarman"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "Which coding language was the #1 programming language in terms of usage on GitHub in 2015?",
+                            "options": [
+                                "Python",
+                                "C#",
+                                "JavaScript",
+                                "PHP"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many values can a single byte represent?",
+                            "options": [
+                                "8",
+                                "1",
+                                "1024",
+                                "256"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is largely considered the precursor to the USB format?",
+                            "options": [
+                                "SVGA",
+                                "FireWire",
+                                "PS/2",
+                                "PCIe"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "About how old is Earth?",
+                            "options": [
+                                "2.5 Billion Years",
+                                "5.5 Billion Years",
+                                "4.5 Billion Years",
+                                "3.5 Billion Years"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many chromosomes are in your body cells?",
+                            "options": [
+                                "22",
+                                "21",
+                                "24",
+                                "23"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Where did the dog breed \"Chihuahua\" originate?",
+                            "options": [
+                                "Mexico",
+                                "France",
+                                "Spain",
+                                "Russia"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-17",
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is on display in the Madame Tussaud's museum in London?",
+                            "options": [
+                                "Vintage cars",
+                                "Designer clothing",
+                                "Unreleased film reels",
+                                "Wax sculptures"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of the following is NOT one of Aesop's fables?",
+                            "options": [
+                                "The Fox and the Grapes",
+                                "The Fox and the Hound",
+                                "The Tortoise and the Hare",
+                                "The Frog and the Ox"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "A statue of Charles Darwin sits in what London museum?",
+                            "options": [
+                                "Tate",
+                                "Natural History Museum",
+                                "British Museum",
+                                "Science Museum"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Which U.S. president took part in the Potsdam Conference, where the Allies reached a peace settlement with Germany?",
+                            "options": [
+                                "Harry S. Truman",
+                                "Dwight D. Eisenhower",
+                                "Franklin D. Roosevelt",
+                                "Herbert Hoover"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of the following African countries was most successful in resisting colonization?",
+                            "options": [
+                                "Namibia",
+                                "Côte d’Ivoire",
+                                "Ethiopia",
+                                "Congo"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In what year did the North American Video Game Crash occur?",
+                            "options": [
+                                "1993",
+                                "1970",
+                                "1983",
+                                "1982"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Which of these actors have NOT played Spiderman in the movies?",
+                            "options": [
+                                "Michael Cera",
+                                "Tom Holland",
+                                "Andrew Garfield",
+                                "Tobey Maguire"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who in Pulp Fiction says \"No, they got the metric system there, they wouldn't know what the f*** a Quarter Pounder is.\"",
+                            "options": [
+                                "Jules Winnfield",
+                                "Jimmie Dimmick",
+                                "Vincent Vega",
+                                "Butch Coolidge"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who played the Cenobite called \"Pinhead\" in the original Hellraiser films?",
+                            "options": [
+                                "Doug Savant",
+                                "Doug Jones",
+                                "Doug Bradley",
+                                "Doug Benson"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-18",
+            "categories": [
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "What were Marcel Duchamp's readymades?",
+                            "options": [
+                                "a series focused on color and light as opposed to line and shape",
+                                "utilitarian objects elevated to the status of art",
+                                "a group of identical steel boxes jutting from the wall ",
+                                "paintings with a barely visible outlined square"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of these are the name of a famous marker brand?",
+                            "options": [
+                                "Marx",
+                                "Cofix",
+                                "Dopix",
+                                "Copic"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is a fundamental element of the Gothic style of architecture?",
+                            "options": [
+                                "internal frescoes",
+                                "pointed arch",
+                                "façades surmounted by a pediment ",
+                                "coffered ceilings"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Who is the main character of \"Metal Gear Solid 3\"?",
+                            "options": [
+                                "Liquid Snake",
+                                "Naked Snake",
+                                "Solid Snake",
+                                "Venom Snake"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In WarioWare: Smooth Moves, which one of these is NOT a Form?",
+                            "options": [
+                                "The Mohawk",
+                                "The Elephant",
+                                "The Hotshot",
+                                "The Discard"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the full name of the protagonist from the SNES game Clock Tower?",
+                            "options": [
+                                "Jennifer Maxwell",
+                                "Jennifer Barrows",
+                                "Jennifer Simpson",
+                                "Jennifer Cartwright"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "This Greek goddess's name was chosen for the dwarf planet responsible for discord on Pluto's classification amongst astronomers.",
+                            "options": [
+                                "Charon",
+                                "Dysnomia",
+                                "Ceres",
+                                "Eris"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Hel was the daughter of which Norse Mythological figure?",
+                            "options": [
+                                "Balder",
+                                "Thor",
+                                "Odin",
+                                "Loki"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the name of the Greek god of peaceful deaths?",
+                            "options": [
+                                "Hades",
+                                "Tartarus",
+                                "Thanatos",
+                                "Moros"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-19",
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "How many countries share a land border with Luxembourg?",
+                            "options": [
+                                "3",
+                                "5",
+                                "4",
+                                "2"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "A lion brandishing a sword is depicted on the national flag of which country?",
+                            "options": [
+                                "Zambia",
+                                "Albania",
+                                "Sri Lanka",
+                                "Moldova"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which Canadian province has Charlottetown as its capital?",
+                            "options": [
+                                "Saskachewan",
+                                "Ontario",
+                                "Northwest Terrirories",
+                                "Prince Edward Island"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What color/colour is a polar bear's skin?",
+                            "options": [
+                                "White",
+                                "Black",
+                                "Pink",
+                                "Green"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "A carnivorous animal eats flesh, what does a nucivorous animal eat?",
+                            "options": [
+                                "Nothing",
+                                "Fruit",
+                                "Seaweed",
+                                "Nuts"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the fastest  land animal?",
+                            "options": [
+                                "Lion",
+                                "Cheetah",
+                                "Thomson’s Gazelle",
+                                "Pronghorn Antelope"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "Which of the following is the male pollen-producing reproductive part of a flower?",
+                            "options": [
+                                "Pistil",
+                                "Stamen",
+                                "Petal",
+                                "Sepal"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What was the name of the first artificial Earth satellite, launched by the Soviet Union in 1957?",
+                            "options": [
+                                "Soyuz 7K-OK",
+                                "Zenit-2",
+                                "Sputnik 1",
+                                "Voskhod 3KV"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Stars consist mainly of hydrogen and which other gas?",
+                            "options": [
+                                "Nitrogen",
+                                "Helium",
+                                "Argon",
+                                "Oxygen"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
