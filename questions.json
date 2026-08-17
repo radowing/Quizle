@@ -17178,6 +17178,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-08-20",
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is Cuba's official, most widely spoken language?",
+                            "options": [
+                                "French",
+                                "Portuguese",
+                                "Italian",
+                                "Spanish"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In what year was McDonald's founded?",
+                            "options": [
+                                "1955",
+                                "1951",
+                                "1964",
+                                "1947"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the Spanish word for \"donkey\"?",
+                            "options": [
+                                "Caballo",
+                                "Burro",
+                                "Toro",
+                                "Perro"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "In Game of Thrones what is the name of Jon Snow's sword?",
+                            "options": [
+                                "Longclaw",
+                                "Oathkeeper",
+                                "Widow's Wail",
+                                "Needle"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What Nickelodeon game show featured a house on the set that the contestants would ransack to find hidden objects?",
+                            "options": [
+                                "Nick Arcade",
+                                "Double Dare",
+                                "Nickelodeon Guts",
+                                "Finders Keepers"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who played the Waitress in the Spam sketch of \"Monty Python's Flying Circus\"?",
+                            "options": [
+                                "Graham Chapman",
+                                "Terry Jones",
+                                "John Cleese",
+                                "Eric Idle"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "In the movie \"Back to the Future,\" what speed does Doc Brown's DeLorean need to reach in order to travel through time?",
+                            "options": [
+                                "100 mph",
+                                "88 mph",
+                                "77 mph",
+                                "70 mph"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Who starred in the film 1973 movie \"Enter The Dragon\"?",
+                            "options": [
+                                "Bruce Lee",
+                                "Jet Li",
+                                "Jackie Chan",
+                                " Yun-Fat Chow"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who plays protagonist Ethan Hunt in the \"Mission: Impossible\" film-series?",
+                            "options": [
+                                "Pierce Brosnan",
+                                "Johnny Depp",
+                                "Sean Connery",
+                                "Tom Cruise"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-21",
+            "categories": [
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the largest animal currently on Earth?",
+                            "options": [
+                                "Blue Whale",
+                                "Colossal Squid",
+                                "Orca",
+                                "Giraffe"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What term is best associated with Sigmund Freud?",
+                            "options": [
+                                "Cognitive-Behavioral Therapy",
+                                "Dialectical Behavior Therapy",
+                                "Theory of Gravity",
+                                "Psychoanalysis"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What does LASER stand for?",
+                            "options": [
+                                "Life antimatter by standing entry of range",
+                                "Lite analysing by stereo ecorazer",
+                                "Light amplification by stimulated emission of radiation",
+                                "Light amplifier by standby energy of radio"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What is known as \"the brain\" of the Computer?",
+                            "options": [
+                                "Motherboard",
+                                "Keyboard",
+                                "Central Processing Unit",
+                                "Graphics Processing Unit"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": ".rs is the top-level domain for what country?",
+                            "options": [
+                                "Rwanda",
+                                "Romania",
+                                "Russia",
+                                "Serbia"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "If you were to code software in this language you'd only be able to type 0's and 1's.",
+                            "options": [
+                                "Python",
+                                "Binary",
+                                "JavaScript",
+                                "C++"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "The longest shared border in the world can be found between which two nations?",
+                            "options": [
+                                "Russia and China",
+                                "Canada and the United States",
+                                "Chile and Argentina",
+                                "India and Pakistan"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What city is the Terracotta Army located in?",
+                            "options": [
+                                "Beijing",
+                                "Hong Kong",
+                                "Shanghai",
+                                "Xi'an"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Harvard University is located in which city?",
+                            "options": [
+                                "Cambridge",
+                                "Washington D.C.",
+                                "New York",
+                                "Providence"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-22",
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "The Nike apparel and footwear brand takes it's name from the Greek goddess of what?",
+                            "options": [
+                                "Strength",
+                                "Victory",
+                                "Courage",
+                                "Honor"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of the following is not one of the Greek Fates?",
+                            "options": [
+                                "Narcissus",
+                                "Lachesis",
+                                "Atropos",
+                                "Clotho"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What weakpoint of Achilles was expoited by the Trojan prince, Paris?",
+                            "options": [
+                                "Back",
+                                "Calf",
+                                "Neck",
+                                "Heel"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "How many strings are there on a cello?",
+                            "options": [
+                                "8",
+                                "5",
+                                "6",
+                                "4"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who is the frontman of the band 30 Seconds to Mars?",
+                            "options": [
+                                "Matthew Bellamy",
+                                "Mike Shinoda",
+                                "Gerard Way",
+                                "Jared Leto"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which Nirvana album had a naked baby on the cover?",
+                            "options": [
+                                "Incesticide",
+                                "Nevermind",
+                                "In Utero",
+                                "Bleach"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "What country joined the EU in 2013?",
+                            "options": [
+                                "Croatia",
+                                "Bulgaria",
+                                "Slovenia",
+                                "Turkey"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What historical event was Tchaikovsky's 1812 Overture referencing?",
+                            "options": [
+                                "The Charge of the Light Brigade (Crimean War)",
+                                "The Napoleonic Wars",
+                                "The American War of 1812",
+                                "The Russian Revolution"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Who was the Confederate general in the American Civil War?",
+                            "options": [
+                                "Robert E. Lee",
+                                "Ulysses S. Grant",
+                                "George B. McClellan",
+                                "George A. Custer"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-23",
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Which of these holidays is NOT usually celebrated in the month of December?",
+                            "options": [
+                                "Thanksgiving",
+                                "Hanukkah",
+                                "Christmas",
+                                "Kwanzaa"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What name represents the letter \"M\" in the NATO phonetic alphabet?",
+                            "options": [
+                                "Mike",
+                                "Matthew",
+                                "Mark",
+                                "Max"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which sign of the zodiac is represented by the Crab?",
+                            "options": [
+                                "Cancer",
+                                "Sagittarius",
+                                "Virgo",
+                                "Libra"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "What is a fundamental element of the Gothic style of architecture?",
+                            "options": [
+                                "coffered ceilings",
+                                "façades surmounted by a pediment ",
+                                "internal frescoes",
+                                "pointed arch"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which artist painted the late 15th century mural 'The Last Supper'?",
+                            "options": [
+                                "Luca Pacioli",
+                                "Piero della Francesca",
+                                "Leonardo da Vinci",
+                                "Paolo Uccello"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who sculpted the statue of David?",
+                            "options": [
+                                "Auguste Rodin",
+                                "Gian Lorenzo Bernini",
+                                "Donatello",
+                                "Michelangelo"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "For what reason would a spotted hyena \"laugh\"?",
+                            "options": [
+                                "Nervousness",
+                                "Exhaustion",
+                                "Excitement",
+                                "Aggression"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which class of animals are newts members of?",
+                            "options": [
+                                "Reptiles",
+                                "Fish",
+                                "Amphibian",
+                                "Mammals"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The dish Fugu, is made from what family of fish?",
+                            "options": [
+                                "Bass",
+                                "Pufferfish",
+                                "Salmon",
+                                "Mackerel"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-24",
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "By what name is Carlos Estevez better known? ",
+                            "options": [
+                                "Ricky Martin",
+                                "Joaquin Phoenix",
+                                "Charlie Sheen",
+                                "Bruno Mars"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "If he was still alive, in what year would Elvis Presley celebrate his 100th birthday?",
+                            "options": [
+                                "2035",
+                                "2045",
+                                "2030",
+                                "2040"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What does film maker Dan Bell typically focus his films on?",
+                            "options": [
+                                "Documentaries ",
+                                "Abandoned Buildings and Dead Malls",
+                                "Historic Landmarks",
+                                "Action Films"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which continent is considered the largest and most populous continent in the world?",
+                            "options": [
+                                "Europe",
+                                "North America",
+                                "Asia",
+                                "Africa"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What event led to Liechenstein adding a crown to its flag?",
+                            "options": [
+                                "Charles VI's decree in 1719",
+                                "The 1936 Olympics",
+                                "Signing of the 1862 Constitution of Liechtenstein",
+                                "Coronation of Prince Johann I Joseph in 1805"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In which English county is the city of Portsmouth?",
+                            "options": [
+                                "Oxfordshire",
+                                "Buckinghamshire",
+                                "Hampshire",
+                                "Surrey"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In which year was League of Legends released?",
+                            "options": [
+                                "2010",
+                                "2009",
+                                "2001",
+                                "2003"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "How do you tame a horse in Minecraft?",
+                            "options": [
+                                "By feeding it Wheat",
+                                "By feeding it Sugar",
+                                "By continually mounting it",
+                                "By petting it"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What name does the little headcrab in \"Half Life 2\" have?",
+                            "options": [
+                                "Jumperr",
+                                "Drett",
+                                "Jerry",
+                                "Lamarr"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-25",
+            "categories": [
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the colour of unoxidized blood?",
+                            "options": [
+                                "Green",
+                                "Red",
+                                "Purple",
+                                "Blue"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is radiation measured in?",
+                            "options": [
+                                "Decibel",
+                                "Kelvin",
+                                "Gray ",
+                                "Watt"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which element has the highest melting point?",
+                            "options": [
+                                "Platinum",
+                                "Tungsten",
+                                "Carbon",
+                                "Osmium"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Who was featured in the song \"Words\" by Feint? ",
+                            "options": [
+                                "Veela",
+                                "Laura Brehm",
+                                "Anna Yvette ",
+                                "Danyka Nadeau"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of Metallica's debut album, released in 1983?",
+                            "options": [
+                                "Master of Puppets",
+                                "Countdown to Extinction",
+                                "...And Justice for All",
+                                "Kill 'Em All"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Pearl Jam was originally named after which sports figure?",
+                            "options": [
+                                "Danger Fourpence",
+                                "Mookie Blaylock",
+                                "Oil Can Boyd",
+                                "Blue Moon Odom"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "The Windows OS was delevoped by which company?",
+                            "options": [
+                                "Apple",
+                                "IBM",
+                                "Nokia",
+                                "Microsoft"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "The series of the Intel HD graphics generation succeeding that of the 5000 and 6000 series (Broadwell) is called:",
+                            "options": [
+                                "HD Graphics 500",
+                                "HD Graphics 7000",
+                                "HD Graphics 600",
+                                "HD Graphics 700 "
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "How many bits make up the significand portion of a single precision floating point number?",
+                            "options": [
+                                "15",
+                                "8",
+                                "23",
+                                "53"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-26",
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Which documentary film maker wrote and starred in the film \"My Scientology Movie\" which first debuted in 2015?",
+                            "options": [
+                                "Adam Curtis",
+                                "Louis Theroux",
+                                "Joe Berlinger",
+                                "Errol Morris"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of the following movies was not based on a book?",
+                            "options": [
+                                "The Godfather",
+                                "Forrest Gump",
+                                "Citizen Kane",
+                                "Jurassic Park"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the 2002 film \"Kung Pow! Enter the Fist\", why was Wimp Lo purposely trained wrong?",
+                            "options": [
+                                "Revenge",
+                                "For cheating",
+                                "As a joke",
+                                "To test him"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Who is often called \"the Maestro\" in the men's tennis circuit?",
+                            "options": [
+                                "Roger Federer",
+                                "Bill Tilden",
+                                "Pete Sampras",
+                                "Boris Becker"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In baseball, how many fouls are an out?",
+                            "options": [
+                                "3",
+                                "2",
+                                "5",
+                                "0"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "With which team did Michael Schumacher make his Formula One debut at the 1991 Belgian Grand Prix?",
+                            "options": [
+                                "Mercedes",
+                                "Jordan",
+                                "Ferrari",
+                                "Benetton"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "How old was Adolf Hitler when he died?",
+                            "options": [
+                                "43",
+                                "65",
+                                "47",
+                                "56"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who was the main developer of the Suez Canal?",
+                            "options": [
+                                "Louis-Eugène Cavaignac",
+                                "John Milton",
+                                "Ferdinand de Lesseps",
+                                "Johann Lukas von Hildebrandt"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which modern country is known as \"The Graveyard of Empires\"?",
+                            "options": [
+                                "Afghanistan",
+                                "China",
+                                "Russia",
+                                "Iraq"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
