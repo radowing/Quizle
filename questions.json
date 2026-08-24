@@ -17969,6 +17969,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-08-27",
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Hera is god of...",
+                            "options": [
+                                "Sea",
+                                "Marriage",
+                                "Agriculture",
+                                "War"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "How many heads does Cerberus have?",
+                            "options": [
+                                "5",
+                                "2",
+                                "1",
+                                "3"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Hel was the daughter of which Norse Mythological figure?",
+                            "options": [
+                                "Odin",
+                                "Balder",
+                                "Thor",
+                                "Loki"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Which TV chef wrote an autobiography titled \"Humble Pie\"?",
+                            "options": [
+                                "Gordon Ramsay",
+                                "Antony Worrall Thompson",
+                                "Jamie Oliver",
+                                "Ainsley Harriott"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which actress's real name was Frances Ethel Gumm?",
+                            "options": [
+                                "Doris Day",
+                                "Judy Garland",
+                                "Marilyn Monroe",
+                                "Julie Andrews"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Gwyneth Paltrow has a daughter named...?",
+                            "options": [
+                                "Apple",
+                                "Lily",
+                                "French",
+                                "Dakota"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "Which of these two plates are best know for forming earthquakes and tsunami's? ",
+                            "options": [
+                                "Oceanic & Continental Crust/Transform Plate Boundaries",
+                                "Divergent Plate Boundaries/Convergent/Oceanic Crust",
+                                "Transform Plate Boundaries/Divergent Plate Boundaries",
+                                "Convergent Plate Boundaries/Oceanic Crust"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the primary addictive substance found in tobacco?",
+                            "options": [
+                                "Ephedrine",
+                                "Cathinone",
+                                "Nicotine",
+                                "Glaucine"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What part of the body produces insulin?",
+                            "options": [
+                                "Liver",
+                                "Stomach",
+                                "Pancreas",
+                                "Kidney"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-28",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "The Los Angeles Dodgers were originally from what U.S. city?",
+                            "options": [
+                                "Las Vegas",
+                                "Seattle",
+                                "Brooklyn",
+                                "Boston"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of the following sports is not part of the triathlon?",
+                            "options": [
+                                "Swimming",
+                                "Running",
+                                "Horse-Riding",
+                                "Cycling"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who was the first footballer to score 200 goals in the English Premier League?",
+                            "options": [
+                                "Wayne Rooney",
+                                "Alan Shearer",
+                                "Robbie Fowler",
+                                "Thierry Henry"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Which of the following is true when alligators are behaving territorially?",
+                            "options": [
+                                "Open their jaws while making a clicking noise",
+                                "They run full force at the threat",
+                                "They bellow while showing their tail and neck",
+                                "Slap their tails on the ground"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which dog breed is named after a region in Croatia",
+                            "options": [
+                                "Dalmatian",
+                                "Chihuahua ",
+                                "Pomeranian",
+                                "Pekingnese"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the name of the family that the domestic cat is a member of?",
+                            "options": [
+                                "Cat",
+                                "Felinae",
+                                "Felis",
+                                "Felidae"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Which of the following presidents is not on Mount Rushmore?",
+                            "options": [
+                                "Abraham Lincoln",
+                                "Thomas Jefferson",
+                                "John F. Kennedy",
+                                "Theodore Roosevelt"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which famed architect, who died in 2019 aged 102, designed the glass pyramid at the Louvre museum in Paris?",
+                            "options": [
+                                "Wang Shu",
+                                "Frank Gehry",
+                                "Pascale Guédot",
+                                "I. M. Pei"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which is the most popular spoken language in the Southern Hemisphere?",
+                            "options": [
+                                "French",
+                                "English ",
+                                "Portuguese",
+                                "Spanish"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-29",
+            "categories": [
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "In web design, what does CSS stand for?",
+                            "options": [
+                                "Computer Style Sheet",
+                                "Counter Strike: Source",
+                                "Cascading Style Sheet",
+                                "Corrective Style Sheet"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "On a standard American QWERTY keyboard, what symbol will you enter if you hold the shift key and press 1?",
+                            "options": [
+                                "Exclamation Mark",
+                                "Asterisk",
+                                "Percent Sign",
+                                "Dollar Sign"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": ".at is the top-level domain for what country?",
+                            "options": [
+                                "Austria",
+                                "Argentina",
+                                "Australia",
+                                "Angola"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Which of the following movies was not based on a novel by Stephen King? ",
+                            "options": [
+                                "Carrie",
+                                "Misery",
+                                "The Thing",
+                                "The Green Mile"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the Super Mario Bros. Movie (2023), who plays Toad?",
+                            "options": [
+                                "Jack Black",
+                                "Charlie Day",
+                                "Seth Rogan",
+                                "Keegan-Michael Key"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who plays the character of Po in the Kung Fu Panda movies?",
+                            "options": [
+                                "Jim Petersson",
+                                "Mirana Jonnes",
+                                "Jack Black",
+                                "McConahey Ramses"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Who sculpted the statue of David?",
+                            "options": [
+                                "Donatello",
+                                "Gian Lorenzo Bernini",
+                                "Michelangelo",
+                                "Auguste Rodin"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of the Japanese art of folding paper into decorative shapes and figures?",
+                            "options": [
+                                "Sumi-e",
+                                "Ukiyo-e",
+                                "Haiku",
+                                "Origami"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who designed the Chupa Chups logo?",
+                            "options": [
+                                "Salvador Dali",
+                                "Pablo Picasso",
+                                "Andy Warhol",
+                                "Vincent van Gogh"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-30",
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "What is the historical name of Sri Lanka?",
+                            "options": [
+                                "Badulla",
+                                "Myanmar",
+                                "Ceylon",
+                                "Colombo"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who was among those killed in the 2010 Smolensk, Russia plane crash tragedy?",
+                            "options": [
+                                "Pope John Paul II",
+                                "Albert Putin",
+                                "Bang-Ding Ow",
+                                "The Polish President"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "When did O, Canada officially become the national anthem?",
+                            "options": [
+                                "1950",
+                                "1880",
+                                "1920",
+                                "1980"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What do you study if you are studying entomology?",
+                            "options": [
+                                "Humans",
+                                "Insects",
+                                "Fish",
+                                "the Brain"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What are human nails made of?",
+                            "options": [
+                                "Keratin",
+                                "Calcium",
+                                "Chitin",
+                                "Bone"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What organelle aids in synthesis of DNA in cells?",
+                            "options": [
+                                "Nuclei",
+                                "Ribosomes",
+                                "Mitochondria",
+                                "Lysosomes"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In \"Rainbow Six: Siege\", which of the following operators cannot breach reinforced walls?",
+                            "options": [
+                                "Maverick",
+                                "Hibana",
+                                "Buck",
+                                "Thermite"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of these is NOT a player class in Team Fortress 2?",
+                            "options": [
+                                "Demoman",
+                                "Pyro",
+                                "Spy",
+                                "Healer"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of these characters won the Super Smash Bros. Fighter Ballot in 2015?",
+                            "options": [
+                                "Ryu",
+                                "Cloud",
+                                "Megaman",
+                                "Bayonetta"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-08-31",
+            "categories": [
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "In \"Star Trek\", what is the Klingon death ritual?",
+                            "options": [
+                                "Split the deceased's earnings between bloodkin.",
+                                "Kiss the jagged forehead before burial.",
+                                "Shoot into space in a torpedo casing.",
+                                "Look into sky and yell loudly in mourning."
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In Supernatural, what's is Sam's brothers name?",
+                            "options": [
+                                "Steve",
+                                "Dave",
+                                "Dean",
+                                "Mike"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the show \"Dragonball Z\", what is the name of Cell's most powerful attack?",
+                            "options": [
+                                "Solar Kamehameha",
+                                "Android Kamehameha",
+                                "Super Kamehameha",
+                                "Cell Kamehameha"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which of these Japanese islands is the largest by area?",
+                            "options": [
+                                "Okinawa",
+                                "Shikoku",
+                                "Odaiba",
+                                "Iki"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of the following geographic features is a ring-shaped coral reef, island, or series of islets?",
+                            "options": [
+                                "Delta",
+                                "Peninsula",
+                                "Atoll",
+                                "Isthmus"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the largest country in the world?",
+                            "options": [
+                                "Canada",
+                                "Russia",
+                                "China",
+                                "United States"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Which breed of dog is traditionally associated with firefighters?",
+                            "options": [
+                                "Great Dane",
+                                "Mastiff",
+                                "Dalmatians",
+                                "German Shepard"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the scientific name for the \"Polar Bear\"?",
+                            "options": [
+                                "Polar Bear",
+                                "Ursus Maritimus",
+                                "Ursus Spelaeus",
+                                "Ursus Arctos"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the fastest  land animal?",
+                            "options": [
+                                "Cheetah",
+                                "Thomson’s Gazelle",
+                                "Pronghorn Antelope",
+                                "Lion"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-01",
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Neil Hamburger is played by which comedian?",
+                            "options": [
+                                "Nathan Fielder",
+                                "Todd Glass",
+                                "Gregg Turkington",
+                                "Tim Heidecker"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which famous New York Yankees outfielder did Marilyn Monroe marry?",
+                            "options": [
+                                "Tino Martinez",
+                                "Joe DiMaggio",
+                                "Babe Ruth",
+                                "Mason Williams"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "By what name is Carlos Estevez better known? ",
+                            "options": [
+                                "Ricky Martin",
+                                "Bruno Mars",
+                                "Charlie Sheen",
+                                "Joaquin Phoenix"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Who is the God Loki's son? ",
+                            "options": [
+                                "Hel",
+                                "Odin",
+                                "Fenrir ",
+                                "Sigyn"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Hel was the daughter of which Norse Mythological figure?",
+                            "options": [
+                                "Loki",
+                                "Balder",
+                                "Thor",
+                                "Odin"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In Norse Mythology, what is the name of the symbol commonly referred to as the \"Tree of Life\"?",
+                            "options": [
+                                "Tree of the Earth",
+                                "Odin's Roots",
+                                "Yggdrasil",
+                                "Ymir"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "How many kilobytes in one gigabyte (in decimal)?",
+                            "options": [
+                                "1048576",
+                                "1024",
+                                "1000",
+                                "1000000"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which computer language would you associate Django framework with?",
+                            "options": [
+                                "C++",
+                                "C#",
+                                "Python",
+                                "Java"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Originally used in PCM adapters, what frequency is the standard for sampling audio in the Compact Disc Digital Audio format?",
+                            "options": [
+                                "44.1 kHz",
+                                "20.5 kHz",
+                                "32.0 kHz",
+                                "1.5 MHz"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-02",
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "What element does the Zinogre use in Monster Hunter?",
+                            "options": [
+                                "Water",
+                                "Fire",
+                                "Thunder",
+                                "Ice"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which character in Undertale tells you that you're \"gonna have a bad time\"?",
+                            "options": [
+                                "Sans",
+                                "Asriel Dreemurr",
+                                "Undyne",
+                                "Asgore"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these is not a playable character in \"Enter The Gungeon?\"",
+                            "options": [
+                                "The Cultist",
+                                "The Heavy",
+                                "The Robot",
+                                "The Bullet"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is Hypernatremia?",
+                            "options": [
+                                "Decrease in blood potassium",
+                                "Increase in blood glucose",
+                                "Decrease in blood iron",
+                                "Increase in blood sodium"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "How many bones are in the human body?",
+                            "options": [
+                                "206",
+                                "200",
+                                "209",
+                                "203"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What did Gregory Mendel use to test genetic crossovers?",
+                            "options": [
+                                "Peas",
+                                "Parrots",
+                                "Cats",
+                                "Flowers"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Who discovered Penicillin?",
+                            "options": [
+                                "Alexander Flemming",
+                                "Marie Curie",
+                                "Alfred Nobel",
+                                "Louis Pasteur"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "According to legend, the ancient Greeks constructed a huge wooden model of which animal to gain entrance to Troy?",
+                            "options": [
+                                "Goat",
+                                "Wolf",
+                                "Elephant",
+                                "Horse"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "According to scholarly estimates, what percentage of the world population at the time died due to Tamerlane's conquests?",
+                            "options": [
+                                "<1%",
+                                "1%",
+                                "5%",
+                                "3%"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
