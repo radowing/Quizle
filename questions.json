@@ -18760,6 +18760,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-09-03",
+            "categories": [
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Who painted \"The Starry Night\"?",
+                            "options": [
+                                "Edvard Munch",
+                                "Vincent van Gogh",
+                                "Claude Monet",
+                                "Pablo Picasso"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Who painted the biblical fresco The Creation of Adam?",
+                            "options": [
+                                "Michelangelo",
+                                "Rembrandt",
+                                "Caravaggio",
+                                "Leonardo da Vinci"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these paintings did Johannes Vermeer not paint?",
+                            "options": [
+                                "The Milkmaid",
+                                "The Lacemaker",
+                                "Girl with a Pearl Earring",
+                                "Bacchus"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which 80s band is fronted by singer/guitarist Robert Smith?",
+                            "options": [
+                                "New Order",
+                                "Echo & the Bunnymen",
+                                "The Smiths",
+                                "The Cure"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which singer was featured in Swedish producer Avicii's song \"Wake Me Up\"?",
+                            "options": [
+                                "CeeLo Green",
+                                "Pharrell Williams",
+                                "John Legend",
+                                "Aloe Blacc"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What Led Zeppelin album contains \"Stairway to Heaven\"?",
+                            "options": [
+                                "Physical Graffiti",
+                                "Led Zeppelin III",
+                                "Houses of the Holy",
+                                "Led Zeppelin IV"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "What is the name of the inspector in the series \"On the Buses\"?",
+                            "options": [
+                                "Blakey",
+                                "Naily",
+                                "Harper",
+                                "Gally"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Out of the 3 Tots in Tots TV, who speaks French in the UK Version and Spanish in the US Version?",
+                            "options": [
+                                "None of the Above",
+                                "Tilly",
+                                "Tom",
+                                "Tiny"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In Naruto: Shippuden, which of the following elements is a \"Kekkei Tōta?\"",
+                            "options": [
+                                "Ice Style",
+                                "Particle Style",
+                                "Shadow Style",
+                                "Any Doujutsu"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-04",
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "By which name is Ramon Estevez better known as?",
+                            "options": [
+                                "Charlie Sheen",
+                                "Emilio Estevez",
+                                "Ramon Sheen",
+                                "Martin Sheen"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "How old was Muhammad Ali when he died?",
+                            "options": [
+                                "61",
+                                "56",
+                                "He's still alive",
+                                "74"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In which situation was musician John Lennon assassinated?",
+                            "options": [
+                                "Waiting outside a music venue in Manhattan following a gig",
+                                "Signing an autograph outside the Record Plant studio",
+                                "During an impromptu walk through Central Park",
+                                "Attempting to enter the Dakota Apartments building"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Which U.S. President was famously 'attacked' by a swimming rabbit?",
+                            "options": [
+                                "Lydon B. Johnson",
+                                "Jimmy Carter",
+                                "Gerald Ford",
+                                "Ronald Reagan"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "How long did World War II last?",
+                            "options": [
+                                "4 years",
+                                "6 years",
+                                "5 years",
+                                "7 years"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In which war did the atomic bombings of Hiroshima and Nagasaki occur?",
+                            "options": [
+                                "World War II",
+                                "First Sino-Japanese War",
+                                "World War I",
+                                "Russo-Japanese War"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "What is the exact length of one non-curved part in Lane 1 of an Olympic Track?",
+                            "options": [
+                                "100m",
+                                "84.39m",
+                                "100yd",
+                                "109.36yd"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "The 1988 Formula 1 season had McLaren win all but one race, what race did they not win?",
+                            "options": [
+                                "Monaco Grand Prix",
+                                "Brazilian Grand Prix",
+                                "Italian Grand Prix",
+                                "Japanese Grand Prix"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who won the 2017 Formula One World Drivers' Championship?",
+                            "options": [
+                                "Max Verstappen",
+                                "Lewis Hamilton",
+                                "Nico Rosberg",
+                                "Sebastian Vettel"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-05",
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In \"FTL: Faster Than Light\", how many races are there, including the Lanius?",
+                            "options": [
+                                "8",
+                                "7",
+                                "9",
+                                "10"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which character was introduced to the Super Smash Bros franchise in Super Smash Bros Melee?",
+                            "options": [
+                                "Sheik",
+                                "Mega Man",
+                                "Samus",
+                                "Lucas"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What two characters from the game Undertale are never in a relationship or not related?",
+                            "options": [
+                                "Sans & Papyrus",
+                                "Alphys & Undyne",
+                                "Frisk & Chara",
+                                "Toriel & Asgore"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "In computing, how many bits are in a nibble?",
+                            "options": [
+                                "4",
+                                "16",
+                                "2",
+                                "32"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What did the name of the Tor Anonymity Network orignially stand for?",
+                            "options": [
+                                "The Only Router",
+                                "The Ominous Router",
+                                "The Orange Router",
+                                "The Onion Router"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In CSS, which of these values CANNOT be used with the \"position\" property?",
+                            "options": [
+                                "static",
+                                "absolute",
+                                "relative",
+                                "center"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Which of these species is not extinct?",
+                            "options": [
+                                "Komodo dragon",
+                                "Japanese sea lion",
+                                "Tasmanian tiger",
+                                "Saudi gazelle"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The dish Fugu, is made from what family of fish?",
+                            "options": [
+                                "Salmon",
+                                "Bass",
+                                "Pufferfish",
+                                "Mackerel"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is Grumpy Cat's real name?",
+                            "options": [
+                                "Sauce",
+                                "Tardar Sauce",
+                                "Broccoli",
+                                "Minnie"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-06",
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "The Hippogriff, not to be confused with the Griffon, is a magical creature with the front half of an eagle, and the back half of what?",
+                            "options": [
+                                "A Lion",
+                                "A Tiger",
+                                "A Dragon",
+                                "A Horse"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who in Greek mythology, who led the Argonauts in search of the Golden Fleece?",
+                            "options": [
+                                "Odysseus",
+                                "Castor",
+                                "Jason",
+                                "Daedalus"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The Nike apparel and footwear brand takes it's name from the Greek goddess of what?",
+                            "options": [
+                                "Victory",
+                                "Honor",
+                                "Strength",
+                                "Courage"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "The asteroid belt is located between which two planets?",
+                            "options": [
+                                "Jupiter and Saturn",
+                                "Mars and Jupiter",
+                                "Earth and Mars",
+                                "Mercury and Venus"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What mineral has the lowest number on the Mohs scale?",
+                            "options": [
+                                "Gypsum",
+                                "Talc",
+                                "Diamond",
+                                "Quartz"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which element has the chemical symbol 'Fe'?",
+                            "options": [
+                                "Iron",
+                                "Silver",
+                                "Gold",
+                                "Tin"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "After India, which country produces the second most movies per year?",
+                            "options": [
+                                "France",
+                                "United States",
+                                "China",
+                                "Nigeria"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the name of the character Nicolas Cage plays in the movie \"National Treasure?\"",
+                            "options": [
+                                "John Quincy Beckett",
+                                "George Washington Swanson",
+                                "Benjamin Franklin Gates",
+                                "Thomas Jefferson Walker"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which film has been critically regarded as the best film of all time?",
+                            "options": [
+                                "The Godfather Part II",
+                                "Avatar",
+                                "Citizen Kane",
+                                "The Room"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-07",
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Amsterdam Centraal station is twinned with what station?",
+                            "options": [
+                                "Frankfurt (Main) Hauptbahnhof",
+                                "Paris Gare du Nord",
+                                "London Liverpool Street",
+                                "Brussels Midi"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which is the capital of Spain?",
+                            "options": [
+                                "Lisboa",
+                                "Barcelona",
+                                "Madrid",
+                                "Paris"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Out of these four buildings, which one is the tallest, with a height of 1,776 ft (541.3 m)?",
+                            "options": [
+                                "Taipei 101, Taiwan",
+                                "Jin Mao Tower, China",
+                                "One World Trade Center, United States",
+                                "Willis Tower, United States"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "\"Hallelujah\" is a song written by which Canadian recording artist?",
+                            "options": [
+                                "Justin Bieber ",
+                                "Ryan Letourneau ",
+                                "Leonard Cohen",
+                                "Kory Lefkowits"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which band released songs suchs as \"Rio\", \"Girls on Film\", and \"The Reflex\"?",
+                            "options": [
+                                "Duran Duran",
+                                "The Cure",
+                                "Depeche Mode",
+                                "New Order"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What collaborative album was released by Kanye West and Jay-Z in 2011?",
+                            "options": [
+                                "Watch the Throne",
+                                "What a Time to be Alive",
+                                "Distant Relatives",
+                                "Unfinished Business"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "What is the name of the \"Flash\" and \"Arrow\" spinoff featuring a team of characters that have appeared on both shows?",
+                            "options": [
+                                "Heroes of Tomorrow",
+                                "The Justice Society",
+                                "Legends of Tomorrow",
+                                "The Justice Society of America"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of the following awards do Matt Stone and Trey Parker NOT have?",
+                            "options": [
+                                "Emmy",
+                                "Grammy",
+                                "Oscar",
+                                "Tony"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the TV show \"Cheers\", Sam Malone was a former relief pitcher for which baseball team?",
+                            "options": [
+                                "Baltimore Orioles",
+                                "New York Mets",
+                                "Milwaukee Brewers",
+                                "Boston Red Sox"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-08",
+            "categories": [
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "On which day did the World Wide Web go online?",
+                            "options": [
+                                "December 20, 1990",
+                                "November 24, 1995",
+                                "December 17, 1996",
+                                "November 12, 1990"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these is the name for the failed key escrow device introduced by the National Security Agency in 1993?",
+                            "options": [
+                                "Enigma Machine",
+                                "Skipjack",
+                                "Nautilus",
+                                "Clipper Chip"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In programming, what do you call functions with the same name but different implementations?",
+                            "options": [
+                                "Overriding",
+                                "Abstracting",
+                                "Overloading",
+                                "Inheriting"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Who painted the epic mural Guernica?",
+                            "options": [
+                                "Francisco Goya",
+                                "Leonardo da Vinci",
+                                "Pablo Picasso",
+                                "Henri Matisse"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who painted the biblical fresco The Creation of Adam?",
+                            "options": [
+                                "Caravaggio",
+                                "Rembrandt",
+                                "Leonardo da Vinci",
+                                "Michelangelo"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who sculpted the statue of David?",
+                            "options": [
+                                "Auguste Rodin",
+                                "Donatello",
+                                "Michelangelo",
+                                "Gian Lorenzo Bernini"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "What was the bloodiest single-day battle during the American Civil War?",
+                            "options": [
+                                "The Battles of Chancellorsville",
+                                "The Siege of Vicksburg",
+                                "The Battle of Antietam",
+                                "The Battle of Gettysburg"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of the ship which was only a few miles away from the RMS Titanic when it struck an iceberg on April 14, 1912?",
+                            "options": [
+                                "Cristol",
+                                "Commerce",
+                                "Carpathia",
+                                "Californian"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "How old was Lyndon B. Johnson when he assumed the role of President of the United States?",
+                            "options": [
+                                "60",
+                                "50",
+                                "54",
+                                "55"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-09",
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Which figure from Greek mythology traveled to the underworld to return his wife Eurydice to the land of the living?",
+                            "options": [
+                                "Orpheus",
+                                "Daedalus",
+                                "Hercules",
+                                "Perseus"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these mythological creatures is said to be half-man and half-horse?",
+                            "options": [
+                                "Centaur",
+                                "Minotaur",
+                                "Gorgon",
+                                "Pegasus"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who was the Roman god of fire?",
+                            "options": [
+                                "Mercury",
+                                "Jupiter",
+                                "Apollo",
+                                "Vulcan"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What is the fastest animal?",
+                            "options": [
+                                "Horsefly",
+                                "Peregrine Falcon",
+                                "Cheetah",
+                                "Golden Eagle"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Hippocampus is the Latin name for which marine creature?",
+                            "options": [
+                                "Octopus",
+                                "Whale",
+                                "Dolphin",
+                                "Seahorse"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the collective noun for bears?",
+                            "options": [
+                                "Sloth",
+                                "Tribe",
+                                "Drove",
+                                "Husk"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which of the following languages does NOT use the Latin alphabet?",
+                            "options": [
+                                "Turkish",
+                                "Swahili",
+                                "Georgian",
+                                "Vietnamese"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which country was NOT part of the Soviet Union?",
+                            "options": [
+                                "Belarus",
+                                "Romania",
+                                "Tajikistan",
+                                "Turkmenistan"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which one of these archipelagos are NOT a part of the United Kingdom?",
+                            "options": [
+                                "Isles of Scilly",
+                                "Shetland Islands ",
+                                "The Channel Islands ",
+                                "Orkney Islands"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
