@@ -19551,6 +19551,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-09-10",
+            "categories": [
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "What is the name of the planet that the Doctor from television series \"Doctor Who\" comes from?",
+                            "options": [
+                                "Sontar",
+                                "Gallifrey",
+                                "Skaro",
+                                "Mondas"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "How many seasons did the Sci-Fi television show \"Stargate Universe\" have?",
+                            "options": [
+                                "10",
+                                "2",
+                                "5",
+                                "3"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which actor was not a major character in TV Show Freaks and Geeks?",
+                            "options": [
+                                "James Franco",
+                                "Seth Rogen",
+                                "Jason Segel",
+                                "Jonah Hill"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which European city is known as the \"City of Light\"?",
+                            "options": [
+                                "Madrid",
+                                "London",
+                                "Paris",
+                                "Rome"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the only country in the world with a flag that doesn't have four right angles?",
+                            "options": [
+                                "Angola",
+                                "Panama",
+                                "Nepal",
+                                "Egypt"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Where are the Nazca Lines located?",
+                            "options": [
+                                "Brazil",
+                                "Peru",
+                                "Colombia",
+                                "Ecuador"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "Along with Oxygen, which element is primarily responsible for the sky appearing blue?",
+                            "options": [
+                                "Nitrogen",
+                                "Helium",
+                                "Carbon",
+                                "Hydrogen"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which chemical element has the lowest boiling point?",
+                            "options": [
+                                "Helium",
+                                "Hydrogen",
+                                "Nitrogen",
+                                "Neon"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the standard SI unit for temperature?",
+                            "options": [
+                                "Fahrenheit",
+                                "Celsius",
+                                "Kelvin",
+                                "Rankine"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-11",
+            "categories": [
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What is the fastest  land animal?",
+                            "options": [
+                                "Thomson’s Gazelle",
+                                "Pronghorn Antelope",
+                                "Cheetah",
+                                "Lion"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which is the national animal of India?",
+                            "options": [
+                                "Tiger",
+                                "Horse",
+                                "Lion",
+                                "Camel"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Wombats are native to which Country?",
+                            "options": [
+                                "Palau",
+                                "Papua New Guinea",
+                                "New Zealand",
+                                "Australia"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Which of these is NOT a map included in the game Counter-Strike: Global Offensive?",
+                            "options": [
+                                "Cache",
+                                "Mirage",
+                                "Oilrig",
+                                "Assault"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Splatoon 2, who are the members of Off The Hook?",
+                            "options": [
+                                "Pearl & Marina",
+                                "DJ Octavio & Crusty Sean",
+                                "Callie & Marie",
+                                "Diamond & Aquamarina"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who is the main protagonist in Danganronpa 2: Goodbye Despair?",
+                            "options": [
+                                "Makoto Naegi",
+                                "Nagito Komaeda",
+                                "Hajime Hinata",
+                                "Junko Enoshima"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which one of these colors are not featured in Mondrian's Broadway Boogie-Woogie?",
+                            "options": [
+                                "Green",
+                                "Blue",
+                                "Red",
+                                "Yellow"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who sculpted the statue of David?",
+                            "options": [
+                                "Donatello",
+                                "Auguste Rodin",
+                                "Gian Lorenzo Bernini",
+                                "Michelangelo"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which artist is famous for cutting off his ear?",
+                            "options": [
+                                "Michelangelo",
+                                "Vincent van Gogh",
+                                "Salvador Dali",
+                                "Rembrandt"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-12",
+            "categories": [
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "What is the stage name of English female rapper Mathangi Arulpragasam, who is known for the song \"Paper Planes\"?",
+                            "options": [
+                                "K.I.A.",
+                                "M.I.A.",
+                                "A.I.A.",
+                                "C.I.A."
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Saul Hudson (Slash) of the band Guns N' Roses is known for playing what type of guitar?",
+                            "options": [
+                                "Fender Stratocaster",
+                                "Les Paul Standard",
+                                "Gretsch Falcon",
+                                "LsL Mongrel"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which genre of music is John Coltrane primarily associated with?",
+                            "options": [
+                                "Jazz",
+                                "Death Metal",
+                                "Folk",
+                                "Rock and Roll"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "What is Tiger Woods' all-time best career golf-score?",
+                            "options": [
+                                "65",
+                                "63",
+                                "61",
+                                "67"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?",
+                            "options": [
+                                "2",
+                                "1",
+                                "4",
+                                "3"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In what sport is a \"shuttlecock\" used?",
+                            "options": [
+                                "Cricket",
+                                "Rugby",
+                                "Table Tennis",
+                                "Badminton"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Who was Hannibal?",
+                            "options": [
+                                "Greek philosopher",
+                                "British serial killer",
+                                "Carthaginian general",
+                                "French explorer"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which Las Vegas casino was originally constructed and operated by mobster Bugsy Siegel?",
+                            "options": [
+                                "The MGM Grand",
+                                "The Flamingo",
+                                "The Sahara",
+                                "The Sands"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "The Fallingwater House, located in Pennsylvania, was designed by which architect?",
+                            "options": [
+                                "Frank Lloyd Wright",
+                                "Le Corbusier",
+                                "Antoni Gaudi",
+                                "Frank Gehry"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-13",
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "The formerly East-Prussian city of Königsberg is known as which Russian City today?",
+                            "options": [
+                                "Kaliningrad",
+                                "Kazan",
+                                "Kursk",
+                                "Krasnodar"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which UK country features a dragon on their flag?",
+                            "options": [
+                                "England",
+                                "Wales",
+                                "North Ireland",
+                                "Scotland"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which state of the United States is the smallest?",
+                            "options": [
+                                "Rhode Island ",
+                                "Massachusetts",
+                                "Vermont",
+                                "Maine"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "The Hyundai Motor Company was founded in which country?",
+                            "options": [
+                                "China",
+                                "Russia",
+                                "South Korea",
+                                "Japan"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In which country was the 1992 Summer Olympics Games held?",
+                            "options": [
+                                "Spain",
+                                "Russia",
+                                "USA",
+                                "Korea"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "When was WhatsApp founded?",
+                            "options": [
+                                "2012",
+                                "2007",
+                                "2009",
+                                "2010"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "Which of the following is not one of the groups on the periodic table?",
+                            "options": [
+                                "Fluorines",
+                                "Noble Gases",
+                                "Alkali Metals",
+                                "Halogens"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Naturally occuring uranium primarily consists of which isotope?",
+                            "options": [
+                                "239",
+                                "235",
+                                "238",
+                                "233"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the primary addictive substance found in tobacco?",
+                            "options": [
+                                "Glaucine",
+                                "Cathinone",
+                                "Nicotine",
+                                "Ephedrine"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-14",
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Which James Bond film had the theme song written and performed by English singer-songwriter Adele?",
+                            "options": [
+                                "Spectre",
+                                "Quantum Solace",
+                                "Skyfall",
+                                "Casino Royale"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In which 1973 film does Yul Brynner play a robotic cowboy who malfunctions and goes on a killing spree?",
+                            "options": [
+                                "Westworld",
+                                "Android",
+                                "Runaway",
+                                "The Terminators"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is Lilo's last name from Lilo and Stitch?",
+                            "options": [
+                                "Kuʻulei",
+                                "Anoaʻi",
+                                "Kealoha",
+                                "Pelekai"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Who is the god of war in Polynesian mythology?",
+                            "options": [
+                                "Māui",
+                                "'Oro",
+                                "Hina",
+                                "Kohara"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In Norse Mythology, Baldr was killed by Loki with a magical spear made from what plant?",
+                            "options": [
+                                "Hemlock",
+                                "Buckthorn",
+                                "Mistletoe",
+                                "Wolf's Bane"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of the following is not one of the Greek Fates?",
+                            "options": [
+                                "Clotho",
+                                "Lachesis",
+                                "Atropos",
+                                "Narcissus"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which one of these paintings is not by Caspar David Friedrich?",
+                            "options": [
+                                "Wanderer above the Sea of Fog",
+                                "The Sea of Ice",
+                                "The Black Sea",
+                                "The Monk by the Sea"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which time signature is commonly known as “Cut Time?”",
+                            "options": [
+                                "4/4",
+                                "6/8",
+                                "2/2",
+                                "3/4"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who painted the Sistine Chapel?",
+                            "options": [
+                                "Raphael",
+                                "Michelangelo",
+                                "Pablo Picasso",
+                                "Leonardo da Vinci"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-15",
+            "categories": [
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What does the term GPU stand for?",
+                            "options": [
+                                "Graphite Producing Unit",
+                                "Graphical Proprietary Unit",
+                                "Graphics Processing Unit",
+                                "Gaming Processor Unit"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which programming language shares its name with an island in Indonesia?",
+                            "options": [
+                                "C",
+                                "Java",
+                                "Jakarta",
+                                "Python"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "How many cores does the Intel i7-6950X have?",
+                            "options": [
+                                "4",
+                                "10",
+                                "8",
+                                "12"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Hong Kong was a part of which country's territory before Britain regained it in 1945?",
+                            "options": [
+                                "French Indonesia",
+                                "Japan",
+                                "Phillipines",
+                                "China"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of the following was Brazil was a former colony under?",
+                            "options": [
+                                "Portugal",
+                                "France",
+                                "Spain",
+                                "The Netherlands"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "When is the Ides of March?",
+                            "options": [
+                                "March 14",
+                                "March 15",
+                                "March 31",
+                                "March 1"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What is the fastest animal?",
+                            "options": [
+                                "Horsefly",
+                                "Cheetah",
+                                "Golden Eagle",
+                                "Peregrine Falcon"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which dog breed is named after a region in Croatia",
+                            "options": [
+                                "Pomeranian",
+                                "Chihuahua ",
+                                "Pekingnese",
+                                "Dalmatian"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the name of the family that the domestic cat is a member of?",
+                            "options": [
+                                "Cat",
+                                "Felinae",
+                                "Felidae",
+                                "Felis"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-16",
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "What game was used to advertise Steam?",
+                            "options": [
+                                "Counter-Strike 1.6",
+                                "Team Fortress",
+                                "Half-Life",
+                                "Half-Life 2"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "How many different notes is the tune, \"Song of Healing\", comprised of in \"The Legend of Zelda: Majora's Mask\"?",
+                            "options": [
+                                "4",
+                                "3",
+                                "1",
+                                "6"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In Team Fortress 2, which class wields a shotgun?",
+                            "options": [
+                                "Soldier",
+                                "Heavy",
+                                "Engineer",
+                                "Everyone Listed"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Which team won 2014 FIFA World Cup in Brazil?",
+                            "options": [
+                                "Argentina",
+                                "Netherlands",
+                                "Germany",
+                                "Brazil"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who won the 2011 Stanley Cup?",
+                            "options": [
+                                "Boston Bruins",
+                                "Toronto Maple Leafs",
+                                "Montreal Canadiens",
+                                "New York Rangers"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What year was hockey legend Wayne Gretzky born?",
+                            "options": [
+                                "1959",
+                                "1965",
+                                "1963",
+                                "1961"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Who was the 1st President of Mexico?",
+                            "options": [
+                                "Vicente Guerrero",
+                                "Miguel Hidalgo Y Costilla",
+                                "Guadalupe Victoria",
+                                "Benito Juárez"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How tall is the Burj Khalifa?",
+                            "options": [
+                                "2,546 ft",
+                                "2,717 ft",
+                                "2,722 ft",
+                                "3,024 ft"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of these words means \"idle spectator\"?",
+                            "options": [
+                                "Gossypiboma",
+                                "Meupareunia",
+                                "Jentacular",
+                                "Gongoozler"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
