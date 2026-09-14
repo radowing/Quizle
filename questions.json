@@ -20342,6 +20342,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-09-17",
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What element has the chemical symbol Kr?",
+                            "options": [
+                                "Curium",
+                                "Krypton",
+                                "Kerosine",
+                                "Kineticium"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Astraphobia is the irrational fear of what?",
+                            "options": [
+                                "Snow",
+                                "Thunder",
+                                "Rain",
+                                "Wind"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the real name of viral internet meme Grumpy Cat?",
+                            "options": [
+                                "Colonel Meow",
+                                "Lil Bub",
+                                "Maru",
+                                "Tardar Sauce"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "By which name is Ramon Estevez better known as?",
+                            "options": [
+                                "Martin Sheen",
+                                "Ramon Sheen",
+                                "Charlie Sheen",
+                                "Emilio Estevez"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Neil Hamburger is played by which comedian?",
+                            "options": [
+                                "Nathan Fielder",
+                                "Gregg Turkington",
+                                "Tim Heidecker",
+                                "Todd Glass"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In which of these TV shows did the chef Gordon Ramsay not appear?",
+                            "options": [
+                                "Auction Hunters",
+                                "Ramsay's Kitchen Nightmares",
+                                "Hotel Hell",
+                                "Hell's Kitchen"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "In \"Last Supper\" by Leonardo Da Vinci, what two colors were the robes worn by Jesus?",
+                            "options": [
+                                "Red and White",
+                                "Red and Blue",
+                                "Red and Yellow",
+                                "Red and Black"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which artist’s studio was known as 'The Factory'?",
+                            "options": [
+                                "Andy Warhol",
+                                "Roy Lichtenstein",
+                                "David Hockney",
+                                "Peter Blake"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who painted \"The Scream\"?",
+                            "options": [
+                                "Henri Matisse",
+                                "Vincent Van Gogh",
+                                "Picasso",
+                                "Edvard Munch"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-18",
+            "categories": [
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "What country is Cory in the House set in?",
+                            "options": [
+                                "England",
+                                "Canada",
+                                "The United States of America",
+                                "Venezuala"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the television show Breaking Bad, what is the street name of Walter and Jesse's notorious product?",
+                            "options": [
+                                "Rock Candy",
+                                "Blue Sky",
+                                "Pure Glass",
+                                "Baby Blue"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which actor portrays \"Walter White\" in the series \"Breaking Bad\"?",
+                            "options": [
+                                "RJ Mitte",
+                                "Aaron Paul",
+                                " Bryan Cranston",
+                                "Andrew Lincoln"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Which darts player has won the most World Championship titles?",
+                            "options": [
+                                "Phil Taylor",
+                                "Eric Bristow",
+                                "Raymond van Barneveld",
+                                "Michael van Gerwen"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which sport is NOT traditionally played during the Mongolian Naadam festival?",
+                            "options": [
+                                "Wrestling",
+                                "Horse-Racing",
+                                "American Football",
+                                "Archery"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which Formula One driver was nicknamed 'The Professor'?",
+                            "options": [
+                                "Niki Lauda",
+                                "Ayrton Senna",
+                                "Emerson Fittipaldi",
+                                "Alain Prost"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "The now extinct species \"Thylacine\" was native to where?",
+                            "options": [
+                                "Tasmania, Australia",
+                                "Baluchistan, Pakistan",
+                                "Oregon, United States",
+                                "Wallachia, Romania"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which animal was part of an Russian domestication experiment in 1959?",
+                            "options": [
+                                "Bears",
+                                "Pigeons",
+                                "Alligators",
+                                "Foxes"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "A carnivorous animal eats flesh, what does a nucivorous animal eat?",
+                            "options": [
+                                "Nothing",
+                                "Fruit",
+                                "Seaweed",
+                                "Nuts"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-19",
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In \"PAYDAY 2\", what weapon has the highest base weapon damage on a per-shot basis?",
+                            "options": [
+                                "Thanatos .50 cal",
+                                "Heavy Crossbow",
+                                "HRL-7",
+                                "Broomstick Pistol"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of the child performing the Black Sacrament, in The Elder Scrolls V: Skyrim?",
+                            "options": [
+                                "Proventus Avenicci",
+                                "Aventus Aretino",
+                                "Arngeir",
+                                "Aval Atheron"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In what year was Hearthstone released?",
+                            "options": [
+                                "2011",
+                                "2013",
+                                "2012",
+                                "2014"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "The medical term for the belly button is which of the following?",
+                            "options": [
+                                "Nares",
+                                "Nevus",
+                                "Umbilicus",
+                                "Paxillus"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What medication was once commonly used as rat poison?",
+                            "options": [
+                                "Coumadin",
+                                "Eliquis",
+                                "Tylenol",
+                                "Aspirin"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the standard SI unit for time?",
+                            "options": [
+                                "Minute",
+                                "Day",
+                                "Hour",
+                                "Second"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "In most traditions, who was the wife of Zeus?",
+                            "options": [
+                                "Aphrodite",
+                                "Athena",
+                                "Hera",
+                                "Hestia"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Hel was the daughter of which Norse Mythological figure?",
+                            "options": [
+                                "Odin",
+                                "Thor",
+                                "Loki",
+                                "Balder"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Norse Mythology, Baldr was killed by Loki with a magical spear made from what plant?",
+                            "options": [
+                                "Hemlock",
+                                "Wolf's Bane",
+                                "Buckthorn",
+                                "Mistletoe"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-20",
+            "categories": [
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which music artist made the songs \"Heart\", \"It's a Sin\", and \"West End Girls\"?",
+                            "options": [
+                                "New Order",
+                                "Ultravox",
+                                "The Human League",
+                                "Pet Shop Boys"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which music publication is often abbreviated to NME?",
+                            "options": [
+                                "New Musical Express",
+                                "Next Musical Enterprise",
+                                "New Metro Entertainment",
+                                "North Manchester Express"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who is the lead singer of Green Day?",
+                            "options": [
+                                "Billie Joe Armstrong",
+                                "Tré Cool",
+                                "Mike Dirnt",
+                                "Sean Hughes"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the name of the only remaining Grand Duchy in the world ?",
+                            "options": [
+                                "Montenegro",
+                                "Liechtenstein",
+                                "Luxembourg",
+                                "Andorra"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Where is the world's oldest still operational space launch facility located?",
+                            "options": [
+                                "Iran",
+                                "Kazakhstan",
+                                "United States",
+                                "Russia"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Bikini Atoll is in which country?",
+                            "options": [
+                                "Fiji",
+                                "Marshall Islands",
+                                "Bahamas",
+                                "Christmas Islands"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Which mountain has the highest peak in Europe?",
+                            "options": [
+                                "Mount Elbrus, Russia",
+                                "Shkhara, Georgia",
+                                "Mont Blanc, France",
+                                "Mount Ararat, Turkey"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "When was the Declaration of Independence approved by the Second Continental Congress?",
+                            "options": [
+                                "July 4, 1776",
+                                "May 4, 1776",
+                                "July 2, 1776",
+                                "June 4, 1776"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What are the tallest twin buildings in the world, with a height of 1,483 ft (451.9 m)?",
+                            "options": [
+                                "Palm Towers, Qatar",
+                                "Emirates Towers, United Arab Emirates",
+                                "Huaguoyuan Towers, China",
+                                "Petronas Twin Towers, Malaysia"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-21",
+            "categories": [
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Which dog breed is named after a region in Croatia",
+                            "options": [
+                                "Chihuahua ",
+                                "Pekingnese",
+                                "Dalmatian",
+                                "Pomeranian"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of these animals are not real?",
+                            "options": [
+                                "Sea Dragon",
+                                "Nemean Lion",
+                                "Tasmanian Devil",
+                                "Giant Squid"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the scientific name for the \"Polar Bear\"?",
+                            "options": [
+                                "Ursus Maritimus",
+                                "Polar Bear",
+                                "Ursus Spelaeus",
+                                "Ursus Arctos"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Who won the 2018 Monaco Grand Prix?",
+                            "options": [
+                                "Kimi Raikkonen",
+                                "Daniel Ricciardo",
+                                "Sebastian Vettel",
+                                "Lewis Hamilton"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which Formula 1 driver switched teams in the middle of the 2017 season?",
+                            "options": [
+                                "Rio Haryanto",
+                                "Carlos Sainz Jr.",
+                                "Jolyon Palmer",
+                                "Daniil Kvyat"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of Manchester United's home stadium?",
+                            "options": [
+                                "St James Park",
+                                "Old Trafford",
+                                "City of Manchester Stadium",
+                                "Anfield"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What was the first Android version specifically optimized for tablets?",
+                            "options": [
+                                "Marshmellow",
+                                "Froyo",
+                                "Honeycomb",
+                                "Eclair"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The computer OEM manufacturer Clevo, known for its Sager notebook line, is based in which country?",
+                            "options": [
+                                "Germany",
+                                "Taiwan",
+                                "United States",
+                                "China (People's Republic of)"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What does the 'S' in the RSA encryption algorithm stand for?",
+                            "options": [
+                                "Shamir",
+                                "Stable",
+                                "Secure",
+                                "Schottky"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-22",
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "In 2014, this new top 100 rapper who featured in \"Computers\" and \"Body Dance\" was arrested in a NYPD sting for murder.",
+                            "options": [
+                                "Bobby Shmurda",
+                                "Swae Lee",
+                                "Young Thug",
+                                "DJ Snake"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What was James Coburn's last film role before his death?",
+                            "options": [
+                                "American Gun",
+                                "Monsters Inc",
+                                "Texas Rangers",
+                                "Snow Dogs"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What was the cause of Marilyn Monroes suicide?",
+                            "options": [
+                                "Drug Overdose",
+                                "House Fire",
+                                "Knife Attack",
+                                "Gunshot"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Which movie includes a giant bunny-like spirit who has magic powers including growing trees?",
+                            "options": [
+                                "Rise of the Guardians",
+                                "My Neighbor Totoro",
+                                "Hop",
+                                "Alice in Wonderland"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which director directed the movie \"Pan's Labyrinth\"?",
+                            "options": [
+                                "Guillermo Del Toro",
+                                "Alejandro González Iñárritu",
+                                " Alejandro Jodorowsky",
+                                "Alfonso Cuarón"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In what year was the first Transformers movie released?",
+                            "options": [
+                                "2007",
+                                "1986",
+                                "2009",
+                                "1984"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Which of the following ancient peoples was NOT classified as Hellenic (Greek)?",
+                            "options": [
+                                "Dorians",
+                                "Illyrians",
+                                "Ionians",
+                                "Achaeans"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What battle was the longest in World War I, lasting approximately 303 days?",
+                            "options": [
+                                "Battle of Passchendaele",
+                                "Battle of Amiens",
+                                "Battle of Verdun ",
+                                "Battle of Stalingrad"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who was the first American in space?",
+                            "options": [
+                                "John Glenn",
+                                "Jim Lovell",
+                                "Neil Armstrong",
+                                "Alan Shephard"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-09-23",
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Neptune's greek name was...",
+                            "options": [
+                                "Ares",
+                                "Apollo",
+                                "Poseidon",
+                                "Zeus"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What weakpoint of Achilles was expoited by the Trojan prince, Paris?",
+                            "options": [
+                                "Heel",
+                                "Calf",
+                                "Neck",
+                                "Back"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of the following Mesopotamian mythological figures was NOT a deity?",
+                            "options": [
+                                "Enkimdu",
+                                "Enlil",
+                                "Enkidu",
+                                "Enki"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What character was once considered to be the 27th letter of the alphabet?",
+                            "options": [
+                                "Tilde",
+                                "Pilcrow",
+                                "Interrobang",
+                                "Ampersand"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In a 1994 CBS interview, Microsoft co-founder Bill Gates performed what unusual trick on camera?",
+                            "options": [
+                                "Standing on his head",
+                                "Jumping over an office chair",
+                                "Jumping backwards over a desk",
+                                "Typing on a keyboard during a handstand"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What does a milliner make and sell?",
+                            "options": [
+                                "Belts",
+                                "Shirts",
+                                "Hats",
+                                "Shoes"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "Who is the chemical element Curium named after?",
+                            "options": [
+                                "The Curiosity Rover",
+                                "Curious George",
+                                "Marie & Pierre Curie",
+                                "Stephen Curry"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Dry ice is the solid form of what substance?",
+                            "options": [
+                                "Nitrogen",
+                                "Carbon dioxide",
+                                "Oxygen",
+                                "Ammonia"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Au on the Periodic Table refers to which element?",
+                            "options": [
+                                "Gold",
+                                "Nickel",
+                                "Silver",
+                                "Oxygen"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
