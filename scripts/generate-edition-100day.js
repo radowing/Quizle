@@ -1,14 +1,14 @@
 #!/usr/bin/env node
 // ─────────────────────────────────────────────────────────────────
-// generate-celebration.js  –  Quizle 100-Day Celebration Generator
+// scripts/generate-edition-100day.js  –  Quizle 100-Day Edition Generator
 //
-// Fetches 1 question from ALL 14 categories via OpenTrivia DB and
-// writes (or replaces) the celebration day entry in questions.json.
+// Fetches 1 question from ALL 14 categories via Open Trivia Database
+// and writes (or replaces) the celebration day entry in questions.json.
 //
 // Usage:
-//   node generate-celebration.js
+//   node scripts/generate-edition-100day.js
 //
-// The target date is 2026-07-04 (day index 104 from the anchor).
+// Target date: 2026-07-04 (day index 104 from the anchor 2026-03-22).
 // ─────────────────────────────────────────────────────────────────
 
 'use strict';
@@ -19,7 +19,7 @@ const https = require('https');
 
 const CELEBRATION_DATE = '2026-07-04';
 
-// All 14 categories in the game
+// All 14 categories — one question is fetched per category
 const CATEGORIES = [
   { name: 'General Knowledge', emoji: '🧠', id: 9  },
   { name: 'History',           emoji: '📜', id: 23 },
@@ -75,7 +75,10 @@ async function fetchSessionToken() {
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-// ── Fetch 1 question for a category, avoiding questions in usedQs ──
+// ── Fetch 1 unique question for a category ────────────────────────
+// Retries up to 5 times to avoid questions already present in usedQs.
+// callCount is a { n } object incremented each time the API is hit so
+// the rate-limit delay can be applied consistently across all callers.
 async function fetchOneQuestion(category, token, usedQs, callCount) {
   for (let attempt = 1; attempt <= 5; attempt++) {
     if (callCount.n > 0) await sleep(5500);
@@ -97,9 +100,7 @@ async function fetchOneQuestion(category, token, usedQs, callCount) {
 
     const q       = result.results[0];
     const correct = decodeB64(q.correct_answer);
-    const wrongs  = q.incorrect_answers.map(decodeB64);
-    const options = shuffle([correct, ...wrongs]);
-    const answer  = options.indexOf(correct);
+    const options = shuffle([correct, ...q.incorrect_answers.map(decodeB64)]);
     const text    = decodeB64(q.question);
 
     if (usedQs.has(text.trim().toLowerCase())) {
@@ -108,7 +109,7 @@ async function fetchOneQuestion(category, token, usedQs, callCount) {
     }
 
     usedQs.add(text.trim().toLowerCase());
-    return { q: text, options, answer };
+    return { q: text, options, answer: options.indexOf(correct) };
   }
   throw new Error(`Could not fetch a unique question for "${category.name}" after 5 attempts`);
 }
@@ -116,40 +117,35 @@ async function fetchOneQuestion(category, token, usedQs, callCount) {
 // ── Build set of already-used question texts ──────────────────────
 function buildUsedSet(data) {
   const used = new Set();
-  for (const day of data.days || []) {
-    for (const cat of day.categories || []) {
-      for (const q of cat.questions || []) {
+  for (const day of data.days || [])
+    for (const cat of day.categories || [])
+      for (const q of cat.questions || [])
         if (q.q) used.add(q.q.trim().toLowerCase());
-      }
-    }
-  }
   return used;
 }
 
 // ── Calculate day index for a given date string (YYYY-MM-DD) ──────
 function dateToIndex(dateStr) {
   const [y, m, d] = dateStr.split('-').map(Number);
-  const ANCHOR = Math.floor(Date.UTC(2026, 2, 22) / 86_400_000);
-  const target  = Math.floor(Date.UTC(y, m - 1, d) / 86_400_000);
+  const ANCHOR    = Math.floor(Date.UTC(2026, 2, 22) / 86_400_000);
+  const target    = Math.floor(Date.UTC(y, m - 1, d) / 86_400_000);
   return target - ANCHOR;
 }
 
 // ── Main ──────────────────────────────────────────────────────────
 async function main() {
-  console.log('🎉  Quizle 100-Day Celebration Generator');
+  console.log('🎉  Quizle 100-Day Edition Generator');
   console.log(`📅  Target date: ${CELEBRATION_DATE}\n`);
 
-  const filePath = path.join(__dirname, 'questions.json');
+  const filePath = path.join(__dirname, '..', 'questions.json');
   const data     = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
 
   const targetIdx = dateToIndex(CELEBRATION_DATE);
   console.log(`📍  Day index: ${targetIdx}  (total days in file: ${data.days.length})\n`);
 
-  // Build dedup set
   const usedQs = buildUsedSet(data);
   console.log(`📋  ${usedQs.size} existing questions loaded for deduplication.\n`);
 
-  // Get a session token
   let token = null;
   try {
     token = await fetchSessionToken();
@@ -158,7 +154,7 @@ async function main() {
     console.warn(`⚠️  Could not obtain session token (${err.message}). Proceeding without one.\n`);
   }
 
-  const callCount = { n: 0 };
+  const callCount  = { n: 0 };
   const categories = [];
 
   for (const cat of CATEGORIES) {
@@ -174,14 +170,12 @@ async function main() {
 
   const celebrationEntry = { date: CELEBRATION_DATE, categories };
 
-  // Insert or replace at the correct index
   if (targetIdx < data.days.length) {
     console.log(`\n🔄  Replacing existing entry at index ${targetIdx} (was: ${data.days[targetIdx].date})`);
     data.days[targetIdx] = celebrationEntry;
   } else {
-    // Fill any gap with null-ish entries if needed, then push
+    // Fill any gap with placeholder entries then push (safety guard)
     while (data.days.length < targetIdx) {
-      // Shouldn't happen for day 104 when we have 109 entries, but be safe
       data.days.push({ date: 'placeholder', categories: [] });
     }
     data.days.push(celebrationEntry);
