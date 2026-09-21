@@ -34,7 +34,7 @@ jobs:
       - name: Generate questions
         run: |
           DAYS="${{ github.event.inputs.days || '7' }}"
-          node generate-opentdb.js --days $DAYS
+          node scripts/generate-opentdb.js --days $DAYS
 
       - name: Commit and push if changed
         run: |

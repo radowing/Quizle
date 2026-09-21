@@ -2,25 +2,25 @@
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
   "headers": [
     {
-      "source": "/style.css",
+      "source": "/css/style.css",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, stale-while-revalidate=86400" }
       ]
     },
     {
-      "source": "/app.js",
+      "source": "/js/app.js",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, stale-while-revalidate=86400" }
       ]
     },
     {
-      "source": "/favicon.png",
+      "source": "/assets/favicon.png",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, stale-while-revalidate=86400" }
       ]
     },
     {
-      "source": "/favicon2.png",
+      "source": "/assets/favicon2.png",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, stale-while-revalidate=86400" }
       ]
