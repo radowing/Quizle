@@ -21924,6 +21924,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-10-01",
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which Russian oblast forms a border with Poland?",
+                            "options": [
+                                "Omsk",
+                                "Samara",
+                                "Nizhny Novgorod",
+                                "Kaliningrad"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "On which continent/s is the entire country of Spain specifically located when taking into account all of its territory?",
+                            "options": [
+                                "Europe and Africa",
+                                "Europe",
+                                "Europe and Asia",
+                                "Europe, Africa and Asia"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the capital of Romania?",
+                            "options": [
+                                "Belgrade",
+                                "Bratislava",
+                                "Bucharest",
+                                "Budapest"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Which of the following Zelda games did not feature Ganon as a final boss?",
+                            "options": [
+                                "Skyward Sword",
+                                "Majora's Mask",
+                                "Ocarina of Time",
+                                "Breath of the Wild"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "When was \"System Shock\" released?",
+                            "options": [
+                                "1995",
+                                "2000",
+                                "1998",
+                                "1994"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In vanilla Minecraft, which of the following cannot be made into a block?",
+                            "options": [
+                                "Coal",
+                                "String",
+                                "Charcoal",
+                                "Wheat"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which Van Gogh painting depicts the view from his asylum in Saint-Rémy-de-Provence in southern France?",
+                            "options": [
+                                "The Sower with Setting Sun",
+                                "Wheatfields with Crows",
+                                "The Church at Auvers",
+                                "The Starry Night"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who designed the Chupa Chups logo?",
+                            "options": [
+                                "Pablo Picasso",
+                                "Vincent van Gogh",
+                                "Salvador Dali",
+                                "Andy Warhol"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which artist painted the late 15th century mural 'The Last Supper'?",
+                            "options": [
+                                "Luca Pacioli",
+                                "Leonardo da Vinci",
+                                "Piero della Francesca",
+                                "Paolo Uccello"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-02",
+            "categories": [
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Which breed of dog is traditionally associated with firefighters?",
+                            "options": [
+                                "Dalmatians",
+                                "Mastiff",
+                                "Great Dane",
+                                "German Shepard"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the world's longest venomous snake?",
+                            "options": [
+                                "Yellow Bellied Sea Snake",
+                                "King Cobra",
+                                "Inland Taipan",
+                                "Green Anaconda"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of the following is NOT a venomous snake?",
+                            "options": [
+                                "Yellow bellied sea snake",
+                                "Black mamba",
+                                "Malayan Krait",
+                                "Reticulated python"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Who was the last Roman emperor in the Year of Four Emperors (69 AD)?",
+                            "options": [
+                                "Otho",
+                                "Vespasian",
+                                "Galba",
+                                "Vitellius"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "One of the deadliest pandemics, the \"Spanish Flu\", killed off what percentage of the human world population at the time?",
+                            "options": [
+                                "3 to 6 percent",
+                                "6 to 10 percent",
+                                "1 to 3 percent",
+                                "less than 1 percent"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which Roman Emperor led the Roman Empire to reach its maximum territorial extent?",
+                            "options": [
+                                "Trajan",
+                                "Constantine the Great",
+                                "Julius Caesar",
+                                "Claudius"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "What year was O.J. Simpson aquitted of his murder charges?",
+                            "options": [
+                                "1996",
+                                "1991",
+                                "1992",
+                                "1995"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which actress married Michael Douglas in 2000?",
+                            "options": [
+                                "Ruth Jones",
+                                "Catherine Zeta-Jones",
+                                "Pam Ferris",
+                                "Sara Sugarman"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which famous New York Yankees outfielder did Marilyn Monroe marry?",
+                            "options": [
+                                "Babe Ruth",
+                                "Mason Williams",
+                                "Joe DiMaggio",
+                                "Tino Martinez"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-03",
+            "categories": [
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "British actor David Morrissey stars as which role in \"The Walking Dead\"?",
+                            "options": [
+                                "Rick Grimes",
+                                "Daryl Dixon",
+                                "Negan",
+                                "The Governor"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "At which university do \"The Big Bang Theory\" characters Mr. Wolowitz and Drs. Cooper, Hofstadter and Koothrappali work?",
+                            "options": [
+                                "Caltech",
+                                "UC Berkeley ",
+                                "UCLA",
+                                "MIT"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In the show, Doctor Who, what does T.A.R.D.I.S stand for?",
+                            "options": [
+                                "Toilet Aid Rope Dog Is Soup",
+                                "Time And Resting Dimensions In Space",
+                                "Time And Relative Dimensions In Style",
+                                "Time And Relative Dimensions In Space"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What is the code name for the mobile operating system Android 7.0?",
+                            "options": [
+                                "Ice Cream Sandwich",
+                                "Marshmallow",
+                                "Nougat",
+                                "Jelly Bean"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many bits are commonly in a single byte?",
+                            "options": [
+                                " Fifteen bits",
+                                "Eight bits",
+                                "Twelve bits",
+                                "Six bits"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of these programming languages is a low-level language?",
+                            "options": [
+                                "Assembly",
+                                "C#",
+                                "Pascal",
+                                "Python"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "The killer in the 1981 film 'My Bloody Valentine' wears what sort of outfit?",
+                            "options": [
+                                "Clown costume",
+                                "Mining gear",
+                                "Police uniform",
+                                "Santa suit"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Who did the score to the original Blade Runner?",
+                            "options": [
+                                "Enya",
+                                "Kitaro",
+                                "Yanni",
+                                "Vangelis"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who plays the Nemesis in the Resident Evil movies?",
+                            "options": [
+                                "Matthew Taylor",
+                                "Jason Dip",
+                                "Jimmy Matts",
+                                "Eric Mabius"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-04",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Which driver has been the Formula 1 world champion for a record 7 times?",
+                            "options": [
+                                "Michael Schumacher",
+                                "Ayrton Senna",
+                                "Fernando Alonso",
+                                "Jim Clark"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "How many points did LeBron James score in his first NBA game?",
+                            "options": [
+                                "19",
+                                "41",
+                                "25",
+                                "69"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which car manufacturer won the 2017 24 Hours of Le Mans?",
+                            "options": [
+                                "Porsche",
+                                "Toyota",
+                                "Chevrolet",
+                                "Audi"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "Rhinoplasty is a surgical procedure on what part of the human body?",
+                            "options": [
+                                "Chin",
+                                "Neck",
+                                "Nose",
+                                "Ears"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many planets make up our Solar System?",
+                            "options": [
+                                "6",
+                                "7",
+                                "9",
+                                "8"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "An organism described as \"heliotropic\" has a tendancy to move towards which of these things?",
+                            "options": [
+                                "Trees",
+                                "Pollen",
+                                "Water",
+                                "Light"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "What 1970's American ballad referred to the 1959 plane crash as the \"the day the music died\"?",
+                            "options": [
+                                "American Pie",
+                                "Kentucky Rain",
+                                "I Will Always Love You",
+                                "Rock 'n' Roll Suicide"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "\"Grande Valse\" is a phrase from the song \"Gran Vals\". What is that song segment known as?",
+                            "options": [
+                                "Hello Moto [Motorola Ringtone]",
+                                "Microsoft Ringtone",
+                                "Nokia Tune",
+                                "Droid Ringtone"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of these bands are NOT from Australia?",
+                            "options": [
+                                "Tame Impala",
+                                "Empire of the Sun",
+                                "Cut Copy",
+                                "The Naked and Famous"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-05",
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "The greek god Poseidon was the god of what?",
+                            "options": [
+                                "War",
+                                "The Sea",
+                                "Fire",
+                                "Sun"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Neptune's greek name was...",
+                            "options": [
+                                "Zeus",
+                                "Poseidon",
+                                "Apollo",
+                                "Ares"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of the following is not true about the life of Tiresias?",
+                            "options": [
+                                "Sailed with the Argonauts to find the golden fleece",
+                                "Hera blinded him after he agreed with Zeus in an argument",
+                                "Revealed to Oedipus that Oedipus had married his own mother",
+                                "Athena turned him into a woman, and then years later back into a man"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "What does film maker Dan Bell typically focus his films on?",
+                            "options": [
+                                "Historic Landmarks",
+                                "Action Films",
+                                "Abandoned Buildings and Dead Malls",
+                                "Documentaries "
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which TV chef wrote an autobiography titled \"Humble Pie\"?",
+                            "options": [
+                                "Gordon Ramsay",
+                                "Jamie Oliver",
+                                "Antony Worrall Thompson",
+                                "Ainsley Harriott"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In which of these TV shows did the chef Gordon Ramsay not appear?",
+                            "options": [
+                                "Hotel Hell",
+                                "Ramsay's Kitchen Nightmares",
+                                "Hell's Kitchen",
+                                "Auction Hunters"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which artist's style was to use small different colored dots to create a picture?",
+                            "options": [
+                                "Paul Cézanne",
+                                "Henri Rousseau",
+                                "Georges Seurat",
+                                "Vincent Van Gogh"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who painted \"Swans Reflecting Elephants\", \"Sleep\", and \"The Persistence of Memory\"?",
+                            "options": [
+                                "Jackson Pollock",
+                                "Salvador Dali",
+                                "Edgar Degas",
+                                "Vincent van Gogh"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which artist's style was to use small different colored dots to create a picture?",
+                            "options": [
+                                "Vincent Van Gogh",
+                                "Henri Rousseau",
+                                "Paul Cézanne",
+                                "Georges Seurat"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-06",
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Which of the following games has the most playable characters?",
+                            "options": [
+                                "Timesplitters: Future Perfect",
+                                "Dragon Ball Z: Budokai Tenkaichi 3",
+                                "Marvel Vs. Capcom 2",
+                                "Mortal Kombat: Armageddon"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the perk that was introduced in the \"Call Of Duty: Zombies\" map, \"Mob Of The Dead\"?",
+                            "options": [
+                                "Quick Revive",
+                                "Vulture Aid",
+                                "Electric Cherry",
+                                "Tombstone"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Animal Crossing, who is the manager of the town shop?",
+                            "options": [
+                                "K.K. Slider",
+                                "Tom Nook",
+                                "Gracie",
+                                "Mr. Resetti"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which of these is NOT an island that is part of the Philippines?",
+                            "options": [
+                                "Java",
+                                "Palawan",
+                                "Luzon",
+                                "Mindanao"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the Capital of the United States?",
+                            "options": [
+                                "Washington, D.C.",
+                                "Los Angelas, CA",
+                                "New York City, NY",
+                                "Houston, TX"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which city is the biggest in Canada?",
+                            "options": [
+                                "Toronto",
+                                "Montreal",
+                                "Vancouver",
+                                "Ottawa"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Who directed the 1973 film \"American Graffiti\"?",
+                            "options": [
+                                "George Lucas",
+                                "Francis Ford Coppola",
+                                "Ron Howard",
+                                "Steven Spielberg"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What mutated animals act as monsters in the movie 'Night of the Lepus'?",
+                            "options": [
+                                "Dogs",
+                                "Bats",
+                                "Rabbits",
+                                "Rats"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Avengers: Infinity War, the Reality Stone (aka the Aether) was kept under safe possession by who?",
+                            "options": [
+                                "The Collector",
+                                "Doctor Strange",
+                                "Scarlet Witch",
+                                "The Grandmaster"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-07",
+            "categories": [
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which of these is not a member of the virtual band Gorillaz?",
+                            "options": [
+                                "Murdoc Niccals",
+                                "Russel Hobbs",
+                                "Phi Cypher",
+                                "Noodle"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was the best selling album of 2015?",
+                            "options": [
+                                "Justin Bieber, Purpose",
+                                "Taylor Swift, 1989",
+                                "Fetty Wap, Fetty Wap",
+                                "Adele, 25"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of the following guitarists recorded an album as a member of the Red Hot Chili Peppers?",
+                            "options": [
+                                "Tom Morello ",
+                                "Ed O'Brien",
+                                "Billy Corgan",
+                                "Dave Navarro"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Who was the first Chancellor of a united Germany in 1871? ",
+                            "options": [
+                                "Kaiser Wilhelm ",
+                                "Fredrick the 2nd",
+                                "Robert Koch",
+                                "Otto Von Bismark"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of these countries was sea charted in 1500 by the Portuguese maritime explorations?",
+                            "options": [
+                                "Madagascar",
+                                "India",
+                                "Mozambique",
+                                "Brazil"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of the following is NOT classified as a Semetic language?",
+                            "options": [
+                                "Maltese",
+                                "Sumerian",
+                                "Akkadian",
+                                "Mandaic"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Which language is NOT Indo-European?",
+                            "options": [
+                                "Hungarian",
+                                "Latvian",
+                                "Greek",
+                                "Russian"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What company owns Outlook?",
+                            "options": [
+                                "Google",
+                                "Microsoft",
+                                "Yahoo",
+                                "Apple"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What do the letters of the fast food chain KFC stand for?",
+                            "options": [
+                                "Kiwi Food Cut",
+                                "Kentucky Fresh Cheese",
+                                "Kentucky Fried Chicken",
+                                "Kibbled Freaky Cow"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
