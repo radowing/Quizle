@@ -13,7 +13,7 @@ const MS_PER_DAY        = 86_400_000;
 const ANCHOR_EPOCH_DAY  = 20534;             // Math.floor(Date.UTC(2026, 2, 22) / MS_PER_DAY)
 const AUTO_ADVANCE_MS   = 1500;              // delay before auto-advancing after an answer
 const TOAST_DURATION_MS = 2500;             // how long a toast notification stays visible
-const ACTIVE_USER_DAYS  = 7;               // look-back window for "active users" in the Save flow
+const ACTIVE_USER_DAYS  = 30;              // look-back window for "active users" in the Save flow
 
 // ── SUPABASE ──────────────────────────────────────────────
 const SUPABASE_URL      = 'https://hdoikttjsbdtnbsinyxb.supabase.co';
