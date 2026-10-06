@@ -1180,14 +1180,14 @@ function buildAnswersFromScore(score) {
 
 function injectUIIcons() {
   const map = {
-    'uiStreakIcon': UI_ICONS.streak,
-    'uiLeaderboardBtn': UI_ICONS.trophy,
-    'uiCelebration1': UI_ICONS.celebration,
-    'uiCelebration2': UI_ICONS.celebration,
-    'uiTrophy1': UI_ICONS.trophy,
-    'uiTrophy2': UI_ICONS.trophy,
-    'uiUser1': UI_ICONS.user,
-    'uiTrophy3': UI_ICONS.trophy,
+    'uiStreakIcon': getIcon('streak'),
+    'uiLeaderboardBtn': getIcon('trophy'),
+    'uiCelebration1': getIcon('celebration'),
+    'uiCelebration2': getIcon('celebration'),
+    'uiTrophy1': getIcon('trophy'),
+    'uiTrophy2': getIcon('trophy'),
+    'uiUser1': getIcon('user'),
+    'uiTrophy3': getIcon('trophy'),
   };
   for (const [id, svg] of Object.entries(map)) {
     const el = document.getElementById(id);
