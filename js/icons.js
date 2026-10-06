@@ -29,60 +29,61 @@ const ICONS = {
 
   /** Bold 2-tone flame – streak counter */
   streak: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M12 2.5C10 6.5 7.5 9 7.5 13a5.5 5.5 0 0011 0c0-1.8-.6-3.5-1.7-5C16.3 9.8 15 12 13.2 12.5 12.8 11 12.5 7 12 2.5z" fill="#f97316"/>
-    <path d="M12 10C11 11.5 9.5 13 9.5 14.5a3 3 0 006 0C15.5 13 14 11.5 12 10z" fill="#fbbf24"/>
+    <path d="M12 2 C17 6 20 10 20 15 C20 19.4 16.4 23 12 23 C7.6 23 4 19.4 4 15 C4 11 7 8 8 5 C9.5 9 10 12 11.5 12.5 C12.5 12.5 12.5 7 12 2 Z" fill="#f97316" />
+    <path d="M12 11.5 C14.5 13.5 15.5 17 12 19.5 C8.5 17 9.5 13.5 12 11.5 Z" fill="#ffedd5" />
   </svg>`,
 
   /** Filled trophy cup – leaderboard */
   trophy: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M7 3h10v7.5a5 5 0 01-10 0V3z" fill="#f59e0b"/>
-    <path d="M9.5 5l2.5 4 2.5-4" fill="#fde68a" opacity="0.7"/>
-    <path d="M7 4H5a2 2 0 000 4l2.5 2.5" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" fill="none"/>
-    <path d="M17 4h2a2 2 0 010 4L16.5 10.5" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" fill="none"/>
-    <path d="M12 13.5v5.5" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" fill="none"/>
-    <rect x="8" y="20.5" width="8" height="2" rx="1" fill="#f59e0b"/>
+    <path d="M6 6 H3.5 A2.5 2.5 0 0 0 6 11 M18 6 H20.5 A2.5 2.5 0 0 1 18 11" stroke="#eab308" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M6 4 H18 V8 C18 12 15 15 12 15 C9 15 6 12 6 8 V4 Z" fill="#fef08a" stroke="#eab308" stroke-width="1.8" stroke-linejoin="round" />
+    <path d="M12 15 V20 M8 20 H16" stroke="#eab308" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
   </svg>`,
 
   /** Filled gold medal – 1st place */
   medal_gold: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M9.5 1h5L12 7.5 9.5 1z" fill="#f59e0b"/>
-    <circle cx="12" cy="15.5" r="7.5" fill="#f59e0b"/>
-    <path d="M12 10.5l1.5 4 4.5.5-3.5 2.5 1.2 4-3.7-2.3-3.7 2.3 1.2-4-3.5-2.5 4.5-.5 1.5-4z" fill="#fde68a" opacity="0.7"/>
+    <path d="M6 2 L12 11 L18 2 H13.5 L12 5 L10.5 2 Z" fill="#fef08a" stroke="#eab308" stroke-width="1.8" stroke-linejoin="round" />
+    <circle cx="12" cy="15.5" r="6.5" fill="#fef08a" stroke="#eab308" stroke-width="1.8" />
+    <path d="M11 14 L12 14 V17 M10.5 17 H13.5" stroke="#eab308" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
   </svg>`,
 
   /** Filled silver medal – 2nd place */
   medal_silver: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M9.5 1h5L12 7.5 9.5 1z" fill="#94a3b8"/>
-    <circle cx="12" cy="15.5" r="7.5" fill="#94a3b8"/>
-    <path d="M12 10.5l1.5 4 4.5.5-3.5 2.5 1.2 4-3.7-2.3-3.7 2.3 1.2-4-3.5-2.5 4.5-.5 1.5-4z" fill="#e2e8f0" opacity="0.7"/>
+    <path d="M6 2 L12 11 L18 2 H13.5 L12 5 L10.5 2 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" />
+    <circle cx="12" cy="15.5" r="6.5" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8" />
+    <path d="M10.5 14 C10.5 13 13.5 13 13.5 15 C13.5 16 10.5 17.5 10.5 17.5 H13.5" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
   </svg>`,
 
   /** Filled bronze medal – 3rd place */
   medal_bronze: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M9.5 1h5L12 7.5 9.5 1z" fill="#d97706"/>
-    <circle cx="12" cy="15.5" r="7.5" fill="#d97706"/>
-    <path d="M12 10.5l1.5 4 4.5.5-3.5 2.5 1.2 4-3.7-2.3-3.7 2.3 1.2-4-3.5-2.5 4.5-.5 1.5-4z" fill="#fde68a" opacity="0.7"/>
+    <path d="M6 2 L12 11 L18 2 H13.5 L12 5 L10.5 2 Z" fill="#ffedd5" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round" />
+    <circle cx="12" cy="15.5" r="6.5" fill="#ffedd5" stroke="#b45309" stroke-width="1.8" />
+    <path d="M10.5 13.5 H13.5 L12 15.5 C13.5 15.5 13.5 17.5 12 17.5 C10.5 17.5 10.5 16.5 10.5 16.5" stroke="#b45309" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
   </svg>`,
 
   /** Filled person silhouette – user identity */
   user: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <circle cx="12" cy="7.5" r="4.5" fill="currentColor"/>
-    <path d="M4.5 21.5c0-4 3.3-7.5 7.5-7.5s7.5 3.5 7.5 7.5" fill="currentColor" opacity="0.65"/>
+    <path d="M4 21 C4 16.5 7 14 12 14 C17 14 20 16.5 20 21 Z" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.8" stroke-linejoin="round" />
+    <circle cx="12" cy="8" r="4.5" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.8" />
   </svg>`,
 
   /** Filled star burst – save-done success */
   celebration: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M12 2l2.5 7.5H22l-6.5 4.5 2.5 7.5L12 17l-6 4.5 2.5-7.5L2 9.5h7.5L12 2z" fill="#f59e0b"/>
-    <path d="M12 5.5l1.8 5.5H19l-4.5 3 1.7 5-4-2.8-4 2.8 1.7-5L5.5 11h5.3L12 5.5z" fill="#fde68a" opacity="0.55"/>
-    <circle cx="20" cy="4.5" r="2" fill="#f97316"/>
-    <circle cx="4" cy="18" r="1.5" fill="#fbbf24"/>
+    <path d="M10 8 C8 4 13 2 15 5" stroke="#d946ef" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M12.5 10.5 C15 7 18 8 21 4" stroke="#d946ef" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M15 13 C19 12 22 15 19 18" stroke="#d946ef" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M3.5 20.5 L9.5 9.5 A4 4 0 0 1 14.5 14.5 Z" fill="#fae8ff" stroke="#d946ef" stroke-width="1.8" stroke-linejoin="round" />
+    <circle cx="11" cy="4" r="1.2" fill="#d946ef" />
+    <circle cx="20" cy="10" r="1.5" fill="#d946ef" />
+    <circle cx="16.5" cy="15.5" r="1.2" fill="#d946ef" />
   </svg>`,
 
   /** Filled clipboard – save-done already-saved */
   clipboard: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="5.5" y="4" width="13" height="17.5" rx="2" fill="currentColor" opacity="0.85"/>
-    <rect x="8.5" y="2" width="7" height="4" rx="2" fill="currentColor"/>
-    <path d="M8.5 12h7M8.5 15.5h5" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+    <rect x="5" y="6" width="14" height="15" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" />
+    <rect x="9" y="3" width="6" height="4" rx="1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" />
+    <line x1="9" y1="11" x2="15" y2="11" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="9" y1="15" x2="13" y2="15" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" />
   </svg>`,
 
   /** Filled sun – theme toggle (light mode) */
@@ -98,13 +99,25 @@ const ICONS = {
 
   /** Filled play triangle – Start Quiz button */
   play: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M6 4l14 8-14 8V4z" fill="currentColor"/>
+    <path d="M6 4 L21 12 L6 20 Z" fill="#dcfce7" stroke="#22c55e" stroke-width="1.8" stroke-linejoin="round" />
   </svg>`,
 
   /** Filled upload arrow – Share Results */
   share: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="4" y="14.5" width="16" height="7" rx="2" fill="currentColor" opacity="0.6"/>
-    <path d="M12 2.5v12M7.5 7.5l4.5-5 4.5 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M7.5 7.5 L16.5 10.5 M7.5 16.5 L16.5 13.5" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" />
+    <circle cx="18" cy="12" r="3" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.8" />
+    <circle cx="6" cy="6" r="3" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.8" />
+    <circle cx="6" cy="18" r="3" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.8" />
+  </svg>`,
+
+  /** Thick left arrow – back buttons */
+  back: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M10.5 19.5 L3 12 M3 12 L10.5 4.5 M3 12 H21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>`,
+
+  /** Sparkle / Four-pointed star – 100 day badge */
+  sparkle: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M12 2 Q12 12 2 12 Q12 12 12 22 Q12 12 22 12 Q12 12 12 2 Z" fill="#fef08a" stroke="#eab308" stroke-width="1.8" stroke-linejoin="round" />
   </svg>`,
 
   // ── Category Icons ─────────────────────────────────────

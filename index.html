@@ -35,7 +35,7 @@
     <div class="header-inner">
       <div class="logo">
         <span class="logo-text">Quizle</span>
-        <span class="edition-100day-badge hidden" id="edition100dayBadge">✦ 100 Days</span>
+        <span class="edition-100day-badge hidden" id="edition100dayBadge"><span class="icon-slot" id="iconSparkle"></span> 100 Days</span>
       </div>
       <div class="streak-badge" id="streakBadge" title="Current streak">
         <span class="streak-icon icon-slot" id="uiStreakIcon"></span>
@@ -43,7 +43,7 @@
       </div>
       <div class="header-right">
         <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
-          <span id="themeIcon">◑</span>
+          <span id="themeIcon" class="icon-slot"></span>
         </button>
         <button class="lb-btn hidden icon-slot" id="leaderboardBtn" title="Leaderboard" aria-label="View Leaderboard"></button>
       </div>
@@ -146,7 +146,7 @@
       <div id="lbMainView">
         <div class="card lb-card">
           <div class="lb-header">
-            <button class="lb-back-btn" id="lbBackBtn">← Results</button>
+            <button class="lb-back-btn" id="lbBackBtn"><span class="icon-slot" id="iconBackLb"></span> Results</button>
             <h2 class="lb-title"><span class="icon-slot" id="uiTrophy2"></span> Leaderboard</h2>
             <div id="lbUserChip" class="lb-user-chip-wrap"></div>
           </div>
@@ -172,7 +172,7 @@
       <div id="lbPastPanel" class="hidden">
         <div class="card lb-card">
           <div class="lb-header lb-header--centered">
-            <button class="lb-back-btn" id="lbPastBackBtn">← Back</button>
+            <button class="lb-back-btn" id="lbPastBackBtn"><span class="icon-slot" id="iconBackLbPast"></span> Back</button>
             <h2 class="lb-title" id="lbPastTitle">Past Leaderboards</h2>
             <div></div>
           </div>
@@ -186,7 +186,7 @@
     <div id="screenSaveScore" class="screen">
       <div class="card lb-card" id="saveFlowCard">
         <div class="lb-header lb-header--centered">
-          <button class="lb-back-btn" id="saveBackBtn">← Results</button>
+          <button class="lb-back-btn" id="saveBackBtn"><span class="icon-slot" id="iconBackSave"></span> Results</button>
           <h2 class="lb-title">Save Score</h2>
           <div></div>
         </div>
@@ -229,7 +229,7 @@
           </div>
           <p class="save-error hidden" id="pinError"></p>
           <button class="btn btn--primary save-submit-btn" id="pinSubmitBtn">Confirm</button>
-          <button class="save-switch-link" id="pinBackBtn">↩ Choose different user</button>
+          <button class="save-switch-link" id="pinBackBtn"><span class="icon-slot" id="iconBackPin"></span> Choose different user</button>
         </div>
 
         <!-- Register -->
@@ -259,7 +259,7 @@
           </div>
           <p class="save-error hidden" id="regError"></p>
           <button class="btn btn--primary save-submit-btn" id="regSubmitBtn">Create &amp; Save Score</button>
-          <button class="save-switch-link" id="regBackBtn">↩ Choose existing user</button>
+          <button class="save-switch-link" id="regBackBtn"><span class="icon-slot" id="iconBackReg"></span> Choose existing user</button>
         </div>
 
         <!-- Done -->
@@ -269,7 +269,7 @@
             <p class="save-done-msg" id="saveDoneMsg"></p>
           </div>
           <button class="btn btn--primary save-submit-btn" id="saveDoneLbBtn"><span class="btn-icon icon-slot" id="uiTrophy3"></span> View Leaderboard</button>
-          <button class="save-switch-link" id="saveDoneResultsBtn">← Back to Results</button>
+          <button class="save-switch-link" id="saveDoneResultsBtn"><span class="icon-slot" id="iconBackSaveDone"></span> Back to Results</button>
         </div>
       </div>
     </div>

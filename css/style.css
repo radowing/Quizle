@@ -194,6 +194,7 @@ button {
   border: 1px solid var(--clr-border);
   border-radius: var(--radius-full);
   font-size: 0.9rem;
+  color: var(--clr-text-muted);
   transition: var(--transition);
   cursor: pointer;
 }

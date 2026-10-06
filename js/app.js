@@ -34,7 +34,8 @@ function initTheme() {
 }
 
 function updateThemeButton(isDark) {
-  document.getElementById('themeIcon').textContent = isDark ? '○' : '◑';
+  const el = document.getElementById('themeIcon');
+  el.innerHTML = isDark ? getIcon('theme_dark') : getIcon('theme_light');
 }
 
 // ── SPECIAL EDITIONS ──────────────────────────────────────
@@ -317,7 +318,7 @@ function renderLbUserChip() {
   const user = getSavedUser();
   const chip = $('lbUserChip');
   chip.innerHTML = user
-    ? `<span class="lb-chip">👤 <strong>${escapeHtml(user.username)}</strong></span>`
+    ? `<span class="lb-chip"><span class="icon-slot">${getIcon('user')}</span> <strong>${escapeHtml(user.username)}</strong></span>`
     : '';
 }
 
@@ -397,7 +398,11 @@ function renderLeaderboardRows(rows, scoreKey, currentUserId, tab) {
     showLbState('empty', tab === 'day' ? 'No scores yet today.' : 'No scores this week yet.');
     return;
   }
-  const medals = ['🥇', '🥈', '🥉'];
+  const medals = [
+    `<span class="icon-slot">${getIcon('medal_gold')}</span>`,
+    `<span class="icon-slot">${getIcon('medal_silver')}</span>`,
+    `<span class="icon-slot">${getIcon('medal_bronze')}</span>`
+  ];
   const list   = $('lbList');
   list.innerHTML = '';
 
@@ -542,7 +547,7 @@ function renderPastWeekList(pastWeeks, body, weekWinners = new Map()) {
     const winners = weekWinners.get(week.weekNum); // string[] | undefined
     const winnerChips = winners && winners.length
       ? winners.slice().sort((a, b) => a.length - b.length).map(name =>
-          `<span class="lb-week-winner">🏆 <strong>${escapeHtml(name)}</strong></span>`
+          `<span class="lb-week-winner"><span class="icon-slot">${getIcon('trophy')}</span> <strong>${escapeHtml(name)}</strong></span>`
         ).join('')
       : '';
     btn.innerHTML =
@@ -592,7 +597,11 @@ async function openPastWeekScores(week, pastWeeks, weekWinners = new Map()) {
       return;
     }
 
-    const medals = ['🥇', '🥈', '🥉'];
+    const medals = [
+      `<span class="icon-slot">${getIcon('medal_gold')}</span>`,
+      `<span class="icon-slot">${getIcon('medal_silver')}</span>`,
+      `<span class="icon-slot">${getIcon('medal_bronze')}</span>`
+    ];
     const ol     = document.createElement('ol');
     ol.className = 'lb-list';
 
@@ -836,7 +845,8 @@ async function trySaveScore(user) {
 }
 
 function showSaveDone(success, user, score) {
-  $('saveDoneIcon').textContent = success ? '🎉' : '📋';
+  $('saveDoneIcon').innerHTML = success ? getIcon('celebration') : getIcon('clipboard');
+  $('saveDoneIcon').classList.add('icon-slot');
   const nameHtml = user.username ? `, <strong>${escapeHtml(user.username)}</strong>` : '';
   $('saveDoneMsg').innerHTML = success
     ? `Score saved! <strong>${escapeHtml(user.username)}</strong> scored <strong>${score}/${state.totalQ}</strong> today.`
@@ -1187,6 +1197,13 @@ function injectUIIcons() {
     'uiTrophy3': getIcon('trophy'),
     'uiPlayIcon': getIcon('play'),
     'uiShareIcon': getIcon('share'),
+    'iconSparkle': getIcon('sparkle'),
+    'iconBackLb': getIcon('back'),
+    'iconBackLbPast': getIcon('back'),
+    'iconBackSave': getIcon('back'),
+    'iconBackPin': getIcon('back'),
+    'iconBackReg': getIcon('back'),
+    'iconBackSaveDone': getIcon('back'),
   };
   for (const [id, svg] of Object.entries(map)) {
     const el = document.getElementById(id);
