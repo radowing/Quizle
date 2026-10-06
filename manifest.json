@@ -9,16 +9,16 @@
   "theme_color": "#111110",
   "icons": [
     {
-      "src": "assets/favicon2.png",
-      "sizes": "192x192",
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "1024x1024",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
       "src": "assets/favicon2.png",
-      "sizes": "512x512",
+      "sizes": "1024x1024",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "maskable"
     }
   ]
 }
