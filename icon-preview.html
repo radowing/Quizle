@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quizle – Icon Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #64748b;
+      --accent: #6366f1;
+      --placeholder-bg: #f1f5f9;
+      --placeholder-border: #cbd5e1;
+    }
+
+    body.dark {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #818cf8;
+      --placeholder-bg: #1e293b;
+      --placeholder-border: #475569;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 48px 24px 96px;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 48px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .title-group h1 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .title-group p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .theme-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      font-family: inherit;
+      color: var(--text);
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 9999px;
+      cursor: pointer;
+      transition: border-color 0.15s, background-color 0.15s;
+    }
+
+    .theme-toggle:hover {
+      border-color: var(--accent);
+    }
+
+    .section {
+      margin-bottom: 48px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+
+    .section-badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--placeholder-bg);
+      padding: 2px 10px;
+      border-radius: 9999px;
+      border: 1px solid var(--border);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .icon-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+      position: relative;
+    }
+
+    .icon-box:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    }
+
+    .icon-slot {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      border: 1.5px dashed var(--placeholder-border);
+      background: var(--placeholder-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .icon-slot:has(svg),
+    .icon-slot.filled {
+      border: none;
+      background: transparent;
+    }
+
+    .icon-slot svg {
+      width: 44px;
+      height: 44px;
+      display: block;
+    }
+
+    .icon-name {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text);
+      text-align: center;
+      line-height: 1.3;
+    }
+
+    .icon-meta {
+      font-size: 0.65rem;
+      color: var(--muted);
+      margin-top: -8px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <header>
+      <div class="title-group">
+        <h1>Quizle – Icon Workspace</h1>
+        <p>Creating icons one by one · Filled + Accent style (no border)</p>
+      </div>
+      <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()">
+        <span id="themeLabel">◑ Dark</span>
+      </button>
+    </header>
+
+    <!-- CATEGORY ICONS -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-title">Category Icons</span>
+        <span class="section-badge">16 icons</span>
+      </div>
+      <div class="grid">
+
+        <div class="icon-box" id="box-geography">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <clipPath id="globe-clip">
+                  <circle cx="12" cy="12" r="9.5" />
+                </clipPath>
+              </defs>
+              <circle cx="12" cy="12" r="9.5" fill="#a8f2e1" />
+              <g clip-path="url(#globe-clip)" stroke="#02a98f" stroke-width="1.8" stroke-linecap="round">
+                <line x1="12" y1="2.5" x2="12" y2="21.5" />
+                <line x1="2.5" y1="12" x2="21.5" y2="12" />
+                <ellipse cx="12" cy="12" rx="4.6" ry="9.5" fill="none" />
+                <line x1="2" y1="7.2" x2="22" y2="7.2" />
+                <line x1="2" y1="16.8" x2="22" y2="16.8" />
+              </g>
+              <circle cx="12" cy="12" r="9.5" stroke="#02a98f" stroke-width="1.8" />
+            </svg>
+          </div>
+          <span class="icon-name">Geography</span>
+        </div>
+
+        <div class="icon-box" id="box-science">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Solid overlapping background behind dot -->
+              <g fill="#c4e3f5">
+                <ellipse cx="12" cy="12" rx="3.6" ry="9.2" />
+                <ellipse cx="12" cy="12" rx="3.6" ry="9.2" transform="rotate(60 12 12)" />
+                <ellipse cx="12" cy="12" rx="3.6" ry="9.2" transform="rotate(120 12 12)" />
+              </g>
+              <g stroke="#3088d2" stroke-width="1.8" fill="none">
+                <ellipse cx="12" cy="12" rx="3.6" ry="9.2" />
+                <ellipse cx="12" cy="12" rx="3.6" ry="9.2" transform="rotate(60 12 12)" />
+                <ellipse cx="12" cy="12" rx="3.6" ry="9.2" transform="rotate(120 12 12)" />
+              </g>
+              <circle cx="12" cy="12" r="2.5" fill="#3088d2" />
+            </svg>
+          </div>
+          <span class="icon-name">Science</span>
+        </div>
+
+        <div class="icon-box" id="box-movies">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <clipPath id="clapper-top-clip">
+                  <rect x="2.5" y="4.5" width="19" height="3.6" rx="1.5" />
+                </clipPath>
+                <clipPath id="clapper-bottom-clip">
+                  <rect x="2.5" y="9.5" width="19" height="11.5" rx="2.5" />
+                </clipPath>
+              </defs>
+              <!-- Top clapper stick (tilted open) -->
+              <g transform="rotate(-12 3 8)">
+                <rect x="2.5" y="4.5" width="19" height="3.6" rx="1.5" fill="#e23d44" />
+                <g clip-path="url(#clapper-top-clip)" fill="#ffcfcf">
+                  <polygon points="6.5,4.5 9,4.5 7,8.1 4.5,8.1" />
+                  <polygon points="11.5,4.5 14,4.5 12,8.1 9.5,8.1" />
+                  <polygon points="16.5,4.5 19,4.5 17,8.1 14.5,8.1" />
+                </g>
+              </g>
+              <!-- Bottom slate body -->
+              <rect x="2.5" y="9.5" width="19" height="11.5" rx="2.5" fill="#e23d44" />
+              <!-- Bottom slate upper stripes -->
+              <g clip-path="url(#clapper-bottom-clip)" fill="#ffcfcf">
+                <polygon points="6.5,9.5 9,9.5 7,13.1 4.5,13.1" />
+                <polygon points="11.5,9.5 14,9.5 12,13.1 9.5,13.1" />
+                <polygon points="16.5,9.5 19,9.5 17,13.1 14.5,13.1" />
+              </g>
+              <!-- Left hinge joint -->
+              <path d="M2.5 7.5 C2 8.2 2 9 2.5 9.8" stroke="#e23d44" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </div>
+          <span class="icon-name">Movies</span>
+        </div>
+
+        <div class="icon-box" id="box-history">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Columns -->
+              <g fill="#fde68a" stroke="#d97706" stroke-width="1.8" stroke-linejoin="round">
+                <rect x="4.2" y="11.4" width="3.6" height="7.6" />
+                <rect x="10.2" y="11.4" width="3.6" height="7.6" />
+                <rect x="16.2" y="11.4" width="3.6" height="7.6" />
+              </g>
+              <!-- Pediment (Triangle) -->
+              <path d="M12 2.5 L3.5 8.5 H20.5 Z" fill="#fde68a" stroke="#d97706" stroke-width="1.8"
+                stroke-linejoin="round" />
+              <circle cx="12" cy="6.2" r="1.2" fill="#d97706" />
+              <!-- Architrave -->
+              <rect x="3" y="9.4" width="18" height="2" rx="0.5" fill="#d97706" />
+              <!-- Base -->
+              <rect x="2" y="19" width="20" height="3" rx="1" fill="#d97706" />
+            </svg>
+          </div>
+          <span class="icon-name">History</span>
+        </div>
+
+        <div class="icon-box" id="box-music">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 7.5 L19 5.5 V9.5 L9 11.5 Z" fill="#8b5cf6" />
+              <path d="M9 16.5 V7.5 L19 5.5 V14.5" stroke="#8b5cf6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              <ellipse cx="7.5" cy="17" rx="3.5" ry="2.5" transform="rotate(-20 7.5 17)" fill="#ddd6fe" stroke="#8b5cf6" stroke-width="1.8" />
+              <ellipse cx="16.5" cy="15" rx="3.5" ry="2.5" transform="rotate(-20 16.5 15)" fill="#ddd6fe" stroke="#8b5cf6" stroke-width="1.8" />
+            </svg>
+          </div>
+          <span class="icon-name">Music</span>
+        </div>
+
+        <div class="icon-box" id="box-technology">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g stroke="#4f46e5" stroke-width="1.8" stroke-linecap="round">
+                <line x1="9" y1="2.5" x2="9" y2="6" />
+                <line x1="15" y1="2.5" x2="15" y2="6" />
+                <line x1="9" y1="18" x2="9" y2="21.5" />
+                <line x1="15" y1="18" x2="15" y2="21.5" />
+                <line x1="2.5" y1="9" x2="6" y2="9" />
+                <line x1="2.5" y1="15" x2="6" y2="15" />
+                <line x1="18" y1="9" x2="21.5" y2="9" />
+                <line x1="18" y1="15" x2="21.5" y2="15" />
+              </g>
+              <rect x="6" y="6" width="12" height="12" rx="2.5" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.8" stroke-linejoin="round" />
+              <rect x="9.5" y="9.5" width="5" height="5" rx="1" fill="#4f46e5" />
+            </svg>
+          </div>
+          <span class="icon-name">Technology</span>
+        </div>
+
+        <div class="icon-box" id="box-sports">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="9.5" fill="#ffedd5" stroke="#ea580c" stroke-width="1.8" />
+              <g stroke="#ea580c" stroke-width="1.8" stroke-linecap="round">
+                <line x1="12" y1="2.5" x2="12" y2="21.5" />
+                <line x1="2.5" y1="12" x2="21.5" y2="12" />
+                <path d="M 5.3 5.3 C 9 9 9 15 5.3 18.7" />
+                <path d="M 18.7 5.3 C 15 9 15 15 18.7 18.7" />
+              </g>
+            </svg>
+          </div>
+          <span class="icon-name">Sports</span>
+        </div>
+
+        <div class="icon-box" id="box-nature-animals">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20.5 3.5 C20.5 14 13.5 20.5 4.5 19.5 C3.5 10.5 10 3.5 20.5 3.5 Z" fill="#ecfccb" stroke="#65a30d" stroke-width="1.8" stroke-linejoin="round" />
+              <path d="M4.5 19.5 L2 22" stroke="#65a30d" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M4.5 19.5 C8 16 13 11 18.5 5.5" stroke="#65a30d" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </div>
+          <span class="icon-name">Nature & Animals</span>
+        </div>
+
+        <div class="icon-box" id="box-food-drinks">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17 11.5 H18.5 C20.5 11.5 20.5 16 18.5 16 H17" stroke="#e11d48" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M5 9 V15 A4 4 0 0 0 9 19 H13 A4 4 0 0 0 17 15 V9 Z" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.8" stroke-linejoin="round" />
+              <line x1="3" y1="21.5" x2="19" y2="21.5" stroke="#e11d48" stroke-width="1.8" stroke-linecap="round" />
+              <line x1="9" y1="3" x2="9" y2="6.5" stroke="#e11d48" stroke-width="1.8" stroke-linecap="round" />
+              <line x1="13" y1="4.5" x2="13" y2="8" stroke="#e11d48" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </div>
+          <span class="icon-name">Food & Drinks</span>
+        </div>
+
+        <div class="icon-box" id="box-art-culture">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <mask id="palette-hole">
+                  <rect width="24" height="24" fill="white" />
+                  <circle cx="7.5" cy="15" r="2" fill="black" />
+                </mask>
+              </defs>
+              <ellipse cx="12" cy="13" rx="9" ry="8.5" transform="rotate(-15 12 13)" fill="#fce7f3" stroke="#db2777" stroke-width="1.8" mask="url(#palette-hole)" />
+              <circle cx="7.5" cy="15" r="2" stroke="#db2777" stroke-width="1.8" />
+              <circle cx="12" cy="9.5" r="1.2" fill="#db2777" />
+              <circle cx="16" cy="12" r="1.2" fill="#db2777" />
+              <circle cx="14" cy="16" r="1.2" fill="#db2777" />
+            </svg>
+          </div>
+          <span class="icon-name">Art & Culture</span>
+        </div>
+
+        <div class="icon-box" id="box-tv-series">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 3 L12 7 L16 3" stroke="#0ea5e9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              <rect x="3" y="7" width="18" height="13" rx="2.5" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.8" />
+              <polygon points="10.5,10.5 14.5,13.5 10.5,16.5" fill="#0ea5e9" />
+            </svg>
+          </div>
+          <span class="icon-name">TV & Series</span>
+        </div>
+
+        <div class="icon-box" id="box-mythology">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9.5 6 C4 6 3 12 6.5 13.5 M14.5 6 C20 6 21 12 17.5 13.5" stroke="#7e22ce" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M9.5 4 H14.5 V6.5 C14.5 8 19.5 10 19.5 14.5 C19.5 18.5 15 21 12 21 C9 21 4.5 18.5 4.5 14.5 C4.5 10 9.5 8 9.5 6.5 V4 Z" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.8" stroke-linejoin="round" />
+              <line x1="8" y1="4" x2="16" y2="4" stroke="#7e22ce" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </div>
+          <span class="icon-name">Mythology</span>
+        </div>
+
+        <div class="icon-box" id="box-famous-people">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="11" cy="8.5" r="4" fill="#ffe4e6" stroke="#f43f5e" stroke-width="1.8" />
+              <path d="M4.5 21 C4.5 16.5 7.5 14 11 14 C13 14 14.5 14.8 15.5 16 L15.5 21 Z" fill="#ffe4e6" stroke="#f43f5e" stroke-width="1.8" stroke-linejoin="round" />
+              <polygon points="17.5,12.5 18.6,14.8 21.2,15.2 19.3,17.1 19.7,19.7 17.5,18.5 15.3,19.7 15.7,17.1 13.8,15.2 16.4,14.8" fill="#f43f5e" stroke="#f43f5e" stroke-width="1" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <span class="icon-name">Famous People</span>
+        </div>
+
+        <div class="icon-box" id="box-general-knowledge">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 16.5 C8 15 6 12 6 9 C6 5.5 8.5 3 12 3 C15.5 3 18 5.5 18 9 C18 12 16 15 15 16.5 V18.5 H9 V16.5 Z" fill="#fef08a" stroke="#eab308" stroke-width="1.8" stroke-linejoin="round" />
+              <path d="M10 21 H14" stroke="#eab308" stroke-width="1.8" stroke-linecap="round" />
+              <!-- Inner Filament loops -->
+              <path d="M10 18.5 V12 C10 10 11 9 12 9 C13 9 14 10 14 12 V18.5" stroke="#eab308" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </div>
+          <span class="icon-name">General Knowledge</span>
+        </div>
+
+        <div class="icon-box" id="box-animals">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 11 C15.5 11 18 14 16.5 17 C15 20 14 20.5 12 20.5 C10 20.5 9 20 7.5 17 C6 14 8.5 11 12 11 Z" fill="#ffedd5" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round" />
+              <ellipse cx="6.5" cy="12.5" rx="2" ry="2.5" transform="rotate(-30 6.5 12.5)" fill="#ffedd5" stroke="#b45309" stroke-width="1.8" />
+              <ellipse cx="10" cy="7.5" rx="2" ry="3" transform="rotate(-10 10 7.5)" fill="#ffedd5" stroke="#b45309" stroke-width="1.8" />
+              <ellipse cx="14" cy="7.5" rx="2" ry="3" transform="rotate(10 14 7.5)" fill="#ffedd5" stroke="#b45309" stroke-width="1.8" />
+              <ellipse cx="17.5" cy="12.5" rx="2" ry="2.5" transform="rotate(30 17.5 12.5)" fill="#ffedd5" stroke="#b45309" stroke-width="1.8" />
+            </svg>
+          </div>
+          <span class="icon-name">Animals</span>
+        </div>
+
+        <div class="icon-box" id="box-video-games">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4.5 17.5 C2 17.5 1 14 2.5 10 C4 6 7.5 5 12 5 C16.5 5 20 6 21.5 10 C23 14 22 17.5 19.5 17.5 C17 17.5 16 15 15.5 13 C14 14.5 10 14.5 8.5 13 C7 15 8 17.5 4.5 17.5 Z" fill="#cffafe" stroke="#06b6d4" stroke-width="1.8" stroke-linejoin="round" />
+              <!-- D-Pad -->
+              <path d="M5.5 10 H8.5 M7 8.5 V11.5" stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round" />
+              <!-- Face Buttons -->
+              <circle cx="17.5" cy="9.5" r="1.2" fill="#06b6d4" />
+              <circle cx="15.5" cy="11" r="1.2" fill="#06b6d4" />
+            </svg>
+          </div>
+          <span class="icon-name">Video Games</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- UI ICONS -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-title">UI Icons</span>
+        <span class="section-badge">10 icons</span>
+      </div>
+      <div class="grid">
+
+        <div class="icon-box" id="box-streak">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Outer Solid Flame -->
+              <path d="M12 2 C17 6 20 10 20 15 C20 19.4 16.4 23 12 23 C7.6 23 4 19.4 4 15 C4 11 7 8 8 5 C9.5 9 10 12 11.5 12.5 C12.5 12.5 12.5 7 12 2 Z" fill="#f97316" />
+              <!-- Inner Light Flame -->
+              <path d="M12 11.5 C14.5 13.5 15.5 17 12 19.5 C8.5 17 9.5 13.5 12 11.5 Z" fill="#ffedd5" />
+            </svg>
+          </div>
+          <span class="icon-name">Streak</span>
+        </div>
+
+        <div class="icon-box" id="box-trophy">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 6 H3.5 A2.5 2.5 0 0 0 6 11 M18 6 H20.5 A2.5 2.5 0 0 1 18 11" stroke="#eab308" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M6 4 H18 V8 C18 12 15 15 12 15 C9 15 6 12 6 8 V4 Z" fill="#fef08a" stroke="#eab308" stroke-width="1.8" stroke-linejoin="round" />
+              <path d="M12 15 V20 M8 20 H16" stroke="#eab308" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <span class="icon-name">Trophy</span>
+        </div>
+
+        <div class="icon-box" id="box-medal-gold">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 2 L12 11 L18 2 H13.5 L12 5 L10.5 2 Z" fill="#fef08a" stroke="#eab308" stroke-width="1.8" stroke-linejoin="round" />
+              <circle cx="12" cy="15.5" r="6.5" fill="#fef08a" stroke="#eab308" stroke-width="1.8" />
+              <path d="M11 14 L12 14 V17 M10.5 17 H13.5" stroke="#eab308" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <span class="icon-name">Medal Gold</span>
+        </div>
+
+        <div class="icon-box" id="box-medal-silver">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 2 L12 11 L18 2 H13.5 L12 5 L10.5 2 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" />
+              <circle cx="12" cy="15.5" r="6.5" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8" />
+              <path d="M10.5 14 C10.5 13 13.5 13 13.5 15 C13.5 16 10.5 17.5 10.5 17.5 H13.5" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <span class="icon-name">Medal Silver</span>
+        </div>
+
+        <div class="icon-box" id="box-medal-bronze">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 2 L12 11 L18 2 H13.5 L12 5 L10.5 2 Z" fill="#ffedd5" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round" />
+              <circle cx="12" cy="15.5" r="6.5" fill="#ffedd5" stroke="#b45309" stroke-width="1.8" />
+              <path d="M10.5 13.5 H13.5 L12 15.5 C13.5 15.5 13.5 17.5 12 17.5 C10.5 17.5 10.5 16.5 10.5 16.5" stroke="#b45309" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <span class="icon-name">Medal Bronze</span>
+        </div>
+
+        <div class="icon-box" id="box-user">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 21 C4 16.5 7 14 12 14 C17 14 20 16.5 20 21 Z" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.8" stroke-linejoin="round" />
+              <circle cx="12" cy="8" r="4.5" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.8" />
+            </svg>
+          </div>
+          <span class="icon-name">User / Profile</span>
+        </div>
+
+        <div class="icon-box" id="box-celebration">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Streamer 1 (Left loop) -->
+              <path d="M10 8 C8 4 13 2 15 5" stroke="#d946ef" stroke-width="1.8" stroke-linecap="round" />
+              <!-- Streamer 2 (Middle sweeping up) -->
+              <path d="M12.5 10.5 C15 7 18 8 21 4" stroke="#d946ef" stroke-width="1.8" stroke-linecap="round" />
+              <!-- Streamer 3 (Right loop) -->
+              <path d="M15 13 C19 12 22 15 19 18" stroke="#d946ef" stroke-width="1.8" stroke-linecap="round" />
+              <!-- Cone Body -->
+              <path d="M3.5 20.5 L9.5 9.5 A4 4 0 0 1 14.5 14.5 Z" fill="#fae8ff" stroke="#d946ef" stroke-width="1.8" stroke-linejoin="round" />
+              <!-- Confetti Bits -->
+              <circle cx="11" cy="4" r="1.2" fill="#d946ef" />
+              <circle cx="20" cy="10" r="1.5" fill="#d946ef" />
+              <circle cx="16.5" cy="15.5" r="1.2" fill="#d946ef" />
+            </svg>
+          </div>
+          <span class="icon-name">Celebration</span>
+        </div>
+
+        <div class="icon-box" id="box-clipboard">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="5" y="6" width="14" height="15" rx="2" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" />
+              <rect x="9" y="3" width="6" height="4" rx="1" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" />
+              <line x1="9" y1="11" x2="15" y2="11" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" />
+              <line x1="9" y1="15" x2="13" y2="15" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+          </div>
+          <span class="icon-name">Clipboard</span>
+        </div>
+
+
+
+        <div class="icon-box" id="box-play">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 4 L21 12 L6 20 Z" fill="#dcfce7" stroke="#22c55e" stroke-width="1.8" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <span class="icon-name">Play</span>
+        </div>
+
+        <div class="icon-box" id="box-share">
+          <div class="icon-slot">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7.5 7.5 L16.5 10.5 M7.5 16.5 L16.5 13.5" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" />
+              <circle cx="18" cy="12" r="3" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.8" />
+              <circle cx="6" cy="6" r="3" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.8" />
+              <circle cx="6" cy="18" r="3" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.8" />
+            </svg>
+          </div>
+          <span class="icon-name">Share</span>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    function toggleTheme() {
+      const isDark = document.body.classList.toggle('dark');
+      document.getElementById('themeLabel').textContent = isDark ? '☀ Light' : '◑ Dark';
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const sizes = [16, 24, 32, 48];
+      
+      document.querySelectorAll('.icon-box').forEach(box => {
+        const slot = box.querySelector('.icon-slot');
+        const svg = slot.querySelector('svg');
+        
+        if (svg) {
+          // Keep a clean clone of the original to duplicate from
+          const originalSvg = svg.cloneNode(true);
+          
+          slot.innerHTML = '';
+          slot.style.width = 'auto';
+          slot.style.height = 'auto';
+          slot.style.display = 'flex';
+          slot.style.alignItems = 'flex-end';
+          slot.style.gap = '14px';
+          slot.style.padding = '12px 16px';
+          
+          sizes.forEach(size => {
+            const clone = originalSvg.cloneNode(true);
+            clone.style.width = size + 'px';
+            clone.style.height = size + 'px';
+            
+            const wrap = document.createElement('div');
+            wrap.style.display = 'flex';
+            wrap.style.flexDirection = 'column';
+            wrap.style.alignItems = 'center';
+            wrap.style.gap = '6px';
+            
+            const label = document.createElement('span');
+            label.textContent = size + 'px';
+            label.style.fontSize = '10px';
+            label.style.fontWeight = '600';
+            label.style.color = 'var(--muted)';
+            
+            wrap.appendChild(clone);
+            wrap.appendChild(label);
+            slot.appendChild(wrap);
+          });
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
