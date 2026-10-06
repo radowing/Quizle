@@ -1181,7 +1181,7 @@ function buildAnswersFromScore(score) {
 function injectUIIcons() {
   const map = {
     'uiStreakIcon': getIcon('streak'),
-    'uiLeaderboardBtn': getIcon('trophy'),
+    'leaderboardBtn': getIcon('trophy'),
     'uiCelebration1': getIcon('celebration'),
     'uiCelebration2': getIcon('celebration'),
     'uiTrophy1': getIcon('trophy'),
