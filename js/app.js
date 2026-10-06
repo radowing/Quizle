@@ -935,7 +935,7 @@ function renderIntroScreen() {
   state.todayData.categories.forEach(cat => {
     const pill = document.createElement('div');
     pill.className = 'intro-cat-pill';
-    pill.innerHTML = `<span class="icon-slot" style="width:1.2em; height:1.2em;">${getCategoryIcon(cat.name)}</span><span>${cat.name}</span>`;
+    pill.innerHTML = `<span class="icon-slot">${getCategoryIcon(cat.name)}</span><span>${cat.name}</span>`;
     preview.appendChild(pill);
   });
 }
@@ -958,7 +958,7 @@ function renderCategoryTabs() {
     }).join('');
 
     tab.innerHTML = `
-      <span class="tab-emoji icon-slot" style="width:1.2em; height:1.2em; margin-bottom:4px;">${getCategoryIcon(cat.name)}</span>
+      <span class="tab-emoji icon-slot">${getCategoryIcon(cat.name)}</span>
       <span class="tab-label">${cat.name}</span>
       <div class="tab-dots">${dotsHtml}</div>`;
     tabsEl.appendChild(tab);
@@ -975,9 +975,6 @@ function renderCategoryBanner() {
   const cat = state.todayData.categories[state.catIndex];
   $('catEmoji').innerHTML  = getCategoryIcon(cat.name);
   $('catEmoji').classList.add('icon-slot');
-  $('catEmoji').style.width = '1.2em';
-  $('catEmoji').style.height = '1.2em';
-  $('catEmoji').style.display = 'inline-block';
   $('catName').textContent   = cat.name;
   $('catQCount').textContent = `Question ${state.qIndex + 1} of ${state.qPerCat}`;
 }
@@ -1094,7 +1091,7 @@ function renderResults() {
       const row = document.createElement('div');
       row.className = 'result-category-row';
       row.innerHTML = `
-        <span class="result-cat-emoji icon-slot" style="width:1.2em; height:1.2em; margin-right:8px;">${getCategoryIcon(cat.name)}</span>
+        <span class="result-cat-emoji icon-slot">${getCategoryIcon(cat.name)}</span>
         <span class="result-cat-name">${cat.name}</span>
         <div class="result-cat-dots"></div>
         <span class="result-cat-score">—</span>`;
@@ -1114,7 +1111,7 @@ function renderResults() {
         `<div class="result-dot">${a ? hitDot : missDot}</div>`
       ).join('');
       row.innerHTML = `
-        <span class="result-cat-emoji icon-slot" style="width:1.2em; height:1.2em; margin-right:8px;">${getCategoryIcon(cat.name)}</span>
+        <span class="result-cat-emoji icon-slot">${getCategoryIcon(cat.name)}</span>
         <span class="result-cat-name">${cat.name}</span>
         <div class="result-cat-dots">${dotsHtml}</div>
         <span class="result-cat-score">${cc}/${state.qPerCat}</span>`;
