@@ -18,7 +18,7 @@
   <link rel="icon" type="image/png" href="assets/favicon2.png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon-180.png" />
   <!-- Preload quiz data so it starts downloading immediately during HTML parse -->
-  <link rel="preload" href="questions.json" as="fetch" />
+  <link rel="preload" href="questions.json" as="fetch" crossorigin />
   <!-- Non-blocking Google Fonts: loads after paint so it never delays FCP -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -44,6 +44,9 @@
       <div class="header-right">
         <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
           <span id="themeIcon" class="icon-slot"></span>
+        </button>
+        <button class="theme-toggle" id="styleToggleBtn" title="Toggle emojis/icons" aria-label="Toggle emojis/icons">
+          <span id="styleIcon" class="icon-slot"></span>
         </button>
         <button class="lb-btn hidden icon-slot" id="leaderboardBtn" title="Leaderboard" aria-label="View Leaderboard"></button>
       </div>

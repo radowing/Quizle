@@ -12,8 +12,8 @@
    - The glyph must float completely standalone within its viewBox.
 
 2. **2-Tone Duotone Structure:**  
-   - **Primary Tone:** Deep, saturated, thematic color used for strokes, outlines, and key solids (e.g., `#02a98f` for Geography, `#3088d2` for Science).  
-   - **Secondary Accent:** Soft, pastel tint from the same color family (e.g., `#a8f2e1` for Geography, `#c4e3f5` for Science) filling the body/interior mass.  
+   - **Primary Tone:** Deep, saturated, thematic color used for strokes, outlines, and key solids (e.g., `#0d9488` for Geography, `#2563eb` for Science).  
+   - **Secondary Accent:** Soft, pastel tint from the same color family (e.g., `#ccfbf1` for Geography, `#bfdbfe` for Science) filling the body/interior mass.  
    - **Contrast & Legibility:** The combination of a light interior mass and bold, saturated outlines guarantees high contrast and vibrant readability across **both Light mode** (`#ffffff`, `#f8f9fa`) and **Dark mode** (`#0f172a`, `#1c1c1a`).
 
 3. **Stroke Weight & Proportions:**  
@@ -63,19 +63,33 @@
 
 | Category Icon | Status | Primary Hue | Accent Tint | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **Geography** | Completed | `#02a98f` (Emerald/Teal) | `#a8f2e1` (Mint) | Sphere with clipped meridian ellipse & parallel lines |
-| **Science** | Completed | `#3088d2` (Cobalt Blue) | `#c4e3f5` (Ice Blue) | 3 symmetric orbital ellipses, masked central core, nucleus |
-| **Movies** | Completed | `#e23d44` (Crimson Red) | `#ffcfcf` (Soft Pink) | Open tilted clapperboard with alternating chevron stripes |
-| **History** | Next up | TBD | TBD | Classical temple / columns glyph |
-| **Music** | Pending | TBD | TBD | Beamed musical notes glyph |
-| **Technology** | Pending | TBD | TBD | Microchip / processor glyph |
-| **Sports** | Pending | TBD | TBD | Ball / soccer glyph |
-| **Nature & Animals** | Pending | TBD | TBD | Leaf / flora glyph |
-| **Food & Drinks** | Pending | TBD | TBD | Utensils / plate glyph |
-| **Art & Culture** | Pending | TBD | TBD | Artist palette glyph |
-| **TV & Series** | Pending | TBD | TBD | Retro television / display glyph |
-| **Mythology** | Pending | TBD | TBD | Lightning bolt glyph |
-| **Famous People** | Pending | TBD | TBD | Star glyph |
-| **General Knowledge**| Pending | TBD | TBD | Lightbulb glyph |
-| **Animals** | Pending | TBD | TBD | Paw print glyph |
-| **Video Games** | Pending | TBD | TBD | Gamepad controller glyph |
+| **Geography** | Completed | `#0d9488` | `#ccfbf1` | Solid globe with grid lines |
+| **Science** | Completed | `#2563eb` | `#bfdbfe` | Thick-orbit atom with filled nucleus |
+| **Movies** | Completed | `#ef4444` | `#fca5a5` | Solid clapperboard with light stripes |
+| **History** | Completed | `#d97706` | `#fde68a` | Solid columns with pediment |
+| **Music** | Completed | `#7c3aed` | `#c4b5fd` | Solid beamed double note |
+| **Technology** | Completed | `#0891b2` | `#67e8f9` | Solid chip body with pins |
+| **Sports** | Completed | `#16a34a` | `#22c55e` | Solid ball with pentagon stitching |
+| **Nature & Animals** | Completed | `#16a34a` | `#4ade80` | Solid filled teardrop leaf |
+| **Food & Drinks** | Completed | `#ea580c` | `#f97316` | Solid fork and knife |
+| **Art & Culture** | Completed | `#ec4899` | `#7c3aed` | Filled palette with vivid paint dots |
+| **TV & Series** | Completed | `#4338ca` | `#818cf8` | Solid TV body with screen and play caret |
+| **Mythology** | Completed | `#ca8a04` | `#fde68a` | Solid 2-tone lightning bolt |
+| **Famous People** | Completed | `#b45309` | `#fde68a` | Solid 2-tone five-point star |
+| **General Knowledge**| Completed | `#c2410c` | `#fed7aa` | Solid filled lightbulb |
+| **Animals** | Completed | `#92400e` | `#b45309` | Solid paw print |
+| **Video Games** | Completed | `#6d28d9` | `#c4b5fd` | Solid game controller with d-pad and buttons |
+
+---
+
+## 5. UI Icons Status
+
+| UI Icon | Status | Details |
+| :--- | :--- | :--- |
+| **Streak (Flame)** | Completed | `#f97316` primary, `#ffedd5` inner core |
+| **Trophy** | Completed | `#eab308` stroke, `#fef08a` fill |
+| **Medals (Gold, Silver, Bronze)** | Completed | Custom medals matching rank colors with crisp geometric edges |
+| **User Profile** | Completed | Solid `#8b5cf6` with `#c4b5fd` detail |
+| **Sparkle/Wand** | Completed | `#fef08a` stars with `#eab308` borders |
+| **Actions (Play, Share, Back)** | Completed | Thick geometric vectors mimicking standard UI glyphs |
+| **App State Toggles** | Completed | Sun (`theme_light`) and moon (`theme_dark`) matching exact sizing |

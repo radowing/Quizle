@@ -19,6 +19,47 @@
 
 'use strict';
 
+// ── GLOBAL EMOJI TOGGLE ───────────────────────────────────────────
+// Set this flag to TRUE to easily swap every icon in the app back
+// to the original native emojis.
+window.USE_EMOJIS = localStorage.getItem('useEmojis') === 'true';
+
+const EMOJI_MAP = {
+  streak: '🔥',
+  trophy: '🏆',
+  medal_gold: '🥇',
+  medal_silver: '🥈',
+  medal_bronze: '🥉',
+  user: '👤',
+  celebration: '🎉',
+  clipboard: '📋',
+  theme_light: '○',
+  theme_dark: '◑',
+  play: '▶',
+  share: '↑',
+  back: '←',
+  back_hook: '↩',
+  sparkle: '✦',
+  wand: '✨',
+  
+  cat_geography: '🌍',
+  cat_science: '🔬',
+  cat_movies: '🎬',
+  cat_history: '📜',
+  cat_music: '🎵',
+  cat_technology: '💻',
+  cat_sports: '⚽',
+  cat_nature: '🍃',
+  cat_food: '🍔',
+  cat_art: '🎨',
+  cat_tv: '📺',
+  cat_mythology: '⚡',
+  cat_famous: '🌟',
+  cat_knowledge: '🧠',
+  cat_animals: '🦁',
+  cat_games: '🎮',
+};
+
 // ── ICON REGISTRY ─────────────────────────────────────────
 // All SVGs share viewBox="0 0 24 24". Width/height/class are
 // injected at call-time by getIcon().
@@ -115,9 +156,21 @@ const ICONS = {
     <path d="M10.5 19.5 L3 12 M3 12 L10.5 4.5 M3 12 H21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>`,
 
+  /** Thick hook arrow – alternate back buttons */
+  back_hook: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M10.5 19.5 L3 12 M3 12 L10.5 4.5 M3 12 H21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>`,
+
   /** Sparkle / Four-pointed star – 100 day badge */
   sparkle: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <path d="M12 2 Q12 12 2 12 Q12 12 12 22 Q12 12 22 12 Q12 12 12 2 Z" fill="#fef08a" stroke="#eab308" stroke-width="1.8" stroke-linejoin="round" />
+  </svg>`,
+
+  /** Sparkles cluster – style toggle */
+  wand: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M10 2 Q10 10 2 10 Q10 10 10 18 Q10 10 18 10 Q10 10 10 2 Z" fill="#fef08a" stroke="#eab308" stroke-width="1.5" stroke-linejoin="round" />
+    <path d="M20 1 Q20 5 16 5 Q20 5 20 9 Q20 5 24 5 Q20 5 20 1 Z" fill="#fde68a" stroke="#eab308" stroke-width="1.2" stroke-linejoin="round" />
+    <path d="M18 14 Q18 18 14 18 Q18 18 18 22 Q18 18 22 18 Q18 18 18 14 Z" fill="#fde68a" stroke="#eab308" stroke-width="1.2" stroke-linejoin="round" />
   </svg>`,
 
   // ── Category Icons ─────────────────────────────────────
@@ -295,7 +348,8 @@ const CATEGORY_KEY_MAP = {
 // ── HELPERS ───────────────────────────────────────────────
 
 /**
- * Returns an <svg> HTML string for a given UI icon key.
+ * Returns an <svg> HTML string for a given UI icon key, or the native
+ * emoji if window.USE_EMOJIS is true.
  * Width, height, and class are injected so the caller controls sizing.
  * Returns an empty string if the key is not found.
  *
@@ -305,6 +359,8 @@ const CATEGORY_KEY_MAP = {
  * @param {string} [opts.className='icon'] - CSS class(es) on the <svg> element
  */
 function getIcon(key, opts = {}) {
+  if (window.USE_EMOJIS && EMOJI_MAP[key]) return EMOJI_MAP[key];
+  
   const { size = 20, className = 'icon' } = opts;
   const svg = ICONS[key];
   if (!svg) return '';

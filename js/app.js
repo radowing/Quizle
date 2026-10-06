@@ -38,6 +38,58 @@ function updateThemeButton(isDark) {
   el.innerHTML = isDark ? getIcon('theme_dark') : getIcon('theme_light');
 }
 
+// ── STYLE TOGGLE (ICONS/EMOJIS) ───────────────────────────
+/**
+ * Initializes the header style toggle button to dynamically switch
+ * between native emojis and custom SVG icons across the entire app
+ * without a page reload.
+ */
+function initStyleToggle() {
+  const btn = document.getElementById('styleToggleBtn');
+  if (btn) {
+    btn.addEventListener('click', () => {
+      window.USE_EMOJIS = !window.USE_EMOJIS;
+      localStorage.setItem('useEmojis', window.USE_EMOJIS);
+      
+      // Re-inject all static UI icons
+      injectUIIcons();
+      
+      // Re-render dynamic active views based on visible screens
+      if (typeof renderLbUserChip === 'function') renderLbUserChip();
+      
+      if (screens.intro && screens.intro.classList.contains('screen--active')) {
+        renderIntroScreen();
+      }
+      if (screens.game && screens.game.classList.contains('screen--active')) {
+        renderCategoryTabs();
+        renderCategoryBanner();
+      }
+      if (screens.results && screens.results.classList.contains('screen--active')) {
+        renderResults();
+      }
+      
+      // If leaderboard is open, refresh it safely
+      if (screens.leaderboard && screens.leaderboard.classList.contains('screen--active')) {
+        const pastPanel = document.getElementById('lbPastPanel');
+        if (pastPanel && !pastPanel.classList.contains('hidden')) {
+           // Reload past panel to rebuild medals
+           openPastLeaderboards();
+        } else {
+           loadLeaderboardData(currentLbTab);
+        }
+      }
+      
+      // Save flow dynamic elements
+      const saveDoneIcon = document.getElementById('saveDoneIcon');
+      if (saveDoneIcon && saveDoneIcon.innerHTML) {
+         // It only has content if showSaveDone ran
+         const isSuccess = saveDoneIcon.innerHTML.includes('celebration') || saveDoneIcon.innerHTML.includes('🎉');
+         saveDoneIcon.innerHTML = isSuccess ? getIcon('celebration') : getIcon('clipboard');
+      }
+    });
+  }
+}
+
 // ── SPECIAL EDITIONS ──────────────────────────────────────
 // Each block below is kept as a reusable template for future special events.
 // To add a new edition: define a date constant, a detection helper, add a
@@ -1185,9 +1237,15 @@ function buildAnswersFromScore(score) {
   return answers;
 }
 
+/**
+ * Injects UI icons into all static icon slots in the DOM.
+ * This is called on load and whenever the style toggle is clicked.
+ */
 function injectUIIcons() {
   const map = {
     'uiStreakIcon': getIcon('streak'),
+    'themeIcon': document.body.classList.contains('dark') ? getIcon('theme_dark') : getIcon('theme_light'),
+    'styleIcon': getIcon('wand'),
     'leaderboardBtn': getIcon('trophy'),
     'uiCelebration1': getIcon('celebration'),
     'uiCelebration2': getIcon('celebration'),
@@ -1213,6 +1271,7 @@ function injectUIIcons() {
 
 // ── INIT ──────────────────────────────────────────────────
 async function init() {
+  initStyleToggle();
   injectUIIcons();
   // Check for a new app version to bypass stubborn PWA caches.
   // Cache-busted with a timestamp so CDNs never serve a stale response.
