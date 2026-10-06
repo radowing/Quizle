@@ -1185,6 +1185,8 @@ function injectUIIcons() {
     'uiTrophy2': getIcon('trophy'),
     'uiUser1': getIcon('user'),
     'uiTrophy3': getIcon('trophy'),
+    'uiPlayIcon': getIcon('play'),
+    'uiShareIcon': getIcon('share'),
   };
   for (const [id, svg] of Object.entries(map)) {
     const el = document.getElementById(id);
