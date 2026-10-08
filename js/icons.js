@@ -175,151 +175,188 @@ const ICONS = {
 
   // ── Category Icons ─────────────────────────────────────
 
-  /** Solid globe with grid lines – Geography */
+  /** Globe with clipped grid lines – Geography */
   cat_geography: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <circle cx="12" cy="12" r="10" fill="#0d9488"/>
-    <ellipse cx="12" cy="12" rx="4.5" ry="10" stroke="#ccfbf1" stroke-width="1.5" fill="none"/>
-    <path d="M2.5 8.5h19M2 12h20M2.5 15.5h19" stroke="#ccfbf1" stroke-width="1.5"/>
+    <defs>
+      <clipPath id="globe-clip">
+        <circle cx="12" cy="12" r="9.5" />
+      </clipPath>
+    </defs>
+    <circle cx="12" cy="12" r="9.5" fill="#a8f2e1" />
+    <g clip-path="url(#globe-clip)" stroke="#02a98f" stroke-width="1.8" stroke-linecap="round">
+      <line x1="12" y1="2.5" x2="12" y2="21.5" />
+      <line x1="2.5" y1="12" x2="21.5" y2="12" />
+      <ellipse cx="12" cy="12" rx="4.6" ry="9.5" fill="none" />
+      <line x1="2" y1="7.2" x2="22" y2="7.2" />
+      <line x1="2" y1="16.8" x2="22" y2="16.8" />
+    </g>
+    <circle cx="12" cy="12" r="9.5" stroke="#02a98f" stroke-width="1.8" />
   </svg>`,
 
-  /** Thick-orbit atom with filled nucleus – Science */
+  /** Three-orbit atom with filled nucleus – Science */
   cat_science: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <ellipse cx="12" cy="12" rx="10" ry="3.5" stroke="#3b82f6" stroke-width="2.5" fill="none"/>
-    <ellipse cx="12" cy="12" rx="10" ry="3.5" stroke="#2563eb" stroke-width="2.5" fill="none" transform="rotate(60 12 12)"/>
-    <ellipse cx="12" cy="12" rx="10" ry="3.5" stroke="#60a5fa" stroke-width="2.5" fill="none" transform="rotate(120 12 12)"/>
-    <circle cx="12" cy="12" r="3.5" fill="#2563eb"/>
-    <circle cx="12" cy="12" r="1.5" fill="#bfdbfe" opacity="0.9"/>
+    <g fill="#c4e3f5">
+      <ellipse cx="12" cy="12" rx="3.6" ry="9.2" />
+      <ellipse cx="12" cy="12" rx="3.6" ry="9.2" transform="rotate(60 12 12)" />
+      <ellipse cx="12" cy="12" rx="3.6" ry="9.2" transform="rotate(120 12 12)" />
+    </g>
+    <g stroke="#3088d2" stroke-width="1.8" fill="none">
+      <ellipse cx="12" cy="12" rx="3.6" ry="9.2" />
+      <ellipse cx="12" cy="12" rx="3.6" ry="9.2" transform="rotate(60 12 12)" />
+      <ellipse cx="12" cy="12" rx="3.6" ry="9.2" transform="rotate(120 12 12)" />
+    </g>
+    <circle cx="12" cy="12" r="2.5" fill="#3088d2" />
   </svg>`,
 
-  /** Solid clapperboard with light stripes – Movies */
+  /** Clapperboard with tilted top and stripe detail – Movies */
   cat_movies: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="3" y="9" width="18" height="13" rx="2" fill="#ef4444" opacity="0.85"/>
-    <rect x="3" y="3" width="18" height="7.5" rx="2" fill="#dc2626"/>
-    <path d="M7.5 3.5l2.5 7M13 3.5l2.5 7M18.5 3.5l2 7" stroke="#fca5a5" stroke-width="2.5" stroke-linecap="round"/>
-    <path d="M3 9.5h18" stroke="#b91c1c" stroke-width="1.5"/>
+    <defs>
+      <clipPath id="clapper-top-clip">
+        <rect x="2.5" y="4.5" width="19" height="3.6" rx="1.5" />
+      </clipPath>
+      <clipPath id="clapper-bottom-clip">
+        <rect x="2.5" y="9.5" width="19" height="11.5" rx="2.5" />
+      </clipPath>
+    </defs>
+    <g transform="rotate(-12 3 8)">
+      <rect x="2.5" y="4.5" width="19" height="3.6" rx="1.5" fill="#e23d44" />
+      <g clip-path="url(#clapper-top-clip)" fill="#ffcfcf">
+        <polygon points="6.5,4.5 9,4.5 7,8.1 4.5,8.1" />
+        <polygon points="11.5,4.5 14,4.5 12,8.1 9.5,8.1" />
+        <polygon points="16.5,4.5 19,4.5 17,8.1 14.5,8.1" />
+      </g>
+    </g>
+    <rect x="2.5" y="9.5" width="19" height="11.5" rx="2.5" fill="#e23d44" />
+    <g clip-path="url(#clapper-bottom-clip)" fill="#ffcfcf">
+      <polygon points="6.5,9.5 9,9.5 7,13.1 4.5,13.1" />
+      <polygon points="11.5,9.5 14,9.5 12,13.1 9.5,13.1" />
+      <polygon points="16.5,9.5 19,9.5 17,13.1 14.5,13.1" />
+    </g>
+    <path d="M2.5 7.5 C2 8.2 2 9 2.5 9.8" stroke="#e23d44" stroke-width="1.8" stroke-linecap="round" />
   </svg>`,
 
-  /** Solid columns with pediment – History */
+  /** Temple columns with triangle pediment – History */
   cat_history: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M2.5 7L12 2.5 21.5 7H2.5z" fill="#d97706"/>
-    <rect x="4.5" y="7" width="4" height="12.5" rx="0.5" fill="#f59e0b"/>
-    <rect x="10" y="7" width="4" height="12.5" rx="0.5" fill="#f59e0b"/>
-    <rect x="15.5" y="7" width="4" height="12.5" rx="0.5" fill="#f59e0b"/>
-    <rect x="4.5" y="7" width="4" height="2.5" fill="#fde68a" opacity="0.65"/>
-    <rect x="10" y="7" width="4" height="2.5" fill="#fde68a" opacity="0.65"/>
-    <rect x="15.5" y="7" width="4" height="2.5" fill="#fde68a" opacity="0.65"/>
-    <rect x="2" y="19.5" width="20" height="2.5" rx="1" fill="#d97706"/>
+    <g fill="#fde68a" stroke="#d97706" stroke-width="1.8" stroke-linejoin="round">
+      <rect x="4.2" y="11.4" width="3.6" height="7.6" />
+      <rect x="10.2" y="11.4" width="3.6" height="7.6" />
+      <rect x="16.2" y="11.4" width="3.6" height="7.6" />
+    </g>
+    <path d="M12 2.5 L3.5 8.5 H20.5 Z" fill="#fde68a" stroke="#d97706" stroke-width="1.8" stroke-linejoin="round" />
+    <circle cx="12" cy="6.2" r="1.2" fill="#d97706" />
+    <rect x="3" y="9.4" width="18" height="2" rx="0.5" fill="#d97706" />
+    <rect x="2" y="19" width="20" height="3" rx="1" fill="#d97706" />
   </svg>`,
 
-  /** Solid beamed double note – Music */
+  /** Beamed music notes with note-head ellipses – Music */
   cat_music: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <circle cx="6.5" cy="19" r="3.5" fill="#7c3aed"/>
-    <circle cx="16.5" cy="16" r="3.5" fill="#7c3aed"/>
-    <circle cx="6.5" cy="19" r="1.5" fill="#c4b5fd" opacity="0.75"/>
-    <circle cx="16.5" cy="16" r="1.5" fill="#c4b5fd" opacity="0.75"/>
-    <rect x="9.5" y="5.5" width="2" height="13.5" rx="1" fill="#7c3aed"/>
-    <rect x="19.5" y="3" width="2" height="13.5" rx="1" fill="#7c3aed"/>
-    <rect x="9.5" y="3" width="12" height="3" rx="1.5" fill="#a78bfa"/>
+    <path d="M9 7.5 L19 5.5 V9.5 L9 11.5 Z" fill="#8b5cf6" />
+    <path d="M9 16.5 V7.5 L19 5.5 V14.5" stroke="#8b5cf6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <ellipse cx="7.5" cy="17" rx="3.5" ry="2.5" transform="rotate(-20 7.5 17)" fill="#ddd6fe" stroke="#8b5cf6" stroke-width="1.8" />
+    <ellipse cx="16.5" cy="15" rx="3.5" ry="2.5" transform="rotate(-20 16.5 15)" fill="#ddd6fe" stroke="#8b5cf6" stroke-width="1.8" />
   </svg>`,
 
-  /** Solid chip body with pins – Technology */
+  /** Chip with line-style pins and inner core – Technology */
   cat_technology: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="6" y="6" width="12" height="12" rx="2.5" fill="#0891b2"/>
-    <rect x="9" y="9" width="6" height="6" rx="1" fill="#67e8f9" opacity="0.65"/>
-    <rect x="3" y="8.5" width="2.5" height="2" rx="1" fill="#0891b2"/>
-    <rect x="3" y="12" width="2.5" height="2" rx="1" fill="#0891b2"/>
-    <rect x="3" y="15.5" width="2.5" height="2" rx="1" fill="#0891b2"/>
-    <rect x="18.5" y="8.5" width="2.5" height="2" rx="1" fill="#0891b2"/>
-    <rect x="18.5" y="12" width="2.5" height="2" rx="1" fill="#0891b2"/>
-    <rect x="18.5" y="15.5" width="2.5" height="2" rx="1" fill="#0891b2"/>
-    <rect x="8.5" y="3" width="2" height="2.5" rx="1" fill="#0891b2"/>
-    <rect x="12" y="3" width="2" height="2.5" rx="1" fill="#0891b2"/>
-    <rect x="15.5" y="3" width="2" height="2.5" rx="1" fill="#0891b2"/>
-    <rect x="8.5" y="18.5" width="2" height="2.5" rx="1" fill="#0891b2"/>
-    <rect x="12" y="18.5" width="2" height="2.5" rx="1" fill="#0891b2"/>
-    <rect x="15.5" y="18.5" width="2" height="2.5" rx="1" fill="#0891b2"/>
+    <g stroke="#4f46e5" stroke-width="1.8" stroke-linecap="round">
+      <line x1="9" y1="2.5" x2="9" y2="6" />
+      <line x1="15" y1="2.5" x2="15" y2="6" />
+      <line x1="9" y1="18" x2="9" y2="21.5" />
+      <line x1="15" y1="18" x2="15" y2="21.5" />
+      <line x1="2.5" y1="9" x2="6" y2="9" />
+      <line x1="2.5" y1="15" x2="6" y2="15" />
+      <line x1="18" y1="9" x2="21.5" y2="9" />
+      <line x1="18" y1="15" x2="21.5" y2="15" />
+    </g>
+    <rect x="6" y="6" width="12" height="12" rx="2.5" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.8" stroke-linejoin="round" />
+    <rect x="9.5" y="9.5" width="5" height="5" rx="1" fill="#4f46e5" />
   </svg>`,
 
-  /** Solid ball with pentagon stitching – Sports */
+  /** Tennis ball with curved seams – Sports */
   cat_sports: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <circle cx="12" cy="12" r="10" fill="#16a34a"/>
-    <path d="M12 6l2 5.5h6L15.5 15l2 5.5L12 17.5 8.5 20.5l2-5.5L6 15l6-.5L12 6z" fill="#14532d" opacity="0.6"/>
-    <circle cx="12" cy="12" r="3" fill="#22c55e" opacity="0.4"/>
+    <circle cx="12" cy="12" r="9.5" fill="#ffedd5" stroke="#ea580c" stroke-width="1.8" />
+    <g stroke="#ea580c" stroke-width="1.8" stroke-linecap="round">
+      <line x1="12" y1="2.5" x2="12" y2="21.5" />
+      <line x1="2.5" y1="12" x2="21.5" y2="12" />
+      <path d="M 5.3 5.3 C 9 9 9 15 5.3 18.7" />
+      <path d="M 18.7 5.3 C 15 9 15 15 18.7 18.7" />
+    </g>
   </svg>`,
 
-  /** Solid filled teardrop leaf – Nature & Animals */
+  /** Curved leaf with midrib and stem – Nature & Animals */
   cat_nature: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M12 21.5C12 21.5 3 16 3 9.5A9 9 0 0121 9.5c0 6.5-9 12-9 12z" fill="#16a34a"/>
-    <path d="M12 21.5C12 21.5 5.5 16.5 5.5 10.5A6.5 6.5 0 0118.5 10.5c0 6-6.5 11-6.5 11z" fill="#4ade80" opacity="0.4"/>
-    <path d="M12 21.5V9.5" stroke="#bbf7d0" stroke-width="2" stroke-linecap="round"/>
+    <path d="M20.5 3.5 C20.5 14 13.5 20.5 4.5 19.5 C3.5 10.5 10 3.5 20.5 3.5 Z" fill="#ecfccb" stroke="#65a30d" stroke-width="1.8" stroke-linejoin="round" />
+    <path d="M4.5 19.5 L2 22" stroke="#65a30d" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M4.5 19.5 C8 16 13 11 18.5 5.5" stroke="#65a30d" stroke-width="1.8" stroke-linecap="round" />
   </svg>`,
 
-  /** Solid fork and knife – Food & Drinks */
+  /** Tea mug with handle and steam – Food & Drinks */
   cat_food: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="7" y="12" width="4" height="10" rx="2" fill="#ea580c"/>
-    <rect x="7.3" y="2" width="1.5" height="9.5" rx=".75" fill="#ea580c"/>
-    <rect x="9.7" y="2" width="1.5" height="9.5" rx=".75" fill="#ea580c"/>
-    <path d="M7 10.5c0 1.5 1.5 2.5 3.5 2.5" fill="none" stroke="#f97316" stroke-width="1.5" opacity="0.7"/>
-    <path d="M14.5 2.5c2.5 1 4.5 3.5 4.5 7v1.5H14.5V2.5z" fill="#f97316"/>
-    <rect x="14.5" y="11" width="4.5" height="11" rx="2" fill="#ea580c"/>
+    <path d="M17 11.5 H18.5 C20.5 11.5 20.5 16 18.5 16 H17" stroke="#e11d48" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M5 9 V15 A4 4 0 0 0 9 19 H13 A4 4 0 0 0 17 15 V9 Z" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.8" stroke-linejoin="round" />
+    <line x1="3" y1="21.5" x2="19" y2="21.5" stroke="#e11d48" stroke-width="1.8" stroke-linecap="round" />
+    <line x1="9" y1="3" x2="9" y2="6.5" stroke="#e11d48" stroke-width="1.8" stroke-linecap="round" />
+    <line x1="13" y1="4.5" x2="13" y2="8" stroke="#e11d48" stroke-width="1.8" stroke-linecap="round" />
   </svg>`,
 
-  /** Filled palette with vivid paint dots – Art & Culture */
+  /** Tilted palette ellipse with thumb hole and color dots – Art & Culture */
   cat_art: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M12 3a9 9 0 00-9 9c0 2.5 1.5 4 3.5 4 1 0 2-.8 2.5-1.5.5-.8 1.2-1.5 2-1.5 1.5 0 2 1.2 2 2.5 0 1.5 1.5 2.5 3 2.5A7.5 7.5 0 0021 11.5 9 9 0 0012 3z" fill="#ec4899"/>
-    <circle cx="8" cy="9" r="2.2" fill="#7c3aed"/>
-    <circle cx="12" cy="5.5" r="2.2" fill="#2563eb"/>
-    <circle cx="16.5" cy="8.5" r="2.2" fill="#16a34a"/>
-    <circle cx="17" cy="13" r="2.2" fill="#f59e0b"/>
+    <defs>
+      <mask id="palette-hole">
+        <rect width="24" height="24" fill="white" />
+        <circle cx="7.5" cy="15" r="2" fill="black" />
+      </mask>
+    </defs>
+    <ellipse cx="12" cy="13" rx="9" ry="8.5" transform="rotate(-15 12 13)" fill="#fce7f3" stroke="#db2777" stroke-width="1.8" mask="url(#palette-hole)" />
+    <circle cx="7.5" cy="15" r="2" stroke="#db2777" stroke-width="1.8" />
+    <circle cx="12" cy="9.5" r="1.2" fill="#db2777" />
+    <circle cx="16" cy="12" r="1.2" fill="#db2777" />
+    <circle cx="14" cy="16" r="1.2" fill="#db2777" />
   </svg>`,
 
-  /** Solid TV body with screen and play caret – TV & Series */
+  /** TV with antenna arcs and play triangle – TV & Series */
   cat_tv: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="2" y="4" width="20" height="14" rx="2.5" fill="#4338ca"/>
-    <rect x="4" y="6" width="16" height="10" rx="1.5" fill="#818cf8" opacity="0.5"/>
-    <path d="M9 18.5h6M12 18v3.5" stroke="#4338ca" stroke-width="2.5" stroke-linecap="round" fill="none"/>
-    <path d="M9.5 9.5l6 3-6 3V9.5z" fill="#e0e7ff" opacity="0.95"/>
+    <path d="M8 3 L12 7 L16 3" stroke="#0ea5e9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="3" y="7" width="18" height="13" rx="2.5" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.8" />
+    <polygon points="10.5,10.5 14.5,13.5 10.5,16.5" fill="#0ea5e9" />
   </svg>`,
 
-  /** Solid 2-tone lightning bolt – Mythology */
+  /** Amphora/vase with handles – Mythology */
   cat_mythology: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M13.5 2L4 14h8L9.5 22 20.5 10H13L13.5 2z" fill="#ca8a04"/>
-    <path d="M13 4.5L6.5 13.5h5.5L10.5 19 18 11H12.5L13 4.5z" fill="#fde68a" opacity="0.5"/>
+    <path d="M9.5 6 C4 6 3 12 6.5 13.5 M14.5 6 C20 6 21 12 17.5 13.5" stroke="#7e22ce" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M9.5 4 H14.5 V6.5 C14.5 8 19.5 10 19.5 14.5 C19.5 18.5 15 21 12 21 C9 21 4.5 18.5 4.5 14.5 C4.5 10 9.5 8 9.5 6.5 V4 Z" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.8" stroke-linejoin="round" />
+    <line x1="8" y1="4" x2="16" y2="4" stroke="#7e22ce" stroke-width="1.8" stroke-linecap="round" />
   </svg>`,
 
-  /** Solid 2-tone five-point star – Famous People */
+  /** Person silhouette with star badge – Famous People */
   cat_famous: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M12 2l2.7 8H22l-6.5 4.5 2.5 7.5L12 17.5l-6 4.5 2.5-7.5L2 10h7.3L12 2z" fill="#b45309"/>
-    <path d="M12 5.5l1.8 5.5h5.5L15 14l1.7 5L12 16.5l-4.2 2.5 1.7-5-4.2-3h5.5L12 5.5z" fill="#fde68a" opacity="0.55"/>
+    <circle cx="11" cy="8.5" r="4" fill="#ffe4e6" stroke="#f43f5e" stroke-width="1.8" />
+    <path d="M4.5 21 C4.5 16.5 7.5 14 11 14 C13 14 14.5 14.8 15.5 16 L15.5 21 Z" fill="#ffe4e6" stroke="#f43f5e" stroke-width="1.8" stroke-linejoin="round" />
+    <polygon points="17.5,12.5 18.6,14.8 21.2,15.2 19.3,17.1 19.7,19.7 17.5,18.5 15.3,19.7 15.7,17.1 13.8,15.2 16.4,14.8" fill="#f43f5e" stroke="#f43f5e" stroke-width="1" stroke-linejoin="round" />
   </svg>`,
 
-  /** Solid filled lightbulb – General Knowledge */
+  /** Lightbulb with filament loop – General Knowledge */
   cat_knowledge: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M12 2.5a7 7 0 00-4.5 12.2l.5 1.8h8l.5-1.8A7 7 0 0012 2.5z" fill="#c2410c"/>
-    <circle cx="12" cy="9" r="3.5" fill="#fed7aa" opacity="0.6"/>
-    <rect x="9.5" y="16.5" width="5" height="1.5" rx=".75" fill="#ea580c"/>
-    <rect x="10" y="18.5" width="4" height="1.5" rx=".75" fill="#ea580c"/>
-    <rect x="10.5" y="20.5" width="3" height="1.2" rx=".6" fill="#c2410c"/>
+    <path d="M9 16.5 C8 15 6 12 6 9 C6 5.5 8.5 3 12 3 C15.5 3 18 5.5 18 9 C18 12 16 15 15 16.5 V18.5 H9 V16.5 Z" fill="#fef08a" stroke="#eab308" stroke-width="1.8" stroke-linejoin="round" />
+    <path d="M10 21 H14" stroke="#eab308" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M10 18.5 V12 C10 10 11 9 12 9 C13 9 14 10 14 12 V18.5" stroke="#eab308" stroke-width="1.8" stroke-linecap="round" />
   </svg>`,
 
-  /** Solid paw print – Animals */
+  /** Outlined paw print with rotated toe pads – Animals */
   cat_animals: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <ellipse cx="9" cy="5" rx="2.5" ry="3" fill="#92400e"/>
-    <ellipse cx="15" cy="5" rx="2.5" ry="3" fill="#92400e"/>
-    <ellipse cx="4.5" cy="10.5" rx="2" ry="2.8" fill="#92400e"/>
-    <ellipse cx="19.5" cy="10.5" rx="2" ry="2.8" fill="#92400e"/>
-    <path d="M7.5 16.5c0-2.5 2-4.5 4.5-4.5s4.5 2 4.5 4.5c0 3-2 5-4.5 5s-4.5-2-4.5-5z" fill="#92400e"/>
-    <ellipse cx="12" cy="17" rx="2.5" ry="2" fill="#b45309" opacity="0.5"/>
+    <path d="M12 11 C15.5 11 18 14 16.5 17 C15 20 14 20.5 12 20.5 C10 20.5 9 20 7.5 17 C6 14 8.5 11 12 11 Z" fill="#ffedd5" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round" />
+    <ellipse cx="6.5" cy="12.5" rx="2" ry="2.5" transform="rotate(-30 6.5 12.5)" fill="#ffedd5" stroke="#b45309" stroke-width="1.8" />
+    <ellipse cx="10" cy="7.5" rx="2" ry="3" transform="rotate(-10 10 7.5)" fill="#ffedd5" stroke="#b45309" stroke-width="1.8" />
+    <ellipse cx="14" cy="7.5" rx="2" ry="3" transform="rotate(10 14 7.5)" fill="#ffedd5" stroke="#b45309" stroke-width="1.8" />
+    <ellipse cx="17.5" cy="12.5" rx="2" ry="2.5" transform="rotate(30 17.5 12.5)" fill="#ffedd5" stroke="#b45309" stroke-width="1.8" />
   </svg>`,
 
-  /** Solid game controller with d-pad and buttons – Video Games */
+  /** Organic wing-shaped controller with D-pad and buttons – Video Games */
   cat_games: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M7 9.5a5 5 0 00-5 5l1 4a2.5 2.5 0 004.7.8L9.5 17h5l1.8 2.3a2.5 2.5 0 004.7-.8l1-4a5 5 0 00-5-5H7z" fill="#6d28d9"/>
-    <path d="M7 9.5h10a3 3 0 00-3-3H10a3 3 0 00-3 3z" fill="#5b21b6"/>
-    <rect x="6.5" y="11.5" width="5" height="2" rx="1" fill="#c4b5fd"/>
-    <rect x="8.5" y="9.5" width="2" height="5.5" rx="1" fill="#c4b5fd"/>
-    <circle cx="16" cy="11.5" r="1.5" fill="#c4b5fd"/>
-    <circle cx="16" cy="14.5" r="1.5" fill="#c4b5fd"/>
+    <path d="M4.5 17.5 C2 17.5 1 14 2.5 10 C4 6 7.5 5 12 5 C16.5 5 20 6 21.5 10 C23 14 22 17.5 19.5 17.5 C17 17.5 16 15 15.5 13 C14 14.5 10 14.5 8.5 13 C7 15 8 17.5 4.5 17.5 Z" fill="#cffafe" stroke="#06b6d4" stroke-width="1.8" stroke-linejoin="round" />
+    <path d="M5.5 10 H8.5 M7 8.5 V11.5" stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round" />
+    <circle cx="17.5" cy="9.5" r="1.2" fill="#06b6d4" />
+    <circle cx="15.5" cy="11" r="1.2" fill="#06b6d4" />
   </svg>`,
 };
 

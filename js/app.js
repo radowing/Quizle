@@ -6,7 +6,7 @@
 'use strict';
 
 // ── APP CONFIG ────────────────────────────────────────────
-const APP_VERSION       = 'v2';
+const APP_VERSION       = 'v3';
 const QUESTIONS_URL     = 'questions.json';
 const APP_TIMEZONE      = 'Europe/Athens';   // all date logic anchored here
 const MS_PER_DAY        = 86_400_000;
