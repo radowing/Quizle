@@ -20,7 +20,7 @@
 'use strict';
 
 // ── GLOBAL ICON PACK STATE ───────────────────────────────────────────
-window.AVAILABLE_PACKS = ['emoji', 'sketch', '2-tone'];
+window.AVAILABLE_PACKS = ['emoji', 'sketch', '2-tone-color', '2-tone'];
 window.ACTIVE_PACK = localStorage.getItem('activeIconPack') || 'sketch';
 
 if (window.ACTIVE_PACK === 'default') {
