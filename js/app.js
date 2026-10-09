@@ -6,11 +6,10 @@
 'use strict';
 
 // ── APP CONFIG ────────────────────────────────────────────
-const APP_VERSION       = 'v4';
 const QUESTIONS_URL     = 'questions.json';
 const APP_TIMEZONE      = 'Europe/Athens';   // all date logic anchored here
 const MS_PER_DAY        = 86_400_000;
-const ANCHOR_EPOCH_DAY  = 20534;             // Math.floor(Date.UTC(2026, 2, 22) / MS_PER_DAY)
+const ANCHOR_EPOCH_DAY  = Math.floor(Date.UTC(2026, 2, 22) / MS_PER_DAY);
 const AUTO_ADVANCE_MS   = 1500;              // delay before auto-advancing after an answer
 const TOAST_DURATION_MS = 2500;             // how long a toast notification stays visible
 const ACTIVE_USER_DAYS  = 30;              // look-back window for "active users" in the Save flow
@@ -1281,10 +1280,16 @@ async function init() {
     const verRes = await fetch(`version.json?t=${Date.now()}`);
     if (verRes.ok) {
       const verData = await verRes.json();
-      if (verData.version && verData.version !== APP_VERSION) {
-        console.log('New version detected. Force reloading…');
-        window.location.reload();
-        return;
+      if (verData.version) {
+        const cachedVersion = localStorage.getItem('quizle_version');
+        if (!cachedVersion) {
+          localStorage.setItem('quizle_version', verData.version);
+        } else if (verData.version !== cachedVersion) {
+          localStorage.setItem('quizle_version', verData.version);
+          console.log('New version detected. Force reloading…');
+          window.location.reload();
+          return;
+        }
       }
     }
   } catch {

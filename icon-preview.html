@@ -199,7 +199,8 @@
           <span id="packLabel">Sketch</span>
         </button>
         <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()">
-          <span id="themeLabel">◑ Dark</span>
+          <span id="themeIcon" class="icon-slot" style="border: none; background: transparent; width: 20px; height: 20px;"></span>
+          <span id="themeLabel">Dark</span>
         </button>
       </div>
     </header>
@@ -211,8 +212,14 @@
   <script src="js/icons.js"></script>
   <script>
     function toggleTheme() {
-      const isDark = document.body.classList.toggle('dark');
-      document.getElementById('themeLabel').textContent = isDark ? '☀ Light' : '◑ Dark';
+      document.body.classList.toggle('dark');
+      updateThemeButton();
+    }
+
+    function updateThemeButton() {
+      const isDark = document.body.classList.contains('dark');
+      document.getElementById('themeIcon').innerHTML = isDark ? getIcon('theme_dark', {size: 20}) : getIcon('theme_light', {size: 20});
+      document.getElementById('themeLabel').textContent = isDark ? 'Dark' : 'Light';
     }
 
     const catKeys = Object.keys(EMOJI_MAP).filter(k => k.startsWith('cat_'));
@@ -253,6 +260,7 @@
       
       // Update toggle icon
       document.getElementById('styleIcon').innerHTML = getIcon('sparkles', { size: 20 });
+      updateThemeButton();
       
       const label = document.getElementById('packLabel');
       if (label) {
