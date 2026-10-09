@@ -5,10 +5,8 @@
    All UI icons live here. Share text (buildEmojiText) is
    intentionally left as emoji and is NOT affected.
 
-   Design language: filled glyphs with a 2-tone accent.
-   Each icon has a bold primary filled shape and a clearly
-   visible lighter accent for interior detail. No outlines,
-   no background tiles.
+   Design language: Supports multiple icon packs including
+   emoji, sketch, 2-tone-color, 2-tone, and filled.
 
    Usage:
      getIcon('streak')                    → SVG string
@@ -21,11 +19,11 @@
 
 // ── GLOBAL ICON PACK STATE ───────────────────────────────────────────
 window.AVAILABLE_PACKS = ['emoji', 'sketch', '2-tone-color', '2-tone', 'filled'];
-window.ACTIVE_PACK = localStorage.getItem('activeIconPack') || '2-tone';
+window.ACTIVE_PACK = localStorage.getItem('activeIconPack') || '2-tone-color';
 
 if (window.ACTIVE_PACK === 'default') {
-  window.ACTIVE_PACK = '2-tone';
-  localStorage.setItem('activeIconPack', '2-tone');
+  window.ACTIVE_PACK = '2-tone-color';
+  localStorage.setItem('activeIconPack', '2-tone-color');
 }
 
 // Migrate old useEmojis setting if present
@@ -33,7 +31,7 @@ if (localStorage.getItem('useEmojis') === 'true') {
   window.ACTIVE_PACK = 'emoji';
   localStorage.removeItem('useEmojis');
 } else if (localStorage.getItem('useEmojis') === 'false') {
-  window.ACTIVE_PACK = '2-tone';
+  window.ACTIVE_PACK = '2-tone-color';
   localStorage.removeItem('useEmojis');
 }
 

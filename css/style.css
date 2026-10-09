@@ -971,16 +971,6 @@ body.dark .category-tab.tab--active {
   border-color: var(--clr-accent);
 }
 
-.btn--ghost {
-  background: var(--clr-surface);
-  color: var(--clr-text);
-  border: 1.5px solid var(--clr-border);
-}
-
-.btn--ghost:hover {
-  border-color: var(--clr-accent);
-  color: var(--clr-accent);
-}
 
 .btn--gold {
   background: #d97706;

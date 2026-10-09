@@ -470,7 +470,7 @@ function renderLeaderboardRows(rows, scoreKey, currentUserId, tab) {
     const li       = document.createElement('li');
     li.className   = `lb-row${isMe ? ' lb-row--me' : ''}`;
     const rankStr  = currentRank <= 3 ? medals[currentRank - 1] : `#${currentRank}`;
-    const maxScore = isEdition100Day() ? state.totalQ : state.totalQ;
+    const maxScore = state.totalQ;
     const scoreStr = scoreKey === 'score'
       ? `${row[scoreKey]}/${maxScore}`
       : `${row[scoreKey]} pts`;
