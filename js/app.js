@@ -48,8 +48,10 @@ function initStyleToggle() {
   const btn = document.getElementById('styleToggleBtn');
   if (btn) {
     btn.addEventListener('click', () => {
-      window.USE_EMOJIS = !window.USE_EMOJIS;
-      localStorage.setItem('useEmojis', window.USE_EMOJIS);
+      const currentIdx = window.AVAILABLE_PACKS.indexOf(window.ACTIVE_PACK);
+      const nextIdx = (currentIdx + 1) % window.AVAILABLE_PACKS.length;
+      window.ACTIVE_PACK = window.AVAILABLE_PACKS[nextIdx];
+      localStorage.setItem('activeIconPack', window.ACTIVE_PACK);
       
       // Re-inject all static UI icons
       injectUIIcons();
