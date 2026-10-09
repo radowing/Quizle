@@ -79,11 +79,7 @@
     <path d="M10.5 19.5 L3 12 M3 12 L10.5 4.5 M3 12 H21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </symbol>
 
-  <symbol id="icon-sparkle" viewBox="0 0 24 24">
-    <path d="M12 2 Q12 12 2 12 Q12 12 12 22 Q12 12 22 12 Q12 12 12 2 Z" fill="#fef08a" stroke="#eab308" stroke-width="1.8" stroke-linejoin="round" />
-  </symbol>
-
-  <symbol id="icon-wand" viewBox="0 0 24 24">
+  <symbol id="icon-sparkles" viewBox="0 0 24 24">
     <path d="M10 2 Q10 10 2 10 Q10 10 10 18 Q10 10 18 10 Q10 10 10 2 Z" fill="#fef08a" stroke="#eab308" stroke-width="1.5" stroke-linejoin="round" />
     <path d="M20 1 Q20 5 16 5 Q20 5 20 9 Q20 5 24 5 Q20 5 20 1 Z" fill="#fde68a" stroke="#eab308" stroke-width="1.2" stroke-linejoin="round" />
     <path d="M18 14 Q18 18 14 18 Q18 18 18 22 Q18 18 22 18 Q18 18 18 14 Z" fill="#fde68a" stroke="#eab308" stroke-width="1.2" stroke-linejoin="round" />

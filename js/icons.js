@@ -20,7 +20,7 @@
 'use strict';
 
 // ── GLOBAL ICON PACK STATE ───────────────────────────────────────────
-window.AVAILABLE_PACKS = ['emoji', 'sketch'];
+window.AVAILABLE_PACKS = ['emoji', 'sketch', '2-tone'];
 window.ACTIVE_PACK = localStorage.getItem('activeIconPack') || 'sketch';
 
 if (window.ACTIVE_PACK === 'default') {
@@ -52,8 +52,7 @@ const EMOJI_MAP = {
   share: '↑',
   back: '←',
   back_hook: '↩',
-  sparkle: '✦',
-  wand: '✨',
+  sparkles: '✨',
   
   cat_geography: '🌍',
   cat_science: '🔬',

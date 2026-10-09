@@ -1247,7 +1247,7 @@ function injectUIIcons() {
   const map = {
     'uiStreakIcon': getIcon('streak'),
     'themeIcon': document.body.classList.contains('dark') ? getIcon('theme_dark') : getIcon('theme_light'),
-    'styleIcon': getIcon('wand'),
+    'styleIcon': getIcon('sparkles'),
     'leaderboardBtn': getIcon('trophy'),
     'uiCelebration1': getIcon('celebration'),
     'uiCelebration2': getIcon('celebration'),
