@@ -13,7 +13,7 @@ Players are given **9 questions** spread across **3 different categories** each 
 - **Daily Challenges:** A fresh set of 9 trivia questions (3 categories) available every day, tied contextually to your local time.
 - **Progress Persistence:** Answers and streaks are securely saved to your browser's `localStorage`. You can leave the page and come back without losing your progress.
 - **Emoji Sharing:** Built-in sharing feature generates a Wordle-style spoiler-free emoji grid, utilizing Native Web Share API with a clipboard fallback.
-- **Themes:** Sleek light and dark modes that remember your preferences.
+- **Themes & Icon Packs:** Choose from sleek light and dark modes, and cycle through 5 distinct scalable icon packs (`2-tone`, `2-tone-color`, `filled`, `sketch`, `emoji`).
 - **Question Generation:** A custom Node.js script (`generate-opentdb.js`) fetches trivia from the **Open Trivia Database** (free, no API key required), shuffles answer options, and appends them to the dataset in the correct format.
 - **Automated Workflows:** A scheduled GitHub Action runs every Monday to append a fresh week of questions. Can also be triggered manually from any branch via `workflow_dispatch`.
 - **Vercel Analytics:** Built-in integration for simple, privacy-friendly site analytics.

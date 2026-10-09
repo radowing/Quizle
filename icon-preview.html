@@ -196,6 +196,7 @@
       <div style="display: flex; gap: 8px;">
         <button class="theme-toggle" id="styleToggleBtn" title="Change icon pack" aria-label="Change icon pack">
           <span id="styleIcon" class="icon-slot" style="border: none; background: transparent; width: 20px; height: 20px;"></span>
+          <span id="packLabel">Sketch</span>
         </button>
         <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()">
           <span id="themeLabel">◑ Dark</span>
@@ -252,6 +253,11 @@
       
       // Update toggle icon
       document.getElementById('styleIcon').innerHTML = getIcon('sparkles', { size: 20 });
+      
+      const label = document.getElementById('packLabel');
+      if (label) {
+        label.textContent = window.ACTIVE_PACK.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+      }
       
       Object.keys(EMOJI_MAP).forEach(key => {
         const slot = document.getElementById('slot-' + key);

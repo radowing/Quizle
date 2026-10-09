@@ -20,12 +20,12 @@
 'use strict';
 
 // ── GLOBAL ICON PACK STATE ───────────────────────────────────────────
-window.AVAILABLE_PACKS = ['emoji', 'sketch', '2-tone-color', '2-tone'];
-window.ACTIVE_PACK = localStorage.getItem('activeIconPack') || 'sketch';
+window.AVAILABLE_PACKS = ['emoji', 'sketch', '2-tone-color', '2-tone', 'filled'];
+window.ACTIVE_PACK = localStorage.getItem('activeIconPack') || '2-tone';
 
 if (window.ACTIVE_PACK === 'default') {
-  window.ACTIVE_PACK = 'sketch';
-  localStorage.setItem('activeIconPack', 'sketch');
+  window.ACTIVE_PACK = '2-tone';
+  localStorage.setItem('activeIconPack', '2-tone');
 }
 
 // Migrate old useEmojis setting if present
@@ -33,7 +33,7 @@ if (localStorage.getItem('useEmojis') === 'true') {
   window.ACTIVE_PACK = 'emoji';
   localStorage.removeItem('useEmojis');
 } else if (localStorage.getItem('useEmojis') === 'false') {
-  window.ACTIVE_PACK = 'sketch';
+  window.ACTIVE_PACK = '2-tone';
   localStorage.removeItem('useEmojis');
 }
 
