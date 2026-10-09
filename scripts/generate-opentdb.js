@@ -153,7 +153,7 @@ async function fetchQuestions(category, tokenRef, totalApiCallsRef, usedQs) {
   const questions = [];
   for (let i = 0; i < 3; i++) {
     let q = null;
-    for (let attempt = 1; attempt <= 5; attempt++) {
+    for (let attempt = 1; attempt <= 10; attempt++) {
       // Respect OpenTDB rate limit between every individual API call
       if (totalApiCallsRef.count > 0) await sleep(5500);
       const candidate = await fetchOneQuestion(category, tokenRef);
@@ -164,12 +164,12 @@ async function fetchQuestions(category, tokenRef, totalApiCallsRef, usedQs) {
         q = candidate;
         break;
       }
-      console.log(`    ♻️  Duplicate detected, retrying (attempt ${attempt}/5): "${candidate.q.slice(0, 60)}…"`);
+      console.log(`    ♻️  Duplicate detected, retrying (attempt ${attempt}/10): "${candidate.q.slice(0, 60)}…"`);
     }
     if (q) {
       questions.push(q);
     } else {
-      console.warn(`    ⚠️  Could not find a unique question for "${category.name}" after 5 attempts — using last candidate.`);
+      console.warn(`    ⚠️  Could not find a unique question for "${category.name}" after 10 attempts — using last candidate.`);
       // Fetch once more without the duplicate guard; better than short-circuiting
       if (totalApiCallsRef.count > 0) await sleep(5500);
       const fallback = await fetchOneQuestion(category, tokenRef);
