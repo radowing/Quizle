@@ -23506,6 +23506,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-10-15",
+            "categories": [
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Wombats are native to which Country?",
+                            "options": [
+                                "Palau",
+                                "Australia",
+                                "New Zealand",
+                                "Papua New Guinea"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What type of animal is a natterjack?",
+                            "options": [
+                                "Insect",
+                                "Bird",
+                                "Fish",
+                                "Toad"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "How many teeth does an adult rabbit have?",
+                            "options": [
+                                "24",
+                                "28",
+                                "30",
+                                "26"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "The White Cliffs of Dover is located in which country? ",
+                            "options": [
+                                "United Kingdom",
+                                "Netherlands",
+                                "Sweden",
+                                "United States"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which US state is also known as the \"Lone Star State\"?",
+                            "options": [
+                                "Tennessee",
+                                "Alabama",
+                                "Kentucky",
+                                "Texas"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What country is the second largest in the world by area?",
+                            "options": [
+                                "Russia",
+                                "United States of America",
+                                "China",
+                                "Canada"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Which of the following figures did NOT have a cameo on \"The Drew Carey Show\" (1995-2004)?",
+                            "options": [
+                                "Bill Cosby",
+                                "Donald Trump",
+                                "Daffy Duck",
+                                "\"Weird Al\" Yankovic"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which Star Trek race advances itself through assimilation?",
+                            "options": [
+                                "Klingon",
+                                "Borg",
+                                "Vulcan",
+                                "Betazoid"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of the main character in \"The Flash\" TV series?",
+                            "options": [
+                                "Oliver Queen",
+                                "Bruce Wayne",
+                                "Bart Allen",
+                                "Barry Allen"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-16",
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "What company develops the Rock Band series of rhythm games?",
+                            "options": [
+                                "Electronic Arts",
+                                "Harmonix",
+                                "Konami",
+                                "Activision"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In what year was \"Super Mario Sunshine\" released?",
+                            "options": [
+                                "2000",
+                                "2002",
+                                "2003",
+                                "2004"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Lanky, Funky, and Chunky are all characters featured in which series owned by Nintendo?",
+                            "options": [
+                                "Donkey Kong",
+                                "Zelda",
+                                "Kirby",
+                                "Mario"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Which of these facilities was not present on the Titanic?",
+                            "options": [
+                                "Kennel",
+                                "Squash court",
+                                "Turkish bath",
+                                "Fainting room"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which infamous European traitor was known as \"the last person to enter Parliament with honest intentions\"?",
+                            "options": [
+                                "Guy Fawkes",
+                                "Francis Tresham",
+                                "Robert Catesby",
+                                "Everard Digby"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In what year did Texas secede from Mexico?",
+                            "options": [
+                                "1838",
+                                "1844",
+                                "1836",
+                                "1845"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "What is a fundamental element of the Gothic style of architecture?",
+                            "options": [
+                                "façades surmounted by a pediment ",
+                                "internal frescoes",
+                                "pointed arch",
+                                "coffered ceilings"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who painted the Mona Lisa?",
+                            "options": [
+                                "Vincent van Gogh",
+                                "Claude Monet",
+                                "Leonardo da Vinci",
+                                "Pablo Picasso"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who painted the painting \"Nighthawks\"?",
+                            "options": [
+                                "Edward Hopper",
+                                "Vincent van Gogh",
+                                "Salvador Dali",
+                                "Johannes Vermeer"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-17",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "In Formula 1, the Virtual Safety Car was introduced following the fatal crash of which driver?",
+                            "options": [
+                                "Ronald Ratzenberger",
+                                "Ayrton Senna",
+                                "Gilles Villeneuve",
+                                "Jules Bianchi"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "The UEFA Champions League is an annual club football competition featuring clubs from which continent?",
+                            "options": [
+                                "Africa",
+                                "Asia",
+                                "South America",
+                                "Europe"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of the following Grand Slam tennis tournaments occurs LAST?",
+                            "options": [
+                                "French Open",
+                                "Wimbledon",
+                                "Australian Open",
+                                "US Open"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is the name given to Indian food cooked over charcoal in a clay oven?",
+                            "options": [
+                                "Tiki masala",
+                                "Pani puri",
+                                "Tandoori",
+                                "Biryani"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the closest planet to our solar system's sun?",
+                            "options": [
+                                "Jupiter",
+                                "Mars",
+                                "Earth",
+                                "Mercury"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What alcoholic drink is made from molasses?",
+                            "options": [
+                                "Gin",
+                                "Vodka",
+                                "Rum",
+                                "Whisky"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "How many semitones are in an octave?",
+                            "options": [
+                                "7",
+                                "14",
+                                "12",
+                                "11"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of these bands is the oldest?",
+                            "options": [
+                                "AC/DC",
+                                "Red Hot Chili Peppers",
+                                "Metallica",
+                                "Pink Floyd"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which Toronto landmark was featured on the cover art of Canadian rapper Drake's 2016 album \"Views\"?",
+                            "options": [
+                                "Allan Gardens",
+                                "Union Station",
+                                "Prince of Wales Theatre",
+                                "CN Tower"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-18",
+            "categories": [
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "Which company was established on April 1st, 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne?",
+                            "options": [
+                                "Commodore",
+                                "Atari",
+                                "Apple",
+                                "Microsoft"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In any programming language, what is the most common way to iterate through an array?",
+                            "options": [
+                                "'While' loops",
+                                "'For' loops",
+                                "'If' Statements",
+                                "'Do-while' loops"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the number of keys on a standard Windows Keyboard?",
+                            "options": [
+                                "94",
+                                "76",
+                                "104",
+                                "64"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "In Norse Mythology, what is the name of the symbol commonly referred to as the \"Tree of Life\"?",
+                            "options": [
+                                "Yggdrasil",
+                                "Ymir",
+                                "Tree of the Earth",
+                                "Odin's Roots"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "According to the Egyptian Myth of Osiris, who murdered Osiris?",
+                            "options": [
+                                "Anhur",
+                                "Set",
+                                "Horus",
+                                "Ra"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Who in Greek mythology, who led the Argonauts in search of the Golden Fleece?",
+                            "options": [
+                                "Jason",
+                                "Daedalus",
+                                "Odysseus",
+                                "Castor"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the capital of Denmark?",
+                            "options": [
+                                "Aalborg",
+                                "Aarhus",
+                                "Copenhagen",
+                                "Odense"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": " What Texas city is nicknamed \"The Yellow Rose of Texas\"?",
+                            "options": [
+                                "Frisco",
+                                "Amarillo",
+                                "Houston",
+                                "Corpus Christi"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of these African countries list \"Spanish\" as an official language?",
+                            "options": [
+                                "Guinea",
+                                "Cameroon",
+                                "Angola",
+                                "Equatorial Guinea"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-19",
+            "categories": [
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "In \"Spongebob Squarepants,\" what is Mr. Krabs' full name?",
+                            "options": [
+                                "Eugene G. Krabs",
+                                "Eugene D. Krabs",
+                                "Eugene H. Krabs",
+                                "Eugene J. Krabs"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In what year did \"The Big Bang Theory\" debut on CBS?",
+                            "options": [
+                                "2008",
+                                "2006",
+                                "2007",
+                                "2009"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What year was Netflix founded?",
+                            "options": [
+                                "2004",
+                                "1999",
+                                "2001",
+                                "1997"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Which of the following films was NOT directed by Quentin Tarantino?",
+                            "options": [
+                                "Reservoir Dogs",
+                                "Jackie Brown",
+                                "From Dusk till Dawn",
+                                "Pulp Fiction"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of the island that \"Jurassic Park\" is built on?",
+                            "options": [
+                                "Isla Sorna",
+                                "Isla Muerta",
+                                "Isla Nublar",
+                                "Isla Pena"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the 1979 British film \"Quadrophenia\" what is the name of the main protagonist?",
+                            "options": [
+                                "Jimmy Cooper",
+                                "Pete Townshend",
+                                "Archie Bunker",
+                                "Franc Roddam"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Aubrey Graham is better known as",
+                            "options": [
+                                "Lil Wayne",
+                                "Travis Scott",
+                                "2 Chainz",
+                                "Drake"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "When was Elvis Presley born?",
+                            "options": [
+                                "January 8, 1935",
+                                "July 18, 1940",
+                                "April 17, 1938",
+                                "December 13, 1931"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who is \"James Rolfe\" better known as?",
+                            "options": [
+                                "PeanutButterGamer",
+                                "TotalBiscuit",
+                                "PewDiePie",
+                                "The Angry Video Game Nerd"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-20",
+            "categories": [
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What is the average lifespan of a domestic rabbit?",
+                            "options": [
+                                "1-2 years",
+                                "4-7 years",
+                                "14-20 years",
+                                "8-12 years"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "For what reason would a spotted hyena \"laugh\"?",
+                            "options": [
+                                "Aggression",
+                                "Nervousness",
+                                "Exhaustion",
+                                "Excitement"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What dog breed is one of the oldest breeds of dog and has flourished since before 400 BCE.",
+                            "options": [
+                                "Chihuahua",
+                                "Bulldogs",
+                                "Pugs",
+                                "Boxers"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "If a person's hair is described as 'Titian', what colour is it?",
+                            "options": [
+                                "Red",
+                                "Black",
+                                "Blonde",
+                                "Brunette"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is Tasmania?",
+                            "options": [
+                                "The Name of a Warner Brothers Cartoon Character",
+                                "An Australian State",
+                                "A flavor of Ben and Jerry's ice-cream",
+                                "A Psychological Disorder"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which essential condiment is also known as Japanese horseradish?",
+                            "options": [
+                                "Karashi",
+                                "Wasabi ",
+                                "Ponzu",
+                                "Mentsuyu"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "\"The Singing Cowboy\" Gene Autry is credited with the first recording for all but which classic Christmas jingle?",
+                            "options": [
+                                "Frosty the Snowman",
+                                "White Christmas",
+                                "Here Comes Santa Claus",
+                                "Rudolph the Red-Nosed Reindeer"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "\"Lift Your Spirit\" is an album by which artist?",
+                            "options": [
+                                "Lena Meyer-Landrut",
+                                "Aloe Blacc",
+                                "Taylor Swift",
+                                "Stevie Wonder"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which Twitch streamer is the vocalist for Red Vox?",
+                            "options": [
+                                "LIRIK",
+                                "The8BitDrummer",
+                                "Sodapoppin",
+                                "Vinesauce"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-21",
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which of the following Japanese islands is the biggest?",
+                            "options": [
+                                "Hokkaido",
+                                "Honshu",
+                                "Kyushu",
+                                "Shikoku"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the capital of Spain?",
+                            "options": [
+                                "Barcelona",
+                                "Sevilla",
+                                "Madrid",
+                                "Toledo"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Where is the area commonly known as the Bermuda Triangle?",
+                            "options": [
+                                "North Atlantic Ocean, between Florida and Puerto Rico",
+                                "South Pacific Ocean, far off Chile",
+                                "North Pacific Ocean, between Japan and the USA",
+                                "In the Caribbean Sea"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In \"Overwatch\", Coalescence is the name for the ultimate of which hero?",
+                            "options": [
+                                "Zenyatta",
+                                "Symmetra",
+                                "Moira",
+                                "Torbjorn"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The starting pistol of the Terrorist team in a competitive match of Counter Strike: Global Offensive is what?",
+                            "options": [
+                                "Glock-18",
+                                "Dual Berretas",
+                                "Tec-9",
+                                "Desert Eagle"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": " Which of these champions from the MOBA 'League of Legends' is NOT a Yordle?",
+                            "options": [
+                                "Veigar",
+                                "Lulu",
+                                "Annie",
+                                "Tristana"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What is the correct term for the metal object in between the CPU and the CPU fan within a computer system?",
+                            "options": [
+                                "CPU Vent",
+                                "Heat Sink",
+                                "Temperature Decipator",
+                                "Heat Vent"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What does \"LCD\" stand for?",
+                            "options": [
+                                "Long Continuous Design",
+                                "Last Common Difference",
+                                "Liquid Crystal Display",
+                                "Language Control Design"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What programming language was GitHub written in?",
+                            "options": [
+                                "Python",
+                                "Lua",
+                                "Ruby",
+                                "JavaScript"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
