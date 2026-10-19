@@ -24297,6 +24297,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-10-22",
+            "categories": [
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "In computing, what does MIDI stand for?",
+                            "options": [
+                                "Musical Interface of Digital Instruments",
+                                "Musical Instrument Digital Interface",
+                                "Musical Instrument Data Interface",
+                                "Modular Interface of Digital Instruments"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of the default theme that is installed with Windows XP?",
+                            "options": [
+                                "Luna",
+                                "Bliss",
+                                "Whistler",
+                                "Neptune"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "How long is an IPv6 address?",
+                            "options": [
+                                "32 bits",
+                                "128 bytes",
+                                "128 bits",
+                                "64 bits"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "The original Roman alphabet lacked the following letters EXCEPT:",
+                            "options": [
+                                "U",
+                                "W",
+                                "J",
+                                "X"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "When did the United States formally declare war on Japan, entering World War II?",
+                            "options": [
+                                "June 6, 1944",
+                                "June 22, 1941",
+                                "December 8, 1941",
+                                "September 1, 1939"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which British monarch was also known as \"William of Orange\"?",
+                            "options": [
+                                "William II",
+                                "William I",
+                                "William IV",
+                                "William III"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "In 2014, this new top 100 rapper who featured in \"Computers\" and \"Body Dance\" was arrested in a NYPD sting for murder.",
+                            "options": [
+                                "Swae Lee",
+                                "DJ Snake",
+                                "Young Thug",
+                                "Bobby Shmurda"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Gwyneth Paltrow has a daughter named...?",
+                            "options": [
+                                "Lily",
+                                "French",
+                                "Apple",
+                                "Dakota"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In what year did \"Bob Ross\" die?",
+                            "options": [
+                                "1986",
+                                "1989",
+                                "1995",
+                                "1997"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-23",
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "In the film \"John Wick\" why does John Wick get out of retirement?",
+                            "options": [
+                                "He got mugged",
+                                "He was punched in the face",
+                                "His puppy is killed and his car was stolen",
+                                "He needed money"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "When was the movie 'Con Air' released?",
+                            "options": [
+                                "1997",
+                                "1999",
+                                "1990",
+                                "1985"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which one of these actors is said to be cut from the film 'E.T. the Extra-Terrestrial'?",
+                            "options": [
+                                "Michael J. Fox",
+                                "Harrison Ford",
+                                "Andy Kaufman",
+                                "Arnold Schwarzenegger"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "How many albums did King Gizzard & the Lizard Wizard release in 2017?",
+                            "options": [
+                                "5",
+                                "2",
+                                "3",
+                                "6"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which song on Daft Punk's \"Random Access Memories\" features Pharrell Williams?",
+                            "options": [
+                                "Instant Crush",
+                                "Get Lucky",
+                                "Doin' It Right",
+                                "The Game of Love"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of French electronic music producer Madeon's 2015 debut studio album?",
+                            "options": [
+                                "Icarus",
+                                "Adventure",
+                                "Pop Culture",
+                                "The City"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Who in Greek mythology, who led the Argonauts in search of the Golden Fleece?",
+                            "options": [
+                                "Castor",
+                                "Jason",
+                                "Daedalus",
+                                "Odysseus"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "A minotaur is half human half what?",
+                            "options": [
+                                "Eagle",
+                                "Horse",
+                                "Cow",
+                                "Bull"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who is the father of Icarus, who flew too close to the sun?",
+                            "options": [
+                                "Perseus",
+                                "Daedalus",
+                                "Zeus",
+                                "Minos"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-24",
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In the co-op shooter Payday 2, which contact helps you break out Hoxton?",
+                            "options": [
+                                "The Butcher",
+                                "The Dentist",
+                                "Vlad",
+                                "The Elephant"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What numbers did Sayaka Maizono write on the wall in Dangan Ronpa Trigger Happy Havoc?",
+                            "options": [
+                                "4, 8, 15, 16, 23, 42",
+                                "11037",
+                                "3, 9, 11, 12, 15, 17,",
+                                "55730"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In Super Smash Bros. Ultimate, which of the following pair of characters are NOT considered \"Echo Fighters\"?",
+                            "options": [
+                                "Peach & Daisy",
+                                "Marth & Lucina",
+                                "Link & Young Link",
+                                "Richter & Simon"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which Greek sculptor designed the Athena Parthenos statue inside the Parthenon?",
+                            "options": [
+                                "Phidias",
+                                "Scopas",
+                                "Praxiteles",
+                                "Hesiod"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is a fundamental element of the Gothic style of architecture?",
+                            "options": [
+                                "internal frescoes",
+                                "façades surmounted by a pediment ",
+                                "pointed arch",
+                                "coffered ceilings"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who designed the Chupa Chups logo?",
+                            "options": [
+                                "Andy Warhol",
+                                "Pablo Picasso",
+                                "Vincent van Gogh",
+                                "Salvador Dali"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "How many officially recognized dwarf planets in the solar system are named after Polynesian deities?",
+                            "options": [
+                                "1",
+                                "5",
+                                "0",
+                                "2"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of the following men does not have a chemical element named after him?",
+                            "options": [
+                                "Niels Bohr",
+                                "Enrico Fermi",
+                                "Sir Isaac Newton",
+                                "Albert Einstein"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the scientific term for 'taste'?",
+                            "options": [
+                                "Gustatory Perception",
+                                "Somatosensation",
+                                "Auditory Perception",
+                                "Olfaction"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-25",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Who won the 2015 College Football Playoff (CFP) National Championship? ",
+                            "options": [
+                                "Wisconsin Badgers",
+                                "Clemson Tigers",
+                                "Ohio State Buckeyes",
+                                "Alabama Crimson Tide"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which team was the 2015-2016 NBA Champions?",
+                            "options": [
+                                "Golden State Warriors",
+                                "Cleveland Cavaliers",
+                                "Oklahoma City Thunders",
+                                "Toronto Raptors"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which African American is in part responsible for integrating  Major League baseball?",
+                            "options": [
+                                "Curt Flood",
+                                "Satchell Paige",
+                                "Jackie Robinson",
+                                "Roy Campanella"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Which of the following Ivy League universities has its official motto in Hebrew as well as in Latin?",
+                            "options": [
+                                "Yale University",
+                                "Harvard University",
+                                "Columbia University",
+                                "Princeton University"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "All Souls and Merton are constituent colleges of what university?",
+                            "options": [
+                                "Leeds",
+                                "Cambridge",
+                                "Oxford",
+                                "Manchester"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "When was Nintendo founded?",
+                            "options": [
+                                "October 19th, 1891",
+                                "September 23rd, 1889",
+                                "March 4th, 1887",
+                                "December 27th, 1894"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "The derisive acronym \"PIIGS\" refers to which of the following European countries and their economic statuses?",
+                            "options": [
+                                "Portugal, Iceland, Ireland, Greece, Serbia",
+                                "Portugal, Ireland, Italy, Greece, Spain",
+                                "Poland, Iceland, Italy, Greece, Serbia",
+                                "Poland, Iceland, Italy, Greenland, Spain"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "On which continent does the Andes mountain range lie?",
+                            "options": [
+                                "Asia",
+                                "South America",
+                                "Europe",
+                                "Africa"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which country inside the United Kingdom does NOT appear on its flag, the Union Jack?",
+                            "options": [
+                                "Scotland",
+                                "Isle of Wight",
+                                "Ireland",
+                                "Wales"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-26",
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Nikki Diamond portrayed which Gladiator in the 1992 TV show \"Gladiators\"?",
+                            "options": [
+                                "Falcon",
+                                "Jet",
+                                "Nightshade",
+                                "Scorpio"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which actress's real name was Frances Ethel Gumm?",
+                            "options": [
+                                "Marilyn Monroe",
+                                "Doris Day",
+                                "Julie Andrews",
+                                "Judy Garland"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Paul McCartney has always used his middle name. What is his real first name? ",
+                            "options": [
+                                "Justin",
+                                "Jack",
+                                "James",
+                                "John"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "The greek god Poseidon was the god of what?",
+                            "options": [
+                                "War",
+                                "Sun",
+                                "Fire",
+                                "The Sea"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In most traditions, who was the wife of Zeus?",
+                            "options": [
+                                "Hera",
+                                "Hestia",
+                                "Aphrodite",
+                                "Athena"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In Norse Mythology, what is the name of the symbol commonly referred to as the \"Tree of Life\"?",
+                            "options": [
+                                "Odin's Roots",
+                                "Ymir",
+                                "Tree of the Earth",
+                                "Yggdrasil"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "The now extinct species \"Thylacine\" was native to where?",
+                            "options": [
+                                "Oregon, United States",
+                                "Tasmania, Australia",
+                                "Wallachia, Romania",
+                                "Baluchistan, Pakistan"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the scientific name for the \"Polar Bear\"?",
+                            "options": [
+                                "Ursus Spelaeus",
+                                "Polar Bear",
+                                "Ursus Maritimus",
+                                "Ursus Arctos"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the collective noun for rats?",
+                            "options": [
+                                "Race",
+                                "Drift",
+                                "Pack",
+                                "Mischief"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-27",
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "During the Mongolian invasions of Japan, what were the Mongol boats mostly stopped by?",
+                            "options": [
+                                "Typhoons",
+                                "Samurai",
+                                "Economic depression",
+                                "Tornados"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who was the leader of the Communist Party of Yugoslavia ?",
+                            "options": [
+                                "Karadjordje Petrovic",
+                                "Josip Broz Tito",
+                                "Aleskandar Petrovic",
+                                "Milos Obilic"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What was the code name for the German invasion of the Soviet Union in WW2?",
+                            "options": [
+                                "Operation Kaiserschlact",
+                                "Operation Molotov",
+                                "Operation Unthinkable",
+                                "Operation Barbarossa"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "In the TV show 'M*A*S*H', what was the nickname of Corporal Walter O'Reilly?",
+                            "options": [
+                                "Trapper",
+                                "Radar",
+                                "Hawkeye",
+                                "Hot Lips"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "How many seasons did \"Stargate SG-1\" have?",
+                            "options": [
+                                "12",
+                                "3",
+                                "7",
+                                "10"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who was the original voice actor of Shaggy Rogers in Scooby-Doo?",
+                            "options": [
+                                "Dante Basco",
+                                "Casey Kasem",
+                                "Frank Welker",
+                                "Billy West"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "In the Mad Max franchise, what type of car is the Pursuit Special driven by Max?",
+                            "options": [
+                                "Chrysler Valiant Charger",
+                                "Pontiac Firebird",
+                                "Holden Monaro",
+                                "Ford Falcon"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who plays Alice in the Resident Evil movies?",
+                            "options": [
+                                "Madison Derpe",
+                                "Milla Jovovich",
+                                "Kim Demp",
+                                "Milla Johnson"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which Batman villain is Mark Hamill known for having voiced?",
+                            "options": [
+                                "Two-Face",
+                                "The Joker",
+                                "Hush",
+                                "Bane"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-28",
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which US state is furthest north east?",
+                            "options": [
+                                "New York",
+                                "Florida",
+                                "Georgia",
+                                "Maine"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which country has the abbreviation \"CH\"?",
+                            "options": [
+                                "Canada",
+                                "China",
+                                "Switzerland",
+                                "No Country"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many federal states does Germany have?",
+                            "options": [
+                                "25",
+                                "32",
+                                "16",
+                                "13"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "What were Marcel Duchamp's readymades?",
+                            "options": [
+                                "utilitarian objects elevated to the status of art",
+                                "paintings with a barely visible outlined square",
+                                "a group of identical steel boxes jutting from the wall ",
+                                "a series focused on color and light as opposed to line and shape"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these paintings did Johannes Vermeer not paint?",
+                            "options": [
+                                "Bacchus",
+                                "The Milkmaid",
+                                "Girl with a Pearl Earring",
+                                "The Lacemaker"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which Greek sculptor designed the Athena Parthenos statue inside the Parthenon?",
+                            "options": [
+                                "Praxiteles",
+                                "Phidias",
+                                "Hesiod",
+                                "Scopas"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What does the letter 'S' stand for in 'NASA'?",
+                            "options": [
+                                "Space",
+                                "Society",
+                                "Star",
+                                "Science"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "On which mission did the Space Shuttle Columbia break up upon re-entry?",
+                            "options": [
+                                "STS-51-L",
+                                "STS-107",
+                                "STS-61-C",
+                                "STS-109"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the chemical makeup of water?",
+                            "options": [
+                                "CO2",
+                                "H20",
+                                "H",
+                                "C12H6O2"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
