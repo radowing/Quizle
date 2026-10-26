@@ -25088,6 +25088,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-10-29",
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Which of these words refers to something made, distributed, or sold illegally?",
+                            "options": [
+                                "Bootblack",
+                                "Bootleg",
+                                "Bootstrap",
+                                "Bootlace"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What do the letters in the GMT time zone stand for?",
+                            "options": [
+                                "Glasgow Man Time",
+                                "General Median Time",
+                                "Greenwich Mean Time",
+                                "Global Meridian Time"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "When did the website \"Facebook\" launch?",
+                            "options": [
+                                "2005",
+                                "2006",
+                                "2003",
+                                "2004"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Which of the following is not true about the life of Tiresias?",
+                            "options": [
+                                "Athena turned him into a woman, and then years later back into a man",
+                                "Hera blinded him after he agreed with Zeus in an argument",
+                                "Revealed to Oedipus that Oedipus had married his own mother",
+                                "Sailed with the Argonauts to find the golden fleece"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of these mythological creatures is said to be half-man and half-horse?",
+                            "options": [
+                                "Gorgon",
+                                "Pegasus",
+                                "Centaur",
+                                "Minotaur"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Greek Mythology, who killed Achilles?",
+                            "options": [
+                                "Helen",
+                                "Pericles",
+                                "Hector",
+                                "Paris"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Which modern day country is the region that was known as Phrygia in ancient times?",
+                            "options": [
+                                "Egypt",
+                                "Syria",
+                                "Greece",
+                                "Turkey"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In World War I, what was the name of the alliance of Germany, Austria-Hungary, the Ottoman Empire, and Bulgaria?",
+                            "options": [
+                                "The Federation of Empires",
+                                "The Axis Powers",
+                                "The Central Powers",
+                                "Authoritarian Alliance"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which Apollo mission was the last one in NASA's Apollo program?",
+                            "options": [
+                                "Apollo 13",
+                                "Apollo 11",
+                                "Apollo 17",
+                                "Apollo 15"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-30",
+            "categories": [
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What is the average lifespan of a domestic rabbit?",
+                            "options": [
+                                "4-7 years",
+                                "8-12 years",
+                                "1-2 years",
+                                "14-20 years"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of the family that the domestic cat is a member of?",
+                            "options": [
+                                "Cat",
+                                "Felidae",
+                                "Felinae",
+                                "Felis"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "\"Decapods\" are an order of ten-footed crustaceans.  Which of these are NOT decapods?",
+                            "options": [
+                                "Krill",
+                                "Lobsters",
+                                "Crabs",
+                                "Shrimp"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Which of these is not a wonder weapon in \"Call Of Duty: Zombies\"?",
+                            "options": [
+                                "R115 Resonator",
+                                "Scavenger",
+                                "Ray Gun",
+                                "GKZ-45 Mk3"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who created the Final Fantasy series developed by Square Enix?",
+                            "options": [
+                                "Akira Toriyama",
+                                "Tetsuya Nomura",
+                                "Yuji Horii",
+                                "Hironobu Sakaguchi"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which is not a playable character in the 2005 video game Killer7?",
+                            "options": [
+                                "Mask de Smith",
+                                "Dan Smith",
+                                "Frank Smith",
+                                "Coyote Smith"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "By what name is Carlos Estevez better known? ",
+                            "options": [
+                                "Bruno Mars",
+                                "Joaquin Phoenix",
+                                "Ricky Martin",
+                                "Charlie Sheen"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which American celebrity died in 1977 playing golf in La Moraleja, Madrid?",
+                            "options": [
+                                "Charlie Chaplin",
+                                "Elvis Presley",
+                                "Bing Crosby",
+                                "Groucho Marx"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was the cause of Marilyn Monroes suicide?",
+                            "options": [
+                                "House Fire",
+                                "Knife Attack",
+                                "Drug Overdose",
+                                "Gunshot"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-10-31",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Josh Mansour is part of what NRL team?",
+                            "options": [
+                                "Penrith Panthers",
+                                "Sydney Roosters",
+                                "Melbourne Storm",
+                                "North Queensland Cowboys"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the oldest team in the NFL?",
+                            "options": [
+                                "Green Bay Packers",
+                                "Chicago Bears",
+                                "Arizona Cardinals",
+                                "New York Giants"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The F1 season of 1994 is remembered for what tragic event?",
+                            "options": [
+                                "Death of Ayrton Senna (San Marino)",
+                                "Verstappen on Fire (Germany)",
+                                "The Showdown (Australia)",
+                                "Schumacher's Ban (Britain)"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "The 2016 Disney animated film 'Moana' is based on which culture?",
+                            "options": [
+                                "Japanese",
+                                "Native American",
+                                "Polynesian",
+                                "Nordic"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What film did James Cameron's Avatar dethrone as the highest-grossing film ever?",
+                            "options": [
+                                "Jaws",
+                                "Star Wars",
+                                "Titanic",
+                                "Gone with the Wind"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of the following was not one of \"The Magnificent Seven\"?",
+                            "options": [
+                                "Charles Bronson",
+                                "Clint Eastwood",
+                                "Robert Vaughn",
+                                "Steve McQueen"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "The fictional movie 'Rochelle, Rochelle' features in which sitcom?",
+                            "options": [
+                                "Friends",
+                                "Seinfeld",
+                                "Cheers",
+                                "Frasier"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of the following was not an actor/actress on the American television show \"Saturday Night Live\" in Season 42?",
+                            "options": [
+                                "Kate McKinnon",
+                                "Sasheer Zamata",
+                                "Tina Fey",
+                                "Mikey Day"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In \"Breaking Bad\", Walter White is a high school teacher diagnosed with which form of cancer?",
+                            "options": [
+                                "Brain Cancer",
+                                "Lung Cancer",
+                                "Testicular Cancer",
+                                "Prostate Cancer"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-01",
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "Whose greyscale face is on the kappa emoticon on Twitch?",
+                            "options": [
+                                "Josh DeSeno",
+                                "John DeSeno",
+                                "Justin DeSeno",
+                                "Jimmy DeSeno"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Only 9% of US Households owned a television in ",
+                            "options": [
+                                "1965",
+                                "1913",
+                                "1950",
+                                "1969"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the name of Poland in Polish?",
+                            "options": [
+                                "Pupcia",
+                                "Póland",
+                                "Polska",
+                                "Polszka"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What does AD stand for in relation to Windows Operating Systems? ",
+                            "options": [
+                                "Automated Database",
+                                "Alternative Drive",
+                                "Active Department",
+                                "Active Directory"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Approximately how many Apple I personal computers were created?",
+                            "options": [
+                                "500",
+                                "100",
+                                "1000",
+                                "200"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What does the acronym CDN stand for in terms of networking?",
+                            "options": [
+                                "Content Distribution Network",
+                                "Computational Data Network",
+                                "Content Delivery Network",
+                                "Compressed Data Network"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which painting was not made by Vincent Van Gogh?",
+                            "options": [
+                                "Bedroom In Arles",
+                                "Café Terrace at Night",
+                                "Starry Night",
+                                "The Ninth Wave"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What nationality was the surrealist painter Salvador Dali?",
+                            "options": [
+                                "Italian",
+                                "Portuguese",
+                                "French",
+                                "Spanish"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which one of these colors are not featured in Mondrian's Broadway Boogie-Woogie?",
+                            "options": [
+                                "Red",
+                                "Yellow",
+                                "Blue",
+                                "Green"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-02",
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which of the following is NOT a capital city?",
+                            "options": [
+                                "Beijing",
+                                "Cairo",
+                                "Sydney",
+                                "Moscow"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the capital city of the U.S. state of Texas?",
+                            "options": [
+                                "Dallas",
+                                "Houston",
+                                "San Antonio",
+                                "Austin"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which country ranks first in the number of historically active volcanoes?",
+                            "options": [
+                                "Japan",
+                                "USA",
+                                "Indonesia",
+                                "India"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which member of the Foo Fighters was previously the drummer for Nirvana?",
+                            "options": [
+                                "Chris Shiflett",
+                                "Taylor Hawkins",
+                                "Dave Grohl",
+                                "Nate Mendel"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is not a wind instrument?",
+                            "options": [
+                                "Viola",
+                                "Trombone",
+                                "Oboe",
+                                "Duduk"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In the words of his 1973 song, Bob Dylan is \"knock, knock, knockin\" on which door?",
+                            "options": [
+                                "Angie's",
+                                "Heaven's",
+                                "Eileen's",
+                                "Opportunity's"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Who is Sora's Nobody in Kingdom Hearts?",
+                            "options": [
+                                "Roxas",
+                                "Riku",
+                                "Kairi",
+                                "Mickey"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In Kingdom Hearts, how many members does Organization XIII have in total?",
+                            "options": [
+                                "13",
+                                "12",
+                                "10",
+                                "14"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In the video game \"League of Legends\" which character is known as \"The Sinister Blade\"?",
+                            "options": [
+                                "Katarina",
+                                "Shaco",
+                                "Zed",
+                                "Akali"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-03",
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "What caused Jake Lloyd who played Anakin Skywalker in The Phantom Menace to quit acting?",
+                            "options": [
+                                "Racism",
+                                "Criminal Record",
+                                "Bullying",
+                                "Nomination for Worst Actor"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "By what name is Carlos Estevez better known? ",
+                            "options": [
+                                "Charlie Sheen",
+                                "Bruno Mars",
+                                "Joaquin Phoenix",
+                                "Ricky Martin"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In which of these TV shows did the chef Gordon Ramsay not appear?",
+                            "options": [
+                                "Hotel Hell",
+                                "Auction Hunters",
+                                "Ramsay's Kitchen Nightmares",
+                                "Hell's Kitchen"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Which of the following actors has only been in a Quentin Tarantino directed film once?",
+                            "options": [
+                                "John Travolta",
+                                "Harvey Keitel",
+                                "Samuel L. Jackson",
+                                "Christoph Waltz"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which year was the first official Youtube Rewind released?",
+                            "options": [
+                                "2010",
+                                "2011",
+                                "2012",
+                                "2013"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Peter Jackson's film series \"The Lord of the Rings\" was shot entirely in which country?",
+                            "options": [
+                                "Iceland",
+                                "Scotland",
+                                "Canada",
+                                "New Zealand"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Which greek god/goddess tossed a golden apple with the words \"for the fairest\" into the middle of the feast of the gods?",
+                            "options": [
+                                "Ares",
+                                "Hades",
+                                "Artemis",
+                                "Eris"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Hel was the daughter of which Norse Mythological figure?",
+                            "options": [
+                                "Balder",
+                                "Odin",
+                                "Loki",
+                                "Thor"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of the following is not one of the Greek Fates?",
+                            "options": [
+                                "Atropos",
+                                "Lachesis",
+                                "Narcissus",
+                                "Clotho"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-04",
+            "categories": [
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "Which planet did the \"Viking 1\" spacecraft send surface images of, starting in 1976?",
+                            "options": [
+                                "Saturn",
+                                "Jupiter",
+                                "Mars",
+                                "Venus"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Alzheimer's disease primarily affects which part of the human body?",
+                            "options": [
+                                "Lungs",
+                                "Brain",
+                                "Heart",
+                                "Skin"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Tetsuya Fujita was a scientist that developed the scale for which natural disaster?",
+                            "options": [
+                                "Volcanoes",
+                                "Hurricanes",
+                                "Tornadoes",
+                                "Earthquakes"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What are rhino's horn made of?",
+                            "options": [
+                                "Keratin",
+                                "Bone",
+                                "Skin",
+                                "Ivory"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "By definition, where does an abyssopelagic animal live?",
+                            "options": [
+                                "On top of a mountain",
+                                "Inside a tree",
+                                "In the desert",
+                                "At the bottom of the ocean"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which dog breed is named after a region in Croatia",
+                            "options": [
+                                "Pomeranian",
+                                "Dalmatian",
+                                "Pekingnese",
+                                "Chihuahua "
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is the profession of Elon Musk's mom, Maye Musk?",
+                            "options": [
+                                "Musician",
+                                "Model",
+                                "Biologist",
+                                "Professor"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of the Jewish New Year?",
+                            "options": [
+                                "Elul",
+                                "Succoss",
+                                "New Year",
+                                "Rosh Hashanah"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What year was Walt Disney born?",
+                            "options": [
+                                "1902",
+                                "1900",
+                                "1901",
+                                "1903"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
