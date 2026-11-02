@@ -25879,6 +25879,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-11-05",
+            "categories": [
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "When did the TV show Rick and Morty first air on Adult Swim?",
+                            "options": [
+                                "2015",
+                                "2014",
+                                "2013",
+                                "2016"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Baron Silas Greenback is the arch nemesis of which cartoon hero?",
+                            "options": [
+                                "Bananaman",
+                                "SuperTed",
+                                "Danger Mouse",
+                                "Captain Star"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In \"Rick And Morty\", who shot \"Mr. Poopybutthole\" in the episode \"Total Rickall\"?",
+                            "options": [
+                                "Morty",
+                                "Rick",
+                                "Jerry",
+                                "Beth"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What is the commonly used keyboard shortcut for the 'Copy' function on Windows OS?",
+                            "options": [
+                                "Alt + C",
+                                "Ctrl + X",
+                                "Alt + X",
+                                "Ctrl + C"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Laserjet and inkjet printers are both examples of what type of printer?",
+                            "options": [
+                                "Impact printer",
+                                "Dot matrix printer",
+                                "Daisywheel printer",
+                                "Non-impact printer"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "On Twitter, what was the original character limit for a Tweet?",
+                            "options": [
+                                "120",
+                                "100",
+                                "140",
+                                "160"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "What year did the James Cameron film \"Titanic\" come out in theaters?",
+                            "options": [
+                                "1996",
+                                "1999",
+                                "1998",
+                                "1997"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the birth name of Michael Caine?",
+                            "options": [
+                                "Martin Michaels",
+                                "Morris Coleman",
+                                "Maurice Micklewhite",
+                                "Carl Myers"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which one of these action movies are shot entirely in one take?",
+                            "options": [
+                                "Ip Man 2",
+                                "Victoria",
+                                "Léon: The Professional",
+                                "The Bourne Legacy"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-06",
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "What is the name of the final boss in Turok: Dinosaur Hunter?",
+                            "options": [
+                                "Oblivion",
+                                "The Primagen",
+                                "The Campaigner",
+                                "Lord Tyrannus"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The name of the Metroid series comes from what?",
+                            "options": [
+                                "An enemy in the game",
+                                "The main character's name",
+                                "A spaceship's name",
+                                "The final boss's name"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which one of these was not a member of the Fiendish Five in the game Sly Cooper and the Thievius Raccoonus?",
+                            "options": [
+                                "Clockwerk",
+                                "Dimitri Lousteau",
+                                "Mz. Ruby",
+                                "Muggshot"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Aubrey Graham is better known as",
+                            "options": [
+                                "Travis Scott",
+                                "Drake",
+                                "2 Chainz",
+                                "Lil Wayne"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of these celebrities was not a member of the Jackson 5?",
+                            "options": [
+                                "Marlon Jackson",
+                                "Bo Jackson",
+                                "Jermaine Jackson",
+                                "Tito Jackson"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What does film maker Dan Bell typically focus his films on?",
+                            "options": [
+                                "Action Films",
+                                "Historic Landmarks",
+                                "Documentaries ",
+                                "Abandoned Buildings and Dead Malls"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "Which continent do sweet potatoes originally come from?",
+                            "options": [
+                                "Asia",
+                                "Europe",
+                                "South America",
+                                "Africa"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Deuterium is an isotope of which element?",
+                            "options": [
+                                "Neon",
+                                "Nitrogen",
+                                "Helium",
+                                "Hydrogen"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which gas forms about 78% of the Earth’s atmosphere?",
+                            "options": [
+                                "Oxygen",
+                                "Argon",
+                                "Nitrogen",
+                                "Carbon Dioxide"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-07",
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "Which area of Eastern Europe is famous for its association with vampires?",
+                            "options": [
+                                "Macedonia",
+                                "Silesia",
+                                "Transylvania",
+                                "Slovakia"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which two modern-day countries used to be known as the region of Rhodesia between the 1890s and 1980?",
+                            "options": [
+                                "Lesotho & Swaziland",
+                                "Zambia & Zimbabwe",
+                                "Rwanda & Burundi",
+                                "Togo & Benin"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which US state is nicknamed \"The Golden State\"?",
+                            "options": [
+                                "Alaska",
+                                "New Mexico",
+                                "California",
+                                "Florida"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which painting was not made by Vincent Van Gogh?",
+                            "options": [
+                                "The Ninth Wave",
+                                "Bedroom In Arles",
+                                "Café Terrace at Night",
+                                "Starry Night"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which Greek sculptor designed the Athena Parthenos statue inside the Parthenon?",
+                            "options": [
+                                "Phidias",
+                                "Hesiod",
+                                "Praxiteles",
+                                "Scopas"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who painted the biblical fresco The Creation of Adam?",
+                            "options": [
+                                "Caravaggio",
+                                "Leonardo da Vinci",
+                                "Rembrandt",
+                                "Michelangelo"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "The Kākāpō is a large, flightless, nocturnal parrot native to which country?",
+                            "options": [
+                                "South Africa",
+                                "New Zealand",
+                                "Australia",
+                                "Madagascar"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "For what reason would a spotted hyena \"laugh\"?",
+                            "options": [
+                                "Excitement",
+                                "Nervousness",
+                                "Exhaustion",
+                                "Aggression"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Snakes and lizards are known to flick their tongue, this behavior is to?",
+                            "options": [
+                                "Taste the sweet air",
+                                "Attract female mates",
+                                "Threaten other species",
+                                "Capture scent particles"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-08",
+            "categories": [
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which British female singer and songwriter was sampled Eminem's hit single 'Stan'?",
+                            "options": [
+                                "Adele",
+                                "Dido",
+                                "Lily Allen",
+                                "Leona Lewis"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which artist released the 2012 single \"Harlem Shake\", which was used in numerous YouTube videos in 2013?",
+                            "options": [
+                                "Flosstradamus",
+                                "NGHTMRE",
+                                "Baauer",
+                                "RL Grime"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The tuba is a part of which musical family?",
+                            "options": [
+                                "Percussion",
+                                "Brass",
+                                "Woodwind",
+                                "Strings"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "In which fast food chain can you order a Jamocha Shake?",
+                            "options": [
+                                "Arby's",
+                                "Wendy's",
+                                "McDonald's",
+                                "Burger King"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Virgin Trains, Virgin Atlantic and Virgin Racing, are all companies owned by which famous entrepreneur?   ",
+                            "options": [
+                                "Bill Gates",
+                                "Donald Trump",
+                                "Richard Branson",
+                                "Alan Sugar"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Rolex is a company that specializes in what type of product?",
+                            "options": [
+                                "Computers",
+                                "Watches",
+                                "Sports equipment",
+                                "Cars"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "The Electron computer was released in Britain during 1983 for the home computing market, by which company? ",
+                            "options": [
+                                "Sinclair Research",
+                                "Acorn Computers",
+                                "Commodore Business Machines",
+                                "Amstrad PLC"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "When Gmail first launched, how much storage did it provide for your email?",
+                            "options": [
+                                "1GB",
+                                "512MB",
+                                "Unlimited",
+                                "5GB"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Unix Time is defined as the number of seconds that have elapsed since when?",
+                            "options": [
+                                "Midnight, January 1, 1970",
+                                "Midnight, July 4, 1976",
+                                "Midnight, July 4, 1980",
+                                "Midnight on the creator of Unix's birthday"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-09",
+            "categories": [
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "What is the oldest Disney film?",
+                            "options": [
+                                "Dumbo",
+                                "Snow White and the Seven Dwarfs",
+                                "Fantasia",
+                                "Pinocchio"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which of these movies did Jeff Bridges not star in?",
+                            "options": [
+                                "Tron: Legacy",
+                                "The Giver",
+                                "True Grit",
+                                "The Hateful Eight"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What was the first monster to appear alongside Godzilla?",
+                            "options": [
+                                "King Kong",
+                                "Anguirus",
+                                "King Ghidora",
+                                "Mothra"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Which country hosted the 2022 FIFA World Cup?",
+                            "options": [
+                                "Switzerland",
+                                "USA",
+                                "Japan",
+                                "Qatar"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Who is regarded as the best Romanian footballer of all time?",
+                            "options": [
+                                "Gheorghe Hagi",
+                                "Nicolae Dobrin",
+                                "Cristian Chivu",
+                                "Gheorghe Popescu"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which country did Kabaddi, a contact sport involving tackling, originate from?",
+                            "options": [
+                                "Australia",
+                                "Turkey",
+                                "Cambodia",
+                                "India"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Which company developed the free battle royale game Fortnite?",
+                            "options": [
+                                "Square Enix",
+                                "Valve",
+                                "Epic Games",
+                                "Ubisoft"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which Sonic the Hedgehog game was originally supposed to be packaged with Sonic 3, but was cut in half due to time constraints?",
+                            "options": [
+                                "Sonic & Knuckles",
+                                "Sonic CD",
+                                "Sonic 2",
+                                "Sonic 3D Blast"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is Solid Snake's real name?",
+                            "options": [
+                                "Huey",
+                                "David",
+                                "John",
+                                "Solid Snake"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-10",
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "All of the following are towns/villages in the Pacific Island nation of Kiribati EXCEPT:",
+                            "options": [
+                                "London",
+                                "Rungata",
+                                "Urutora",
+                                "Washington"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the capital of Lithuania?",
+                            "options": [
+                                "Vilnius",
+                                "Tallinn",
+                                "Riga",
+                                "Helsinki"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the capital of the US State of New York?",
+                            "options": [
+                                "Buffalo",
+                                "Albany",
+                                "Rochester",
+                                "New York"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "Approximately how long is a year on Uranus?",
+                            "options": [
+                                "62 Earth years",
+                                "47 Earth years",
+                                "109 Earth years",
+                                "84 Earth years"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "To the nearest minute, how long does it take for light to travel from the Sun to the Earth?",
+                            "options": [
+                                "6 Minutes",
+                                "2 Minutes",
+                                "8 Minutes",
+                                "12 Minutes"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The \"Tibia\" is found in which part of the body?",
+                            "options": [
+                                "Arm",
+                                "Head",
+                                "Leg",
+                                "Hand"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "By which name is Ramon Estevez better known as?",
+                            "options": [
+                                "Emilio Estevez",
+                                "Charlie Sheen",
+                                "Ramon Sheen",
+                                "Martin Sheen"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What was the cause of Marilyn Monroes suicide?",
+                            "options": [
+                                "Knife Attack",
+                                "Gunshot",
+                                "Drug Overdose",
+                                "House Fire"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which famous New York Yankees outfielder did Marilyn Monroe marry?",
+                            "options": [
+                                "Joe DiMaggio",
+                                "Babe Ruth",
+                                "Tino Martinez",
+                                "Mason Williams"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-11",
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What country has had prime ministers named Eden, Major, Peel, Law, Brown and Heath?",
+                            "options": [
+                                "New Zealand",
+                                "Australia",
+                                "Canada",
+                                "United Kingdom"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Coleslaw originated from which European country?",
+                            "options": [
+                                "United Kingdom",
+                                "Denmark",
+                                "The Netherlands",
+                                "Germany"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many letters are there in the English alphabet?",
+                            "options": [
+                                "26",
+                                "24",
+                                "28",
+                                "23"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "What mytological creatures have women's faces and vultures' bodies?",
+                            "options": [
+                                "Mermaids",
+                                "Nymph",
+                                "Lilith",
+                                "Harpies"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What weakpoint of Achilles was expoited by the Trojan prince, Paris?",
+                            "options": [
+                                "Back",
+                                "Neck",
+                                "Heel",
+                                "Calf"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "This Greek goddess's name was chosen for the dwarf planet responsible for discord on Pluto's classification amongst astronomers.",
+                            "options": [
+                                "Ceres",
+                                "Eris",
+                                "Charon",
+                                "Dysnomia"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "On which day did construction start on \"The Pentagon\", the headquarters for the United States Department of Defense?",
+                            "options": [
+                                "June 15, 1947",
+                                "September 11, 1941",
+                                "January 15, 1943",
+                                "September 2, 1962"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What date was the first flight of the P-40 Warhawk?",
+                            "options": [
+                                "January 12 1940",
+                                "October 14 1938",
+                                "August 21 1939",
+                                "June 1 1939"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In which country was the Statue of Liberty built and exported to the United States of America?",
+                            "options": [
+                                "Spain",
+                                "Germany",
+                                "England",
+                                "France"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
