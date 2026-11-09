@@ -26670,6 +26670,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-11-12",
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In Pokemon Red & Blue, what is the name of HM05?",
+                            "options": [
+                                "Cut",
+                                "Strength",
+                                "Fly",
+                                "Flash"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which company made the Japanese RPG \"Dragon Quest\"?",
+                            "options": [
+                                "Square Enix",
+                                "Capcom",
+                                "Blizzard",
+                                "Konami"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In the 2002 video game \"Kingdom Hearts\", how many Keyblades are usable?",
+                            "options": [
+                                "18",
+                                "16",
+                                "15",
+                                "13"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the capital of Seychelles?",
+                            "options": [
+                                "Tripoli",
+                                "Luanda",
+                                "Victoria",
+                                "N'Djamena"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the capital of India?",
+                            "options": [
+                                "Tithi",
+                                "Beijing",
+                                "Montreal",
+                                "New Delhi"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What continent is the country Lesotho in?",
+                            "options": [
+                                "Asia",
+                                "South America",
+                                "Europe",
+                                "Africa"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "The file hosting service, \"Google Drive\" was launched on what day?",
+                            "options": [
+                                "April 24, 2012",
+                                "November 14, 2008",
+                                "January 12, 2014",
+                                "January 20, 2010"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the most frequently used letter in the english alphabet?",
+                            "options": [
+                                "E",
+                                "A",
+                                "O",
+                                "I"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which logical fallacy means to attack the character of your opponent rather than their arguments?",
+                            "options": [
+                                "Argumentum ad populum",
+                                "Tu quoque",
+                                "Post hoc ergo propter hoc",
+                                "Ad hominem"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-13",
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "What animal did Queen Pasipahe sleep with before she gave birth to the Minotaur in Greek Mythology?",
+                            "options": [
+                                "Ox",
+                                "Horse",
+                                "Pig",
+                                "Bull"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the name of the first human being in Norse mythology?",
+                            "options": [
+                                "Asmund",
+                                "Ake",
+                                "Ask",
+                                "Asger"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "According to the Egyptian Myth of Osiris, who murdered Osiris?",
+                            "options": [
+                                "Ra",
+                                "Anhur",
+                                "Horus",
+                                "Set"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "How many times was Albert Einstein married in his lifetime?",
+                            "options": [
+                                "Five",
+                                "Twice",
+                                "Once",
+                                "Thrice"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What was the first sport to have been played on the moon?",
+                            "options": [
+                                "Football",
+                                "Tennis",
+                                "Soccer",
+                                "Golf"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "During WWII, in 1945, the United States dropped atomic bombs on the two Japanese cities of Hiroshima and what other city?",
+                            "options": [
+                                "Kawasaki",
+                                "Tokyo",
+                                "Nagasaki",
+                                "Kagoshima"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Which of these Disney shows is classified as an anime?",
+                            "options": [
+                                "Cory in the House",
+                                "Hannah Montana",
+                                "The Emperor's New School",
+                                "Stitch!"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What year did the television company BBC officially launch the channel BBC One?",
+                            "options": [
+                                "1955",
+                                "1932",
+                                "1948",
+                                "1936"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In the show Stranger Things, what is Eleven's favorite breakfast food?",
+                            "options": [
+                                "Toast",
+                                "Bacon and Eggs",
+                                "Captain Crunch",
+                                "Eggo Waffles"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-14",
+            "categories": [
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What does the term USB stand for?",
+                            "options": [
+                                "Universal Simtex Blot",
+                                "Unityped Semtex Backer",
+                                "Universal Serial Bus",
+                                "Unified Signal Bus"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of these people was NOT a founder of Apple Inc?",
+                            "options": [
+                                "Ronald Wayne",
+                                "Steve Jobs",
+                                "Jonathan Ive",
+                                "Steve Wozniak"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which internet company began life as an online bookstore called 'Cadabra'?",
+                            "options": [
+                                "Shopify",
+                                "eBay",
+                                "Amazon",
+                                "Overstock"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Which American celebrity died in 1977 playing golf in La Moraleja, Madrid?",
+                            "options": [
+                                "Groucho Marx",
+                                "Bing Crosby",
+                                "Charlie Chaplin",
+                                "Elvis Presley"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Who out of these actresses is the youngest?",
+                            "options": [
+                                "Ariel Winter",
+                                "Bonnie Wright",
+                                "Emma Watson",
+                                "Kiernan Shipka"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which celebrity announced his presidency in 2015?",
+                            "options": [
+                                "Kanye West",
+                                "Donald Trump",
+                                "Miley Cyrus",
+                                "Leonardo DiCaprio"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "A classic 1976 song by Blue Oyster Cult features the advice “Don’t Fear The” what?",
+                            "options": [
+                                "Reaper",
+                                "Dark",
+                                "Silence",
+                                "Clowns"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What year was Red Hot Chill Pepper's album \"Californication\" released?",
+                            "options": [
+                                "2000",
+                                "1992",
+                                "1997",
+                                "1999"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What country did Shirley Bassey originate from?",
+                            "options": [
+                                "Wales",
+                                "America",
+                                "England",
+                                "Canada"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-15",
+            "categories": [
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which time signature is commonly known as “Cut Time?”",
+                            "options": [
+                                "2/2",
+                                "4/4",
+                                "3/4",
+                                "6/8"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What were Marcel Duchamp's readymades?",
+                            "options": [
+                                "utilitarian objects elevated to the status of art",
+                                "a series focused on color and light as opposed to line and shape",
+                                "a group of identical steel boxes jutting from the wall ",
+                                "paintings with a barely visible outlined square"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who painted the Mona Lisa?",
+                            "options": [
+                                "Leonardo da Vinci ",
+                                "Pablo Picasso",
+                                " Vincent van Gogh",
+                                "Michelangelo"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "In aeronautics, flaps and slats are used to control what on an aircraft?",
+                            "options": [
+                                "Drag",
+                                "Thrust",
+                                "Lift",
+                                "Weight "
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In Chemistry, how many isomers does Butanol (C4H9OH) have?",
+                            "options": [
+                                "3",
+                                "4",
+                                "6",
+                                "5"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the thin, outermost layer of the Earth?",
+                            "options": [
+                                "Crust",
+                                "Outer Core",
+                                "Mantle",
+                                "Exosphere"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "What is the lowest amount of max health you can have in Team Fortress 2?",
+                            "options": [
+                                "100",
+                                "95",
+                                "70",
+                                "50"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What engine did the original \"Half-Life\" run on?",
+                            "options": [
+                                "GoldSrc",
+                                "Source",
+                                "Unreal",
+                                "Quake"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In vanilla Minecraft, you can make armor out of all BUT which of the following?",
+                            "options": [
+                                "Emeralds",
+                                "Iron",
+                                "Leather",
+                                "Diamonds"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-16",
+            "categories": [
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "Which of the following is true when alligators are behaving territorially?",
+                            "options": [
+                                "They run full force at the threat",
+                                "They bellow while showing their tail and neck",
+                                "Slap their tails on the ground",
+                                "Open their jaws while making a clicking noise"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "By definition, where does an abyssopelagic animal live?",
+                            "options": [
+                                "Inside a tree",
+                                "On top of a mountain",
+                                "In the desert",
+                                "At the bottom of the ocean"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which is the national animal of India?",
+                            "options": [
+                                "Camel",
+                                "Lion",
+                                "Horse",
+                                "Tiger"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "An Ankh is the Egyptian Hieroglyph for what?",
+                            "options": [
+                                "Love",
+                                "Hatred",
+                                "Life",
+                                "Poison"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of these mythological creatures is said to be half-man and half-horse?",
+                            "options": [
+                                "Centaur",
+                                "Minotaur",
+                                "Pegasus",
+                                "Gorgon"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What mythology did the god \"Apollo\" come from?",
+                            "options": [
+                                "Roman and Spanish",
+                                "Greek, Roman and Norse",
+                                "Greek and Chinese",
+                                "Greek and Roman"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Which movie sequel had improved box office results compared to its original film?",
+                            "options": [
+                                "Speed 2: Cruise Control",
+                                "Toy Story 2",
+                                "Son of the Mask",
+                                "Sin City: A Dame to Kill For"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which town is the setting for the Disney movie The Love Bug (1968)?",
+                            "options": [
+                                "Los Angeles",
+                                "San Francisco",
+                                "San Jose",
+                                "Sacramento"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the birth name of Michael Keaton?",
+                            "options": [
+                                "Michael Douglas",
+                                "Michael Richards",
+                                "Michael Kane",
+                                "Michael Fox"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-17",
+            "categories": [
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the capital of the American state of Arizona?",
+                            "options": [
+                                "Tallahassee",
+                                "Montgomery",
+                                "Phoenix",
+                                "Raleigh"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the capital of Estonia?",
+                            "options": [
+                                "Tartu",
+                                "Helsinki",
+                                "Riga",
+                                "Tallinn"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the Polish city known to Germans as Danzig?",
+                            "options": [
+                                "Zakopane",
+                                "Gdańsk",
+                                "Poznań",
+                                "Warsaw"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What organ of the body produces bile?",
+                            "options": [
+                                "Liver",
+                                "Pancreas",
+                                "Stomach",
+                                "Gallbladder"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In which cardinal direction does the Sun rise from?",
+                            "options": [
+                                "East",
+                                "South",
+                                "North",
+                                "West"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the official language of Brazil?",
+                            "options": [
+                                "English",
+                                "Brazilian",
+                                "Spanish",
+                                "Portuguese"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "In what sport does Fanny Chmelar compete for Germany?",
+                            "options": [
+                                "Skiing",
+                                "Gymnastics",
+                                "Showjumping",
+                                "Swimming"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The song \"Three Lions\" by the Lightning Seeds was made for which major football event in 1996?",
+                            "options": [
+                                "World Cup",
+                                "European Championships",
+                                "Champions League",
+                                "Confederations Cup"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which wrestler won the 2019 Men’s Royal Rumble?",
+                            "options": [
+                                "Andrade",
+                                "Braun Strowman",
+                                "AJ Styles",
+                                "Seth Rollins"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-18",
+            "categories": [
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "In \"The Legend of Zelda: Ocarina of Time,\" what is the maximum amount of rupees that Link can carry?",
+                            "options": [
+                                "999",
+                                "5000",
+                                "500",
+                                "1000"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The “fairy” type made it’s debut in which generation of the Pokemon core series games?",
+                            "options": [
+                                "2nd",
+                                "7th",
+                                "4th",
+                                "6th"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Blinky, Pinky, Inky and Clyde are characters from which classic video game?",
+                            "options": [
+                                "Gauntlet",
+                                "Pac-Man",
+                                "Space Invaders",
+                                "Street Fighter"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which artist painted “The Treachery of Images,” a painting of a pipe with the description \"this is not a pipe\"?",
+                            "options": [
+                                "Munch ",
+                                "Modigliani",
+                                "Matisse",
+                                "Magritte"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which Greek sculptor designed the Athena Parthenos statue inside the Parthenon?",
+                            "options": [
+                                "Hesiod",
+                                "Praxiteles",
+                                "Scopas",
+                                "Phidias"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": " What color is produced by mixing black and white?",
+                            "options": [
+                                "White",
+                                "Brown",
+                                "Black",
+                                "Grey"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "On the NBC show Community, whose catch-phrase was \"Pop! Pop!\"?",
+                            "options": [
+                                "Magnitude",
+                                "Leonard",
+                                "Senoir Chang",
+                                "Star Burns"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "\"The A Team\" first aired in the USA and in the UK in what year?",
+                            "options": [
+                                "1983",
+                                "1985",
+                                "1981",
+                                "1987"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In the TV series \"Person of Interest\", who plays the character \"Harold Finch\"?",
+                            "options": [
+                                "Michael Emerson",
+                                "Jim Caviezel",
+                                "Kevin Chapman",
+                                "Taraji P. Henson"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
