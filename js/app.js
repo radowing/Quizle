@@ -1316,7 +1316,7 @@ async function init() {
   // Fetch questions
   let data;
   try {
-    const res = await fetch(QUESTIONS_URL);
+    const res = await fetch(`${QUESTIONS_URL}?t=${Date.now()}`);
     data = await res.json();
   } catch {
     showToast('Failed to load questions. Please refresh.', true);
