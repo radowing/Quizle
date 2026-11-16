@@ -27461,6 +27461,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-11-19",
+            "categories": [
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Which Van Gogh painting depicts the view from his asylum in Saint-Rémy-de-Provence in southern France?",
+                            "options": [
+                                "The Starry Night",
+                                "The Church at Auvers",
+                                "The Sower with Setting Sun",
+                                "Wheatfields with Crows"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who painted the Sistine Chapel?",
+                            "options": [
+                                "Raphael",
+                                "Pablo Picasso",
+                                "Leonardo da Vinci",
+                                "Michelangelo"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which artist painted “The Treachery of Images,” a painting of a pipe with the description \"this is not a pipe\"?",
+                            "options": [
+                                "Munch ",
+                                "Matisse",
+                                "Modigliani",
+                                "Magritte"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the atomic number of the element Strontium?",
+                            "options": [
+                                "38",
+                                "73",
+                                "11",
+                                "47"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "How many teeth does the average adult mouth have (except for wisdom teeth)?",
+                            "options": [
+                                "36",
+                                "20",
+                                "32",
+                                "28"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What causes Lyme disease?",
+                            "options": [
+                                "A virus",
+                                "An amoeba",
+                                "A parasitic worm",
+                                "A bacteria"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Which of the following is not true about the life of Tiresias?",
+                            "options": [
+                                "Revealed to Oedipus that Oedipus had married his own mother",
+                                "Athena turned him into a woman, and then years later back into a man",
+                                "Sailed with the Argonauts to find the golden fleece",
+                                "Hera blinded him after he agreed with Zeus in an argument"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of these mythological creatures is said to be half-man and half-horse?",
+                            "options": [
+                                "Centaur",
+                                "Gorgon",
+                                "Pegasus",
+                                "Minotaur"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What animal did Queen Pasipahe sleep with before she gave birth to the Minotaur in Greek Mythology?",
+                            "options": [
+                                "Ox",
+                                "Bull",
+                                "Pig",
+                                "Horse"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-20",
+            "categories": [
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Which British writer wrote for both Doctor Who and Sherlock?",
+                            "options": [
+                                "Russell T Davies",
+                                "Toby Whithouse",
+                                "Steven Moffatt",
+                                "Phil Ford"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was the name of Ross' pet monkey on \"Friends\"?",
+                            "options": [
+                                "Jojo",
+                                "Champ",
+                                "Marcel",
+                                "George"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was the name of the teenage witch played by Melisa Joan Hart who lives with her witch aunts Hilda and Zelda?",
+                            "options": [
+                                "Sabrina",
+                                "Dahlia",
+                                "Hermione",
+                                "Dorothy"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "What was Dorothy's surname in 'The Wizard Of Oz'?",
+                            "options": [
+                                "Day",
+                                "Perkins",
+                                "Parker",
+                                "Gale"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which actor plays the role of the main antagonist in the 2011 movie \"Tower Heist?\"",
+                            "options": [
+                                "Kevin Nealon",
+                                "Alec Baldwin",
+                                "Eddie Murphy",
+                                "Alan Alda"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which 1958 movie starred Kirk Douglas and Tony Curtis as half-brothers Einar and Eric?",
+                            "options": [
+                                "The Vikings ",
+                                "The Long Ships",
+                                "Prince Valiant",
+                                "Spartacus"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Who is the half-demon character in Divinity: Original Sin 2 who you talk to to transition between acts?",
+                            "options": [
+                                "Gawin",
+                                "Meister Siva",
+                                "Exter",
+                                "Malady"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which student in Yandere Simulator is known for asking irritating and stupid questions?",
+                            "options": [
+                                "Pipi Osu",
+                                "Oka Ruto",
+                                "Kokona Hruka",
+                                "Midori Gurin"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of the following is NOT a summon in the game \"South Park: The Stick of Truth\"?",
+                            "options": [
+                                "Mr. Hankey",
+                                "Mr. Slave",
+                                "Jesus",
+                                "Towelie"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-21",
+            "categories": [
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What dog breed is one of the oldest breeds of dog and has flourished since before 400 BCE.",
+                            "options": [
+                                "Pugs",
+                                "Chihuahua",
+                                "Boxers",
+                                "Bulldogs"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the collective noun for rats?",
+                            "options": [
+                                "Drift",
+                                "Mischief",
+                                "Race",
+                                "Pack"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the collective noun for bears?",
+                            "options": [
+                                "Sloth",
+                                "Husk",
+                                "Tribe",
+                                "Drove"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Who was the most streamed artist on Spotify in 2019?",
+                            "options": [
+                                "Drake",
+                                "Post Malone",
+                                "Ariana Grande",
+                                "Billie Eilish"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In 2006, which band released their debut album \"A Fever You Can't Sweat Out\"?",
+                            "options": [
+                                "Panic! At the Disco",
+                                "My Chemical Romance",
+                                "Twenty One Pilots",
+                                "Fall Out Boy"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Who had a 1976 hit with the song 'You Make Me Feel Like Dancing'?",
+                            "options": [
+                                "Leo Sayer",
+                                "Elton John",
+                                "Billy Joel",
+                                "Andy Gibb"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the name of the ocean that Hawaii is located in?",
+                            "options": [
+                                "Indian",
+                                "Atlantic",
+                                "Pacific",
+                                "Arctic"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which of the following countries is within the Eurozone but outside of the Schengen Area?",
+                            "options": [
+                                "Portugal",
+                                "Cyprus",
+                                "Malta",
+                                "Greece"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which is the largest of these 4 islands?",
+                            "options": [
+                                "Borneo",
+                                "Madagascar",
+                                "Cuba",
+                                "Great Britain"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-22",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Who won NFL Super Bowl LI? (51)",
+                            "options": [
+                                "Eagles",
+                                "Patriots",
+                                "Falcons",
+                                "Broncos"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "How many French Open's did Björn Borg win?",
+                            "options": [
+                                "4",
+                                "2",
+                                "9",
+                                "6"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which team was the 2014-2015 NBA Champions?",
+                            "options": [
+                                "Cleveland Cavaliers",
+                                "Atlanta Hawks",
+                                "Golden State Warriors",
+                                "Houston Rockets"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is real haggis made of?",
+                            "options": [
+                                "Whole Sheep",
+                                "Sheep's Liver, Kidneys and Eyes",
+                                "Sheep's Heart, Liver and Lungs",
+                                "Sheep's Heart, Kidneys and Lungs"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The word \"dozen\" usually refers to a group of how many objects?",
+                            "options": [
+                                "6",
+                                "10",
+                                "20",
+                                "12"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Out of these four buildings, which one is the tallest, with a height of 1,250 ft (381 m)?",
+                            "options": [
+                                "Federation Tower, Russia",
+                                "Gevora Hotal, United Arab Emirates",
+                                "Bank of China Tower, Hong Kong",
+                                "Empire State Building, United States"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "Which of the following Mesopotamian mythological figures was NOT a deity?",
+                            "options": [
+                                "Enkidu",
+                                "Enkimdu",
+                                "Enlil",
+                                "Enki"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which figure from Greek mythology traveled to the underworld to return his wife Eurydice to the land of the living?",
+                            "options": [
+                                "Orpheus",
+                                "Perseus",
+                                "Hercules",
+                                "Daedalus"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Hel was the daughter of which Norse Mythological figure?",
+                            "options": [
+                                "Thor",
+                                "Odin",
+                                "Loki",
+                                "Balder"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-23",
+            "categories": [
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "In which situation was musician John Lennon assassinated?",
+                            "options": [
+                                "Signing an autograph outside the Record Plant studio",
+                                "Waiting outside a music venue in Manhattan following a gig",
+                                "During an impromptu walk through Central Park",
+                                "Attempting to enter the Dakota Apartments building"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In what year did \"Bob Ross\" die?",
+                            "options": [
+                                "1995",
+                                "1986",
+                                "1989",
+                                "1997"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In 2014, this new top 100 rapper who featured in \"Computers\" and \"Body Dance\" was arrested in a NYPD sting for murder.",
+                            "options": [
+                                "Swae Lee",
+                                "Bobby Shmurda",
+                                "Young Thug",
+                                "DJ Snake"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "Nvidia's headquarters are based in which Silicon Valley city?",
+                            "options": [
+                                "Palo Alto",
+                                "Santa Clara",
+                                "Cupertino",
+                                "Mountain View"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What does CPU stand for?",
+                            "options": [
+                                "Central Process Unit",
+                                "Central Processing Unit",
+                                "Computer Personal Unit",
+                                "Central Processor Unit"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In HTML, which non-standard tag used to be be used to make elements scroll across the viewport?",
+                            "options": [
+                                "<scroll></scroll>",
+                                "<marquee></marquee>",
+                                "<move></move>",
+                                "<slide></slide>"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "Who directed the 2017 movie \"The Shape of Water\"?",
+                            "options": [
+                                "Martin Scorsese",
+                                "Steven Spielberg",
+                                "Guillermo del Toro",
+                                "James Cameron"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the film \"Requiem for a Dream\", what drug does Jared Leto's character get addicted to?",
+                            "options": [
+                                "Cocaine",
+                                "Marijuana",
+                                "Oxycodone",
+                                "Heroin"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In Big Hero 6, what fictional city is the Big Hero 6 from?",
+                            "options": [
+                                "San Tokyo",
+                                "Sankyo",
+                                "San Fransokyo",
+                                "Tokysisco"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-24",
+            "categories": [
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "Which of the following Soviet revolutionaries was exiled from the USSR and later assassinated in 1940 for criticizing Stalinism?",
+                            "options": [
+                                "Leon Trotsky",
+                                "Vladimir Lenin",
+                                "Lev Kamenev",
+                                "Mikhail Kalinin"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which building was set aflame on August 24th, 1812?",
+                            "options": [
+                                "Palace of the Nation",
+                                "Grand National Assembly Building",
+                                "The White House",
+                                "Parliament Building"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "The collapse of the Soviet Union took place in which year?",
+                            "options": [
+                                "1891",
+                                "1991",
+                                "1992",
+                                "1990"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Which Final Fantasy game consisted of a female-only cast of party members?",
+                            "options": [
+                                "Final Fantasy V",
+                                "Final Fantasy XIII-2",
+                                "Final Fantasy X-2",
+                                "Final Fantasy IX"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many games are there in the \"Colony Wars\" series for the PlayStation?",
+                            "options": [
+                                "3",
+                                "5",
+                                "4",
+                                "2"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which stage was planned to be a part of \"Sonic the Hedgehog 2\", but was scrapped during development?",
+                            "options": [
+                                "Genocide City Zone",
+                                "Clockwork Zone",
+                                "Sky High Zone ",
+                                "Stardust Speedway Zone"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Art & Culture",
+                    "emoji": "🎨",
+                    "questions": [
+                        {
+                            "q": "Who painted \"The Starry Night\"?",
+                            "options": [
+                                "Vincent van Gogh",
+                                "Edvard Munch",
+                                "Pablo Picasso",
+                                "Claude Monet"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these are the name of a famous marker brand?",
+                            "options": [
+                                "Marx",
+                                "Cofix",
+                                "Copic",
+                                "Dopix"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who painted \"The Scream\"?",
+                            "options": [
+                                "Vincent Van Gogh",
+                                "Edvard Munch",
+                                "Picasso",
+                                "Henri Matisse"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-25",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "What city did the Lakers represent before relocating to Los Angeles?",
+                            "options": [
+                                "Chicago",
+                                "Philadelphia",
+                                "Minneapolis",
+                                "San Francisco"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Hockey player Wayne Gretzky was born in what Canadian province?",
+                            "options": [
+                                "Quebec",
+                                "Ontario",
+                                "British Columbia",
+                                "Alberta"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Who won the 1994 San Marino Grand Prix, the race in which Ayrton Senna was killed?",
+                            "options": [
+                                "Michael Schumacher",
+                                "Nicola Larini",
+                                "Mika Häkkinen",
+                                "Gerhard Berger"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is the largest living species of penguin?",
+                            "options": [
+                                "Gentoo",
+                                "King",
+                                "Emperor",
+                                "Adele"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "When was Hubba Bubba first introduced?",
+                            "options": [
+                                "1984",
+                                "1972",
+                                "1980",
+                                "1979"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the star sign of someone born on Valentines day?",
+                            "options": [
+                                "Scorpio",
+                                "Aquarius",
+                                "Pisces",
+                                "Capricorn"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the capital of Scotland?",
+                            "options": [
+                                "Glasgow",
+                                "Edinburgh",
+                                "London",
+                                "Dundee"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the capital of Finland?",
+                            "options": [
+                                "Helsinki",
+                                "Oslo",
+                                "Macedonia",
+                                "Jabraltar"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the largest non-continental island in the world?",
+                            "options": [
+                                "Greenland",
+                                "New Guinea",
+                                "Borneo",
+                                "Madagascar"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
