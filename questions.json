@@ -28252,6 +28252,797 @@
                     ]
                 }
             ]
+        },
+        {
+            "date": "2026-11-26",
+            "categories": [
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "What country hosted the 2014 Winter Olympics?",
+                            "options": [
+                                "Canada",
+                                "Germany",
+                                "Russia",
+                                "United States"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Who was the British professional wrestler Shirley Crabtree better known as?",
+                            "options": [
+                                "Kendo Nagasaki",
+                                "Giant Haystacks",
+                                "Masambula",
+                                "Big Daddy"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which team won the 2015-16 English Premier League?",
+                            "options": [
+                                "Manchester United",
+                                "Leicester City",
+                                "Cheslea",
+                                "Liverpool"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "In the movie \"Blade Runner\", what is the term used for human-like androids ?",
+                            "options": [
+                                "Synthetics",
+                                "Cylons",
+                                "Skinjobs",
+                                "Replicants"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "This movie contains the quote, \"Nobody puts Baby in a corner.\"",
+                            "options": [
+                                "Pretty in Pink",
+                                "Ferris Bueller's Day Off",
+                                "Dirty Dancing",
+                                "Three Men and a Baby"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What was Bruce Campbell's iconic one-liner after getting a chainsaw hand in Evil Dead 2?",
+                            "options": [
+                                "Perfect.",
+                                "Gnarly.",
+                                "Nice.",
+                                "Groovy."
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Which celebrity announced his presidency in 2015?",
+                            "options": [
+                                "Kanye West",
+                                "Donald Trump",
+                                "Leonardo DiCaprio",
+                                "Miley Cyrus"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Neil Hamburger is played by which comedian?",
+                            "options": [
+                                "Nathan Fielder",
+                                "Gregg Turkington",
+                                "Tim Heidecker",
+                                "Todd Glass"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which actress married Michael Douglas in 2000?",
+                            "options": [
+                                "Catherine Zeta-Jones",
+                                "Sara Sugarman",
+                                "Ruth Jones",
+                                "Pam Ferris"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-27",
+            "categories": [
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "What is the name of Death Grips Front Man, MC Ride?",
+                            "options": [
+                                "Zach Hill",
+                                "Andy Morin",
+                                "Stefan Burnett",
+                                "Stanley Burrell"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "From which album is the Gorillaz song, \"On Melancholy Hill\" featured in?",
+                            "options": [
+                                "Plastic Beach",
+                                "Demon Days",
+                                "The Fall",
+                                "Humanz"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The \"British Invasion\" was a cultural phenomenon in music where British boy bands became popular in the USA in what decade?",
+                            "options": [
+                                "30's",
+                                "60's",
+                                "50's",
+                                "40's"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the atomic mass of Carbon?",
+                            "options": [
+                                "12",
+                                "10",
+                                "16",
+                                "14"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The element involved in making human blood red is which of the following?",
+                            "options": [
+                                "Cobalt",
+                                "Iridium",
+                                "Iron",
+                                "Copper"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What lies at the center of our galaxy?",
+                            "options": [
+                                "A quasar",
+                                "A supernova",
+                                "A black hole",
+                                "A wormhole"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the capital of Brazil?",
+                            "options": [
+                                "Curitiba",
+                                "Rio de Janeiro",
+                                "Sao Paolo",
+                                "Brasilia"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which islands below have been claimed by both Japan and Russia?",
+                            "options": [
+                                "Paracel Islands",
+                                "Chagos Islands",
+                                "Kuril Islands",
+                                "Spratly Islands"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "How many provinces are in the Netherlands?",
+                            "options": [
+                                "10",
+                                "14",
+                                "13",
+                                "12"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-28",
+            "categories": [
+                {
+                    "name": "Animals",
+                    "emoji": "🦁",
+                    "questions": [
+                        {
+                            "q": "What is the fastest  land animal?",
+                            "options": [
+                                "Pronghorn Antelope",
+                                "Thomson’s Gazelle",
+                                "Cheetah",
+                                "Lion"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "What is the national bird of Bahrain?",
+                            "options": [
+                                "Bulbul",
+                                "Sparrow",
+                                "Falcon",
+                                "Hummingbird"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What do you call a baby bat?",
+                            "options": [
+                                "Pup",
+                                "Chick",
+                                "Kid",
+                                "Cub"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "Who is the main character in the show \"Burn Notice\"?",
+                            "options": [
+                                "Madeline Westen",
+                                "Michael Westen",
+                                "Sam Axe",
+                                "Fiona Glenanne"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In Game of Thrones, what continent lies across the Narrow Sea from Westeros?",
+                            "options": [
+                                "Easteros",
+                                "Esuntos",
+                                "Westereast",
+                                "Essos"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Dee from \"It's Always Sunny in Philadelphia\" has dated all of the following guys EXCEPT",
+                            "options": [
+                                "Colin the Thief",
+                                "Kevin Gallagher aka Lil' Kevin",
+                                "Ben the Soldier",
+                                "Matthew \"Rickety Cricket\" Mara"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Video Games",
+                    "emoji": "🎮",
+                    "questions": [
+                        {
+                            "q": "Which of these stages is not playable in \"Super Smash Bros. for Wii U\"?",
+                            "options": [
+                                "75m",
+                                "Bridge of Eldin",
+                                "Miiverse",
+                                "Fountain of Dreams"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In Portal, what color is the Intelligence Core?",
+                            "options": [
+                                "Blue",
+                                "Orange",
+                                "Purple",
+                                "Red"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "When was \"Garry's Mod\" released?",
+                            "options": [
+                                "December 24, 2004",
+                                "December 13, 2004",
+                                "November 12, 2004",
+                                "November 13, 2004"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-29",
+            "categories": [
+                {
+                    "name": "General Knowledge",
+                    "emoji": "🧠",
+                    "questions": [
+                        {
+                            "q": "What is the romanized Russian word for \"winter\"?",
+                            "options": [
+                                "Vesna",
+                                "Zima",
+                                "Osen'",
+                                "Leto"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the name of the extra pedal on a manual or standard transmission car?",
+                            "options": [
+                                "Parking Brake",
+                                "Booster",
+                                "Clutch",
+                                "Shifter"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Bob and Mike Bryan were well known brothers in which sport?",
+                            "options": [
+                                "Basketball",
+                                "Baseball",
+                                "Tennis",
+                                "Football"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "What does SSD stand for?",
+                            "options": [
+                                "Solution Source Disk",
+                                "Solid State Disk",
+                                "Source Solution Drive",
+                                "Solid State Drive"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "This mobile OS held the largest market share in 2012.",
+                            "options": [
+                                "BlackBerry",
+                                "iOS",
+                                "Android",
+                                "Symbian"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In the server hosting industry IaaS stands for...",
+                            "options": [
+                                "Infrastructure as a Server",
+                                "Internet and a Server",
+                                "Internet as a Service",
+                                "Infrastructure as a Service"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "History",
+                    "emoji": "📜",
+                    "questions": [
+                        {
+                            "q": "What is the name given to the series of confrontations between the UK and Iceland over North Atlantic fishing rights?",
+                            "options": [
+                                "The Cod Wars",
+                                "The Mackerel Wars",
+                                "The Halibut Wars",
+                                "The Lobster Wars"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which of these landmarks is not included in the original 'Seven Wonders of the Ancient World'?",
+                            "options": [
+                                "Great Pyramid of Giza",
+                                "Hanging Gardens of Babylon",
+                                "Great Wall of China",
+                                "Colossus of Rhodes"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Against which country did the Dutch Republic fight the Eighty Years' War?",
+                            "options": [
+                                "Portugal",
+                                "France",
+                                "England",
+                                "Spain"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-11-30",
+            "categories": [
+                {
+                    "name": "Mythology",
+                    "emoji": "⚡",
+                    "questions": [
+                        {
+                            "q": "According to Japanese folklore, what is the favorite food of the Kappa.",
+                            "options": [
+                                "Nasu",
+                                "Kabocha",
+                                "Soba",
+                                "Cucumbers"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What mythology did the god \"Apollo\" come from?",
+                            "options": [
+                                "Greek and Roman",
+                                "Roman and Spanish",
+                                "Greek, Roman and Norse",
+                                "Greek and Chinese"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Hera is god of...",
+                            "options": [
+                                "Marriage",
+                                "War",
+                                "Agriculture",
+                                "Sea"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Geography",
+                    "emoji": "🌍",
+                    "questions": [
+                        {
+                            "q": "What is the capital of Senegal?",
+                            "options": [
+                                "Dakar",
+                                "Nouakchott",
+                                "Conakry",
+                                "Monrovia"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "What is the capital of Cyprus?",
+                            "options": [
+                                "Paphos",
+                                "Larnaca",
+                                "Limassol",
+                                "Nicosia"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "What is the capital of Indonesia?",
+                            "options": [
+                                "Medan",
+                                "Jakarta",
+                                "Bandung",
+                                "Palembang"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "Sports",
+                    "emoji": "⚽",
+                    "questions": [
+                        {
+                            "q": "Which portuguese island is soccer player Cristiano Ronaldo from?",
+                            "options": [
+                                "Terceira",
+                                "Madeira",
+                                "Santa Maria",
+                                "Porto Santo"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "Which country produced football players such as Cafu, Roberto Carlos and Pelé?",
+                            "options": [
+                                "Argentina",
+                                "Portugal",
+                                "Spain",
+                                "Brazil"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of these teams isn't a member of the NHL's \"Original Six\" era?",
+                            "options": [
+                                "Boston Bruins",
+                                "Philadelphia Flyers",
+                                "New York Rangers",
+                                "Toronto Maple Leafs"
+                            ],
+                            "answer": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-12-01",
+            "categories": [
+                {
+                    "name": "Science",
+                    "emoji": "🔬",
+                    "questions": [
+                        {
+                            "q": "What is the molecular formula of the active component of chili peppers(Capsaicin)?",
+                            "options": [
+                                "C13H25NO4",
+                                "C21H23NO3",
+                                "C6H4Cl2",
+                                "C18H27NO3"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "This element, when overcome with extreme heat and pressure, creates diamonds.",
+                            "options": [
+                                "Carbon",
+                                "Oxygen",
+                                "Nitrogen",
+                                "Hydrogen"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "The human heart has how many chambers?",
+                            "options": [
+                                "3",
+                                "6",
+                                "2",
+                                "4"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Movies",
+                    "emoji": "🎬",
+                    "questions": [
+                        {
+                            "q": "What is the orange and white bot's name in \"Star Wars: The Force Awakens\"?",
+                            "options": [
+                                "AA-A",
+                                "R2-D2",
+                                "BB-3",
+                                "BB-8"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "Which of these movies is NOT considered to be part of the Marvel Cinematic Universe?",
+                            "options": [
+                                "The Incredible Hulk (2008)",
+                                "Fantastic Four (2015)",
+                                " Spider-Man: Homecoming (2017)",
+                                "Captain Marvel (2019)"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "In \"Jurassic World\", which company purchases InGen and creates Jurassic World?",
+                            "options": [
+                                "International Genetics Incorporated",
+                                "International Genetic Technologies",
+                                "Masrani Global Corporation ",
+                                "Biology Synthetics Technologies"
+                            ],
+                            "answer": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "TV & Series",
+                    "emoji": "📺",
+                    "questions": [
+                        {
+                            "q": "In AMC's TV Series \"The Walking Dead\" what are \"Zombies\" referred to as?",
+                            "options": [
+                                "Walkers",
+                                "Hell Pigs",
+                                "Creepers",
+                                "Maggots"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "In Two and a Half Men, what is Alan Harper's son's name?",
+                            "options": [
+                                "James",
+                                "John",
+                                "Jeremy",
+                                "Jake"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "In the episode of SpongeBob SquarePants, \"Survival of the Idiots\", Spongebob called Patrick which nickname?",
+                            "options": [
+                                "Pinhead",
+                                "Larry",
+                                "Dirty Dan",
+                                "Starfish"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2026-12-02",
+            "categories": [
+                {
+                    "name": "Music",
+                    "emoji": "🎵",
+                    "questions": [
+                        {
+                            "q": "Which famous 90's rap album is commonly referred to as \"The Bible of Hip Hop\"?",
+                            "options": [
+                                "Enter The Wu-Tang (36 Chambers)",
+                                "The Low End Theory",
+                                "Illmatic",
+                                "The Chronic"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Pink Floyd made this song for their previous lead singer Syd Barrett.",
+                            "options": [
+                                "Shine On You Crazy Diamond",
+                                "Have A Cigar",
+                                "Wish You Were Here",
+                                "Welcome to the Machine"
+                            ],
+                            "answer": 0
+                        },
+                        {
+                            "q": "Which British band did Keith Moon play in until his death in 1978?",
+                            "options": [
+                                "The Who",
+                                "The Small Faces",
+                                "The Kinks",
+                                "The Yardbirds"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "Technology",
+                    "emoji": "💻",
+                    "questions": [
+                        {
+                            "q": "When was the programming language \"C#\" released?",
+                            "options": [
+                                "1998",
+                                "2001",
+                                "2000",
+                                "1999"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "In the programming language Java, which of these keywords would you put on a variable to make sure it doesn't get modified?",
+                            "options": [
+                                "Private",
+                                "Final",
+                                "Static",
+                                "Public"
+                            ],
+                            "answer": 1
+                        },
+                        {
+                            "q": "What is the main CPU is the Sega Mega Drive / Sega Genesis?",
+                            "options": [
+                                "Yamaha YM2612",
+                                "Intel 8088",
+                                "Zilog Z80",
+                                "Motorola 68000"
+                            ],
+                            "answer": 3
+                        }
+                    ]
+                },
+                {
+                    "name": "Famous People",
+                    "emoji": "🌟",
+                    "questions": [
+                        {
+                            "q": "Paul McCartney has always used his middle name. What is his real first name? ",
+                            "options": [
+                                "Jack",
+                                "Justin",
+                                "James",
+                                "John"
+                            ],
+                            "answer": 2
+                        },
+                        {
+                            "q": "Which radio personality calls himself \"The King of All Media\"?",
+                            "options": [
+                                "Pete Tong",
+                                "Rush Limbaugh",
+                                "Ryan Seacrest",
+                                "Howard Stern"
+                            ],
+                            "answer": 3
+                        },
+                        {
+                            "q": "By what name is Carlos Estevez better known? ",
+                            "options": [
+                                "Charlie Sheen",
+                                "Bruno Mars",
+                                "Joaquin Phoenix",
+                                "Ricky Martin"
+                            ],
+                            "answer": 0
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
