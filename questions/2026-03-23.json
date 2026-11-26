@@ -1,0 +1,113 @@
+{
+    "date": "2026-03-23",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "In which year did World War II end?",
+                    "options": [
+                        "1943",
+                        "1944",
+                        "1945",
+                        "1946"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who was the first Emperor of Rome?",
+                    "options": [
+                        "Julius Caesar",
+                        "Augustus",
+                        "Nero",
+                        "Caligula"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The Berlin Wall fell in which year?",
+                    "options": [
+                        "1987",
+                        "1988",
+                        "1989",
+                        "1990"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "How many strings does a standard guitar have?",
+                    "options": [
+                        "4",
+                        "5",
+                        "6",
+                        "7"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which band performed 'Bohemian Rhapsody'?",
+                    "options": [
+                        "The Beatles",
+                        "Queen",
+                        "Led Zeppelin",
+                        "Pink Floyd"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the fastest tempo marking in classical music?",
+                    "options": [
+                        "Allegro",
+                        "Vivace",
+                        "Presto",
+                        "Prestissimo"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does 'HTTP' stand for?",
+                    "options": [
+                        "HyperText Transfer Protocol",
+                        "High Tech Transfer Program",
+                        "Hyper Transfer Text Process",
+                        "HyperText Transmission Platform"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who co-founded Apple Inc. with Steve Jobs?",
+                    "options": [
+                        "Bill Gates",
+                        "Steve Wozniak",
+                        "Larry Page",
+                        "Paul Allen"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What programming language was developed by Guido van Rossum?",
+                    "options": [
+                        "Java",
+                        "Ruby",
+                        "Python",
+                        "Perl"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

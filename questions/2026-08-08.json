@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-08",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which of the following former Yugoslavian states is landlocked?",
+                    "options": [
+                        "Bosnia and Herzegovina",
+                        "Serbia",
+                        "Montenegro",
+                        "Croatia"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the largest Muslim country in the world?",
+                    "options": [
+                        "Indonesia",
+                        "Pakistan",
+                        "Iran",
+                        "Saudi Arabia"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "If soccer is called football in England, what is American football called in England?",
+                    "options": [
+                        "Handball",
+                        "Combball",
+                        "Touchdown",
+                        "American football"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "In The Bangles' 'Manic Monday', what time is it already?",
+                    "options": [
+                        "Four o'clock",
+                        "Six o'clock",
+                        "Five o'clock",
+                        "Seven o'clock"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is rapper Drake's real name?",
+                    "options": [
+                        "Aubrey Graham",
+                        "Shaun Carter",
+                        "Dwayne Carter",
+                        "Andre Young"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these is NOT a song by Pegboard Nerds?",
+                    "options": [
+                        "BAMF",
+                        "Swamp Thing",
+                        "WiFi Tears",
+                        "Emoji"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Which is the national animal of India?",
+                    "options": [
+                        "Tiger",
+                        "Horse",
+                        "Lion",
+                        "Camel"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the common term for bovine spongiform encephalopathy (BSE)?",
+                    "options": [
+                        "Milk fever",
+                        "Weil's disease",
+                        "Foot-and-mouth disease",
+                        "Mad Cow disease"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the scientific name of the Common Chimpanzee?",
+                    "options": [
+                        "Panthera leo",
+                        "Gorilla gorilla",
+                        "Pan troglodytes",
+                        "Pan paniscus"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

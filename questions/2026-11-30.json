@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-30",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "According to Japanese folklore, what is the favorite food of the Kappa.",
+                    "options": [
+                        "Nasu",
+                        "Kabocha",
+                        "Soba",
+                        "Cucumbers"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What mythology did the god \"Apollo\" come from?",
+                    "options": [
+                        "Greek and Roman",
+                        "Roman and Spanish",
+                        "Greek, Roman and Norse",
+                        "Greek and Chinese"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Hera is god of...",
+                    "options": [
+                        "Marriage",
+                        "War",
+                        "Agriculture",
+                        "Sea"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the capital of Senegal?",
+                    "options": [
+                        "Dakar",
+                        "Nouakchott",
+                        "Conakry",
+                        "Monrovia"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the capital of Cyprus?",
+                    "options": [
+                        "Paphos",
+                        "Larnaca",
+                        "Limassol",
+                        "Nicosia"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the capital of Indonesia?",
+                    "options": [
+                        "Medan",
+                        "Jakarta",
+                        "Bandung",
+                        "Palembang"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which portuguese island is soccer player Cristiano Ronaldo from?",
+                    "options": [
+                        "Terceira",
+                        "Madeira",
+                        "Santa Maria",
+                        "Porto Santo"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which country produced football players such as Cafu, Roberto Carlos and Pelé?",
+                    "options": [
+                        "Argentina",
+                        "Portugal",
+                        "Spain",
+                        "Brazil"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these teams isn't a member of the NHL's \"Original Six\" era?",
+                    "options": [
+                        "Boston Bruins",
+                        "Philadelphia Flyers",
+                        "New York Rangers",
+                        "Toronto Maple Leafs"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

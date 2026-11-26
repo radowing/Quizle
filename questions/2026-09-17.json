@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-17",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What element has the chemical symbol Kr?",
+                    "options": [
+                        "Curium",
+                        "Krypton",
+                        "Kerosine",
+                        "Kineticium"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Astraphobia is the irrational fear of what?",
+                    "options": [
+                        "Snow",
+                        "Thunder",
+                        "Rain",
+                        "Wind"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the real name of viral internet meme Grumpy Cat?",
+                    "options": [
+                        "Colonel Meow",
+                        "Lil Bub",
+                        "Maru",
+                        "Tardar Sauce"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "By which name is Ramon Estevez better known as?",
+                    "options": [
+                        "Martin Sheen",
+                        "Ramon Sheen",
+                        "Charlie Sheen",
+                        "Emilio Estevez"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Neil Hamburger is played by which comedian?",
+                    "options": [
+                        "Nathan Fielder",
+                        "Gregg Turkington",
+                        "Tim Heidecker",
+                        "Todd Glass"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In which of these TV shows did the chef Gordon Ramsay not appear?",
+                    "options": [
+                        "Auction Hunters",
+                        "Ramsay's Kitchen Nightmares",
+                        "Hotel Hell",
+                        "Hell's Kitchen"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "In \"Last Supper\" by Leonardo Da Vinci, what two colors were the robes worn by Jesus?",
+                    "options": [
+                        "Red and White",
+                        "Red and Blue",
+                        "Red and Yellow",
+                        "Red and Black"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which artist’s studio was known as 'The Factory'?",
+                    "options": [
+                        "Andy Warhol",
+                        "Roy Lichtenstein",
+                        "David Hockney",
+                        "Peter Blake"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who painted \"The Scream\"?",
+                    "options": [
+                        "Henri Matisse",
+                        "Vincent Van Gogh",
+                        "Picasso",
+                        "Edvard Munch"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

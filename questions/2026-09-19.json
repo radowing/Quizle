@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-19",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In \"PAYDAY 2\", what weapon has the highest base weapon damage on a per-shot basis?",
+                    "options": [
+                        "Thanatos .50 cal",
+                        "Heavy Crossbow",
+                        "HRL-7",
+                        "Broomstick Pistol"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the child performing the Black Sacrament, in The Elder Scrolls V: Skyrim?",
+                    "options": [
+                        "Proventus Avenicci",
+                        "Aventus Aretino",
+                        "Arngeir",
+                        "Aval Atheron"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In what year was Hearthstone released?",
+                    "options": [
+                        "2011",
+                        "2013",
+                        "2012",
+                        "2014"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "The medical term for the belly button is which of the following?",
+                    "options": [
+                        "Nares",
+                        "Nevus",
+                        "Umbilicus",
+                        "Paxillus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What medication was once commonly used as rat poison?",
+                    "options": [
+                        "Coumadin",
+                        "Eliquis",
+                        "Tylenol",
+                        "Aspirin"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the standard SI unit for time?",
+                    "options": [
+                        "Minute",
+                        "Day",
+                        "Hour",
+                        "Second"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "In most traditions, who was the wife of Zeus?",
+                    "options": [
+                        "Aphrodite",
+                        "Athena",
+                        "Hera",
+                        "Hestia"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Hel was the daughter of which Norse Mythological figure?",
+                    "options": [
+                        "Odin",
+                        "Thor",
+                        "Loki",
+                        "Balder"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Norse Mythology, Baldr was killed by Loki with a magical spear made from what plant?",
+                    "options": [
+                        "Hemlock",
+                        "Wolf's Bane",
+                        "Buckthorn",
+                        "Mistletoe"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-10",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In Star Wars: Republic Commando (2005), what is the name of the squad that you play as?",
+                    "options": [
+                        "Delta Squad",
+                        "Alpha Squad",
+                        "Echo Squad",
+                        "Omega Squad"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these levels does NOT appear in the console/PC versions of the game \"Sonic Generations\"?",
+                    "options": [
+                        "Planet Wisp",
+                        "Sky Sanctuary",
+                        "City Escape",
+                        "Mushroom Hill"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In Divinity: Original Sin 2, who is the earliest companion you can acquire?",
+                    "options": [
+                        "Fane",
+                        "Beast",
+                        "The Red Prince",
+                        "Sebille"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "In what year did Halley's Comet, which will not appear again until the year 2061, previously approach Earth?",
+                    "options": [
+                        "2001",
+                        "1986",
+                        "1909",
+                        "1942"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which country drives on the left side of the road?",
+                    "options": [
+                        "Japan",
+                        "Germany",
+                        "Russia",
+                        "China"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "How many cards are there in a standard deck of playing cards?",
+                    "options": [
+                        "52",
+                        "40",
+                        "64",
+                        "32"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "In the television show \"Lazy Town\", who is the actor of Robbie Rotten?",
+                    "options": [
+                        "Stephen Carl",
+                        "Adam Sandler",
+                        "Magnús Scheving",
+                        "Stefán Stefánsson"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of the mad scientist who owns Planet Express in Futurama?",
+                    "options": [
+                        "Ogden Wernstrom",
+                        "Philip J. Fry",
+                        "Hubert J. Farnsworth",
+                        "Rick Sanchez"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What NBC sitcom once saw two of its characters try to pitch NBC on a sitcom about nothing?",
+                    "options": [
+                        "Friends",
+                        "Becker",
+                        "Frasier",
+                        "Seinfeld"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

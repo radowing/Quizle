@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-22",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "In 2014, this new top 100 rapper who featured in \"Computers\" and \"Body Dance\" was arrested in a NYPD sting for murder.",
+                    "options": [
+                        "Bobby Shmurda",
+                        "Swae Lee",
+                        "Young Thug",
+                        "DJ Snake"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What was James Coburn's last film role before his death?",
+                    "options": [
+                        "American Gun",
+                        "Monsters Inc",
+                        "Texas Rangers",
+                        "Snow Dogs"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What was the cause of Marilyn Monroes suicide?",
+                    "options": [
+                        "Drug Overdose",
+                        "House Fire",
+                        "Knife Attack",
+                        "Gunshot"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which movie includes a giant bunny-like spirit who has magic powers including growing trees?",
+                    "options": [
+                        "Rise of the Guardians",
+                        "My Neighbor Totoro",
+                        "Hop",
+                        "Alice in Wonderland"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which director directed the movie \"Pan's Labyrinth\"?",
+                    "options": [
+                        "Guillermo Del Toro",
+                        "Alejandro González Iñárritu",
+                        " Alejandro Jodorowsky",
+                        "Alfonso Cuarón"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In what year was the first Transformers movie released?",
+                    "options": [
+                        "2007",
+                        "1986",
+                        "2009",
+                        "1984"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which of the following ancient peoples was NOT classified as Hellenic (Greek)?",
+                    "options": [
+                        "Dorians",
+                        "Illyrians",
+                        "Ionians",
+                        "Achaeans"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What battle was the longest in World War I, lasting approximately 303 days?",
+                    "options": [
+                        "Battle of Passchendaele",
+                        "Battle of Amiens",
+                        "Battle of Verdun ",
+                        "Battle of Stalingrad"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who was the first American in space?",
+                    "options": [
+                        "John Glenn",
+                        "Jim Lovell",
+                        "Neil Armstrong",
+                        "Alan Shephard"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

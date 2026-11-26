@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-01",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Neil Hamburger is played by which comedian?",
+                    "options": [
+                        "Nathan Fielder",
+                        "Todd Glass",
+                        "Gregg Turkington",
+                        "Tim Heidecker"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which famous New York Yankees outfielder did Marilyn Monroe marry?",
+                    "options": [
+                        "Tino Martinez",
+                        "Joe DiMaggio",
+                        "Babe Ruth",
+                        "Mason Williams"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "By what name is Carlos Estevez better known? ",
+                    "options": [
+                        "Ricky Martin",
+                        "Bruno Mars",
+                        "Charlie Sheen",
+                        "Joaquin Phoenix"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Who is the God Loki's son? ",
+                    "options": [
+                        "Hel",
+                        "Odin",
+                        "Fenrir ",
+                        "Sigyn"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Hel was the daughter of which Norse Mythological figure?",
+                    "options": [
+                        "Loki",
+                        "Balder",
+                        "Thor",
+                        "Odin"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In Norse Mythology, what is the name of the symbol commonly referred to as the \"Tree of Life\"?",
+                    "options": [
+                        "Tree of the Earth",
+                        "Odin's Roots",
+                        "Yggdrasil",
+                        "Ymir"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "How many kilobytes in one gigabyte (in decimal)?",
+                    "options": [
+                        "1048576",
+                        "1024",
+                        "1000",
+                        "1000000"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which computer language would you associate Django framework with?",
+                    "options": [
+                        "C++",
+                        "C#",
+                        "Python",
+                        "Java"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Originally used in PCM adapters, what frequency is the standard for sampling audio in the Compact Disc Digital Audio format?",
+                    "options": [
+                        "44.1 kHz",
+                        "20.5 kHz",
+                        "32.0 kHz",
+                        "1.5 MHz"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-29",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Which of these words refers to something made, distributed, or sold illegally?",
+                    "options": [
+                        "Bootblack",
+                        "Bootleg",
+                        "Bootstrap",
+                        "Bootlace"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What do the letters in the GMT time zone stand for?",
+                    "options": [
+                        "Glasgow Man Time",
+                        "General Median Time",
+                        "Greenwich Mean Time",
+                        "Global Meridian Time"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "When did the website \"Facebook\" launch?",
+                    "options": [
+                        "2005",
+                        "2006",
+                        "2003",
+                        "2004"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Which of the following is not true about the life of Tiresias?",
+                    "options": [
+                        "Athena turned him into a woman, and then years later back into a man",
+                        "Hera blinded him after he agreed with Zeus in an argument",
+                        "Revealed to Oedipus that Oedipus had married his own mother",
+                        "Sailed with the Argonauts to find the golden fleece"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these mythological creatures is said to be half-man and half-horse?",
+                    "options": [
+                        "Gorgon",
+                        "Pegasus",
+                        "Centaur",
+                        "Minotaur"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Greek Mythology, who killed Achilles?",
+                    "options": [
+                        "Helen",
+                        "Pericles",
+                        "Hector",
+                        "Paris"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which modern day country is the region that was known as Phrygia in ancient times?",
+                    "options": [
+                        "Egypt",
+                        "Syria",
+                        "Greece",
+                        "Turkey"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In World War I, what was the name of the alliance of Germany, Austria-Hungary, the Ottoman Empire, and Bulgaria?",
+                    "options": [
+                        "The Federation of Empires",
+                        "The Axis Powers",
+                        "The Central Powers",
+                        "Authoritarian Alliance"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which Apollo mission was the last one in NASA's Apollo program?",
+                    "options": [
+                        "Apollo 13",
+                        "Apollo 11",
+                        "Apollo 17",
+                        "Apollo 15"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-20",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Who is the lead singer of the British pop rock band Coldplay?",
+                    "options": [
+                        "Guy Berryman",
+                        "Will Champion",
+                        "Jonny Buckland",
+                        "Chris Martin"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which Iron Maiden album did the song \"Dream of Mirrors\" feature in?",
+                    "options": [
+                        "A Matter of Life and Death",
+                        "Somewhere in Time",
+                        "Brave New World",
+                        "Dance of Death"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Madonna's song \"Hung Up\" includes a piece from which popular 70s song?",
+                    "options": [
+                        "Gimmie! Gimmie! Gimme! (A Man After Midnight)",
+                        "Staying Alive",
+                        "Night Fever",
+                        "The Chain"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "What was Nickelodeon's original name?",
+                    "options": [
+                        "Splat!",
+                        "Pinwheel",
+                        "KidsTV",
+                        "MTVKids"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In which state of America was the Fresh Prince of Bel-Air born and raised in?",
+                    "options": [
+                        "Pennsylvania",
+                        "New Jersey",
+                        "California",
+                        "Florida"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In \"Star Trek: Voyager\", which episode did Voyager establish real-time communication with Starfleet Headquarters?",
+                    "options": [
+                        "Counterpoint",
+                        "Pathfinder",
+                        "Someone To Watch Over Me",
+                        "Message In A Bottle"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "A criminal who has “cooked the books” has engaged in what kind of illegal behavior?",
+                    "options": [
+                        "Money Laundering",
+                        "Blackmail",
+                        "Extortion",
+                        "Accounting Fraud"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following is not the host of a program on NPR?",
+                    "options": [
+                        "Peter Sagal",
+                        "Terry Gross",
+                        "Ira Glass",
+                        "Ben Shapiro"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is a Burgee?",
+                    "options": [
+                        "A rope",
+                        "A type of food",
+                        "A window",
+                        "A flag"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

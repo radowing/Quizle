@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-25",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "In Greek mythology, who was the goddess of wisdom and warfare, often associated with owls?",
+                    "options": [
+                        "Athena",
+                        "Aphrodite",
+                        "Hera",
+                        "Artemis"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which Norse god is associated with thunder, lightning, storms, and the protection of mankind, wielding the hammer Mjölnir?",
+                    "options": [
+                        "Odin",
+                        "Loki",
+                        "Thor",
+                        "Heimdall"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Japanese mythology, what is the name of the primordial kami (deity) who created the islands of Japan with his sister-wife Izanami?",
+                    "options": [
+                        "Susanoo",
+                        "Amaterasu",
+                        "Tsukuyomi",
+                        "Izanagi"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which European country is famous for its extensive system of fjords?",
+                    "options": [
+                        "Sweden",
+                        "Iceland",
+                        "Norway",
+                        "Finland"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the narrow strip of land that connects North and South America?",
+                    "options": [
+                        "Isthmus of Panama",
+                        "Suez Isthmus",
+                        "Bering Strait",
+                        "Strait of Gibraltar"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these African countries is entirely landlocked?",
+                    "options": [
+                        "Nigeria",
+                        "Kenya",
+                        "Ethiopia",
+                        "Ghana"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the largest land animal in the world?",
+                    "options": [
+                        "African Elephant",
+                        "Blue Whale",
+                        "Giraffe",
+                        "Rhinoceros"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which famous scientist developed the theory of relativity?",
+                    "options": [
+                        "Isaac Newton",
+                        "Albert Einstein",
+                        "Stephen Hawking",
+                        "Marie Curie"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In which year did the Berlin Wall fall, leading to the eventual reunification of Germany?",
+                    "options": [
+                        "1985",
+                        "1991",
+                        "1989",
+                        "1993"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

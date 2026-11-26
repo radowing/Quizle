@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-21",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the largest animal currently on Earth?",
+                    "options": [
+                        "Blue Whale",
+                        "Colossal Squid",
+                        "Orca",
+                        "Giraffe"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What term is best associated with Sigmund Freud?",
+                    "options": [
+                        "Cognitive-Behavioral Therapy",
+                        "Dialectical Behavior Therapy",
+                        "Theory of Gravity",
+                        "Psychoanalysis"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What does LASER stand for?",
+                    "options": [
+                        "Life antimatter by standing entry of range",
+                        "Lite analysing by stereo ecorazer",
+                        "Light amplification by stimulated emission of radiation",
+                        "Light amplifier by standby energy of radio"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What is known as \"the brain\" of the Computer?",
+                    "options": [
+                        "Motherboard",
+                        "Keyboard",
+                        "Central Processing Unit",
+                        "Graphics Processing Unit"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": ".rs is the top-level domain for what country?",
+                    "options": [
+                        "Rwanda",
+                        "Romania",
+                        "Russia",
+                        "Serbia"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "If you were to code software in this language you'd only be able to type 0's and 1's.",
+                    "options": [
+                        "Python",
+                        "Binary",
+                        "JavaScript",
+                        "C++"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "The longest shared border in the world can be found between which two nations?",
+                    "options": [
+                        "Russia and China",
+                        "Canada and the United States",
+                        "Chile and Argentina",
+                        "India and Pakistan"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What city is the Terracotta Army located in?",
+                    "options": [
+                        "Beijing",
+                        "Hong Kong",
+                        "Shanghai",
+                        "Xi'an"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Harvard University is located in which city?",
+                    "options": [
+                        "Cambridge",
+                        "Washington D.C.",
+                        "New York",
+                        "Providence"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

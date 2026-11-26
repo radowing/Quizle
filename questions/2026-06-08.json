@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-08",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Max Schreck, a famous German silent film actor, plays a famous monster in which 1922 film?",
+                    "options": [
+                        "Häxan",
+                        "The Headless Horseman",
+                        "Nosferatu",
+                        "Frankenstein "
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which actor plays Obi-Wan Kenobi in Star Wars Episodes I-III?",
+                    "options": [
+                        "Alec Guinness",
+                        "Liam Neeson",
+                        "Hayden Christensen",
+                        "Ewan McGregor"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What superhero has been played in film by actors Michael Keaton, Val Kilmer, George Clooney and Christian Bale?",
+                    "options": [
+                        "Spiderman",
+                        "Superman",
+                        "Batman",
+                        "Iron Man"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Which desert is the only desert in the world where the \"Saguaro\" cactus grows indigenously?",
+                    "options": [
+                        "The Sonoran Desert",
+                        "The Gobi Desert",
+                        "The Arabian Desert",
+                        "The Yuma Desert"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the speed of light in a vacuum?",
+                    "options": [
+                        "751,665,014,151 m/s",
+                        "308,215,043 m/s",
+                        "50,461 m/s",
+                        "299,792,458 m/s"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What does the yellow diamond on the NFPA 704 fire diamond represent?",
+                    "options": [
+                        "Flammability",
+                        "Health",
+                        "Radioactivity",
+                        "Reactivity"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Which of the following is not one of the Greek Fates?",
+                    "options": [
+                        "Narcissus",
+                        "Clotho",
+                        "Lachesis",
+                        "Atropos"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Hera is god of...",
+                    "options": [
+                        "Sea",
+                        "Agriculture",
+                        "War",
+                        "Marriage"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The Norse god Odin has two pet crows named \"Huginn\" and \"Muninn\".  What do their names mean?",
+                    "options": [
+                        "Power & Peace",
+                        "Sleeping & Waking",
+                        "Thought & Memory",
+                        "War & Learning"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

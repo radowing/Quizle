@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-16",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Actress Susan Sarandon caught pneumonia during filming of which movie?",
+                    "options": [
+                        "Enchanted",
+                        "Thelma and Louise",
+                        "The Rocky Horror Picture Show",
+                        "Dead Man Walking"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the movie \"Spaceballs\", what are the Spaceballs attempting to steal from Planet Druidia?",
+                    "options": [
+                        "The Schwartz",
+                        "Princess Lonestar",
+                        "Air",
+                        "Meatballs"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the Artificial Intelligence system in the 1983 film, \"WarGames\"?",
+                    "options": [
+                        "War Operation Plan Response",
+                        "Master Control Program",
+                        "West Campus Analog Computer",
+                        "Self Evolving Thought Helix"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "What was the name of the police officer in the cartoon \"Top Cat\"?",
+                    "options": [
+                        "Murphy",
+                        "Dibble",
+                        "Mahoney",
+                        "Barbrady"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In Breaking Bad, the initials W.W. refer to which of the following?",
+                    "options": [
+                        "Walter White",
+                        "Wally Walrus",
+                        "Willy Wonka",
+                        "William Wolf"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In the Star Trek universe, what color is Vulcan blood?",
+                    "options": [
+                        "Green",
+                        "Blue",
+                        "Purple",
+                        "Red"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In \"Call of Duty: Zombies\", what group does Doctor Maxis work for?",
+                    "options": [
+                        "Division 9",
+                        "Group Reanimate",
+                        "Group Rezurrection",
+                        "Group 935"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which was the first video game to be produced by development company Rare?",
+                    "options": [
+                        "Battletoads",
+                        "Slalom",
+                        "Donkey Kong Country",
+                        "R.C. Pro-Am"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who was the first female protagonist in a video game?",
+                    "options": [
+                        "Lara Croft",
+                        "Samus Aran",
+                        "Alis Landale",
+                        "Chell"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

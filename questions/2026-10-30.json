@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-30",
+    "categories": [
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the average lifespan of a domestic rabbit?",
+                    "options": [
+                        "4-7 years",
+                        "8-12 years",
+                        "1-2 years",
+                        "14-20 years"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of the family that the domestic cat is a member of?",
+                    "options": [
+                        "Cat",
+                        "Felidae",
+                        "Felinae",
+                        "Felis"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "\"Decapods\" are an order of ten-footed crustaceans.  Which of these are NOT decapods?",
+                    "options": [
+                        "Krill",
+                        "Lobsters",
+                        "Crabs",
+                        "Shrimp"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Which of these is not a wonder weapon in \"Call Of Duty: Zombies\"?",
+                    "options": [
+                        "R115 Resonator",
+                        "Scavenger",
+                        "Ray Gun",
+                        "GKZ-45 Mk3"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who created the Final Fantasy series developed by Square Enix?",
+                    "options": [
+                        "Akira Toriyama",
+                        "Tetsuya Nomura",
+                        "Yuji Horii",
+                        "Hironobu Sakaguchi"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which is not a playable character in the 2005 video game Killer7?",
+                    "options": [
+                        "Mask de Smith",
+                        "Dan Smith",
+                        "Frank Smith",
+                        "Coyote Smith"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "By what name is Carlos Estevez better known? ",
+                    "options": [
+                        "Bruno Mars",
+                        "Joaquin Phoenix",
+                        "Ricky Martin",
+                        "Charlie Sheen"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which American celebrity died in 1977 playing golf in La Moraleja, Madrid?",
+                    "options": [
+                        "Charlie Chaplin",
+                        "Elvis Presley",
+                        "Bing Crosby",
+                        "Groucho Marx"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was the cause of Marilyn Monroes suicide?",
+                    "options": [
+                        "House Fire",
+                        "Knife Attack",
+                        "Drug Overdose",
+                        "Gunshot"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

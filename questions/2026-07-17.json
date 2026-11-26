@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-17",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which artist painted the late 15th century mural 'The Last Supper'?",
+                    "options": [
+                        "Piero della Francesca",
+                        "Paolo Uccello",
+                        "Leonardo da Vinci",
+                        "Luca Pacioli"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who painted \"The Starry Night\"?",
+                    "options": [
+                        "Edvard Munch",
+                        "Claude Monet",
+                        "Vincent van Gogh",
+                        "Pablo Picasso"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which one of these colors are not featured in Mondrian's Broadway Boogie-Woogie?",
+                    "options": [
+                        "Blue",
+                        "Yellow",
+                        "Green",
+                        "Red"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What five letter word is the motto of the IBM Computer company?",
+                    "options": [
+                        "Logic",
+                        "Think",
+                        "Pixel",
+                        "Click"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How fast is USB 3.1 Gen 2 theoretically?",
+                    "options": [
+                        "1 Gb/s",
+                        "10 Gb/s",
+                        "5 Gb/s",
+                        "8 Gb/s"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The C programming language was created by this American computer scientist. ",
+                    "options": [
+                        "al-Khwārizmī",
+                        "Willis Ware",
+                        "Tim Berners Lee",
+                        "Dennis Ritchie"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which of the following Arab countries does NOT have a flag containing only Pan-Arab colours?",
+                    "options": [
+                        "Jordan",
+                        "Kuwait",
+                        "United Arab Emirates",
+                        "Qatar"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of New Zealand's indigenous people?",
+                    "options": [
+                        "Samoans",
+                        "Vikings",
+                        "Maori",
+                        "Polynesians"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Where is the \"Sonoran Desert\" located?",
+                    "options": [
+                        "South America",
+                        "Asia",
+                        "Africa",
+                        "North America"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

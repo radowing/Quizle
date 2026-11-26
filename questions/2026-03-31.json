@@ -1,0 +1,113 @@
+{
+    "date": "2026-03-31",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "How many colors are in a rainbow?",
+                    "options": [
+                        "5",
+                        "6",
+                        "7",
+                        "8"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the hardest natural substance on Earth?",
+                    "options": [
+                        "Quartz",
+                        "Topaz",
+                        "Diamond",
+                        "Corundum"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many continents are there on Earth?",
+                    "options": [
+                        "5",
+                        "6",
+                        "7",
+                        "8"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which desert is the largest in the world?",
+                    "options": [
+                        "Sahara",
+                        "Arabian",
+                        "Gobi",
+                        "Antarctic"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the capital of Japan?",
+                    "options": [
+                        "Osaka",
+                        "Kyoto",
+                        "Tokyo",
+                        "Hiroshima"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The Eiffel Tower is located in which city?",
+                    "options": [
+                        "Brussels",
+                        "Lyon",
+                        "Marseille",
+                        "Paris"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the powerhouse of the cell?",
+                    "options": [
+                        "Nucleus",
+                        "Ribosome",
+                        "Mitochondria",
+                        "Golgi Apparatus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which planet has the most moons?",
+                    "options": [
+                        "Jupiter",
+                        "Saturn",
+                        "Uranus",
+                        "Neptune"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the most abundant gas in Earth's atmosphere?",
+                    "options": [
+                        "Oxygen",
+                        "Carbon Dioxide",
+                        "Argon",
+                        "Nitrogen"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

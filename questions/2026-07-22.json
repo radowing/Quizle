@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-22",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Nikki Diamond portrayed which Gladiator in the 1992 TV show \"Gladiators\"?",
+                    "options": [
+                        "Scorpio",
+                        "Jet",
+                        "Nightshade",
+                        "Falcon"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who out of these actresses is the youngest?",
+                    "options": [
+                        "Bonnie Wright",
+                        "Ariel Winter",
+                        "Kiernan Shipka",
+                        "Emma Watson"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "By which name is Ramon Estevez better known as?",
+                    "options": [
+                        "Martin Sheen",
+                        "Emilio Estevez",
+                        "Charlie Sheen",
+                        "Ramon Sheen"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What are the three starter Pokemon available in Pokemon Black and White?",
+                    "options": [
+                        "Chespin, Tepig, Froakie",
+                        "Snivy, Fennekin, Froakie",
+                        "Chespin, Fennekin, Oshawott",
+                        "Snivy, Tepig, Oshawott"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which country, not including Japan, has the most people of Japanese descent?",
+                    "options": [
+                        "Brazil",
+                        "United States of America",
+                        "China",
+                        "South Korea"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The Canadian $1 coin is colloquially known as a what?",
+                    "options": [
+                        "Foolie",
+                        "Loonie",
+                        "Moodie",
+                        "Boolie"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "What animal did Queen Pasipahe sleep with before she gave birth to the Minotaur in Greek Mythology?",
+                    "options": [
+                        "Horse",
+                        "Bull",
+                        "Pig",
+                        "Ox"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "A minotaur is half human half what?",
+                    "options": [
+                        "Cow",
+                        "Horse",
+                        "Eagle",
+                        "Bull"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following is not one of the Greek Fates?",
+                    "options": [
+                        "Atropos",
+                        "Lachesis",
+                        "Clotho",
+                        "Narcissus"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

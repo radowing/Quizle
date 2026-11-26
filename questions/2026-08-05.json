@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-05",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Who is regarded as the best Romanian footballer of all time?",
+                    "options": [
+                        "Gheorghe Popescu",
+                        "Gheorghe Hagi",
+                        "Nicolae Dobrin",
+                        "Cristian Chivu"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What year did the New Orleans Saints win the Super Bowl?",
+                    "options": [
+                        "2008",
+                        "2009",
+                        "2010",
+                        "2011"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "When was the first official international game played?",
+                    "options": [
+                        "1863",
+                        "1865",
+                        "1872",
+                        "1880"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In \"Overwatch\", what is the name of Mercy's \"ultimate ability\"?",
+                    "options": [
+                        "Earthshatter",
+                        "Molten Core",
+                        "Rocket Barrage",
+                        "Valkyrie"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the protagonist's title given by the demons in DOOM (2016)?",
+                    "options": [
+                        "Doom Slayer",
+                        "Doom Reaper",
+                        "Doom Guy",
+                        "Doom Marine"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who is the creator of Touhou project?",
+                    "options": [
+                        "Zun",
+                        "Tasofro",
+                        "Twilight Frontier",
+                        "Jun"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Who was the guitarist in the band \"The Doors\"?",
+                    "options": [
+                        "Jimi Hendrix",
+                        "Robby Krieger",
+                        "John Densmore",
+                        "Eric Clapton"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which musical group won the Brit Awards in 1985, with George Michael as a member?",
+                    "options": [
+                        "Frankie Goes to Hollywood",
+                        "U2",
+                        "Culture Club",
+                        "Wham!"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of the 2016 studio album by the French electronic music duo Justice?",
+                    "options": [
+                        "Woman",
+                        "Pleasure",
+                        "Randy",
+                        "Safe and Sound"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

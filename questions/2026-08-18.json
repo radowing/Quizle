@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-18",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "What were Marcel Duchamp's readymades?",
+                    "options": [
+                        "a series focused on color and light as opposed to line and shape",
+                        "utilitarian objects elevated to the status of art",
+                        "a group of identical steel boxes jutting from the wall ",
+                        "paintings with a barely visible outlined square"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of these are the name of a famous marker brand?",
+                    "options": [
+                        "Marx",
+                        "Cofix",
+                        "Dopix",
+                        "Copic"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is a fundamental element of the Gothic style of architecture?",
+                    "options": [
+                        "internal frescoes",
+                        "pointed arch",
+                        "façades surmounted by a pediment ",
+                        "coffered ceilings"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Who is the main character of \"Metal Gear Solid 3\"?",
+                    "options": [
+                        "Liquid Snake",
+                        "Naked Snake",
+                        "Solid Snake",
+                        "Venom Snake"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In WarioWare: Smooth Moves, which one of these is NOT a Form?",
+                    "options": [
+                        "The Mohawk",
+                        "The Elephant",
+                        "The Hotshot",
+                        "The Discard"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the full name of the protagonist from the SNES game Clock Tower?",
+                    "options": [
+                        "Jennifer Maxwell",
+                        "Jennifer Barrows",
+                        "Jennifer Simpson",
+                        "Jennifer Cartwright"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "This Greek goddess's name was chosen for the dwarf planet responsible for discord on Pluto's classification amongst astronomers.",
+                    "options": [
+                        "Charon",
+                        "Dysnomia",
+                        "Ceres",
+                        "Eris"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Hel was the daughter of which Norse Mythological figure?",
+                    "options": [
+                        "Balder",
+                        "Thor",
+                        "Odin",
+                        "Loki"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of the Greek god of peaceful deaths?",
+                    "options": [
+                        "Hades",
+                        "Tartarus",
+                        "Thanatos",
+                        "Moros"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

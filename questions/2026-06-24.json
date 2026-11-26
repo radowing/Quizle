@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-24",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Which \"Call Of Duty: Zombies\" map introduced the \"Staffs Of The Ancients\"?",
+                    "options": [
+                        "Shangri-La",
+                        "Origins",
+                        "Revelations",
+                        "Nuketown"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which Touhou character is a Hell Raven?",
+                    "options": [
+                        "Flandre Scarlet",
+                        "Utsuho Reiuji",
+                        "Marisa Kirisame",
+                        "Aya Shameimaru"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who is the creator of the free, open-source rhythm game 'osu!'?",
+                    "options": [
+                        "Eric 'ConcernedApe' Barone",
+                        "Dean 'Peppy' Herbert",
+                        "Daisuke 'Pixel' Amaya",
+                        "Toby 'FwugRadiation' Fox"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What mountain range lines the border between Spain and France?",
+                    "options": [
+                        "Alps",
+                        "Pyrenees",
+                        "Carpathians",
+                        "Urals"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What colour is the circle on the Japanese flag?",
+                    "options": [
+                        "Red",
+                        "Black",
+                        "White",
+                        "Yellow"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which ocean borders the west coast of the United States?",
+                    "options": [
+                        "Indian",
+                        "Atlantic",
+                        "Pacific",
+                        "Arctic"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "From which country did the song \"Gangnam Style\" originate from?",
+                    "options": [
+                        "China",
+                        "South Korea",
+                        "North Korea",
+                        "Japan"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which Canadian reggae musician had a 1993 hit with the song 'Informer'?",
+                    "options": [
+                        "Snow",
+                        "Rain",
+                        "Hail",
+                        "Sleet"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which country does the band Rammstein hail from?",
+                    "options": [
+                        "Germany",
+                        "Belgium",
+                        "Austria",
+                        "Armenia"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

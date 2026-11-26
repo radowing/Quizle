@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-29",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "In web design, what does CSS stand for?",
+                    "options": [
+                        "Computer Style Sheet",
+                        "Counter Strike: Source",
+                        "Cascading Style Sheet",
+                        "Corrective Style Sheet"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "On a standard American QWERTY keyboard, what symbol will you enter if you hold the shift key and press 1?",
+                    "options": [
+                        "Exclamation Mark",
+                        "Asterisk",
+                        "Percent Sign",
+                        "Dollar Sign"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": ".at is the top-level domain for what country?",
+                    "options": [
+                        "Austria",
+                        "Argentina",
+                        "Australia",
+                        "Angola"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which of the following movies was not based on a novel by Stephen King? ",
+                    "options": [
+                        "Carrie",
+                        "Misery",
+                        "The Thing",
+                        "The Green Mile"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the Super Mario Bros. Movie (2023), who plays Toad?",
+                    "options": [
+                        "Jack Black",
+                        "Charlie Day",
+                        "Seth Rogan",
+                        "Keegan-Michael Key"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who plays the character of Po in the Kung Fu Panda movies?",
+                    "options": [
+                        "Jim Petersson",
+                        "Mirana Jonnes",
+                        "Jack Black",
+                        "McConahey Ramses"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who sculpted the statue of David?",
+                    "options": [
+                        "Donatello",
+                        "Gian Lorenzo Bernini",
+                        "Michelangelo",
+                        "Auguste Rodin"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the Japanese art of folding paper into decorative shapes and figures?",
+                    "options": [
+                        "Sumi-e",
+                        "Ukiyo-e",
+                        "Haiku",
+                        "Origami"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who designed the Chupa Chups logo?",
+                    "options": [
+                        "Salvador Dali",
+                        "Pablo Picasso",
+                        "Andy Warhol",
+                        "Vincent van Gogh"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

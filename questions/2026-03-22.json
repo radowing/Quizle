@@ -1,0 +1,113 @@
+{
+    "date": "2026-03-22",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the capital of Australia?",
+                    "options": [
+                        "Sydney",
+                        "Melbourne",
+                        "Canberra",
+                        "Brisbane"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which country has the most natural lakes?",
+                    "options": [
+                        "Russia",
+                        "United States",
+                        "Canada",
+                        "Finland"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The Amazon River flows primarily through which country?",
+                    "options": [
+                        "Peru",
+                        "Colombia",
+                        "Venezuela",
+                        "Brazil"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the chemical symbol for gold?",
+                    "options": [
+                        "Gd",
+                        "Go",
+                        "Au",
+                        "Ag"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many bones are in the adult human body?",
+                    "options": [
+                        "196",
+                        "206",
+                        "216",
+                        "226"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What planet is known as the Red Planet?",
+                    "options": [
+                        "Venus",
+                        "Jupiter",
+                        "Saturn",
+                        "Mars"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Who directed 'Inception' (2010)?",
+                    "options": [
+                        "Steven Spielberg",
+                        "Christopher Nolan",
+                        "James Cameron",
+                        "Ridley Scott"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which film won the first ever Academy Award for Best Picture?",
+                    "options": [
+                        "Wings",
+                        "Sunrise",
+                        "The Jazz Singer",
+                        "7th Heaven"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In 'The Lion King', what is Simba's father's name?",
+                    "options": [
+                        "Rafiki",
+                        "Scar",
+                        "Mufasa",
+                        "Zazu"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

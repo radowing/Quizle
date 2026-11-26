@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-31",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "The eccentric natural philosopher Tycho Brahe kept what as a pet?",
+                    "options": [
+                        "Goat",
+                        "Dog",
+                        "Moose",
+                        "Bear"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was James Coburn's last film role before his death?",
+                    "options": [
+                        "Snow Dogs",
+                        "Monsters Inc",
+                        "American Gun",
+                        "Texas Rangers"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Billy Herrington is from which US state?",
+                    "options": [
+                        "New York",
+                        "California",
+                        "Arizona",
+                        "Georgia"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who painted the Mona Lisa?",
+                    "options": [
+                        "Leonardo da Vinci ",
+                        "Michelangelo",
+                        " Vincent van Gogh",
+                        "Pablo Picasso"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which artist is famous for cutting off his ear?",
+                    "options": [
+                        "Salvador Dali",
+                        "Michelangelo",
+                        "Vincent van Gogh",
+                        "Rembrandt"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which artist painted “The Treachery of Images,” a painting of a pipe with the description \"this is not a pipe\"?",
+                    "options": [
+                        "Munch ",
+                        "Modigliani",
+                        "Magritte",
+                        "Matisse"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the fastest  land animal?",
+                    "options": [
+                        "Lion",
+                        "Thomson’s Gazelle",
+                        "Cheetah",
+                        "Pronghorn Antelope"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was the name of the Ethiopian Wolf before they knew it was related to wolves?",
+                    "options": [
+                        "Canis Simiensis",
+                        "Ethiopian Coyote",
+                        "Simien Jackel",
+                        "Amharic Fox"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What are rhino's horn made of?",
+                    "options": [
+                        "Bone",
+                        "Keratin",
+                        "Ivory",
+                        "Skin"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-20",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the largest ocean on Earth?",
+                    "options": [
+                        "Atlantic Ocean",
+                        "Indian Ocean",
+                        "Pacific Ocean",
+                        "Arctic Ocean"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which famous ancient library was located in Egypt?",
+                    "options": [
+                        "Library of Alexandria",
+                        "Library of Pergamum",
+                        "Library of Celsus",
+                        "Library of Ashurbanipal"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who is credited with inventing the printing press with movable type?",
+                    "options": [
+                        "Johannes Gutenberg",
+                        "William Caxton",
+                        "Aldus Manutius",
+                        "Johann Fust"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Nature & Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the primary diet of a panda?",
+                    "options": [
+                        "Fish",
+                        "Bamboo",
+                        "Insects",
+                        "Small mammals"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which bird is known for its ability to mimic human speech?",
+                    "options": [
+                        "Owl",
+                        "Eagle",
+                        "Parrot",
+                        "Hummingbird"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the term for the process by which plants convert light energy into chemical energy?",
+                    "options": [
+                        "Respiration",
+                        "Transpiration",
+                        "Photosynthesis",
+                        "Fermentation"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does 'USB' stand for?",
+                    "options": [
+                        "Universal Serial Bus",
+                        "United Standard Board",
+                        "Ultimate System Base",
+                        "Universal System Bypass"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which company developed the Android mobile operating system?",
+                    "options": [
+                        "Apple",
+                        "Microsoft",
+                        "Google",
+                        "Samsung"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the first artificial satellite launched into Earth orbit?",
+                    "options": [
+                        "Explorer 1",
+                        "Sputnik 1",
+                        "Vanguard 1",
+                        "Luna 1"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

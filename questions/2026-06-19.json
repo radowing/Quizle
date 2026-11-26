@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-19",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Which is the most abundant element in the universe?",
+                    "options": [
+                        "Helium",
+                        "Oxygen",
+                        "Lithium",
+                        "Hydrogen"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Approximately what percentage of Earth's atmosphere is Oxygen?",
+                    "options": [
+                        "21%",
+                        "7%",
+                        "78%",
+                        "54%"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Gannymede is the largest moon of which planet?",
+                    "options": [
+                        "Mars",
+                        "Uranus",
+                        "Jupiter",
+                        "Neptune"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which of these paintings did Johannes Vermeer not paint?",
+                    "options": [
+                        "The Milkmaid",
+                        "The Lacemaker",
+                        "Girl with a Pearl Earring",
+                        "Bacchus"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who painted \"The Scream\"?",
+                    "options": [
+                        "Vincent Van Gogh",
+                        "Picasso",
+                        "Henri Matisse",
+                        "Edvard Munch"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which artist painted “The Treachery of Images,” a painting of a pipe with the description \"this is not a pipe\"?",
+                    "options": [
+                        "Magritte",
+                        "Matisse",
+                        "Munch ",
+                        "Modigliani"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Who has played the most tournaments in the German national soccer team?",
+                    "options": [
+                        "Lothar Matthäus",
+                        "Philipp Lahm",
+                        "Oliver Kahn",
+                        "Miroslav Klose"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which professional wrestler fell from the rafters to his death during a live Pay-Per-View event in 1999?",
+                    "options": [
+                        "Lex Luger",
+                        "Al Snow",
+                        "Chris Benoit",
+                        "Owen Hart"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In 2016, who won the Formula 1 World Constructor's Championship for the third time in a row?",
+                    "options": [
+                        "McLaren Honda",
+                        "Mercedes-AMG Petronas",
+                        "Scuderia Ferrari",
+                        "Red Bull Racing Renault"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

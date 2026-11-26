@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-03",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who painted \"The Starry Night\"?",
+                    "options": [
+                        "Edvard Munch",
+                        "Vincent van Gogh",
+                        "Claude Monet",
+                        "Pablo Picasso"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who painted the biblical fresco The Creation of Adam?",
+                    "options": [
+                        "Michelangelo",
+                        "Rembrandt",
+                        "Caravaggio",
+                        "Leonardo da Vinci"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these paintings did Johannes Vermeer not paint?",
+                    "options": [
+                        "The Milkmaid",
+                        "The Lacemaker",
+                        "Girl with a Pearl Earring",
+                        "Bacchus"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which 80s band is fronted by singer/guitarist Robert Smith?",
+                    "options": [
+                        "New Order",
+                        "Echo & the Bunnymen",
+                        "The Smiths",
+                        "The Cure"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which singer was featured in Swedish producer Avicii's song \"Wake Me Up\"?",
+                    "options": [
+                        "CeeLo Green",
+                        "Pharrell Williams",
+                        "John Legend",
+                        "Aloe Blacc"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What Led Zeppelin album contains \"Stairway to Heaven\"?",
+                    "options": [
+                        "Physical Graffiti",
+                        "Led Zeppelin III",
+                        "Houses of the Holy",
+                        "Led Zeppelin IV"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "What is the name of the inspector in the series \"On the Buses\"?",
+                    "options": [
+                        "Blakey",
+                        "Naily",
+                        "Harper",
+                        "Gally"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Out of the 3 Tots in Tots TV, who speaks French in the UK Version and Spanish in the US Version?",
+                    "options": [
+                        "None of the Above",
+                        "Tilly",
+                        "Tom",
+                        "Tiny"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In Naruto: Shippuden, which of the following elements is a \"Kekkei Tōta?\"",
+                    "options": [
+                        "Ice Style",
+                        "Particle Style",
+                        "Shadow Style",
+                        "Any Doujutsu"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-05",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which ancient civilization constructed the Great Pyramid of Giza?",
+                    "options": [
+                        "Roman",
+                        "Egyptian",
+                        "Greek",
+                        "Mesopotamian"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who was the last Empress of China, known for her powerful influence during the late Qing Dynasty?",
+                    "options": [
+                        "Empress Wu Zetian",
+                        "Empress Dowager Cixi",
+                        "Empress Xiaocigao",
+                        "Empress Longyu"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The 'War of Jenkins' Ear' was a conflict primarily between which two European powers in the 18th century?",
+                    "options": [
+                        "France and Spain",
+                        "Britain and France",
+                        "Spain and Portugal",
+                        "Britain and Spain"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "In which sport would you perform a 'slam dunk'?",
+                    "options": [
+                        "Tennis",
+                        "Basketball",
+                        "Volleyball",
+                        "Handball"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which country hosted the first modern Olympic Games in 1896?",
+                    "options": [
+                        "France",
+                        "United States",
+                        "Greece",
+                        "United Kingdom"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many squares are on a standard chessboard?",
+                    "options": [
+                        "32",
+                        "64",
+                        "100",
+                        "81"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Food & Drinks",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "Which popular Italian dish consists of a thin, round base topped with tomato sauce, cheese, and other ingredients?",
+                    "options": [
+                        "Pasta",
+                        "Risotto",
+                        "Pizza",
+                        "Lasagna"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the primary ingredient in guacamole?",
+                    "options": [
+                        "Tomato",
+                        "Onion",
+                        "Avocado",
+                        "Lime"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which type of tea is traditionally oxidized for a short period, falling between green and black tea in terms of oxidation?",
+                    "options": [
+                        "White Tea",
+                        "Oolong Tea",
+                        "Herbal Tea",
+                        "Pu-erh Tea"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-16",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "What game was used to advertise Steam?",
+                    "options": [
+                        "Counter-Strike 1.6",
+                        "Team Fortress",
+                        "Half-Life",
+                        "Half-Life 2"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "How many different notes is the tune, \"Song of Healing\", comprised of in \"The Legend of Zelda: Majora's Mask\"?",
+                    "options": [
+                        "4",
+                        "3",
+                        "1",
+                        "6"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In Team Fortress 2, which class wields a shotgun?",
+                    "options": [
+                        "Soldier",
+                        "Heavy",
+                        "Engineer",
+                        "Everyone Listed"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which team won 2014 FIFA World Cup in Brazil?",
+                    "options": [
+                        "Argentina",
+                        "Netherlands",
+                        "Germany",
+                        "Brazil"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who won the 2011 Stanley Cup?",
+                    "options": [
+                        "Boston Bruins",
+                        "Toronto Maple Leafs",
+                        "Montreal Canadiens",
+                        "New York Rangers"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What year was hockey legend Wayne Gretzky born?",
+                    "options": [
+                        "1959",
+                        "1965",
+                        "1963",
+                        "1961"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Who was the 1st President of Mexico?",
+                    "options": [
+                        "Vicente Guerrero",
+                        "Miguel Hidalgo Y Costilla",
+                        "Guadalupe Victoria",
+                        "Benito Juárez"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How tall is the Burj Khalifa?",
+                    "options": [
+                        "2,546 ft",
+                        "2,717 ft",
+                        "2,722 ft",
+                        "3,024 ft"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of these words means \"idle spectator\"?",
+                    "options": [
+                        "Gossypiboma",
+                        "Meupareunia",
+                        "Jentacular",
+                        "Gongoozler"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

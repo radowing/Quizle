@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-28",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "The Los Angeles Dodgers were originally from what U.S. city?",
+                    "options": [
+                        "Las Vegas",
+                        "Seattle",
+                        "Brooklyn",
+                        "Boston"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of the following sports is not part of the triathlon?",
+                    "options": [
+                        "Swimming",
+                        "Running",
+                        "Horse-Riding",
+                        "Cycling"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who was the first footballer to score 200 goals in the English Premier League?",
+                    "options": [
+                        "Wayne Rooney",
+                        "Alan Shearer",
+                        "Robbie Fowler",
+                        "Thierry Henry"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Which of the following is true when alligators are behaving territorially?",
+                    "options": [
+                        "Open their jaws while making a clicking noise",
+                        "They run full force at the threat",
+                        "They bellow while showing their tail and neck",
+                        "Slap their tails on the ground"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which dog breed is named after a region in Croatia",
+                    "options": [
+                        "Dalmatian",
+                        "Chihuahua ",
+                        "Pomeranian",
+                        "Pekingnese"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the name of the family that the domestic cat is a member of?",
+                    "options": [
+                        "Cat",
+                        "Felinae",
+                        "Felis",
+                        "Felidae"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Which of the following presidents is not on Mount Rushmore?",
+                    "options": [
+                        "Abraham Lincoln",
+                        "Thomas Jefferson",
+                        "John F. Kennedy",
+                        "Theodore Roosevelt"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which famed architect, who died in 2019 aged 102, designed the glass pyramid at the Louvre museum in Paris?",
+                    "options": [
+                        "Wang Shu",
+                        "Frank Gehry",
+                        "Pascale Guédot",
+                        "I. M. Pei"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which is the most popular spoken language in the Southern Hemisphere?",
+                    "options": [
+                        "French",
+                        "English ",
+                        "Portuguese",
+                        "Spanish"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

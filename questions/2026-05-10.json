@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-10",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which Roman emperor made Christianity the state religion of the Roman Empire?",
+                    "options": [
+                        "Augustus",
+                        "Nero",
+                        "Constantine the Great",
+                        "Diocletian"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The Magna Carta, a foundational document in constitutional law, was signed in which year?",
+                    "options": [
+                        "1066",
+                        "1215",
+                        "1492",
+                        "1776"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who was the first female pharaoh of ancient Egypt to rule in her own right, not merely as a regent?",
+                    "options": [
+                        "Cleopatra VII",
+                        "Nefertiti",
+                        "Hatshepsut",
+                        "Twosret"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "In Norse mythology, who is the god of thunder, associated with lightning, storms, and strength?",
+                    "options": [
+                        "Odin",
+                        "Loki",
+                        "Thor",
+                        "Freyr"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which creature from Greek mythology was a giant, multi-headed serpent or dragon, often associated with water?",
+                    "options": [
+                        "Minotaur",
+                        "Cerberus",
+                        "Hydra",
+                        "Chimera"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Japanese mythology, what is the name of the sun goddess, considered the most important deity of the Shinto religion?",
+                    "options": [
+                        "Tsukuyomi",
+                        "Susanoo",
+                        "Amaterasu",
+                        "Inari"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which classical composer is known for his nine symphonies, including the famous 'Ode to Joy'?",
+                    "options": [
+                        "Wolfgang Amadeus Mozart",
+                        "Johann Sebastian Bach",
+                        "Ludwig van Beethoven",
+                        "Joseph Haydn"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which American singer-songwriter is often referred to as 'The Boss'?",
+                    "options": [
+                        "Bob Dylan",
+                        "Bruce Springsteen",
+                        "Tom Petty",
+                        "Billy Joel"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What musical term describes a piece for a solo vocalist with orchestral accompaniment, typically found in opera or oratorio?",
+                    "options": [
+                        "Sonata",
+                        "Fugue",
+                        "Aria",
+                        "Concerto"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

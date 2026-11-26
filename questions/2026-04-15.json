@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-15",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "In 'Sherlock' (BBC), who plays the title role?",
+                    "options": [
+                        "Benedict Cumberbatch",
+                        "Tom Hiddleston",
+                        "Eddie Redmayne",
+                        "Andrew Scott"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which show is set in the fictional Westeros?",
+                    "options": [
+                        "The Witcher",
+                        "House of the Dragon",
+                        "Game of Thrones",
+                        "Both B and C"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is Walter White's occupation before becoming a drug lord?",
+                    "options": [
+                        "Engineer",
+                        "Chemistry Teacher",
+                        "Pharmacist",
+                        "Doctor"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Nature & Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Which gas do plants absorb from the atmosphere?",
+                    "options": [
+                        "Oxygen",
+                        "Nitrogen",
+                        "Carbon Dioxide",
+                        "Hydrogen"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the largest species of penguin?",
+                    "options": [
+                        "Adelie",
+                        "King",
+                        "Emperor",
+                        "Gentoo"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many chambers does a human heart have?",
+                    "options": [
+                        "2",
+                        "3",
+                        "4",
+                        "5"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which country has the most pyramids?",
+                    "options": [
+                        "Egypt",
+                        "Mexico",
+                        "Peru",
+                        "Sudan"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the capital of South Korea?",
+                    "options": [
+                        "Busan",
+                        "Incheon",
+                        "Seoul",
+                        "Daegu"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Lake Titicaca sits on the border of which two countries?",
+                    "options": [
+                        "Chile and Bolivia",
+                        "Bolivia and Peru",
+                        "Peru and Ecuador",
+                        "Ecuador and Colombia"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-02",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which famous 90's rap album is commonly referred to as \"The Bible of Hip Hop\"?",
+                    "options": [
+                        "Enter The Wu-Tang (36 Chambers)",
+                        "The Low End Theory",
+                        "Illmatic",
+                        "The Chronic"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Pink Floyd made this song for their previous lead singer Syd Barrett.",
+                    "options": [
+                        "Shine On You Crazy Diamond",
+                        "Have A Cigar",
+                        "Wish You Were Here",
+                        "Welcome to the Machine"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which British band did Keith Moon play in until his death in 1978?",
+                    "options": [
+                        "The Who",
+                        "The Small Faces",
+                        "The Kinks",
+                        "The Yardbirds"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "When was the programming language \"C#\" released?",
+                    "options": [
+                        "1998",
+                        "2001",
+                        "2000",
+                        "1999"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the programming language Java, which of these keywords would you put on a variable to make sure it doesn't get modified?",
+                    "options": [
+                        "Private",
+                        "Final",
+                        "Static",
+                        "Public"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the main CPU is the Sega Mega Drive / Sega Genesis?",
+                    "options": [
+                        "Yamaha YM2612",
+                        "Intel 8088",
+                        "Zilog Z80",
+                        "Motorola 68000"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Paul McCartney has always used his middle name. What is his real first name? ",
+                    "options": [
+                        "Jack",
+                        "Justin",
+                        "James",
+                        "John"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which radio personality calls himself \"The King of All Media\"?",
+                    "options": [
+                        "Pete Tong",
+                        "Rush Limbaugh",
+                        "Ryan Seacrest",
+                        "Howard Stern"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "By what name is Carlos Estevez better known? ",
+                    "options": [
+                        "Charlie Sheen",
+                        "Bruno Mars",
+                        "Joaquin Phoenix",
+                        "Ricky Martin"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

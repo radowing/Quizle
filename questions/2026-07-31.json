@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-31",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Which of the following buildings is example of a structure primarily built in the Art Deco architectural style?",
+                    "options": [
+                        "Niagara Mohawk Building",
+                        "Westendstrasse 1",
+                        "Taipei 101",
+                        "One Detroit Center"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What did the Spanish autonomous community of Catalonia ban in 2010, that took effect in 2012?",
+                    "options": [
+                        "Flamenco",
+                        "Mariachi",
+                        "Bullfighting",
+                        "Fiestas"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The lesser-known continuation of the saying \"Curiosity killed the cat...\" is:",
+                    "options": [
+                        "\"...which taught it not to do that.\"",
+                        "\"...but satisfaction brought it back.\"",
+                        "\"...but death by the truth is better than ignorance.\"",
+                        "\"...and the silent mouse remained thereat.\""
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "According to the International System of Units, how many bytes are in a kilobyte of RAM?",
+                    "options": [
+                        "1024",
+                        "512",
+                        "1000",
+                        "500"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "All of the following programs are classified as raster graphics editors EXCEPT:",
+                    "options": [
+                        "Adobe Photoshop",
+                        "GIMP",
+                        "Inkscape",
+                        "Paint.NET"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was the name of the image that features as the default background wallpaper for Windows XP?",
+                    "options": [
+                        "Red moon desert",
+                        "Azul",
+                        "Tulips",
+                        "Bliss"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the elemental symbol for mercury?",
+                    "options": [
+                        "Mc",
+                        "Hg",
+                        "Hy",
+                        "Me"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In Psychology, which need appears highest in the \"Maslow's hierarchy of needs\" pyramid?",
+                    "options": [
+                        "Esteem",
+                        "Physiological",
+                        "Love",
+                        "Safety"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the hottest planet in the solar system",
+                    "options": [
+                        "Jupiter",
+                        "Venus",
+                        "Mercury ",
+                        "Mars"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

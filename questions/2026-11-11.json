@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-11",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What country has had prime ministers named Eden, Major, Peel, Law, Brown and Heath?",
+                    "options": [
+                        "New Zealand",
+                        "Australia",
+                        "Canada",
+                        "United Kingdom"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Coleslaw originated from which European country?",
+                    "options": [
+                        "United Kingdom",
+                        "Denmark",
+                        "The Netherlands",
+                        "Germany"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many letters are there in the English alphabet?",
+                    "options": [
+                        "26",
+                        "24",
+                        "28",
+                        "23"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "What mytological creatures have women's faces and vultures' bodies?",
+                    "options": [
+                        "Mermaids",
+                        "Nymph",
+                        "Lilith",
+                        "Harpies"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What weakpoint of Achilles was expoited by the Trojan prince, Paris?",
+                    "options": [
+                        "Back",
+                        "Neck",
+                        "Heel",
+                        "Calf"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "This Greek goddess's name was chosen for the dwarf planet responsible for discord on Pluto's classification amongst astronomers.",
+                    "options": [
+                        "Ceres",
+                        "Eris",
+                        "Charon",
+                        "Dysnomia"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "On which day did construction start on \"The Pentagon\", the headquarters for the United States Department of Defense?",
+                    "options": [
+                        "June 15, 1947",
+                        "September 11, 1941",
+                        "January 15, 1943",
+                        "September 2, 1962"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What date was the first flight of the P-40 Warhawk?",
+                    "options": [
+                        "January 12 1940",
+                        "October 14 1938",
+                        "August 21 1939",
+                        "June 1 1939"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In which country was the Statue of Liberty built and exported to the United States of America?",
+                    "options": [
+                        "Spain",
+                        "Germany",
+                        "England",
+                        "France"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

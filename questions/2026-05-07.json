@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-07",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which distinctive architectural style, characterized by pointed arches, ribbed vaults, and flying buttresses, dominated European cathedrals from the 12th to the 16th centuries?",
+                    "options": [
+                        "Gothic",
+                        "Romanesque",
+                        "Baroque",
+                        "Renaissance"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which Japanese theatrical art form, known for its elaborate costumes, stylized movements, and male actors playing all roles, originated in the early 17th century?",
+                    "options": [
+                        "Noh",
+                        "Bunraku",
+                        "Kabuki",
+                        "Kyogen"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The literary movement known as Magical Realism, which blends realistic settings with fantastical elements, is most closely associated with authors from which continent?",
+                    "options": [
+                        "Europe",
+                        "Asia",
+                        "South America",
+                        "Africa"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "In ancient Greek mythology, who was the goddess of wisdom, warfare, and handicrafts, often depicted with an owl?",
+                    "options": [
+                        "Hera",
+                        "Artemis",
+                        "Athena",
+                        "Aphrodite"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which legendary creature from Egyptian mythology has the body of a lion and the head of a human, often guarding sacred sites?",
+                    "options": [
+                        "Griffin",
+                        "Chimera",
+                        "Sphinx",
+                        "Minotaur"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Hindu mythology, which deity is known as the Preserver of the universe, often depicted with four arms holding a conch, discus, mace, and lotus?",
+                    "options": [
+                        "Brahma",
+                        "Shiva",
+                        "Vishnu",
+                        "Indra"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the name of the process by which a star, after exhausting its nuclear fuel, collapses under its own gravity to form an extremely dense object?",
+                    "options": [
+                        "Fusion",
+                        "Fission",
+                        "Supernova",
+                        "Gravitational Collapse"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which element is the most abundant in Earth's atmosphere?",
+                    "options": [
+                        "Oxygen",
+                        "Nitrogen",
+                        "Carbon Dioxide",
+                        "Argon"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the term for the phenomenon where light bends as it passes from one medium to another, such as from air to water?",
+                    "options": [
+                        "Reflection",
+                        "Refraction",
+                        "Diffraction",
+                        "Absorption"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

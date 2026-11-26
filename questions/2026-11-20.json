@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-20",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Which British writer wrote for both Doctor Who and Sherlock?",
+                    "options": [
+                        "Russell T Davies",
+                        "Toby Whithouse",
+                        "Steven Moffatt",
+                        "Phil Ford"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was the name of Ross' pet monkey on \"Friends\"?",
+                    "options": [
+                        "Jojo",
+                        "Champ",
+                        "Marcel",
+                        "George"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was the name of the teenage witch played by Melisa Joan Hart who lives with her witch aunts Hilda and Zelda?",
+                    "options": [
+                        "Sabrina",
+                        "Dahlia",
+                        "Hermione",
+                        "Dorothy"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "What was Dorothy's surname in 'The Wizard Of Oz'?",
+                    "options": [
+                        "Day",
+                        "Perkins",
+                        "Parker",
+                        "Gale"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which actor plays the role of the main antagonist in the 2011 movie \"Tower Heist?\"",
+                    "options": [
+                        "Kevin Nealon",
+                        "Alec Baldwin",
+                        "Eddie Murphy",
+                        "Alan Alda"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which 1958 movie starred Kirk Douglas and Tony Curtis as half-brothers Einar and Eric?",
+                    "options": [
+                        "The Vikings ",
+                        "The Long Ships",
+                        "Prince Valiant",
+                        "Spartacus"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Who is the half-demon character in Divinity: Original Sin 2 who you talk to to transition between acts?",
+                    "options": [
+                        "Gawin",
+                        "Meister Siva",
+                        "Exter",
+                        "Malady"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which student in Yandere Simulator is known for asking irritating and stupid questions?",
+                    "options": [
+                        "Pipi Osu",
+                        "Oka Ruto",
+                        "Kokona Hruka",
+                        "Midori Gurin"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following is NOT a summon in the game \"South Park: The Stick of Truth\"?",
+                    "options": [
+                        "Mr. Hankey",
+                        "Mr. Slave",
+                        "Jesus",
+                        "Towelie"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

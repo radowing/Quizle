@@ -61,16 +61,16 @@ http://localhost:3000/?reset=1
 
 ## 🧠 Generating Questions
 
-Questions are persisted in `questions.json` and sourced from the [Open Trivia Database](https://opentdb.com).
+Questions are persisted as daily files under `questions/YYYY-MM-DD.json` and sourced from the [Open Trivia Database](https://opentdb.com).
 
 ### Automatic (GitHub Action)
-The workflow in `.github/workflows/generate-questions.yml` runs every **Monday at 06:00 UTC** and appends 7 new days of questions. It can also be triggered manually from the **Actions** tab on any branch via `workflow_dispatch`.
+The workflow in `.github/workflows/generate-questions.yml` runs every **Monday at 06:00 UTC** and generates 7 new daily files under `questions/`. It can also be triggered manually from the **Actions** tab on any branch via `workflow_dispatch`.
 
 ### Manual (local)
 No API key needed. Node.js 18+ required.
 ```bash
-node generate-opentdb.js           # generates 7 days (default)
-node generate-opentdb.js --days 14 # generates 14 days
+node scripts/generate-opentdb.js           # generates 7 days (default)
+node scripts/generate-opentdb.js --days 14 # generates 14 days
 ```
 The script fetches a session token from OpenTDB to prevent duplicate questions within the same run, requests only multiple-choice questions, and stores everything in the same format as the existing dataset.
 

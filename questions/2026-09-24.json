@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-24",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In the lore of the PAYDAY series, which criminal was arrested and then latered rescued by the PAYDAY gang?",
+                    "options": [
+                        "Dallas",
+                        "Wolf",
+                        "Hoxton",
+                        "Chains"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who is the main protagonist in the 'Ratchet and Clank' game series?",
+                    "options": [
+                        "Clank",
+                        "Captin Qwark",
+                        "Ratchet",
+                        "Dr Nefarious"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of Team Fortress 2's Heavy Weapons Guy's minigun?",
+                    "options": [
+                        "Sasha",
+                        "Betty",
+                        "Diana",
+                        "Anna"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "7-Eleven stores were temporarily converted into Kwik E-marts to promote the release of what movie?",
+                    "options": [
+                        "Spider-Man 3",
+                        "Ratatouille",
+                        "Shrek the Third",
+                        "The Simpsons Movie"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In the 1994 movie \"Speed\", what is the minimum speed the bus must go to prevent to bomb from exploding?",
+                    "options": [
+                        "70 mph",
+                        "40 mph",
+                        "60 mph",
+                        "50 mph"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What was another suggested name for, the 1985 film, Back to the Future?",
+                    "options": [
+                        "The Lucky Man",
+                        "Spaceman From Pluto",
+                        "Hill Valley Time Travelers",
+                        "The Time Travelers"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "What is the name of the wildman that Gilgamesh befriends and goes on adventures with?",
+                    "options": [
+                        "Enkidu",
+                        "Agga",
+                        "Inanna",
+                        "Ishtar"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The Nike apparel and footwear brand takes it's name from the Greek goddess of what?",
+                    "options": [
+                        "Courage",
+                        "Strength",
+                        "Victory",
+                        "Honor"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of these mythological creatures is said to be half-man and half-horse?",
+                    "options": [
+                        "Pegasus",
+                        "Centaur",
+                        "Minotaur",
+                        "Gorgon"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

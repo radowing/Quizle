@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-23",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Neptune's greek name was...",
+                    "options": [
+                        "Apollo",
+                        "Poseidon",
+                        "Ares",
+                        "Zeus"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The Norse god Odin has two pet crows named \"Huginn\" and \"Muninn\".  What do their names mean?",
+                    "options": [
+                        "War & Learning",
+                        "Power & Peace",
+                        "Thought & Memory",
+                        "Sleeping & Waking"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In African mythology, Anansi is a trickster and storyteller who takes the shape of which animal?",
+                    "options": [
+                        "Wild dog",
+                        "Monkey",
+                        "Spider",
+                        "Crocodile"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "What TV show featured older women named Blanche, Rose, Dorothy and Sophia?",
+                    "options": [
+                        "The Wonder Years",
+                        "Family Ties",
+                        "Cheers",
+                        "The Golden Girls"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In season one of the Netflix political drama \"House of Cards\", what government position does Frank Underwood hold?",
+                    "options": [
+                        "Attorney General",
+                        "Chief of Staff",
+                        "House Majority Whip",
+                        "President"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Star Trek: The Next Generation, what is the name of Data's cat?",
+                    "options": [
+                        "Spot",
+                        "Kitty",
+                        "Tom",
+                        "Mittens"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which country has three capital cities?",
+                    "options": [
+                        "China",
+                        "United Kingdom",
+                        "South Africa",
+                        "Somalia"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In what part of Wales will you find the village Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch?",
+                    "options": [
+                        "Wrexham",
+                        "Pembrokeshire",
+                        "Anglesey",
+                        "Bridgend"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many counties in the Republic of Ireland.",
+                    "options": [
+                        "32",
+                        "26",
+                        "28",
+                        "30"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-12",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "In what year did \"Bob Ross\" die?",
+                    "options": [
+                        "1997",
+                        "1995",
+                        "1989",
+                        "1986"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of these celebrities was not a member of the Jackson 5?",
+                    "options": [
+                        "Tito Jackson",
+                        "Jermaine Jackson",
+                        "Marlon Jackson",
+                        "Bo Jackson"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "How much weight did Chris Pratt lose for his role as Star-Lord in \"Guardians of the Galaxy\"?",
+                    "options": [
+                        "70 lbs",
+                        "30 lbs",
+                        "60 lbs",
+                        "50 lbs"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which Beatles album does NOT feature any of the band members on it's cover?",
+                    "options": [
+                        "Abbey Road",
+                        "The Beatles (White Album)",
+                        "Magical Mystery Tour",
+                        "Rubber Soul"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In what year was the smash hit song \"Scatman's World\" released?",
+                    "options": [
+                        "1995",
+                        "1996",
+                        "1994",
+                        "1993"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The 2016 song \"Starboy\" by Canadian singer The Weeknd features which prominent electronic artist?",
+                    "options": [
+                        "deadmau5",
+                        "DJ Shadow",
+                        "Disclosure",
+                        "Daft Punk"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which U.S. President was in office when the Gulf War began?",
+                    "options": [
+                        "George W. Bush ",
+                        "Richard Nixon",
+                        "George H. W. Bush",
+                        "Ronald Regan"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "King Henry VIII was the second monarch of which European royal house?",
+                    "options": [
+                        "Stuart",
+                        "Lancaster",
+                        "York",
+                        "Tudor"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "When did the Byzantine Empire collapse?",
+                    "options": [
+                        "1498",
+                        "1453",
+                        "1299",
+                        "1353"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

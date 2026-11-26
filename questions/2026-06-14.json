@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-14",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which football manager won more trophies than any other during his tenure at English football club Manchester United?",
+                    "options": [
+                        "Louis van Gaal",
+                        "David Moyes",
+                        "José Mourinho",
+                        "Sir Alex Ferguson"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which boxer was banned for taking a bite out of Evander Holyfield's ear in 1997?",
+                    "options": [
+                        "Lennox Lewis",
+                        "Mike Tyson",
+                        "Roy Jones Jr.",
+                        "Evander Holyfield"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the nickname of Northampton town's rugby union club?",
+                    "options": [
+                        "Harlequins",
+                        "Wasps",
+                        "Saracens",
+                        "Saints"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "When did the Battle of the Bulge end?",
+                    "options": [
+                        "December 7, 1941",
+                        "August 6, 1945",
+                        "December 16, 1944",
+                        "January 25, 1945"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In which year was Nelson Mandela released from prison",
+                    "options": [
+                        "1990",
+                        "1980",
+                        "1994",
+                        "1992"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What was Manfred von Richthofen's nickname?",
+                    "options": [
+                        "The Blue Serpent ",
+                        "The Germany Gunner",
+                        "The Red Baron",
+                        "The High Flying Ace"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Which animal was part of an Russian domestication experiment in 1959?",
+                    "options": [
+                        "Alligators",
+                        "Foxes",
+                        "Bears",
+                        "Pigeons"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the common term for bovine spongiform encephalopathy (BSE)?",
+                    "options": [
+                        "Weil's disease",
+                        "Mad Cow disease",
+                        "Foot-and-mouth disease",
+                        "Milk fever"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the scientific name for the \"Polar Bear\"?",
+                    "options": [
+                        "Ursus Spelaeus",
+                        "Ursus Arctos",
+                        "Polar Bear",
+                        "Ursus Maritimus"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

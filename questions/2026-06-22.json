@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-22",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "What year did Australia become a federation?",
+                    "options": [
+                        "1910",
+                        "1911",
+                        "1901",
+                        "1899"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is widely considered to be the oldest civilization known to mankind?",
+                    "options": [
+                        "Babylon",
+                        "Phoenicia",
+                        "Sumeria",
+                        "Assyria"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who was the first president of the United States?",
+                    "options": [
+                        "James Madison",
+                        "Thomas Jefferson",
+                        "James K. Polk",
+                        "George Washington"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "What is the name of the dog that played Toto in the 1939 film \"The Wizard of Oz\"?",
+                    "options": [
+                        "Teddy",
+                        "Terry",
+                        "Toto",
+                        "Tommy"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which actress danced the twist with John Travolta in 'Pulp Fiction'?",
+                    "options": [
+                        "Uma Thurman",
+                        "Kathy Griffin",
+                        "Pam Grier",
+                        "Bridget Fonda"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who was the director of \"Scott Pilgrim vs. the World (2010)\"?",
+                    "options": [
+                        "Phil Lord",
+                        "Edgar Wright",
+                        "Chris Miller",
+                        "Seth Rogan"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "How many teeth does an adult rabbit have?",
+                    "options": [
+                        "24",
+                        "30",
+                        "28",
+                        "26"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the family that the domestic cat is a member of?",
+                    "options": [
+                        "Felidae",
+                        "Cat",
+                        "Felinae",
+                        "Felis"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is Grumpy Cat's real name?",
+                    "options": [
+                        "Broccoli",
+                        "Minnie",
+                        "Sauce",
+                        "Tardar Sauce"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

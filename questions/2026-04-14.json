@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-14",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "What nationality was Frédéric Chopin?",
+                    "options": [
+                        "French",
+                        "German",
+                        "Polish",
+                        "Czech"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which singer is known as the 'Queen of Soul'?",
+                    "options": [
+                        "Tina Turner",
+                        "Diana Ross",
+                        "Aretha Franklin",
+                        "Whitney Houston"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many symphonies did Beethoven compose?",
+                    "options": [
+                        "7",
+                        "8",
+                        "9",
+                        "10"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the chemical symbol for silver?",
+                    "options": [
+                        "Si",
+                        "Ag",
+                        "Au",
+                        "Sn"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How many faces does a cube have?",
+                    "options": [
+                        "4",
+                        "5",
+                        "6",
+                        "8"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which planet is closest to the Sun?",
+                    "options": [
+                        "Venus",
+                        "Earth",
+                        "Mars",
+                        "Mercury"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Food & Drinks",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "What type of pasta is shaped like small rice grains?",
+                    "options": [
+                        "Orzo",
+                        "Farfalle",
+                        "Ditalini",
+                        "Conchiglie"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which country is the largest producer of wine?",
+                    "options": [
+                        "France",
+                        "Spain",
+                        "Italy",
+                        "United States"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the primary ingredient in the Japanese dish 'miso soup'?",
+                    "options": [
+                        "Soy sauce",
+                        "Dashi stock",
+                        "Fermented soybean paste",
+                        "Tofu"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

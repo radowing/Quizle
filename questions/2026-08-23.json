@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-23",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Which of these holidays is NOT usually celebrated in the month of December?",
+                    "options": [
+                        "Thanksgiving",
+                        "Hanukkah",
+                        "Christmas",
+                        "Kwanzaa"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What name represents the letter \"M\" in the NATO phonetic alphabet?",
+                    "options": [
+                        "Mike",
+                        "Matthew",
+                        "Mark",
+                        "Max"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which sign of the zodiac is represented by the Crab?",
+                    "options": [
+                        "Cancer",
+                        "Sagittarius",
+                        "Virgo",
+                        "Libra"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "What is a fundamental element of the Gothic style of architecture?",
+                    "options": [
+                        "coffered ceilings",
+                        "façades surmounted by a pediment ",
+                        "internal frescoes",
+                        "pointed arch"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which artist painted the late 15th century mural 'The Last Supper'?",
+                    "options": [
+                        "Luca Pacioli",
+                        "Piero della Francesca",
+                        "Leonardo da Vinci",
+                        "Paolo Uccello"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who sculpted the statue of David?",
+                    "options": [
+                        "Auguste Rodin",
+                        "Gian Lorenzo Bernini",
+                        "Donatello",
+                        "Michelangelo"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "For what reason would a spotted hyena \"laugh\"?",
+                    "options": [
+                        "Nervousness",
+                        "Exhaustion",
+                        "Excitement",
+                        "Aggression"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which class of animals are newts members of?",
+                    "options": [
+                        "Reptiles",
+                        "Fish",
+                        "Amphibian",
+                        "Mammals"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The dish Fugu, is made from what family of fish?",
+                    "options": [
+                        "Bass",
+                        "Pufferfish",
+                        "Salmon",
+                        "Mackerel"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

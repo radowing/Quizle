@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-20",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which WWII tank ace is credited with having destroyed the most tanks?",
+                    "options": [
+                        "Kurt Knispel",
+                        "Otto Carius",
+                        "Walter Kniep",
+                        "Michael Wittmann"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which German field marshal was known as the `Desert Fox`?",
+                    "options": [
+                        "Wolfram Freiherr von Richthofen",
+                        "Wilhelm List",
+                        "Ernst Busch",
+                        "Erwin Rommel"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In the War of the Pacific (1879 - 1883), Bolivia lost its access to the Pacific Ocean after being defeated by which South American country?",
+                    "options": [
+                        "Brazil",
+                        "Peru",
+                        "Argentina",
+                        "Chile"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "On the periodic table of elements, what is the symbol for Tin?",
+                    "options": [
+                        "Na",
+                        "Ni",
+                        "Sn",
+                        "Ti"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of the following bones is not in the leg?",
+                    "options": [
+                        "Radius",
+                        "Patella",
+                        "Tibia",
+                        "Fibula "
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these bones is hardest to break?",
+                    "options": [
+                        "Cranium",
+                        "Humerus",
+                        "Tibia",
+                        "Femur"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who painted the painting \"Nighthawks\"?",
+                    "options": [
+                        "Salvador Dali",
+                        "Edward Hopper",
+                        "Johannes Vermeer",
+                        "Vincent van Gogh"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which one of these paintings is not by Caspar David Friedrich?",
+                    "options": [
+                        "The Monk by the Sea",
+                        "Wanderer above the Sea of Fog",
+                        "The Black Sea",
+                        "The Sea of Ice"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the world's oldest known piece of fiction?",
+                    "options": [
+                        "Code of Hammurabi",
+                        "Epic of Gilgamesh",
+                        "Rosetta Stone",
+                        "Papyrus of Ani"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

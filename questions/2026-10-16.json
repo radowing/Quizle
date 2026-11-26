@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-16",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "What company develops the Rock Band series of rhythm games?",
+                    "options": [
+                        "Electronic Arts",
+                        "Harmonix",
+                        "Konami",
+                        "Activision"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In what year was \"Super Mario Sunshine\" released?",
+                    "options": [
+                        "2000",
+                        "2002",
+                        "2003",
+                        "2004"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Lanky, Funky, and Chunky are all characters featured in which series owned by Nintendo?",
+                    "options": [
+                        "Donkey Kong",
+                        "Zelda",
+                        "Kirby",
+                        "Mario"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which of these facilities was not present on the Titanic?",
+                    "options": [
+                        "Kennel",
+                        "Squash court",
+                        "Turkish bath",
+                        "Fainting room"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which infamous European traitor was known as \"the last person to enter Parliament with honest intentions\"?",
+                    "options": [
+                        "Guy Fawkes",
+                        "Francis Tresham",
+                        "Robert Catesby",
+                        "Everard Digby"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In what year did Texas secede from Mexico?",
+                    "options": [
+                        "1838",
+                        "1844",
+                        "1836",
+                        "1845"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "What is a fundamental element of the Gothic style of architecture?",
+                    "options": [
+                        "façades surmounted by a pediment ",
+                        "internal frescoes",
+                        "pointed arch",
+                        "coffered ceilings"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who painted the Mona Lisa?",
+                    "options": [
+                        "Vincent van Gogh",
+                        "Claude Monet",
+                        "Leonardo da Vinci",
+                        "Pablo Picasso"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who painted the painting \"Nighthawks\"?",
+                    "options": [
+                        "Edward Hopper",
+                        "Vincent van Gogh",
+                        "Salvador Dali",
+                        "Johannes Vermeer"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

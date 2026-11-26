@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-14",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Which of these people is NOT a part of the Internet comedy group Mega64?",
+                    "options": [
+                        "Derrick Acosta",
+                        "Rocco Botte",
+                        "Shawn Chatfield",
+                        "Jon Jafari"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Neil Hamburger is played by which comedian?",
+                    "options": [
+                        "Todd Glass",
+                        "Nathan Fielder",
+                        "Tim Heidecker",
+                        "Gregg Turkington"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which celebrity announced his presidency in 2015?",
+                    "options": [
+                        "Donald Trump",
+                        "Kanye West",
+                        "Miley Cyrus",
+                        "Leonardo DiCaprio"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "On which continent is the country of Angola located?",
+                    "options": [
+                        "Africa",
+                        "Asia",
+                        "Europe",
+                        "South America"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the capital of Ecuador?",
+                    "options": [
+                        "Quito",
+                        "Santiago",
+                        "Santa Fé",
+                        "Bogota"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What state is the largest state of the United States of America?",
+                    "options": [
+                        "Washington",
+                        "Alaska",
+                        "California",
+                        "Texas"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "What is another name for La Gioconda / La Joconde?",
+                    "options": [
+                        "Sunflowers",
+                        "The Mona Lisa",
+                        "The Starry Night",
+                        "The Girl with a Pearl Earring"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who painted the biblical fresco The Creation of Adam?",
+                    "options": [
+                        "Caravaggio",
+                        "Leonardo da Vinci",
+                        "Rembrandt",
+                        "Michelangelo"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who painted the Sistine Chapel?",
+                    "options": [
+                        "Leonardo da Vinci",
+                        "Pablo Picasso",
+                        "Raphael",
+                        "Michelangelo"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

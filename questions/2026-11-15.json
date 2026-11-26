@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-15",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which time signature is commonly known as “Cut Time?”",
+                    "options": [
+                        "2/2",
+                        "4/4",
+                        "3/4",
+                        "6/8"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What were Marcel Duchamp's readymades?",
+                    "options": [
+                        "utilitarian objects elevated to the status of art",
+                        "a series focused on color and light as opposed to line and shape",
+                        "a group of identical steel boxes jutting from the wall ",
+                        "paintings with a barely visible outlined square"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who painted the Mona Lisa?",
+                    "options": [
+                        "Leonardo da Vinci ",
+                        "Pablo Picasso",
+                        " Vincent van Gogh",
+                        "Michelangelo"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "In aeronautics, flaps and slats are used to control what on an aircraft?",
+                    "options": [
+                        "Drag",
+                        "Thrust",
+                        "Lift",
+                        "Weight "
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Chemistry, how many isomers does Butanol (C4H9OH) have?",
+                    "options": [
+                        "3",
+                        "4",
+                        "6",
+                        "5"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the thin, outermost layer of the Earth?",
+                    "options": [
+                        "Crust",
+                        "Outer Core",
+                        "Mantle",
+                        "Exosphere"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "What is the lowest amount of max health you can have in Team Fortress 2?",
+                    "options": [
+                        "100",
+                        "95",
+                        "70",
+                        "50"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What engine did the original \"Half-Life\" run on?",
+                    "options": [
+                        "GoldSrc",
+                        "Source",
+                        "Unreal",
+                        "Quake"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In vanilla Minecraft, you can make armor out of all BUT which of the following?",
+                    "options": [
+                        "Emeralds",
+                        "Iron",
+                        "Leather",
+                        "Diamonds"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

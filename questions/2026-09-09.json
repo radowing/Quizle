@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-09",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Which figure from Greek mythology traveled to the underworld to return his wife Eurydice to the land of the living?",
+                    "options": [
+                        "Orpheus",
+                        "Daedalus",
+                        "Hercules",
+                        "Perseus"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these mythological creatures is said to be half-man and half-horse?",
+                    "options": [
+                        "Centaur",
+                        "Minotaur",
+                        "Gorgon",
+                        "Pegasus"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who was the Roman god of fire?",
+                    "options": [
+                        "Mercury",
+                        "Jupiter",
+                        "Apollo",
+                        "Vulcan"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the fastest animal?",
+                    "options": [
+                        "Horsefly",
+                        "Peregrine Falcon",
+                        "Cheetah",
+                        "Golden Eagle"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Hippocampus is the Latin name for which marine creature?",
+                    "options": [
+                        "Octopus",
+                        "Whale",
+                        "Dolphin",
+                        "Seahorse"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the collective noun for bears?",
+                    "options": [
+                        "Sloth",
+                        "Tribe",
+                        "Drove",
+                        "Husk"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which of the following languages does NOT use the Latin alphabet?",
+                    "options": [
+                        "Turkish",
+                        "Swahili",
+                        "Georgian",
+                        "Vietnamese"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which country was NOT part of the Soviet Union?",
+                    "options": [
+                        "Belarus",
+                        "Romania",
+                        "Tajikistan",
+                        "Turkmenistan"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which one of these archipelagos are NOT a part of the United Kingdom?",
+                    "options": [
+                        "Isles of Scilly",
+                        "Shetland Islands ",
+                        "The Channel Islands ",
+                        "Orkney Islands"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

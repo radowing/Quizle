@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-24",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which of the following Soviet revolutionaries was exiled from the USSR and later assassinated in 1940 for criticizing Stalinism?",
+                    "options": [
+                        "Leon Trotsky",
+                        "Vladimir Lenin",
+                        "Lev Kamenev",
+                        "Mikhail Kalinin"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which building was set aflame on August 24th, 1812?",
+                    "options": [
+                        "Palace of the Nation",
+                        "Grand National Assembly Building",
+                        "The White House",
+                        "Parliament Building"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The collapse of the Soviet Union took place in which year?",
+                    "options": [
+                        "1891",
+                        "1991",
+                        "1992",
+                        "1990"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Which Final Fantasy game consisted of a female-only cast of party members?",
+                    "options": [
+                        "Final Fantasy V",
+                        "Final Fantasy XIII-2",
+                        "Final Fantasy X-2",
+                        "Final Fantasy IX"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many games are there in the \"Colony Wars\" series for the PlayStation?",
+                    "options": [
+                        "3",
+                        "5",
+                        "4",
+                        "2"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which stage was planned to be a part of \"Sonic the Hedgehog 2\", but was scrapped during development?",
+                    "options": [
+                        "Genocide City Zone",
+                        "Clockwork Zone",
+                        "Sky High Zone ",
+                        "Stardust Speedway Zone"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who painted \"The Starry Night\"?",
+                    "options": [
+                        "Vincent van Gogh",
+                        "Edvard Munch",
+                        "Pablo Picasso",
+                        "Claude Monet"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these are the name of a famous marker brand?",
+                    "options": [
+                        "Marx",
+                        "Cofix",
+                        "Copic",
+                        "Dopix"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who painted \"The Scream\"?",
+                    "options": [
+                        "Vincent Van Gogh",
+                        "Edvard Munch",
+                        "Picasso",
+                        "Henri Matisse"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

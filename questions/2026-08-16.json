@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-16",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Where was Kanye West born?",
+                    "options": [
+                        "Detroit, Michigan",
+                        "Los Angeles, California",
+                        "Chicago, Illinois",
+                        "Atlanta, Georgia"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Before voicing Pearl in Steven Universe, Deedee Magno Hall was part of which American band?",
+                    "options": [
+                        "The Pussycat Dolls",
+                        "The Weather Girls",
+                        "The Party",
+                        "The Cheetah Girls"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which actress married Michael Douglas in 2000?",
+                    "options": [
+                        "Ruth Jones",
+                        "Pam Ferris",
+                        "Catherine Zeta-Jones",
+                        "Sara Sugarman"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Which coding language was the #1 programming language in terms of usage on GitHub in 2015?",
+                    "options": [
+                        "Python",
+                        "C#",
+                        "JavaScript",
+                        "PHP"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many values can a single byte represent?",
+                    "options": [
+                        "8",
+                        "1",
+                        "1024",
+                        "256"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is largely considered the precursor to the USB format?",
+                    "options": [
+                        "SVGA",
+                        "FireWire",
+                        "PS/2",
+                        "PCIe"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "About how old is Earth?",
+                    "options": [
+                        "2.5 Billion Years",
+                        "5.5 Billion Years",
+                        "4.5 Billion Years",
+                        "3.5 Billion Years"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many chromosomes are in your body cells?",
+                    "options": [
+                        "22",
+                        "21",
+                        "24",
+                        "23"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Where did the dog breed \"Chihuahua\" originate?",
+                    "options": [
+                        "Mexico",
+                        "France",
+                        "Spain",
+                        "Russia"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

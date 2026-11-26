@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-17",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is on display in the Madame Tussaud's museum in London?",
+                    "options": [
+                        "Vintage cars",
+                        "Designer clothing",
+                        "Unreleased film reels",
+                        "Wax sculptures"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following is NOT one of Aesop's fables?",
+                    "options": [
+                        "The Fox and the Grapes",
+                        "The Fox and the Hound",
+                        "The Tortoise and the Hare",
+                        "The Frog and the Ox"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "A statue of Charles Darwin sits in what London museum?",
+                    "options": [
+                        "Tate",
+                        "Natural History Museum",
+                        "British Museum",
+                        "Science Museum"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which U.S. president took part in the Potsdam Conference, where the Allies reached a peace settlement with Germany?",
+                    "options": [
+                        "Harry S. Truman",
+                        "Dwight D. Eisenhower",
+                        "Franklin D. Roosevelt",
+                        "Herbert Hoover"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of the following African countries was most successful in resisting colonization?",
+                    "options": [
+                        "Namibia",
+                        "Côte d’Ivoire",
+                        "Ethiopia",
+                        "Congo"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In what year did the North American Video Game Crash occur?",
+                    "options": [
+                        "1993",
+                        "1970",
+                        "1983",
+                        "1982"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which of these actors have NOT played Spiderman in the movies?",
+                    "options": [
+                        "Michael Cera",
+                        "Tom Holland",
+                        "Andrew Garfield",
+                        "Tobey Maguire"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who in Pulp Fiction says \"No, they got the metric system there, they wouldn't know what the f*** a Quarter Pounder is.\"",
+                    "options": [
+                        "Jules Winnfield",
+                        "Jimmie Dimmick",
+                        "Vincent Vega",
+                        "Butch Coolidge"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who played the Cenobite called \"Pinhead\" in the original Hellraiser films?",
+                    "options": [
+                        "Doug Savant",
+                        "Doug Jones",
+                        "Doug Bradley",
+                        "Doug Benson"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

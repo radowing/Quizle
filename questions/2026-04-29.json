@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-29",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who painted the iconic post-impressionist work 'The Starry Night'?",
+                    "options": [
+                        "Vincent van Gogh",
+                        "Pablo Picasso",
+                        "Claude Monet",
+                        "Salvador Dalí"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which famous ancient Greek epic poem recounts the ten-year journey of the hero Odysseus back to his home on Ithaca after the Trojan War?",
+                    "options": [
+                        "The Aeneid",
+                        "The Odyssey",
+                        "The Iliad",
+                        "Oedipus Rex"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which early 20th-century Dutch art movement, co-founded by Piet Mondrian, advocated for pure abstraction through simplified geometric forms and primary colors?",
+                    "options": [
+                        "Surrealism",
+                        "Cubism",
+                        "De Stijl",
+                        "Art Nouveau"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "In Roman mythology, who is the goddess of love, beauty, pleasure, and procreation?",
+                    "options": [
+                        "Juno",
+                        "Minerva",
+                        "Ceres",
+                        "Venus"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which legendary Greek hero, famous for completing 'Twelve Labours', was the son of Zeus and Alcmene?",
+                    "options": [
+                        "Achilles",
+                        "Perseus",
+                        "Heracles",
+                        "Jason"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Norse mythology, what is the name of the immense, sacred ash tree that connects the nine worlds of the cosmos?",
+                    "options": [
+                        "Valhalla",
+                        "Bifrost",
+                        "Yggdrasil",
+                        "Asgard"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the fastest land animal?",
+                    "options": [
+                        "Lion",
+                        "Cheetah",
+                        "Gazelle",
+                        "Peregrine Falcon"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which Scottish bacteriologist and Nobel Prize laureate is credited with the discovery of penicillin in 1928?",
+                    "options": [
+                        "Louis Pasteur",
+                        "Marie Curie",
+                        "Alexander Fleming",
+                        "Robert Koch"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which landmark treaty, signed in 1648, is often considered the foundation of modern international law and the concept of state sovereignty?",
+                    "options": [
+                        "Treaty of Versailles",
+                        "Treaty of Westphalia",
+                        "Treaty of Tordesillas",
+                        "Treaty of Ghent"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

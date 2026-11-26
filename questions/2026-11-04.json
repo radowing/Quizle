@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-04",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Which planet did the \"Viking 1\" spacecraft send surface images of, starting in 1976?",
+                    "options": [
+                        "Saturn",
+                        "Jupiter",
+                        "Mars",
+                        "Venus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Alzheimer's disease primarily affects which part of the human body?",
+                    "options": [
+                        "Lungs",
+                        "Brain",
+                        "Heart",
+                        "Skin"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Tetsuya Fujita was a scientist that developed the scale for which natural disaster?",
+                    "options": [
+                        "Volcanoes",
+                        "Hurricanes",
+                        "Tornadoes",
+                        "Earthquakes"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What are rhino's horn made of?",
+                    "options": [
+                        "Keratin",
+                        "Bone",
+                        "Skin",
+                        "Ivory"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "By definition, where does an abyssopelagic animal live?",
+                    "options": [
+                        "On top of a mountain",
+                        "Inside a tree",
+                        "In the desert",
+                        "At the bottom of the ocean"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which dog breed is named after a region in Croatia",
+                    "options": [
+                        "Pomeranian",
+                        "Dalmatian",
+                        "Pekingnese",
+                        "Chihuahua "
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the profession of Elon Musk's mom, Maye Musk?",
+                    "options": [
+                        "Musician",
+                        "Model",
+                        "Biologist",
+                        "Professor"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of the Jewish New Year?",
+                    "options": [
+                        "Elul",
+                        "Succoss",
+                        "New Year",
+                        "Rosh Hashanah"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What year was Walt Disney born?",
+                    "options": [
+                        "1902",
+                        "1900",
+                        "1901",
+                        "1903"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

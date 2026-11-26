@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-25",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "How many premier league trophies did Sir Alex Ferguson win during his time at Manchester United?",
+                    "options": [
+                        "13",
+                        "22",
+                        "20",
+                        "11"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What team won the 2016 MLS Cup?",
+                    "options": [
+                        "Colorado Rapids",
+                        "Toronto FC",
+                        "Montreal Impact",
+                        "Seattle Sounders"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which team has won the most Stanley Cups in the NHL?",
+                    "options": [
+                        "Montreal Canadians",
+                        "Chicago Blackhawks",
+                        "Toronto Maple Leafs",
+                        "Detroit Red Wings"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who painted the epic mural Guernica?",
+                    "options": [
+                        "Pablo Picasso",
+                        "Henri Matisse",
+                        "Francisco Goya",
+                        "Leonardo da Vinci"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": " What color is produced by mixing black and white?",
+                    "options": [
+                        "White",
+                        "Black",
+                        "Grey",
+                        "Brown"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which Greek sculptor designed the Athena Parthenos statue inside the Parthenon?",
+                    "options": [
+                        "Scopas",
+                        "Praxiteles",
+                        "Hesiod",
+                        "Phidias"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Which of these stars is the largest?",
+                    "options": [
+                        "VY Canis Majoris",
+                        "Betelgeuse",
+                        "UY Scuti",
+                        "RW Cephei"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What animal takes part in Schrödinger's most famous thought experiment?",
+                    "options": [
+                        "Bat",
+                        "Dog",
+                        "Butterfly",
+                        "Cat"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which noble gas has the lowest atomic number?",
+                    "options": [
+                        "Argon",
+                        "Helium",
+                        "Krypton",
+                        "Neon"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-14",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which of these actors does NOT appear in the 1998 movie \"Saving Private Ryan\"?",
+                    "options": [
+                        "Vin Diesel",
+                        "Tom Hanks",
+                        "Ralph Fiennes",
+                        "Matt Damon"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In which film does Humphrey Bogart say the famous line, \"Here's looking at you, kid\"?",
+                    "options": [
+                        "The Maltese Falcon",
+                        "The Treasure of the Sierra Madre",
+                        "Casablanca",
+                        "Citizen Kane"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the \"Jurassic Park\" universe, what is the name of the island that contains InGen's Site B?",
+                    "options": [
+                        "Isla Muerta",
+                        "Isla Pena",
+                        "Isla Nublar",
+                        "Isla Sorna"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the most-visited website out of these options?",
+                    "options": [
+                        "Facebook",
+                        "YouTube",
+                        "Google",
+                        "Wikipedia"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which company did Valve cooperate with in the creation of the Vive?",
+                    "options": [
+                        "HTC",
+                        "Google",
+                        "Razer",
+                        "Oculus"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the name of the popular animatronic singing fish prop, singing such hits such as \"Don't Worry, Be Happy\"?",
+                    "options": [
+                        "Singing Fish",
+                        "Sardeen",
+                        "Big Mouth Billy Bass",
+                        "Big Billy Bass"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "In what year was the video game company Electronic Arts founded?",
+                    "options": [
+                        "1981",
+                        "2005",
+                        "1999",
+                        "1982"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these countries remained neutral during World War II?",
+                    "options": [
+                        "Switzerland",
+                        "Italy",
+                        "United Kingdom",
+                        "France"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "When did L. L. Zamenhof first publish \"Unua Libro\", the first publication describing his international language Esperanto?",
+                    "options": [
+                        "1915",
+                        "1887",
+                        "1905",
+                        "1897"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

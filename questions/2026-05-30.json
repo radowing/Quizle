@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-30",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Who won the \"Champions League\" in 1999?",
+                    "options": [
+                        "Barcelona",
+                        "Liverpool",
+                        "Manchester United",
+                        "Bayern Munich"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What national team won the first UEFA Nations League?",
+                    "options": [
+                        "Switzerland",
+                        "Netherlands",
+                        "Portugal",
+                        "England"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which English football team is nicknamed 'The Tigers'?",
+                    "options": [
+                        "Bristol City",
+                        "Manchester City",
+                        "Hull City",
+                        "Cardiff City"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which of the Beatles band members is barefoot on the front cover of the 'Abbey Road' album?",
+                    "options": [
+                        "John Lennon",
+                        "Paul McCartney",
+                        "George Harrison",
+                        "Ringo Starr"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Where was Nicki Minaj born?",
+                    "options": [
+                        "Haiti",
+                        "Grenada",
+                        "Trinidad and Tobago",
+                        "Saint Lucia"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who is the bassist of the British rock band Queen?",
+                    "options": [
+                        "John Mayer",
+                        "John Deacon",
+                        "John Major",
+                        "John Barrowman"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "The creator of the Enigma Cypher and Machine was of what nationality?",
+                    "options": [
+                        "British",
+                        "American",
+                        "Polish",
+                        "German"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these 1900s tanks were designed and built BEFORE the others?",
+                    "options": [
+                        " Panzer IV",
+                        "Renault FT",
+                        "Cromwell ",
+                        "M4 Sherman"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of the famous Apache leader who died in 1909 at the age of 70?",
+                    "options": [
+                        "Red Cloud",
+                        "Geronimo",
+                        "Crazy Horse",
+                        "Sitting Bull"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

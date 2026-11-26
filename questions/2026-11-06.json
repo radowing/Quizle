@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-06",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "What is the name of the final boss in Turok: Dinosaur Hunter?",
+                    "options": [
+                        "Oblivion",
+                        "The Primagen",
+                        "The Campaigner",
+                        "Lord Tyrannus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The name of the Metroid series comes from what?",
+                    "options": [
+                        "An enemy in the game",
+                        "The main character's name",
+                        "A spaceship's name",
+                        "The final boss's name"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which one of these was not a member of the Fiendish Five in the game Sly Cooper and the Thievius Raccoonus?",
+                    "options": [
+                        "Clockwerk",
+                        "Dimitri Lousteau",
+                        "Mz. Ruby",
+                        "Muggshot"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Aubrey Graham is better known as",
+                    "options": [
+                        "Travis Scott",
+                        "Drake",
+                        "2 Chainz",
+                        "Lil Wayne"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of these celebrities was not a member of the Jackson 5?",
+                    "options": [
+                        "Marlon Jackson",
+                        "Bo Jackson",
+                        "Jermaine Jackson",
+                        "Tito Jackson"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What does film maker Dan Bell typically focus his films on?",
+                    "options": [
+                        "Action Films",
+                        "Historic Landmarks",
+                        "Documentaries ",
+                        "Abandoned Buildings and Dead Malls"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Which continent do sweet potatoes originally come from?",
+                    "options": [
+                        "Asia",
+                        "Europe",
+                        "South America",
+                        "Africa"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Deuterium is an isotope of which element?",
+                    "options": [
+                        "Neon",
+                        "Nitrogen",
+                        "Helium",
+                        "Hydrogen"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which gas forms about 78% of the Earth’s atmosphere?",
+                    "options": [
+                        "Oxygen",
+                        "Argon",
+                        "Nitrogen",
+                        "Carbon Dioxide"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

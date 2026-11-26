@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-24",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What gas do plants absorb from the atmosphere for photosynthesis?",
+                    "options": [
+                        "Oxygen",
+                        "Nitrogen",
+                        "Carbon Dioxide",
+                        "Hydrogen"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the largest organ in the human body?",
+                    "options": [
+                        "Heart",
+                        "Brain",
+                        "Liver",
+                        "Skin"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of the theory that describes the origin of the universe?",
+                    "options": [
+                        "Quantum Theory",
+                        "Theory of Relativity",
+                        "Big Bang Theory",
+                        "String Theory"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which Pixar movie features a robot named WALL-E?",
+                    "options": [
+                        "Up",
+                        "Toy Story",
+                        "WALL-E",
+                        "Coco"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the movie 'Forrest Gump', what famous line does Forrest say about life?",
+                    "options": [
+                        "May the Force be with you.",
+                        "Here's looking at you, kid.",
+                        "Life is like a box of chocolates.",
+                        "I'll be back."
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which director is known for his non-linear narratives and distinctive visual style in films like 'Pulp Fiction' and 'Kill Bill'?",
+                    "options": [
+                        "Martin Scorsese",
+                        "Quentin Tarantino",
+                        "Christopher Nolan",
+                        "Steven Spielberg"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "What is the name of the fictional city where Batman operates?",
+                    "options": [
+                        "Metropolis",
+                        "Star City",
+                        "Gotham City",
+                        "Central City"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the series 'Game of Thrones', what is the name of the continent where most of the story takes place?",
+                    "options": [
+                        "Essos",
+                        "Sothoryos",
+                        "Westeros",
+                        "Ulthos"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which British satirical science fiction anthology series explores dark and often unsettling themes about modern society and technology?",
+                    "options": [
+                        "Doctor Who",
+                        "Black Mirror",
+                        "The Twilight Zone",
+                        "Utopia"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

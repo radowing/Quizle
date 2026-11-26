@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-14",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "How many timezones does Russia have?",
+                    "options": [
+                        "11",
+                        "6",
+                        "24",
+                        "16"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Broome is a town in which state of Australia?",
+                    "options": [
+                        "Tasmania",
+                        "Northern Territory",
+                        "South Australia",
+                        "Western Australia"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The World Health Organization headquarters is located in which European country?",
+                    "options": [
+                        "Belgium",
+                        "France",
+                        "United Kingdom",
+                        "Switzerland"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "If you are traveling at a speed of 80 mph, how long will it take you to drive 80 miles?",
+                    "options": [
+                        "90 minutes",
+                        "50 minutes",
+                        "30 minutes",
+                        "60 minutes"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What was the first ever London Underground line to be built?",
+                    "options": [
+                        "Bakerloo Line",
+                        "Victoria Line",
+                        "Metropolitan Line",
+                        "Circle Line"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What fast food chain has the most locations globally? ",
+                    "options": [
+                        "KFC",
+                        "Subway",
+                        "McDonalds",
+                        "Starbucks"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the first element on the periodic table?",
+                    "options": [
+                        "Lithium",
+                        "Helium",
+                        "Oxygen",
+                        "Hydrogen"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "How old is the universe?",
+                    "options": [
+                        "4.5 Billion Years",
+                        "13.8 Billion Years",
+                        "16.2 Billion Years",
+                        "7.9 Billion Years"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What name is given to all baby marsupials?",
+                    "options": [
+                        "Calf",
+                        "Pup",
+                        "Joey",
+                        "Cub"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

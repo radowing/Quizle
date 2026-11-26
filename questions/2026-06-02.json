@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-02",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which of these positions did the astronomer and physicist Isaac Newton not hold?",
+                    "options": [
+                        "Member of Parliament",
+                        "Warden of the Royal Mint",
+                        "Professor of Mathematics",
+                        "Surveyor to the City of London"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "When did construction of the Suez Canal finish?",
+                    "options": [
+                        "1860",
+                        "1850",
+                        "1869",
+                        "1859"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was the transfer of disease, crops, and people across the Atlantic shortly after the discovery of the Americas called?",
+                    "options": [
+                        "Triangle Trade",
+                        "The Columbian Exchange",
+                        "The Silk Road",
+                        "Transatlantic Slave Trade"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In the Animal Crossing series, which flower is erroneously called the \"Jacob's Ladder\"?",
+                    "options": [
+                        "Yarrow",
+                        "Harebell",
+                        "Hydrangea",
+                        "Lily of the Valley"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "\"Exile\" and \"Revelations\" were the third and fourth installments of which PC game series?",
+                    "options": [
+                        "Shivers",
+                        "Tropico",
+                        "Doom",
+                        "Myst"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which one of the following titles by Valve is not based on a Community Mod?",
+                    "options": [
+                        "Ricochet",
+                        "Alien Swarm",
+                        "Day of Defeat",
+                        "Counter-Strike"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "All the following metal elements are liquids at or near room temperature EXCEPT:",
+                    "options": [
+                        "Beryllium",
+                        "Mercury",
+                        "Gallium",
+                        "Caesium"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is an example of a bacterial pathogen?",
+                    "options": [
+                        "Cholera",
+                        "Measles ",
+                        "AIDS",
+                        "Ringworm"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of the following is NOT a real element?",
+                    "options": [
+                        "Praseodymium",
+                        "Hassium",
+                        "Lutetium",
+                        "Vitrainium"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-19",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "How old was Muhammad Ali when he died?",
+                    "options": [
+                        "56",
+                        "61",
+                        "74",
+                        "He's still alive"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What does film maker Dan Bell typically focus his films on?",
+                    "options": [
+                        "Historic Landmarks",
+                        "Action Films",
+                        "Abandoned Buildings and Dead Malls",
+                        "Documentaries "
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What year did radio icon Howard Stern start a job at radio station WNBC?",
+                    "options": [
+                        "1995",
+                        "1984",
+                        "1982",
+                        "1985"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In which year did the orignal Sims game release?",
+                    "options": [
+                        "2001",
+                        "1998",
+                        "1999",
+                        "2000"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who is the villain company in \"Stardew Valley\"?",
+                    "options": [
+                        "Joja Co ",
+                        "Ronin",
+                        "Empire",
+                        "Robotnik Industry's "
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In the game Minecraft, how many iron ingots are required to make an iron golem?",
+                    "options": [
+                        "40",
+                        "32",
+                        "46",
+                        "36"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What Latin phrase roughly translates to \"seize the day\"?",
+                    "options": [
+                        "Sic semper tyrannis",
+                        "Memento mori",
+                        "Plus ultra",
+                        "Carpe diem"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which mountain has the highest peak in Australia?",
+                    "options": [
+                        "Mount Zeil, Northern Territory",
+                        "Mount Bartle Frere, Queensland",
+                        "Mount Kosciuszko, New South Wales",
+                        "Mount Ossa, Tasmania"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which mountain has the highest peak in Africa?",
+                    "options": [
+                        "Mount Kenya, Kenya",
+                        "Mount Stanley, DR Congo/Uganda",
+                        "Mount Speke, Uganda",
+                        "Mount Kilimanjaro, Tanzania"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

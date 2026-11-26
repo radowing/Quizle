@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-08",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which rapper had an album that went double platinum with no features?",
+                    "options": [
+                        "Big Sean",
+                        "Drake",
+                        "Kendrick Lamar",
+                        "J. Cole"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following songs was not originally released by Sir Elton John? ",
+                    "options": [
+                        "Crocodile Rock",
+                        "I Don't Wanna Go On With You Like That",
+                        "Candle in the Wind",
+                        "You'll Be In My Heart"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these artists has Lil A collaborated with?",
+                    "options": [
+                        "Boonk Gang",
+                        "Lil Fortnite",
+                        "6ix9ine",
+                        "Lil Pump"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Which one of these scientists conducted the Gold Foil Experiment which concluded that atoms are mostly made of empty space?",
+                    "options": [
+                        "Niels Henrik David Bohr",
+                        "Joseph John Thomson",
+                        "Ernest Rutherford",
+                        "Archimedes"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the largest planet in the Solar System?",
+                    "options": [
+                        "Saturn",
+                        "Earth",
+                        "Mars",
+                        "Jupiter"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these is a type of stretch/deep tendon reflex?",
+                    "options": [
+                        "Gag reflex",
+                        "Ankle jerk reflex",
+                        "Pupillary light reflex",
+                        "Scratch reflex"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "This Greek mythological figure is the god/goddess of battle strategy (among other things).",
+                    "options": [
+                        "Artemis",
+                        "Athena",
+                        "Apollo",
+                        "Ares"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of the following Mesopotamian mythological figures was NOT a deity?",
+                    "options": [
+                        "Enki",
+                        "Enlil",
+                        "Enkidu",
+                        "Enkimdu"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who was the King of Gods in Ancient Greek mythology?",
+                    "options": [
+                        "Hermes",
+                        "Apollo",
+                        "Poseidon",
+                        "Zeus"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-25",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the colour of unoxidized blood?",
+                    "options": [
+                        "Green",
+                        "Red",
+                        "Purple",
+                        "Blue"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is radiation measured in?",
+                    "options": [
+                        "Decibel",
+                        "Kelvin",
+                        "Gray ",
+                        "Watt"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which element has the highest melting point?",
+                    "options": [
+                        "Platinum",
+                        "Tungsten",
+                        "Carbon",
+                        "Osmium"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Who was featured in the song \"Words\" by Feint? ",
+                    "options": [
+                        "Veela",
+                        "Laura Brehm",
+                        "Anna Yvette ",
+                        "Danyka Nadeau"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of Metallica's debut album, released in 1983?",
+                    "options": [
+                        "Master of Puppets",
+                        "Countdown to Extinction",
+                        "...And Justice for All",
+                        "Kill 'Em All"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Pearl Jam was originally named after which sports figure?",
+                    "options": [
+                        "Danger Fourpence",
+                        "Mookie Blaylock",
+                        "Oil Can Boyd",
+                        "Blue Moon Odom"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "The Windows OS was delevoped by which company?",
+                    "options": [
+                        "Apple",
+                        "IBM",
+                        "Nokia",
+                        "Microsoft"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The series of the Intel HD graphics generation succeeding that of the 5000 and 6000 series (Broadwell) is called:",
+                    "options": [
+                        "HD Graphics 500",
+                        "HD Graphics 7000",
+                        "HD Graphics 600",
+                        "HD Graphics 700 "
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "How many bits make up the significand portion of a single precision floating point number?",
+                    "options": [
+                        "15",
+                        "8",
+                        "23",
+                        "53"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

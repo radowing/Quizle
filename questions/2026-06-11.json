@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-11",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "In golf, what name is given to a hole score of two under par?",
+                    "options": [
+                        "Eagle",
+                        "Albatross",
+                        "Birdie",
+                        "Bogey"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who has played the most tournaments on the Brazilian national soccer team?",
+                    "options": [
+                        "Kaká",
+                        "Cafu",
+                        "Roberto Carlos",
+                        "Ronaldo"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which football manager won more trophies than any other during his tenure at English football club Manchester United?",
+                    "options": [
+                        "Sir Alex Ferguson",
+                        "David Moyes",
+                        "Louis van Gaal",
+                        "José Mourinho"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Who invented Pastafarianism?",
+                    "options": [
+                        "Bobby Henderson",
+                        "Eric Tignor",
+                        "Zach Soldi",
+                        "Bill Nye"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The new One World Trade Center in Manhattan, New York City was designed by which architect? ",
+                    "options": [
+                        "Michael Arad",
+                        "Fumihiko Maki",
+                        "Bjarke Ingels",
+                        "David Childs"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these companies does NOT manufacture automobiles?",
+                    "options": [
+                        "Ducati",
+                        "GMC",
+                        "Nissan",
+                        "Fiat"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "What is not a playable race in \"Final Fantasy XIV: A Realm Reborn\"?",
+                    "options": [
+                        "Lalafell",
+                        "Miqo'te",
+                        "Hume",
+                        "Roegadyn"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the main character of Metal Gear Solid 2?",
+                    "options": [
+                        "Venom Snake",
+                        "Big Boss",
+                        "Solidus Snake",
+                        "Raiden"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who voices GLaDOS in the Portal games?",
+                    "options": [
+                        "Michelle Forbes ",
+                        "Mary Kae Irvin ",
+                        "Ellen McLain",
+                        "Natasha Radski"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

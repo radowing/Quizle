@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-31",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Josh Mansour is part of what NRL team?",
+                    "options": [
+                        "Penrith Panthers",
+                        "Sydney Roosters",
+                        "Melbourne Storm",
+                        "North Queensland Cowboys"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the oldest team in the NFL?",
+                    "options": [
+                        "Green Bay Packers",
+                        "Chicago Bears",
+                        "Arizona Cardinals",
+                        "New York Giants"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The F1 season of 1994 is remembered for what tragic event?",
+                    "options": [
+                        "Death of Ayrton Senna (San Marino)",
+                        "Verstappen on Fire (Germany)",
+                        "The Showdown (Australia)",
+                        "Schumacher's Ban (Britain)"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "The 2016 Disney animated film 'Moana' is based on which culture?",
+                    "options": [
+                        "Japanese",
+                        "Native American",
+                        "Polynesian",
+                        "Nordic"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What film did James Cameron's Avatar dethrone as the highest-grossing film ever?",
+                    "options": [
+                        "Jaws",
+                        "Star Wars",
+                        "Titanic",
+                        "Gone with the Wind"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of the following was not one of \"The Magnificent Seven\"?",
+                    "options": [
+                        "Charles Bronson",
+                        "Clint Eastwood",
+                        "Robert Vaughn",
+                        "Steve McQueen"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "The fictional movie 'Rochelle, Rochelle' features in which sitcom?",
+                    "options": [
+                        "Friends",
+                        "Seinfeld",
+                        "Cheers",
+                        "Frasier"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of the following was not an actor/actress on the American television show \"Saturday Night Live\" in Season 42?",
+                    "options": [
+                        "Kate McKinnon",
+                        "Sasheer Zamata",
+                        "Tina Fey",
+                        "Mikey Day"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In \"Breaking Bad\", Walter White is a high school teacher diagnosed with which form of cancer?",
+                    "options": [
+                        "Brain Cancer",
+                        "Lung Cancer",
+                        "Testicular Cancer",
+                        "Prostate Cancer"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

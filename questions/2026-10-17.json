@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-17",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "In Formula 1, the Virtual Safety Car was introduced following the fatal crash of which driver?",
+                    "options": [
+                        "Ronald Ratzenberger",
+                        "Ayrton Senna",
+                        "Gilles Villeneuve",
+                        "Jules Bianchi"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The UEFA Champions League is an annual club football competition featuring clubs from which continent?",
+                    "options": [
+                        "Africa",
+                        "Asia",
+                        "South America",
+                        "Europe"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following Grand Slam tennis tournaments occurs LAST?",
+                    "options": [
+                        "French Open",
+                        "Wimbledon",
+                        "Australian Open",
+                        "US Open"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the name given to Indian food cooked over charcoal in a clay oven?",
+                    "options": [
+                        "Tiki masala",
+                        "Pani puri",
+                        "Tandoori",
+                        "Biryani"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the closest planet to our solar system's sun?",
+                    "options": [
+                        "Jupiter",
+                        "Mars",
+                        "Earth",
+                        "Mercury"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What alcoholic drink is made from molasses?",
+                    "options": [
+                        "Gin",
+                        "Vodka",
+                        "Rum",
+                        "Whisky"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "How many semitones are in an octave?",
+                    "options": [
+                        "7",
+                        "14",
+                        "12",
+                        "11"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of these bands is the oldest?",
+                    "options": [
+                        "AC/DC",
+                        "Red Hot Chili Peppers",
+                        "Metallica",
+                        "Pink Floyd"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which Toronto landmark was featured on the cover art of Canadian rapper Drake's 2016 album \"Views\"?",
+                    "options": [
+                        "Allan Gardens",
+                        "Union Station",
+                        "Prince of Wales Theatre",
+                        "CN Tower"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

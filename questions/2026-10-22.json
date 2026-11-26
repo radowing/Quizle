@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-22",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "In computing, what does MIDI stand for?",
+                    "options": [
+                        "Musical Interface of Digital Instruments",
+                        "Musical Instrument Digital Interface",
+                        "Musical Instrument Data Interface",
+                        "Modular Interface of Digital Instruments"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of the default theme that is installed with Windows XP?",
+                    "options": [
+                        "Luna",
+                        "Bliss",
+                        "Whistler",
+                        "Neptune"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "How long is an IPv6 address?",
+                    "options": [
+                        "32 bits",
+                        "128 bytes",
+                        "128 bits",
+                        "64 bits"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "The original Roman alphabet lacked the following letters EXCEPT:",
+                    "options": [
+                        "U",
+                        "W",
+                        "J",
+                        "X"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "When did the United States formally declare war on Japan, entering World War II?",
+                    "options": [
+                        "June 6, 1944",
+                        "June 22, 1941",
+                        "December 8, 1941",
+                        "September 1, 1939"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which British monarch was also known as \"William of Orange\"?",
+                    "options": [
+                        "William II",
+                        "William I",
+                        "William IV",
+                        "William III"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "In 2014, this new top 100 rapper who featured in \"Computers\" and \"Body Dance\" was arrested in a NYPD sting for murder.",
+                    "options": [
+                        "Swae Lee",
+                        "DJ Snake",
+                        "Young Thug",
+                        "Bobby Shmurda"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Gwyneth Paltrow has a daughter named...?",
+                    "options": [
+                        "Lily",
+                        "French",
+                        "Apple",
+                        "Dakota"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In what year did \"Bob Ross\" die?",
+                    "options": [
+                        "1986",
+                        "1989",
+                        "1995",
+                        "1997"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-17",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "In the 1995 film \"Balto\", who are Steele's accomplices?",
+                    "options": [
+                        "Jenna, Sylvie, and Dixie",
+                        "Dusty, Kirby, and Ralph",
+                        "Nuk, Yak, and Sumac",
+                        "Kaltag, Nikki, and Star"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which DC superhero was NOT included in the 2017 movie \"Justice League\"?",
+                    "options": [
+                        "Wonder Woman",
+                        "Cyborg",
+                        "Green Arrow",
+                        "Batman"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which star actor was in \"Top Gun\", \"Jerry Maguire\" and \"Born on the Fourth of July\"?",
+                    "options": [
+                        "John Travolta",
+                        "Kelly McGillis",
+                        "Tom Cruise",
+                        "George Clooney"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the average lifespan of a domestic rabbit?",
+                    "options": [
+                        "8-12 years",
+                        "14-20 years",
+                        "4-7 years",
+                        "1-2 years"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the national bird of Bahrain?",
+                    "options": [
+                        "Hummingbird",
+                        "Sparrow",
+                        "Bulbul",
+                        "Falcon"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of the following is NOT a venomous snake?",
+                    "options": [
+                        "Black mamba",
+                        "Yellow bellied sea snake",
+                        "Malayan Krait",
+                        "Reticulated python"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "How many members are there in the band Nirvana?",
+                    "options": [
+                        "Two",
+                        "Four",
+                        "Three",
+                        "Five"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who was \"Kung Fu Fighting\" in 1974?",
+                    "options": [
+                        "Heatwave",
+                        "The Bee Gees",
+                        "Kool & the Gang",
+                        "Carl Douglas"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The 2023 Beatles song \"Now and Then\" originated from an unfinished demo recorded by which Beatle?",
+                    "options": [
+                        "Ringo Starr",
+                        "John Lennon",
+                        "Paul McCartney",
+                        "George Harrison"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

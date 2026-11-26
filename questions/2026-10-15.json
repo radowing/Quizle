@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-15",
+    "categories": [
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Wombats are native to which Country?",
+                    "options": [
+                        "Palau",
+                        "Australia",
+                        "New Zealand",
+                        "Papua New Guinea"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What type of animal is a natterjack?",
+                    "options": [
+                        "Insect",
+                        "Bird",
+                        "Fish",
+                        "Toad"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "How many teeth does an adult rabbit have?",
+                    "options": [
+                        "24",
+                        "28",
+                        "30",
+                        "26"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "The White Cliffs of Dover is located in which country? ",
+                    "options": [
+                        "United Kingdom",
+                        "Netherlands",
+                        "Sweden",
+                        "United States"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which US state is also known as the \"Lone Star State\"?",
+                    "options": [
+                        "Tennessee",
+                        "Alabama",
+                        "Kentucky",
+                        "Texas"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What country is the second largest in the world by area?",
+                    "options": [
+                        "Russia",
+                        "United States of America",
+                        "China",
+                        "Canada"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Which of the following figures did NOT have a cameo on \"The Drew Carey Show\" (1995-2004)?",
+                    "options": [
+                        "Bill Cosby",
+                        "Donald Trump",
+                        "Daffy Duck",
+                        "\"Weird Al\" Yankovic"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which Star Trek race advances itself through assimilation?",
+                    "options": [
+                        "Klingon",
+                        "Borg",
+                        "Vulcan",
+                        "Betazoid"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of the main character in \"The Flash\" TV series?",
+                    "options": [
+                        "Oliver Queen",
+                        "Bruce Wayne",
+                        "Bart Allen",
+                        "Barry Allen"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

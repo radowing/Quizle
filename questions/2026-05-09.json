@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-09",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Which American author wrote 'The Adventures of Tom Sawyer' and 'Adventures of Huckleberry Finn'?",
+                    "options": [
+                        "Mark Twain",
+                        "Ernest Hemingway",
+                        "F. Scott Fitzgerald",
+                        "John Steinbeck"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who was the first woman to win a Nobel Prize?",
+                    "options": [
+                        "Rosalind Franklin",
+                        "Marie Curie",
+                        "Ada Lovelace",
+                        "Jane Goodall"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which Renaissance artist is famous for painting the 'Mona Lisa' and 'The Last Supper'?",
+                    "options": [
+                        "Michelangelo",
+                        "Raphael",
+                        "Donatello",
+                        "Leonardo da Vinci"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which ocean is the largest and deepest on Earth?",
+                    "options": [
+                        "Atlantic Ocean",
+                        "Indian Ocean",
+                        "Pacific Ocean",
+                        "Arctic Ocean"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the longest river in South America?",
+                    "options": [
+                        "Paraná River",
+                        "Magdalena River",
+                        "Orinoco River",
+                        "Amazon River"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which European city is known as the 'City of Canals'?",
+                    "options": [
+                        "Amsterdam",
+                        "Venice",
+                        "Bruges",
+                        "Stockholm"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Nature & Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the process by which plants convert sunlight into energy?",
+                    "options": [
+                        "Respiration",
+                        "Transpiration",
+                        "Photosynthesis",
+                        "Germination"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which animal is known for its ability to change its skin color to match its surroundings?",
+                    "options": [
+                        "Octopus",
+                        "Frog",
+                        "Chameleon",
+                        "Lizard"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the scientific term for the study of fungi?",
+                    "options": [
+                        "Botany",
+                        "Zoology",
+                        "Mycology",
+                        "Geology"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

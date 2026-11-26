@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-16",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "What weakpoint of Achilles was expoited by the Trojan prince, Paris?",
+                    "options": [
+                        "Heel",
+                        "Neck",
+                        "Calf",
+                        "Back"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In most traditions, who was the wife of Zeus?",
+                    "options": [
+                        "Hestia",
+                        "Hera",
+                        "Athena",
+                        "Aphrodite"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In Greek mythology, Persephone must return to the underworld because she had eaten what kind of seeds?",
+                    "options": [
+                        "Sunflower",
+                        "Fig",
+                        "Orange",
+                        "Pomegranate"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "In which year did Ghana gain independence?",
+                    "options": [
+                        "1958",
+                        "1947",
+                        "1960",
+                        "1957"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What are Panama hats made out of?",
+                    "options": [
+                        "Hemp",
+                        "Straw",
+                        "Flax",
+                        "Silk"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of the following nations was NOT a belligerent in World War I?",
+                    "options": [
+                        "Romania",
+                        "Portugal",
+                        "Denmark",
+                        "Greece"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Linus Torvalds created which of these?",
+                    "options": [
+                        "Wikipedia",
+                        "Linux",
+                        "Microsoft Windows",
+                        "Python"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The numbering system with a radix of 16 is more commonly referred to as ",
+                    "options": [
+                        "Duodecimal",
+                        "Octal",
+                        "Binary",
+                        "Hexidecimal"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In computing, what does LAN stand for?",
+                    "options": [
+                        "Light Access Node",
+                        "Local Area Network",
+                        "Land Address Navigation",
+                        "Long Antenna Node"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

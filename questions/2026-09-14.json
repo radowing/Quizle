@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-14",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which James Bond film had the theme song written and performed by English singer-songwriter Adele?",
+                    "options": [
+                        "Spectre",
+                        "Quantum Solace",
+                        "Skyfall",
+                        "Casino Royale"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In which 1973 film does Yul Brynner play a robotic cowboy who malfunctions and goes on a killing spree?",
+                    "options": [
+                        "Westworld",
+                        "Android",
+                        "Runaway",
+                        "The Terminators"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is Lilo's last name from Lilo and Stitch?",
+                    "options": [
+                        "Kuʻulei",
+                        "Anoaʻi",
+                        "Kealoha",
+                        "Pelekai"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Who is the god of war in Polynesian mythology?",
+                    "options": [
+                        "Māui",
+                        "'Oro",
+                        "Hina",
+                        "Kohara"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In Norse Mythology, Baldr was killed by Loki with a magical spear made from what plant?",
+                    "options": [
+                        "Hemlock",
+                        "Buckthorn",
+                        "Mistletoe",
+                        "Wolf's Bane"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of the following is not one of the Greek Fates?",
+                    "options": [
+                        "Clotho",
+                        "Lachesis",
+                        "Atropos",
+                        "Narcissus"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which one of these paintings is not by Caspar David Friedrich?",
+                    "options": [
+                        "Wanderer above the Sea of Fog",
+                        "The Sea of Ice",
+                        "The Black Sea",
+                        "The Monk by the Sea"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which time signature is commonly known as “Cut Time?”",
+                    "options": [
+                        "4/4",
+                        "6/8",
+                        "2/2",
+                        "3/4"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who painted the Sistine Chapel?",
+                    "options": [
+                        "Raphael",
+                        "Michelangelo",
+                        "Pablo Picasso",
+                        "Leonardo da Vinci"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

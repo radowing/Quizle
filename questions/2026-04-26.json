@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-26",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Which English playwright is credited with writing 'Romeo and Juliet' and 'Hamlet'?",
+                    "options": [
+                        "William Shakespeare",
+                        "Charles Dickens",
+                        "Jane Austen",
+                        "Oscar Wilde"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which pioneering aviator was the first woman to fly solo across the Atlantic Ocean?",
+                    "options": [
+                        "Bessie Coleman",
+                        "Harriet Quimby",
+                        "Amelia Earhart",
+                        "Jacqueline Cochran"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which Renaissance artist is famous for sculpting 'David' and painting the ceiling of the Sistine Chapel?",
+                    "options": [
+                        "Leonardo da Vinci",
+                        "Michelangelo",
+                        "Raphael",
+                        "Donatello"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Nature & Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the common name for the large, flightless bird native to Australia known for its long neck and legs?",
+                    "options": [
+                        "Ostrich",
+                        "Emu",
+                        "Rhea",
+                        "Cassowary"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which natural phenomenon is characterized by a rotating column of air extending from a thunderstorm to the ground?",
+                    "options": [
+                        "Hurricane",
+                        "Typhoon",
+                        "Cyclone",
+                        "Tornado"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the scientific term for the process by which certain plants release water vapor through their leaves?",
+                    "options": [
+                        "Respiration",
+                        "Transpiration",
+                        "Evaporation",
+                        "Condensation"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does 'Wi-Fi' primarily enable devices to do?",
+                    "options": [
+                        "Store data locally",
+                        "Connect to a wireless network",
+                        "Process complex calculations",
+                        "Display high-resolution images"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which programming language is often referred to as the 'mother of all languages' due to its influence on many others?",
+                    "options": [
+                        "Python",
+                        "Java",
+                        "C",
+                        "FORTRAN"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In computer science, what does 'API' stand for?",
+                    "options": [
+                        "Application Programming Interface",
+                        "Advanced Protocol Integration",
+                        "Automated Process Instruction",
+                        "Access Point Indicator"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

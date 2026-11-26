@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-11",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Which TV series features a character named Tyrion Lannister?",
+                    "options": [
+                        "The Witcher",
+                        "Game of Thrones",
+                        "House of the Dragon",
+                        "Vikings"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In the sitcom 'Friends', what is the name of the coffee shop where the characters often hang out?",
+                    "options": [
+                        "The Daily Grind",
+                        "Central Perk",
+                        "Mona's Cafe",
+                        "Brew & View"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which acclaimed miniseries, based on a true story, details the 1986 nuclear disaster?",
+                    "options": [
+                        "Chernobyl",
+                        "The Crown",
+                        "When They See Us",
+                        "Band of Brothers"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the smallest country in the world by land area?",
+                    "options": [
+                        "Monaco",
+                        "Nauru",
+                        "Vatican City",
+                        "San Marino"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which element has the atomic number 1?",
+                    "options": [
+                        "Helium",
+                        "Oxygen",
+                        "Hydrogen",
+                        "Carbon"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who is credited with inventing the printing press?",
+                    "options": [
+                        "Leonardo da Vinci",
+                        "Johannes Gutenberg",
+                        "Galileo Galilei",
+                        "Isaac Newton"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does 'CPU' stand for in computing?",
+                    "options": [
+                        "Central Processing Unit",
+                        "Computer Personal Utility",
+                        "Core Program Update",
+                        "Central Power Unit"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which company developed the Android mobile operating system?",
+                    "options": [
+                        "Apple",
+                        "Microsoft",
+                        "Google",
+                        "Samsung"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the primary function of a 'router' in a computer network?",
+                    "options": [
+                        "To store data",
+                        "To display images",
+                        "To direct network traffic",
+                        "To process calculations"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-17",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which ancient civilization built the pyramids of Giza?",
+                    "options": [
+                        "Roman",
+                        "Greek",
+                        "Egyptian",
+                        "Mesopotamian"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The Treaty of Versailles officially ended which major global conflict?",
+                    "options": [
+                        "American Civil War",
+                        "World War I",
+                        "Napoleonic Wars",
+                        "Korean War"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which queen ruled England for over 63 years, during a period known as the Victorian era?",
+                    "options": [
+                        "Elizabeth I",
+                        "Mary, Queen of Scots",
+                        "Victoria",
+                        "Anne Boleyn"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the chemical symbol for water?",
+                    "options": [
+                        "O2",
+                        "CO2",
+                        "H2O",
+                        "NACL"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which planet is known as the 'Red Planet'?",
+                    "options": [
+                        "Jupiter",
+                        "Venus",
+                        "Mars",
+                        "Saturn"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the study of earthquakes and seismic phenomena called?",
+                    "options": [
+                        "Meteorology",
+                        "Volcanology",
+                        "Seismology",
+                        "Geology"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "How many players are on a soccer team (excluding substitutes) at the start of a match?",
+                    "options": [
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which country is credited with inventing the sport of basketball?",
+                    "options": [
+                        "Canada",
+                        "United States",
+                        "United Kingdom",
+                        "Australia"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In which sport would you perform a 'slam dunk'?",
+                    "options": [
+                        "Volleyball",
+                        "Tennis",
+                        "Basketball",
+                        "Handball"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

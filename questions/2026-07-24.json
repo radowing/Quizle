@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-24",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "The historical city Timbuktu is located in which West African country?",
+                    "options": [
+                        "Senegal",
+                        "Niger",
+                        "Mali",
+                        "Burkina Faso"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the highest mountain in the world?",
+                    "options": [
+                        "Mt. Everest",
+                        "Mount Godwin Austen",
+                        "Kangchenjunga",
+                        "Annapurna"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What European country is not a part of the EU?",
+                    "options": [
+                        "Norway",
+                        "Lithuania",
+                        "Ireland",
+                        "Czechia"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does LTS stand for in the software market?",
+                    "options": [
+                        "Long Taco Service",
+                        "Ludicrous Transfer Speed",
+                        "Ludicrous Turbo Speed",
+                        "Long Term Support"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following is a personal computer made by the Japanese company Fujitsu?",
+                    "options": [
+                        "MSX",
+                        "PC-9801",
+                        "Xmillennium ",
+                        "FM-7"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "On which computer hardware device is the BIOS chip located?",
+                    "options": [
+                        "Graphics Processing Unit",
+                        "Hard Disk Drive",
+                        "Central Processing Unit",
+                        "Motherboard"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which of these films is NOT set in Los Angeles?",
+                    "options": [
+                        "Blade Runner",
+                        "The Terminator",
+                        "Predator 2",
+                        "RoboCop"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who directed the movies \"Pulp Fiction\", \"Reservoir Dogs\" and \"Django Unchained\"?",
+                    "options": [
+                        "James Cameron",
+                        "Martin Scorcese",
+                        "Quentin Tarantino",
+                        "Steven Spielberg"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was the title of the first Bond movie, released in 1962?",
+                    "options": [
+                        "From Russia with Love",
+                        "Dr. No",
+                        "Goldfinger",
+                        "Thunderball"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

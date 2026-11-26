@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-13",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the unit of electrical capacitance?",
+                    "options": [
+                        "Farad",
+                        "Watt",
+                        "Gauss",
+                        "Henry"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who developed the first successful polio vaccine in the 1950s?",
+                    "options": [
+                        "Thomas Weller",
+                        "John F. Enders",
+                        "Jonas Salk",
+                        "Frederick Robbins"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of the following spacecraft never touched the moon?",
+                    "options": [
+                        "SMART-1",
+                        "Mariner 4",
+                        "Apollo 11",
+                        "Luna 2"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the capital of Jamaica?",
+                    "options": [
+                        "Kingston",
+                        "San Juan",
+                        "Bridgetown",
+                        "Port-au-Prince"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the capital of Chile?",
+                    "options": [
+                        "Copiapó",
+                        "Santiago",
+                        "Antofagasta",
+                        "Valparaíso"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Where was the ancient city of Pompeii?",
+                    "options": [
+                        "South America",
+                        "Pompilanus",
+                        "East Africa",
+                        "Italy"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Aubrey Graham is better known as",
+                    "options": [
+                        "2 Chainz",
+                        "Travis Scott",
+                        "Lil Wayne",
+                        "Drake"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "By what name is Carlos Estevez better known? ",
+                    "options": [
+                        "Charlie Sheen",
+                        "Joaquin Phoenix",
+                        "Bruno Mars",
+                        "Ricky Martin"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the real name of \"moot\", founder of the imageboard 4chan?",
+                    "options": [
+                        "Catie Wayne",
+                        "Christopher Poole",
+                        "Mark Zuckerberg",
+                        "Allison Harvard"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

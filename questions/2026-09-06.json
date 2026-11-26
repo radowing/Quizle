@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-06",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "The Hippogriff, not to be confused with the Griffon, is a magical creature with the front half of an eagle, and the back half of what?",
+                    "options": [
+                        "A Lion",
+                        "A Tiger",
+                        "A Dragon",
+                        "A Horse"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who in Greek mythology, who led the Argonauts in search of the Golden Fleece?",
+                    "options": [
+                        "Odysseus",
+                        "Castor",
+                        "Jason",
+                        "Daedalus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The Nike apparel and footwear brand takes it's name from the Greek goddess of what?",
+                    "options": [
+                        "Victory",
+                        "Honor",
+                        "Strength",
+                        "Courage"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "The asteroid belt is located between which two planets?",
+                    "options": [
+                        "Jupiter and Saturn",
+                        "Mars and Jupiter",
+                        "Earth and Mars",
+                        "Mercury and Venus"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What mineral has the lowest number on the Mohs scale?",
+                    "options": [
+                        "Gypsum",
+                        "Talc",
+                        "Diamond",
+                        "Quartz"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which element has the chemical symbol 'Fe'?",
+                    "options": [
+                        "Iron",
+                        "Silver",
+                        "Gold",
+                        "Tin"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "After India, which country produces the second most movies per year?",
+                    "options": [
+                        "France",
+                        "United States",
+                        "China",
+                        "Nigeria"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of the character Nicolas Cage plays in the movie \"National Treasure?\"",
+                    "options": [
+                        "John Quincy Beckett",
+                        "George Washington Swanson",
+                        "Benjamin Franklin Gates",
+                        "Thomas Jefferson Walker"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which film has been critically regarded as the best film of all time?",
+                    "options": [
+                        "The Godfather Part II",
+                        "Avatar",
+                        "Citizen Kane",
+                        "The Room"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

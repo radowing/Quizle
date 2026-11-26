@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-05",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "The greek god Poseidon was the god of what?",
+                    "options": [
+                        "War",
+                        "The Sea",
+                        "Fire",
+                        "Sun"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Neptune's greek name was...",
+                    "options": [
+                        "Zeus",
+                        "Poseidon",
+                        "Apollo",
+                        "Ares"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of the following is not true about the life of Tiresias?",
+                    "options": [
+                        "Sailed with the Argonauts to find the golden fleece",
+                        "Hera blinded him after he agreed with Zeus in an argument",
+                        "Revealed to Oedipus that Oedipus had married his own mother",
+                        "Athena turned him into a woman, and then years later back into a man"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "What does film maker Dan Bell typically focus his films on?",
+                    "options": [
+                        "Historic Landmarks",
+                        "Action Films",
+                        "Abandoned Buildings and Dead Malls",
+                        "Documentaries "
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which TV chef wrote an autobiography titled \"Humble Pie\"?",
+                    "options": [
+                        "Gordon Ramsay",
+                        "Jamie Oliver",
+                        "Antony Worrall Thompson",
+                        "Ainsley Harriott"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In which of these TV shows did the chef Gordon Ramsay not appear?",
+                    "options": [
+                        "Hotel Hell",
+                        "Ramsay's Kitchen Nightmares",
+                        "Hell's Kitchen",
+                        "Auction Hunters"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which artist's style was to use small different colored dots to create a picture?",
+                    "options": [
+                        "Paul Cézanne",
+                        "Henri Rousseau",
+                        "Georges Seurat",
+                        "Vincent Van Gogh"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who painted \"Swans Reflecting Elephants\", \"Sleep\", and \"The Persistence of Memory\"?",
+                    "options": [
+                        "Jackson Pollock",
+                        "Salvador Dali",
+                        "Edgar Degas",
+                        "Vincent van Gogh"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which artist's style was to use small different colored dots to create a picture?",
+                    "options": [
+                        "Vincent Van Gogh",
+                        "Henri Rousseau",
+                        "Paul Cézanne",
+                        "Georges Seurat"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

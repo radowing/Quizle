@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-12",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Who out of these Team Fortress 2 characters, does not use a Shotgun as a secondary weapon?",
+                    "options": [
+                        "Soldier",
+                        "Heavy",
+                        "Engineer",
+                        "Pyro"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many obsidian blocks are required to build a nether portal in Minecraft?",
+                    "options": [
+                        "16",
+                        "14",
+                        "10",
+                        "13"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of the following characters is NOT a female marriage candidate in the game Stardew Valley?",
+                    "options": [
+                        "Leah",
+                        "Abigail",
+                        "Caroline",
+                        "Haley"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which punk rock band released hit songs such as \"Californication\", \"Can't Stop\" and \"Under the Bridge\"?",
+                    "options": [
+                        "Red Hot Chilli Peppers",
+                        "Green Day",
+                        "Foo Fighters",
+                        "Linkin Park"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The song \"Twin Size Mattress\" was written by which band?",
+                    "options": [
+                        "The Smith Street Band",
+                        "The Wonder Years",
+                        "The Front Bottoms",
+                        "Twenty One Pilots"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The song \"Feel Good Inc.\" by British band Gorillaz features which hip hop group?",
+                    "options": [
+                        "De La Soul",
+                        "OutKast",
+                        "Cypress Hill",
+                        "Public Enemy"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What does the \"G\" mean in \"G-Man\"?",
+                    "options": [
+                        "Geronimo",
+                        "Government",
+                        "Ghost",
+                        "Going"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What was the soft drink Pepsi originally introduced as?",
+                    "options": [
+                        "Carolina Cola",
+                        "Brad's Drink",
+                        "Pepsin Pop",
+                        "Pepsin Syrup"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What nuts are used in the production of marzipan?",
+                    "options": [
+                        "Pistachios",
+                        "Almonds",
+                        "Walnuts",
+                        "Peanuts"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

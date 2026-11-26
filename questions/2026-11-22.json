@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-22",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Who won NFL Super Bowl LI? (51)",
+                    "options": [
+                        "Eagles",
+                        "Patriots",
+                        "Falcons",
+                        "Broncos"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How many French Open's did Björn Borg win?",
+                    "options": [
+                        "4",
+                        "2",
+                        "9",
+                        "6"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which team was the 2014-2015 NBA Champions?",
+                    "options": [
+                        "Cleveland Cavaliers",
+                        "Atlanta Hawks",
+                        "Golden State Warriors",
+                        "Houston Rockets"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is real haggis made of?",
+                    "options": [
+                        "Whole Sheep",
+                        "Sheep's Liver, Kidneys and Eyes",
+                        "Sheep's Heart, Liver and Lungs",
+                        "Sheep's Heart, Kidneys and Lungs"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The word \"dozen\" usually refers to a group of how many objects?",
+                    "options": [
+                        "6",
+                        "10",
+                        "20",
+                        "12"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Out of these four buildings, which one is the tallest, with a height of 1,250 ft (381 m)?",
+                    "options": [
+                        "Federation Tower, Russia",
+                        "Gevora Hotal, United Arab Emirates",
+                        "Bank of China Tower, Hong Kong",
+                        "Empire State Building, United States"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Which of the following Mesopotamian mythological figures was NOT a deity?",
+                    "options": [
+                        "Enkidu",
+                        "Enkimdu",
+                        "Enlil",
+                        "Enki"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which figure from Greek mythology traveled to the underworld to return his wife Eurydice to the land of the living?",
+                    "options": [
+                        "Orpheus",
+                        "Perseus",
+                        "Hercules",
+                        "Daedalus"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Hel was the daughter of which Norse Mythological figure?",
+                    "options": [
+                        "Thor",
+                        "Odin",
+                        "Loki",
+                        "Balder"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

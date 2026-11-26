@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-03",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "William Shakespeare was born in which English town?",
+                    "options": [
+                        "London",
+                        "Oxford",
+                        "Stratford-upon-Avon",
+                        "Canterbury"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which novel begins with 'Call me Ishmael'?",
+                    "options": [
+                        "The Old Man and the Sea",
+                        "Moby-Dick",
+                        "Billy Budd",
+                        "Lord Jim"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The 'Starry Night' was painted by whom?",
+                    "options": [
+                        "Claude Monet",
+                        "Paul Cézanne",
+                        "Vincent van Gogh",
+                        "Henri Rousseau"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Nature & Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is a group of lions called?",
+                    "options": [
+                        "Pack",
+                        "Herd",
+                        "Pride",
+                        "Colony"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which bird is the symbol of the United States?",
+                    "options": [
+                        "Golden Eagle",
+                        "Turkey",
+                        "Bald Eagle",
+                        "Condor"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Sharks are what type of fish?",
+                    "options": [
+                        "Bony fish",
+                        "Cartilaginous fish",
+                        "Jawless fish",
+                        "Ray-finned fish"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Who is credited with inventing the telephone?",
+                    "options": [
+                        "Thomas Edison",
+                        "Nikola Tesla",
+                        "Alexander Graham Bell",
+                        "Guglielmo Marconi"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Mahatma Gandhi was the leader of which country's independence movement?",
+                    "options": [
+                        "Pakistan",
+                        "Bangladesh",
+                        "India",
+                        "Nepal"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which scientist developed the theory of general relativity?",
+                    "options": [
+                        "Isaac Newton",
+                        "Albert Einstein",
+                        "Niels Bohr",
+                        "Max Planck"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

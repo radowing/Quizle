@@ -1,0 +1,113 @@
+{
+    "date": "2026-03-27",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the speed of light in a vacuum (approximately)?",
+                    "options": [
+                        "200,000 km/s",
+                        "300,000 km/s",
+                        "400,000 km/s",
+                        "500,000 km/s"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "DNA stands for what?",
+                    "options": [
+                        "Deoxyribonucleic Acid",
+                        "Dinitrogen Acid",
+                        "Deoxynitrogen Acid",
+                        "Dynamic Nuclear Acid"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What force keeps planets in orbit around the Sun?",
+                    "options": [
+                        "Magnetism",
+                        "Electromagnetism",
+                        "Gravity",
+                        "Nuclear Force"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Who was the first to circumnavigate the globe?",
+                    "options": [
+                        "Christopher Columbus",
+                        "Vasco da Gama",
+                        "Ferdinand Magellan",
+                        "James Cook"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The Great Wall of China was primarily built during which dynasty?",
+                    "options": [
+                        "Han",
+                        "Tang",
+                        "Ming",
+                        "Qing"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In which year did the French Revolution begin?",
+                    "options": [
+                        "1776",
+                        "1783",
+                        "1789",
+                        "1799"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "How many Grand Slam tournaments are there in tennis?",
+                    "options": [
+                        "2",
+                        "3",
+                        "4",
+                        "5"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In which sport is the 'Ryder Cup' awarded?",
+                    "options": [
+                        "Cricket",
+                        "Golf",
+                        "Polo",
+                        "Snooker"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How many rounds are in a standard professional boxing match?",
+                    "options": [
+                        "10",
+                        "12",
+                        "15",
+                        "8"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-18",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Who was the last Tsar of Russia?",
+                    "options": [
+                        "Alexander III",
+                        "Nicholas I",
+                        "Nicholas II",
+                        "Alexander II"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The 'Hundred Years' War' was fought between which two countries?",
+                    "options": [
+                        "England and Spain",
+                        "France and England",
+                        "Germany and France",
+                        "England and Scotland"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In which year did India gain independence from Britain?",
+                    "options": [
+                        "1945",
+                        "1947",
+                        "1949",
+                        "1950"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Which company makes the Pixel smartphone?",
+                    "options": [
+                        "Samsung",
+                        "Apple",
+                        "Google",
+                        "OnePlus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What does 'CSS' stand for in web development?",
+                    "options": [
+                        "Computer Style Script",
+                        "Cascading Style Sheets",
+                        "Creative Styling Syntax",
+                        "Core Style System"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of the open-source browser engine developed by Google?",
+                    "options": [
+                        "Gecko",
+                        "WebKit",
+                        "Blink",
+                        "Trident"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "How many strings does a violin have?",
+                    "options": [
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of the world's largest coral reef system?",
+                    "options": [
+                        "Mesoamerican Reef",
+                        "Red Sea Reef",
+                        "Great Barrier Reef",
+                        "New Caledonian Reef"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which language has the most native speakers in the world?",
+                    "options": [
+                        "Spanish",
+                        "English",
+                        "Hindi",
+                        "Mandarin Chinese"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

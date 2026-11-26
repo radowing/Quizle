@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-05",
+    "categories": [
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the collective noun for a group of crows?",
+                    "options": [
+                        "Gaggle",
+                        "Herd",
+                        "Murder",
+                        "Pack"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "By definition, where does an abyssopelagic animal live?",
+                    "options": [
+                        "At the bottom of the ocean",
+                        "In the desert",
+                        "On top of a mountain",
+                        "Inside a tree"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Cashmere is the wool from which kind of animal?",
+                    "options": [
+                        "Camel",
+                        "Sheep",
+                        "Goat",
+                        "Llama"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Who was the first ever actor to play \"The Doctor\" on \"Doctor Who\"?",
+                    "options": [
+                        "William Hartnell",
+                        "David Tennant",
+                        "Tom Baker",
+                        "Peter Capaldi"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which character does voice actress Tara Strong NOT voice?",
+                    "options": [
+                        "Twilight Sparkle",
+                        "Timmy Turner",
+                        "Harley Quinn",
+                        "Bubbles (2016)"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The HBO series \"Game of Thrones\" is based on which series of books?",
+                    "options": [
+                        "Harry Potter",
+                        "The Notebook",
+                        "A Song of Ice and Fire",
+                        "The Wheel of Time"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the atomic number of Uranium ",
+                    "options": [
+                        "167",
+                        "235",
+                        "92",
+                        "17"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The medical condition osteoporosis affects which part of the body?",
+                    "options": [
+                        "Bones",
+                        "Brain",
+                        "Heart",
+                        "Skin"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the mathematical formula of Ohm's law?",
+                    "options": [
+                        "V = I*R",
+                        "V = I / R",
+                        "R = V*I",
+                        "I = V*R"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

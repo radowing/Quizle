@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-01",
+    "categories": [
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Snakes and lizards are known to flick their tongue, this behavior is to?",
+                    "options": [
+                        "Threaten other species",
+                        "Attract female mates",
+                        "Taste the sweet air",
+                        "Capture scent particles"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the collective noun for bears?",
+                    "options": [
+                        "Husk",
+                        "Drove",
+                        "Tribe",
+                        "Sloth"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What dog breed is one of the oldest breeds of dog and has flourished since before 400 BCE.",
+                    "options": [
+                        "Chihuahua",
+                        "Bulldogs",
+                        "Pugs",
+                        "Boxers"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "What is the world's oldest known piece of fiction?",
+                    "options": [
+                        "Rosetta Stone",
+                        "Epic of Gilgamesh",
+                        "Papyrus of Ani",
+                        "Code of Hammurabi"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which Van Gogh painting depicts the view from his asylum in Saint-Rémy-de-Provence in southern France?",
+                    "options": [
+                        "The Starry Night",
+                        "The Church at Auvers",
+                        "Wheatfields with Crows",
+                        "The Sower with Setting Sun"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which painting was not made by Vincent Van Gogh?",
+                    "options": [
+                        "Café Terrace at Night",
+                        "Bedroom In Arles",
+                        "Starry Night",
+                        "The Ninth Wave"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Which figure from Greek mythology traveled to the underworld to return his wife Eurydice to the land of the living?",
+                    "options": [
+                        "Hercules",
+                        "Daedalus",
+                        "Orpheus",
+                        "Perseus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "According to the Egyptian Myth of Osiris, who murdered Osiris?",
+                    "options": [
+                        "Anhur",
+                        "Ra",
+                        "Set",
+                        "Horus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which greek god/goddess tossed a golden apple with the words \"for the fairest\" into the middle of the feast of the gods?",
+                    "options": [
+                        "Hades",
+                        "Artemis",
+                        "Eris",
+                        "Ares"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

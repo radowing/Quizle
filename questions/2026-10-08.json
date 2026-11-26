@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-08",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "What team did England beat to win in the 1966 World Cup final?",
+                    "options": [
+                        "West Germany",
+                        "Brazil",
+                        "Soviet Union",
+                        "Portugal"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which soccer team won the Copa América 2015 Championship ?",
+                    "options": [
+                        "Argentina",
+                        "Paraguay",
+                        "Brazil",
+                        "Chile"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which NBA player won Most Valuable Player for the 1999-2000 season?",
+                    "options": [
+                        "Shaquille O'Neal",
+                        "Kobe Bryant",
+                        "Paul Pierce",
+                        "Allen Iverson"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "The greek god Poseidon was the god of what?",
+                    "options": [
+                        "The Sea",
+                        "Fire",
+                        "Sun",
+                        "War"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In African mythology, Anansi is a trickster and storyteller who takes the shape of which animal?",
+                    "options": [
+                        "Crocodile",
+                        "Spider",
+                        "Monkey",
+                        "Wild dog"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "An Ankh is the Egyptian Hieroglyph for what?",
+                    "options": [
+                        "Poison",
+                        "Love",
+                        "Hatred",
+                        "Life"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Who performed \"I Took A Pill In Ibiza\"?",
+                    "options": [
+                        "Robbie Williams",
+                        "Avicii",
+                        "Mike Posner",
+                        "Harry Styles"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What genre of music did the band Type O Negative play?",
+                    "options": [
+                        "Gothic Metal",
+                        "Pop Rock",
+                        "Hard Rock ",
+                        "Thrash Metal"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "When did Radiohead release their album \"OK Computer\"?",
+                    "options": [
+                        "1997",
+                        "1993",
+                        "2000",
+                        "1995"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

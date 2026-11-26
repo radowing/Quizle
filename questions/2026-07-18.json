@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-18",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Who performed the hit single 'Call Me' for the 1980 film 'American Gigolo'?",
+                    "options": [
+                        "Janet Jackson",
+                        "Madonna",
+                        "Blondie",
+                        "Tina Turner"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The letters in the name of the band \"TWRP\" stand for what?",
+                    "options": [
+                        "Tupperware Remix Party",
+                        "Taiwan Roleplay",
+                        "Team Wild and the Radio Pirates",
+                        "Totally Wicked Robot Performers"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Swedish DJ Tim Bergling, who produced songs such as \"Levels\" and \"Wake Me Up\", is better known under what alias?",
+                    "options": [
+                        "deadmau5",
+                        "Avicii",
+                        "Alesso",
+                        "Skrillex"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the name for a male bee that comes from an unfertilized egg?",
+                    "options": [
+                        "Drone",
+                        "Worker",
+                        "Male",
+                        "Soldier"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the fastest animal?",
+                    "options": [
+                        "Golden Eagle",
+                        "Horsefly",
+                        "Peregrine Falcon",
+                        "Cheetah"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of these species is not extinct?",
+                    "options": [
+                        "Japanese sea lion",
+                        "Saudi gazelle",
+                        "Komodo dragon",
+                        "Tasmanian tiger"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which of these teams has Jaromir Jagr not played for?",
+                    "options": [
+                        "New Jersey Devils",
+                        "Dallas Stars",
+                        "Calgary Flames",
+                        "New York Islanders"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "This Canadian television sportscaster is known for his \"Hockey Night in Canada\" role, a commentary show during hockey games.",
+                    "options": [
+                        "Don Cherry",
+                        "Donald Sutherland",
+                        "Don Taylor ",
+                        "Don McKellar"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who won the UEFA Champions League in 2016?",
+                    "options": [
+                        "Atletico Madrid",
+                        "FC Bayern Munich",
+                        "Manchester City F.C.",
+                        "Real Madrid C.F."
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-20",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is Cuba's official, most widely spoken language?",
+                    "options": [
+                        "French",
+                        "Portuguese",
+                        "Italian",
+                        "Spanish"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In what year was McDonald's founded?",
+                    "options": [
+                        "1955",
+                        "1951",
+                        "1964",
+                        "1947"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the Spanish word for \"donkey\"?",
+                    "options": [
+                        "Caballo",
+                        "Burro",
+                        "Toro",
+                        "Perro"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "In Game of Thrones what is the name of Jon Snow's sword?",
+                    "options": [
+                        "Longclaw",
+                        "Oathkeeper",
+                        "Widow's Wail",
+                        "Needle"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What Nickelodeon game show featured a house on the set that the contestants would ransack to find hidden objects?",
+                    "options": [
+                        "Nick Arcade",
+                        "Double Dare",
+                        "Nickelodeon Guts",
+                        "Finders Keepers"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who played the Waitress in the Spam sketch of \"Monty Python's Flying Circus\"?",
+                    "options": [
+                        "Graham Chapman",
+                        "Terry Jones",
+                        "John Cleese",
+                        "Eric Idle"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "In the movie \"Back to the Future,\" what speed does Doc Brown's DeLorean need to reach in order to travel through time?",
+                    "options": [
+                        "100 mph",
+                        "88 mph",
+                        "77 mph",
+                        "70 mph"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who starred in the film 1973 movie \"Enter The Dragon\"?",
+                    "options": [
+                        "Bruce Lee",
+                        "Jet Li",
+                        "Jackie Chan",
+                        " Yun-Fat Chow"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who plays protagonist Ethan Hunt in the \"Mission: Impossible\" film-series?",
+                    "options": [
+                        "Pierce Brosnan",
+                        "Johnny Depp",
+                        "Sean Connery",
+                        "Tom Cruise"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

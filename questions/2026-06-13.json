@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-13",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Who is the father of Icarus, who flew too close to the sun?",
+                    "options": [
+                        "Perseus",
+                        "Minos",
+                        "Zeus",
+                        "Daedalus"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The Nike apparel and footwear brand takes it's name from the Greek goddess of what?",
+                    "options": [
+                        "Strength",
+                        "Courage",
+                        "Victory",
+                        "Honor"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who was the only god from Greece who did not get a name change in Rome?",
+                    "options": [
+                        "Apollo",
+                        "Athena",
+                        "Demeter",
+                        "Zeus"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Pat Cashman, the announcer for Super Smash Brothers: Brawl, also featured prominently in what famous TV show?",
+                    "options": [
+                        "The Muppet Show",
+                        "Bill Nye the Science Guy",
+                        "Seinfeld",
+                        "Scooby-Doo"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In Star Trek: The Next Generation, what is the name of Data's cat?",
+                    "options": [
+                        "Mittens",
+                        "Kitty",
+                        "Tom",
+                        "Spot"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In \"The Big Bang Theory\", what is Howard Wolowitz's nickname in World of Warcraft?",
+                    "options": [
+                        "Rajesh",
+                        "Wolowizard",
+                        "Sheldor",
+                        "Priya"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "In an orchestra, what is the lowest member of the brass family?",
+                    "options": [
+                        "Contrabass",
+                        "Trombone",
+                        "Tuba",
+                        "Bassoon"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of the following is an album by punk rock band Anti-Flag?",
+                    "options": [
+                        "For Blood And Empire",
+                        "21st Century Breakdown",
+                        "Infinity On High",
+                        "No Pads, No Helmets...Just Balls"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What are the first few words in the lyrics of A-Ha's 'Take On Me'?",
+                    "options": [
+                        "We're talking away",
+                        "We're finding a way",
+                        "We're dreaming today",
+                        "We're blocking the way"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-05",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "When did the TV show Rick and Morty first air on Adult Swim?",
+                    "options": [
+                        "2015",
+                        "2014",
+                        "2013",
+                        "2016"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Baron Silas Greenback is the arch nemesis of which cartoon hero?",
+                    "options": [
+                        "Bananaman",
+                        "SuperTed",
+                        "Danger Mouse",
+                        "Captain Star"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In \"Rick And Morty\", who shot \"Mr. Poopybutthole\" in the episode \"Total Rickall\"?",
+                    "options": [
+                        "Morty",
+                        "Rick",
+                        "Jerry",
+                        "Beth"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What is the commonly used keyboard shortcut for the 'Copy' function on Windows OS?",
+                    "options": [
+                        "Alt + C",
+                        "Ctrl + X",
+                        "Alt + X",
+                        "Ctrl + C"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Laserjet and inkjet printers are both examples of what type of printer?",
+                    "options": [
+                        "Impact printer",
+                        "Dot matrix printer",
+                        "Daisywheel printer",
+                        "Non-impact printer"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "On Twitter, what was the original character limit for a Tweet?",
+                    "options": [
+                        "120",
+                        "100",
+                        "140",
+                        "160"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "What year did the James Cameron film \"Titanic\" come out in theaters?",
+                    "options": [
+                        "1996",
+                        "1999",
+                        "1998",
+                        "1997"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the birth name of Michael Caine?",
+                    "options": [
+                        "Martin Michaels",
+                        "Morris Coleman",
+                        "Maurice Micklewhite",
+                        "Carl Myers"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which one of these action movies are shot entirely in one take?",
+                    "options": [
+                        "Ip Man 2",
+                        "Victoria",
+                        "Léon: The Professional",
+                        "The Bourne Legacy"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

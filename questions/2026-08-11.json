@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-11",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Colchester Overpass, otherwise known as \"Bunny Man Bridge\", is located where?",
+                    "options": [
+                        "Fairfax County, Virginia",
+                        "Medford, Oregon",
+                        "Braxton County, Virgina",
+                        "Lemon Grove, California"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which nation claims ownership of Antarctica?",
+                    "options": [
+                        "Australia",
+                        "No one, but there are claims.",
+                        "United States of America",
+                        "United Nations"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the 15th letter of the Greek alphabet?",
+                    "options": [
+                        "Pi (Π)",
+                        "Omicron (Ο)",
+                        "Nu (Ν)",
+                        "Sigma (Σ)"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "In a game of snooker, what colour ball is worth 3 points?",
+                    "options": [
+                        "Yellow",
+                        "Blue",
+                        "Green",
+                        "Brown"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which city did the former NHL team \"The Nordiques\" originiate from?",
+                    "options": [
+                        "New York",
+                        "Montreal",
+                        "Quebec City",
+                        "Houston"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of these jersey numbers has Shaquille O'Neal never worn?",
+                    "options": [
+                        "32",
+                        "35",
+                        "33",
+                        "36"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "What is the name of the wildman that Gilgamesh befriends and goes on adventures with?",
+                    "options": [
+                        "Ishtar",
+                        "Enkidu",
+                        "Inanna",
+                        "Agga"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What mythology did the god \"Apollo\" come from?",
+                    "options": [
+                        "Greek, Roman and Norse",
+                        "Greek and Roman",
+                        "Roman and Spanish",
+                        "Greek and Chinese"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The Maori hold that which island nation was founded by Kupe, who discovered it under a long white cloud?",
+                    "options": [
+                        "Fiji",
+                        "Vanuatu",
+                        "Hawaii",
+                        "New Zealand"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

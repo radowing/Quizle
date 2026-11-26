@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-20",
+    "categories": [
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the average lifespan of a domestic rabbit?",
+                    "options": [
+                        "1-2 years",
+                        "4-7 years",
+                        "14-20 years",
+                        "8-12 years"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "For what reason would a spotted hyena \"laugh\"?",
+                    "options": [
+                        "Aggression",
+                        "Nervousness",
+                        "Exhaustion",
+                        "Excitement"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What dog breed is one of the oldest breeds of dog and has flourished since before 400 BCE.",
+                    "options": [
+                        "Chihuahua",
+                        "Bulldogs",
+                        "Pugs",
+                        "Boxers"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "If a person's hair is described as 'Titian', what colour is it?",
+                    "options": [
+                        "Red",
+                        "Black",
+                        "Blonde",
+                        "Brunette"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is Tasmania?",
+                    "options": [
+                        "The Name of a Warner Brothers Cartoon Character",
+                        "An Australian State",
+                        "A flavor of Ben and Jerry's ice-cream",
+                        "A Psychological Disorder"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which essential condiment is also known as Japanese horseradish?",
+                    "options": [
+                        "Karashi",
+                        "Wasabi ",
+                        "Ponzu",
+                        "Mentsuyu"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "\"The Singing Cowboy\" Gene Autry is credited with the first recording for all but which classic Christmas jingle?",
+                    "options": [
+                        "Frosty the Snowman",
+                        "White Christmas",
+                        "Here Comes Santa Claus",
+                        "Rudolph the Red-Nosed Reindeer"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "\"Lift Your Spirit\" is an album by which artist?",
+                    "options": [
+                        "Lena Meyer-Landrut",
+                        "Aloe Blacc",
+                        "Taylor Swift",
+                        "Stevie Wonder"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which Twitch streamer is the vocalist for Red Vox?",
+                    "options": [
+                        "LIRIK",
+                        "The8BitDrummer",
+                        "Sodapoppin",
+                        "Vinesauce"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

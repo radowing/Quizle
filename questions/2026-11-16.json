@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-16",
+    "categories": [
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Which of the following is true when alligators are behaving territorially?",
+                    "options": [
+                        "They run full force at the threat",
+                        "They bellow while showing their tail and neck",
+                        "Slap their tails on the ground",
+                        "Open their jaws while making a clicking noise"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "By definition, where does an abyssopelagic animal live?",
+                    "options": [
+                        "Inside a tree",
+                        "On top of a mountain",
+                        "In the desert",
+                        "At the bottom of the ocean"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which is the national animal of India?",
+                    "options": [
+                        "Camel",
+                        "Lion",
+                        "Horse",
+                        "Tiger"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "An Ankh is the Egyptian Hieroglyph for what?",
+                    "options": [
+                        "Love",
+                        "Hatred",
+                        "Life",
+                        "Poison"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of these mythological creatures is said to be half-man and half-horse?",
+                    "options": [
+                        "Centaur",
+                        "Minotaur",
+                        "Pegasus",
+                        "Gorgon"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What mythology did the god \"Apollo\" come from?",
+                    "options": [
+                        "Roman and Spanish",
+                        "Greek, Roman and Norse",
+                        "Greek and Chinese",
+                        "Greek and Roman"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which movie sequel had improved box office results compared to its original film?",
+                    "options": [
+                        "Speed 2: Cruise Control",
+                        "Toy Story 2",
+                        "Son of the Mask",
+                        "Sin City: A Dame to Kill For"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which town is the setting for the Disney movie The Love Bug (1968)?",
+                    "options": [
+                        "Los Angeles",
+                        "San Francisco",
+                        "San Jose",
+                        "Sacramento"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the birth name of Michael Keaton?",
+                    "options": [
+                        "Michael Douglas",
+                        "Michael Richards",
+                        "Michael Kane",
+                        "Michael Fox"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

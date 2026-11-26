@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-15",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Who was the first Big Brother US winner to win with a perfect game?",
+                    "options": [
+                        "Ian Terry",
+                        "Rachael Reilly",
+                        "Jordan Lloyd",
+                        "Dan Gheesling"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the title of The Allman Brothers Band instrumental used as the theme to the BBC motoring show, 'Top Gear'?",
+                    "options": [
+                        "Jessica",
+                        "Erica",
+                        "Sandra",
+                        "Angela"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the surname of the character Daryl in AMC's show The Walking Dead?",
+                    "options": [
+                        "Dickinson",
+                        "Grimes",
+                        "Dixon",
+                        "Dicketson"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which artist's style was to use small different colored dots to create a picture?",
+                    "options": [
+                        "Henri Rousseau",
+                        "Vincent Van Gogh",
+                        "Georges Seurat",
+                        "Paul Cézanne"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What nationality was the surrealist painter Salvador Dali?",
+                    "options": [
+                        "Portuguese",
+                        "French",
+                        "Italian",
+                        "Spanish"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who painted The Starry Night?",
+                    "options": [
+                        "Vincent van Gogh",
+                        "Pablo Picasso",
+                        "Leonardo da Vinci",
+                        "Michelangelo"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Which greek god/goddess tossed a golden apple with the words \"for the fairest\" into the middle of the feast of the gods?",
+                    "options": [
+                        "Ares",
+                        "Eris",
+                        "Artemis",
+                        "Hades"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of the wildman that Gilgamesh befriends and goes on adventures with?",
+                    "options": [
+                        "Inanna",
+                        "Agga",
+                        "Enkidu",
+                        "Ishtar"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many heads does Cerberus have?",
+                    "options": [
+                        "3",
+                        "1",
+                        "5",
+                        "2"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

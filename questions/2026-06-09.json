@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-09",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "In what year did \"Bob Ross\" die?",
+                    "options": [
+                        "1989",
+                        "1986",
+                        "1995",
+                        "1997"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "By which name is Ramon Estevez better known as?",
+                    "options": [
+                        "Emilio Estevez",
+                        "Martin Sheen",
+                        "Charlie Sheen",
+                        "Ramon Sheen"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Donald J. Trump's Middle Name is...",
+                    "options": [
+                        "Jerald",
+                        "John",
+                        "Jason",
+                        "Jeff"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "The 1985 Toyota Corolla \"AE86\" was the hero car for what anime? ",
+                    "options": [
+                        "Initial D",
+                        "Ghost MF",
+                        "Ex Driver",
+                        "Wangan Midnight"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who won Big Brother 2014 UK?",
+                    "options": [
+                        "Pauline Bennett",
+                        "Pavandeep \"Pav\" Paul",
+                        "Helen Wood",
+                        "Christopher Hall"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who was the star of the TV series \"24\"?",
+                    "options": [
+                        "Kiefer Sutherland",
+                        "Kevin Bacon",
+                        "Hugh Laurie",
+                        "Rob Lowe"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the capital of the US state Nevada?",
+                    "options": [
+                        "Henderson",
+                        "Carson City",
+                        "Reno",
+                        "Las Vegas"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How many counties in the Republic of Ireland.",
+                    "options": [
+                        "26",
+                        "28",
+                        "30",
+                        "32"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these American cities has fewer than 1,000,000 people?",
+                    "options": [
+                        "Phoenix, Arizona",
+                        "Philadelphia, Pennsylvania",
+                        "San Francisco, California",
+                        "San Antonio, Texas"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

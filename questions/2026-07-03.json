@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-03",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "What caused Jake Lloyd who played Anakin Skywalker in The Phantom Menace to quit acting?",
+                    "options": [
+                        "Criminal Record",
+                        "Nomination for Worst Actor",
+                        "Racism",
+                        "Bullying"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Gwyneth Paltrow has a daughter named...?",
+                    "options": [
+                        "Lily",
+                        "French",
+                        "Apple",
+                        "Dakota"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Aubrey Graham is better known as",
+                    "options": [
+                        "Lil Wayne",
+                        "Travis Scott",
+                        "Drake",
+                        "2 Chainz"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "In which 1955 film does Frank Sinatra play Nathan Detroit?",
+                    "options": [
+                        "Guys and Dolls",
+                        "High Society",
+                        "From Here to Eternity",
+                        "Anchors Aweigh"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "This movie contains the quote, \"Houston, we have a problem.\"",
+                    "options": [
+                        "Marooned",
+                        "The Right Stuff",
+                        "Apollo 13",
+                        "Capricorn One"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of these actors/actresses is NOT a part of the cast for the 2016 movie \"Suicide Squad\"?",
+                    "options": [
+                        "Margot Robbie",
+                        "Scarlett Johansson",
+                        "Jared Leto",
+                        "Will Smith"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Who won the 2015 Formula 1 World Championship?",
+                    "options": [
+                        "Jenson Button",
+                        "Sebastian Vettel",
+                        "Nico Rosberg",
+                        "Lewis Hamilton"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which player holds the NHL record of 2,857 points?",
+                    "options": [
+                        "Mario Lemieux ",
+                        "Wayne Gretzky",
+                        "Sidney Crosby",
+                        "Gordie Howe"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "At which bridge does the annual Oxford and Cambridge boat race start?",
+                    "options": [
+                        "Hammersmith",
+                        "Battersea",
+                        "Putney",
+                        "Vauxhall "
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

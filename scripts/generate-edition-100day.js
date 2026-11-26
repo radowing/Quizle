@@ -3,19 +3,23 @@
 // scripts/generate-edition-100day.js  –  Quizle 100-Day Edition Generator
 //
 // Fetches 1 question from ALL 14 categories via Open Trivia Database
-// and writes (or replaces) the celebration day entry in questions.json.
+// and writes (or replaces) the celebration day file in questions/2026-07-04.json.
 //
 // Usage:
 //   node scripts/generate-edition-100day.js
 //
-// Target date: 2026-07-04 (day index 104 from the anchor 2026-03-22).
+// Target date: 2026-07-04.
 // ─────────────────────────────────────────────────────────────────
 
 'use strict';
 
-const fs    = require('fs');
 const path  = require('path');
 const https = require('https');
+const {
+  loadDailyQuizFiles,
+  buildUsedQuestionsSet,
+  writeDailyQuizFile,
+} = require('./lib/questions-store');
 
 const CELEBRATION_DATE = '2026-07-04';
 
@@ -114,37 +118,16 @@ async function fetchOneQuestion(category, token, usedQs, callCount) {
   throw new Error(`Could not fetch a unique question for "${category.name}" after 5 attempts`);
 }
 
-// ── Build set of already-used question texts ──────────────────────
-function buildUsedSet(data) {
-  const used = new Set();
-  for (const day of data.days || [])
-    for (const cat of day.categories || [])
-      for (const q of cat.questions || [])
-        if (q.q) used.add(q.q.trim().toLowerCase());
-  return used;
-}
-
-// ── Calculate day index for a given date string (YYYY-MM-DD) ──────
-function dateToIndex(dateStr) {
-  const [y, m, d] = dateStr.split('-').map(Number);
-  const ANCHOR    = Math.floor(Date.UTC(2026, 2, 22) / 86_400_000);
-  const target    = Math.floor(Date.UTC(y, m - 1, d) / 86_400_000);
-  return target - ANCHOR;
-}
-
 // ── Main ──────────────────────────────────────────────────────────
 async function main() {
   console.log('🎉  Quizle 100-Day Edition Generator');
   console.log(`📅  Target date: ${CELEBRATION_DATE}\n`);
 
-  const filePath = path.join(__dirname, '..', 'questions.json');
-  const data     = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+  const questionsDir = path.join(__dirname, '..', 'questions');
+  const existingDays = loadDailyQuizFiles(questionsDir);
 
-  const targetIdx = dateToIndex(CELEBRATION_DATE);
-  console.log(`📍  Day index: ${targetIdx}  (total days in file: ${data.days.length})\n`);
-
-  const usedQs = buildUsedSet(data);
-  console.log(`📋  ${usedQs.size} existing questions loaded for deduplication.\n`);
+  const usedQs = buildUsedQuestionsSet(existingDays);
+  console.log(`📋  ${usedQs.size} existing questions loaded across ${existingDays.length} day(s) for deduplication.\n`);
 
   let token = null;
   try {
@@ -169,24 +152,12 @@ async function main() {
   }
 
   const celebrationEntry = { date: CELEBRATION_DATE, categories };
+  writeDailyQuizFile(questionsDir, celebrationEntry);
 
-  if (targetIdx < data.days.length) {
-    console.log(`\n🔄  Replacing existing entry at index ${targetIdx} (was: ${data.days[targetIdx].date})`);
-    data.days[targetIdx] = celebrationEntry;
-  } else {
-    // Fill any gap with placeholder entries then push (safety guard)
-    while (data.days.length < targetIdx) {
-      data.days.push({ date: 'placeholder', categories: [] });
-    }
-    data.days.push(celebrationEntry);
-    console.log(`\n➕  Inserted new entry at index ${targetIdx}`);
-  }
-
-  fs.writeFileSync(filePath, JSON.stringify(data, null, 4), 'utf-8');
-  console.log(`\n✅  Done! questions.json updated.`);
+  console.log(`\n✅  Done! questions/${CELEBRATION_DATE}.json updated.`);
   console.log(`    Celebration day has ${categories.length} categories × 1 question each.`);
   console.log('\nNext steps:');
-  console.log('  git add questions.json');
+  console.log(`  git add questions/${CELEBRATION_DATE}.json`);
   console.log('  git commit -m "feat: add 100-day celebration questions"');
   console.log('  git push');
 }

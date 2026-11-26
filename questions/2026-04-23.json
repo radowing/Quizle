@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-23",
+    "categories": [
+        {
+            "name": "Food & Drinks",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "What is the main ingredient in guacamole?",
+                    "options": [
+                        "Avocado",
+                        "Tomato",
+                        "Onion",
+                        "Lime"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which type of cheese is traditionally used in a Margherita pizza?",
+                    "options": [
+                        "Cheddar",
+                        "Mozzarella",
+                        "Parmesan",
+                        "Feta"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of the fermented tea drink often flavored with fruit or spices?",
+                    "options": [
+                        "Kefir",
+                        "Kombucha",
+                        "Kvass",
+                        "Jun"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "How many points is a free throw worth in basketball?",
+                    "options": [
+                        "1",
+                        "2",
+                        "3",
+                        "4"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In which sport would you perform a 'slam dunk'?",
+                    "options": [
+                        "Tennis",
+                        "Basketball",
+                        "Soccer",
+                        "Golf"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which city hosted the first modern Olympic Games in 1896?",
+                    "options": [
+                        "Paris",
+                        "London",
+                        "Athens",
+                        "Rome"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Who is the king of the gods in Greek mythology?",
+                    "options": [
+                        "Poseidon",
+                        "Hades",
+                        "Zeus",
+                        "Ares"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which Roman god is equivalent to the Greek god Poseidon?",
+                    "options": [
+                        "Mars",
+                        "Jupiter",
+                        "Neptune",
+                        "Mercury"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Egyptian mythology, who was the god of mummification and the afterlife, often depicted with a jackal head?",
+                    "options": [
+                        "Ra",
+                        "Osiris",
+                        "Anubis",
+                        "Thoth"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

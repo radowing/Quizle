@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-19",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which Van Gogh painting depicts the view from his asylum in Saint-Rémy-de-Provence in southern France?",
+                    "options": [
+                        "The Starry Night",
+                        "The Church at Auvers",
+                        "The Sower with Setting Sun",
+                        "Wheatfields with Crows"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who painted the Sistine Chapel?",
+                    "options": [
+                        "Raphael",
+                        "Pablo Picasso",
+                        "Leonardo da Vinci",
+                        "Michelangelo"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which artist painted “The Treachery of Images,” a painting of a pipe with the description \"this is not a pipe\"?",
+                    "options": [
+                        "Munch ",
+                        "Matisse",
+                        "Modigliani",
+                        "Magritte"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the atomic number of the element Strontium?",
+                    "options": [
+                        "38",
+                        "73",
+                        "11",
+                        "47"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "How many teeth does the average adult mouth have (except for wisdom teeth)?",
+                    "options": [
+                        "36",
+                        "20",
+                        "32",
+                        "28"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What causes Lyme disease?",
+                    "options": [
+                        "A virus",
+                        "An amoeba",
+                        "A parasitic worm",
+                        "A bacteria"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Which of the following is not true about the life of Tiresias?",
+                    "options": [
+                        "Revealed to Oedipus that Oedipus had married his own mother",
+                        "Athena turned him into a woman, and then years later back into a man",
+                        "Sailed with the Argonauts to find the golden fleece",
+                        "Hera blinded him after he agreed with Zeus in an argument"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of these mythological creatures is said to be half-man and half-horse?",
+                    "options": [
+                        "Centaur",
+                        "Gorgon",
+                        "Pegasus",
+                        "Minotaur"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What animal did Queen Pasipahe sleep with before she gave birth to the Minotaur in Greek Mythology?",
+                    "options": [
+                        "Ox",
+                        "Bull",
+                        "Pig",
+                        "Horse"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

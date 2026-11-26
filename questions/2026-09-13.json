@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-13",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "The formerly East-Prussian city of Königsberg is known as which Russian City today?",
+                    "options": [
+                        "Kaliningrad",
+                        "Kazan",
+                        "Kursk",
+                        "Krasnodar"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which UK country features a dragon on their flag?",
+                    "options": [
+                        "England",
+                        "Wales",
+                        "North Ireland",
+                        "Scotland"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which state of the United States is the smallest?",
+                    "options": [
+                        "Rhode Island ",
+                        "Massachusetts",
+                        "Vermont",
+                        "Maine"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "The Hyundai Motor Company was founded in which country?",
+                    "options": [
+                        "China",
+                        "Russia",
+                        "South Korea",
+                        "Japan"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In which country was the 1992 Summer Olympics Games held?",
+                    "options": [
+                        "Spain",
+                        "Russia",
+                        "USA",
+                        "Korea"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "When was WhatsApp founded?",
+                    "options": [
+                        "2012",
+                        "2007",
+                        "2009",
+                        "2010"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Which of the following is not one of the groups on the periodic table?",
+                    "options": [
+                        "Fluorines",
+                        "Noble Gases",
+                        "Alkali Metals",
+                        "Halogens"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Naturally occuring uranium primarily consists of which isotope?",
+                    "options": [
+                        "239",
+                        "235",
+                        "238",
+                        "233"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the primary addictive substance found in tobacco?",
+                    "options": [
+                        "Glaucine",
+                        "Cathinone",
+                        "Nicotine",
+                        "Ephedrine"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

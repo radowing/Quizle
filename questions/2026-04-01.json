@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-01",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "In which country were the Olympic Games invented?",
+                    "options": [
+                        "Italy",
+                        "Egypt",
+                        "Greece",
+                        "Turkey"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the national sport of Japan?",
+                    "options": [
+                        "Judo",
+                        "Sumo",
+                        "Karate",
+                        "Kendo"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which country has won the most Olympic gold medals overall?",
+                    "options": [
+                        "China",
+                        "United Kingdom",
+                        "Russia",
+                        "United States"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which film features a shark named Bruce?",
+                    "options": [
+                        "Deep Blue Sea",
+                        "The Meg",
+                        "Jaws",
+                        "Shark Tale"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many Infinity Stones are there in the MCU?",
+                    "options": [
+                        "4",
+                        "5",
+                        "6",
+                        "7"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who directed 'Titanic' and 'Avatar'?",
+                    "options": [
+                        "Michael Bay",
+                        "Ridley Scott",
+                        "James Cameron",
+                        "Steven Spielberg"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "The Colosseum is located in which city?",
+                    "options": [
+                        "Athens",
+                        "Rome",
+                        "Naples",
+                        "Florence"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who was the first President of the United States?",
+                    "options": [
+                        "Thomas Jefferson",
+                        "John Adams",
+                        "Benjamin Franklin",
+                        "George Washington"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Ancient Egypt was largely built around which river?",
+                    "options": [
+                        "Tigris",
+                        "Euphrates",
+                        "Congo",
+                        "Nile"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

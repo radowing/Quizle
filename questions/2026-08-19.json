@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-19",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "How many countries share a land border with Luxembourg?",
+                    "options": [
+                        "3",
+                        "5",
+                        "4",
+                        "2"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "A lion brandishing a sword is depicted on the national flag of which country?",
+                    "options": [
+                        "Zambia",
+                        "Albania",
+                        "Sri Lanka",
+                        "Moldova"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which Canadian province has Charlottetown as its capital?",
+                    "options": [
+                        "Saskachewan",
+                        "Ontario",
+                        "Northwest Terrirories",
+                        "Prince Edward Island"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What color/colour is a polar bear's skin?",
+                    "options": [
+                        "White",
+                        "Black",
+                        "Pink",
+                        "Green"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "A carnivorous animal eats flesh, what does a nucivorous animal eat?",
+                    "options": [
+                        "Nothing",
+                        "Fruit",
+                        "Seaweed",
+                        "Nuts"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the fastest  land animal?",
+                    "options": [
+                        "Lion",
+                        "Cheetah",
+                        "Thomson’s Gazelle",
+                        "Pronghorn Antelope"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Which of the following is the male pollen-producing reproductive part of a flower?",
+                    "options": [
+                        "Pistil",
+                        "Stamen",
+                        "Petal",
+                        "Sepal"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What was the name of the first artificial Earth satellite, launched by the Soviet Union in 1957?",
+                    "options": [
+                        "Soyuz 7K-OK",
+                        "Zenit-2",
+                        "Sputnik 1",
+                        "Voskhod 3KV"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Stars consist mainly of hydrogen and which other gas?",
+                    "options": [
+                        "Nitrogen",
+                        "Helium",
+                        "Argon",
+                        "Oxygen"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

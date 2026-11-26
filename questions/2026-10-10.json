@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-10",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Which of the following correctly describes Japanese word order?",
+                    "options": [
+                        "Subject Object Verb",
+                        "Verb Subject Object",
+                        "Subject Verb Object",
+                        "Verb Object Subject"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which country has the Union Jack in its flag?",
+                    "options": [
+                        "New Zealand",
+                        "South Africa",
+                        "Canada",
+                        "Hong Kong"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Five dollars is worth how many nickels?",
+                    "options": [
+                        "25",
+                        "69",
+                        "100",
+                        "50"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Which class of animals are newts members of?",
+                    "options": [
+                        "Fish",
+                        "Mammals",
+                        "Reptiles",
+                        "Amphibian"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the national bird of Bahrain?",
+                    "options": [
+                        "Sparrow",
+                        "Bulbul",
+                        "Hummingbird",
+                        "Falcon"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of these animals are not real?",
+                    "options": [
+                        "Nemean Lion",
+                        "Sea Dragon",
+                        "Tasmanian Devil",
+                        "Giant Squid"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which painting was not made by Vincent Van Gogh?",
+                    "options": [
+                        "Bedroom In Arles",
+                        "Café Terrace at Night",
+                        "Starry Night",
+                        "The Ninth Wave"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who designed the Chupa Chups logo?",
+                    "options": [
+                        "Vincent van Gogh",
+                        "Pablo Picasso",
+                        "Andy Warhol",
+                        "Salvador Dali"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which artist painted “The Treachery of Images,” a painting of a pipe with the description \"this is not a pipe\"?",
+                    "options": [
+                        "Modigliani",
+                        "Munch ",
+                        "Magritte",
+                        "Matisse"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

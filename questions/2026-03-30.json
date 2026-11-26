@@ -1,0 +1,113 @@
+{
+    "date": "2026-03-30",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "In Norse mythology, who is the god of thunder?",
+                    "options": [
+                        "Odin",
+                        "Loki",
+                        "Thor",
+                        "Tyr"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the Norse world tree?",
+                    "options": [
+                        "Bifrost",
+                        "Yggdrasil",
+                        "Asgard",
+                        "Midgard"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In Greek mythology, who flew too close to the sun?",
+                    "options": [
+                        "Daedalus",
+                        "Perseus",
+                        "Theseus",
+                        "Icarus"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "In 'Friends', what is the name of Joey's soap opera?",
+                    "options": [
+                        "The Young and the Restless",
+                        "Days of Our Lives",
+                        "General Hospital",
+                        "All My Children"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The TV show 'Chernobyl' was produced by which network?",
+                    "options": [
+                        "Netflix",
+                        "Amazon",
+                        "HBO",
+                        "Showtime"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who plays the lead in 'The Crown' for the first two seasons?",
+                    "options": [
+                        "Olivia Colman",
+                        "Imelda Staunton",
+                        "Claire Foy",
+                        "Helen Mirren"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Who painted the Sistine Chapel ceiling?",
+                    "options": [
+                        "Raphael",
+                        "Donatello",
+                        "Leonardo da Vinci",
+                        "Michelangelo"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who was the first person to walk on the Moon?",
+                    "options": [
+                        "Buzz Aldrin",
+                        "Yuri Gagarin",
+                        "Neil Armstrong",
+                        "John Glenn"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which author wrote 'Harry Potter'?",
+                    "options": [
+                        "Stephenie Meyer",
+                        "J.R.R. Tolkien",
+                        "Philip Pullman",
+                        "J.K. Rowling"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

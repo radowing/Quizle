@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-22",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "The Nike apparel and footwear brand takes it's name from the Greek goddess of what?",
+                    "options": [
+                        "Strength",
+                        "Victory",
+                        "Courage",
+                        "Honor"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of the following is not one of the Greek Fates?",
+                    "options": [
+                        "Narcissus",
+                        "Lachesis",
+                        "Atropos",
+                        "Clotho"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What weakpoint of Achilles was expoited by the Trojan prince, Paris?",
+                    "options": [
+                        "Back",
+                        "Calf",
+                        "Neck",
+                        "Heel"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "How many strings are there on a cello?",
+                    "options": [
+                        "8",
+                        "5",
+                        "6",
+                        "4"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who is the frontman of the band 30 Seconds to Mars?",
+                    "options": [
+                        "Matthew Bellamy",
+                        "Mike Shinoda",
+                        "Gerard Way",
+                        "Jared Leto"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which Nirvana album had a naked baby on the cover?",
+                    "options": [
+                        "Incesticide",
+                        "Nevermind",
+                        "In Utero",
+                        "Bleach"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "What country joined the EU in 2013?",
+                    "options": [
+                        "Croatia",
+                        "Bulgaria",
+                        "Slovenia",
+                        "Turkey"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What historical event was Tchaikovsky's 1812 Overture referencing?",
+                    "options": [
+                        "The Charge of the Light Brigade (Crimean War)",
+                        "The Napoleonic Wars",
+                        "The American War of 1812",
+                        "The Russian Revolution"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who was the Confederate general in the American Civil War?",
+                    "options": [
+                        "Robert E. Lee",
+                        "Ulysses S. Grant",
+                        "George B. McClellan",
+                        "George A. Custer"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

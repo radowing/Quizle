@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-23",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "In the film \"John Wick\" why does John Wick get out of retirement?",
+                    "options": [
+                        "He got mugged",
+                        "He was punched in the face",
+                        "His puppy is killed and his car was stolen",
+                        "He needed money"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "When was the movie 'Con Air' released?",
+                    "options": [
+                        "1997",
+                        "1999",
+                        "1990",
+                        "1985"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which one of these actors is said to be cut from the film 'E.T. the Extra-Terrestrial'?",
+                    "options": [
+                        "Michael J. Fox",
+                        "Harrison Ford",
+                        "Andy Kaufman",
+                        "Arnold Schwarzenegger"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "How many albums did King Gizzard & the Lizard Wizard release in 2017?",
+                    "options": [
+                        "5",
+                        "2",
+                        "3",
+                        "6"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which song on Daft Punk's \"Random Access Memories\" features Pharrell Williams?",
+                    "options": [
+                        "Instant Crush",
+                        "Get Lucky",
+                        "Doin' It Right",
+                        "The Game of Love"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of French electronic music producer Madeon's 2015 debut studio album?",
+                    "options": [
+                        "Icarus",
+                        "Adventure",
+                        "Pop Culture",
+                        "The City"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Who in Greek mythology, who led the Argonauts in search of the Golden Fleece?",
+                    "options": [
+                        "Castor",
+                        "Jason",
+                        "Daedalus",
+                        "Odysseus"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "A minotaur is half human half what?",
+                    "options": [
+                        "Eagle",
+                        "Horse",
+                        "Cow",
+                        "Bull"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who is the father of Icarus, who flew too close to the sun?",
+                    "options": [
+                        "Perseus",
+                        "Daedalus",
+                        "Zeus",
+                        "Minos"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-06",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Who co-founded the YouTube Let's Play channel \"Game Grumps\" alongside Newgrounds animator Egoraptor?",
+                    "options": [
+                        "Tobuscus",
+                        "Markiplier",
+                        "JonTron",
+                        "Pewdiepie"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the main antagonists in Battlestar Galactica?",
+                    "options": [
+                        "The Collective",
+                        "The Cylons",
+                        "The Federation",
+                        "The Rebels"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In the comedy series \"Trailer Park Boys\", which of the following characters takes care of stray cats?",
+                    "options": [
+                        "Randy",
+                        "Bubbles",
+                        "Ricky",
+                        "Julian"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which country hosted the 2020 Summer Olympics?",
+                    "options": [
+                        "Japan",
+                        "Germany",
+                        "Australia",
+                        "China"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which country won the 2018 FIFA World Cup hosted in Russia?",
+                    "options": [
+                        "Croatia",
+                        "France",
+                        "Belgium",
+                        "England"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which English football club has the nickname 'The Foxes'?",
+                    "options": [
+                        "Northampton Town",
+                        "West Bromwich Albion",
+                        "Bradford City",
+                        "Leicester City"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who painted \"Swans Reflecting Elephants\", \"Sleep\", and \"The Persistence of Memory\"?",
+                    "options": [
+                        "Vincent van Gogh",
+                        "Jackson Pollock",
+                        "Edgar Degas",
+                        "Salvador Dali"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which artist’s studio was known as 'The Factory'?",
+                    "options": [
+                        "David Hockney",
+                        "Peter Blake",
+                        "Andy Warhol",
+                        "Roy Lichtenstein"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who painted the painting \"Nighthawks\"?",
+                    "options": [
+                        "Johannes Vermeer",
+                        "Salvador Dali",
+                        "Edward Hopper",
+                        "Vincent van Gogh"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

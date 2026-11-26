@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-09",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "What is the oldest Disney film?",
+                    "options": [
+                        "Dumbo",
+                        "Snow White and the Seven Dwarfs",
+                        "Fantasia",
+                        "Pinocchio"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of these movies did Jeff Bridges not star in?",
+                    "options": [
+                        "Tron: Legacy",
+                        "The Giver",
+                        "True Grit",
+                        "The Hateful Eight"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What was the first monster to appear alongside Godzilla?",
+                    "options": [
+                        "King Kong",
+                        "Anguirus",
+                        "King Ghidora",
+                        "Mothra"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which country hosted the 2022 FIFA World Cup?",
+                    "options": [
+                        "Switzerland",
+                        "USA",
+                        "Japan",
+                        "Qatar"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who is regarded as the best Romanian footballer of all time?",
+                    "options": [
+                        "Gheorghe Hagi",
+                        "Nicolae Dobrin",
+                        "Cristian Chivu",
+                        "Gheorghe Popescu"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which country did Kabaddi, a contact sport involving tackling, originate from?",
+                    "options": [
+                        "Australia",
+                        "Turkey",
+                        "Cambodia",
+                        "India"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Which company developed the free battle royale game Fortnite?",
+                    "options": [
+                        "Square Enix",
+                        "Valve",
+                        "Epic Games",
+                        "Ubisoft"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which Sonic the Hedgehog game was originally supposed to be packaged with Sonic 3, but was cut in half due to time constraints?",
+                    "options": [
+                        "Sonic & Knuckles",
+                        "Sonic CD",
+                        "Sonic 2",
+                        "Sonic 3D Blast"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is Solid Snake's real name?",
+                    "options": [
+                        "Huey",
+                        "David",
+                        "John",
+                        "Solid Snake"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

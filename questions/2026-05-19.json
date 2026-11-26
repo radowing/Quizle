@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-19",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Which influential civil rights leader delivered the 'I Have a Dream' speech?",
+                    "options": [
+                        "Martin Luther King Jr.",
+                        "Malcolm X",
+                        "Rosa Parks",
+                        "Thurgood Marshall"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who was the first woman to win a Nobel Prize?",
+                    "options": [
+                        "Marie Curie",
+                        "Rosalind Franklin",
+                        "Ada Lovelace",
+                        "Jane Goodall"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which British mathematician is often considered the 'father of theoretical computer science and artificial intelligence'?",
+                    "options": [
+                        "Charles Babbage",
+                        "Alan Turing",
+                        "John von Neumann",
+                        "Claude Shannon"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Food & Drinks",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "Which fruit is known for being rich in Vitamin C and often associated with scurvy prevention?",
+                    "options": [
+                        "Banana",
+                        "Orange",
+                        "Apple",
+                        "Grape"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the primary ingredient in guacamole?",
+                    "options": [
+                        "Tomato",
+                        "Avocado",
+                        "Onion",
+                        "Lime"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which type of mushroom is highly prized for its earthy aroma and is often shaved over pasta or risotto?",
+                    "options": [
+                        "Shiitake",
+                        "Portobello",
+                        "Truffle",
+                        "Cremini"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the chemical symbol for gold?",
+                    "options": [
+                        "Au",
+                        "Ag",
+                        "Fe",
+                        "Pb"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which planet in our solar system is known for its prominent ring system?",
+                    "options": [
+                        "Mars",
+                        "Jupiter",
+                        "Saturn",
+                        "Uranus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which famous ancient library was located in Egypt and was one of the largest and most significant libraries of the ancient world?",
+                    "options": [
+                        "Library of Pergamum",
+                        "Library of Alexandria",
+                        "Library of Nineveh",
+                        "Library of Timbuktu"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

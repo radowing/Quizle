@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-10",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "All of the following are towns/villages in the Pacific Island nation of Kiribati EXCEPT:",
+                    "options": [
+                        "London",
+                        "Rungata",
+                        "Urutora",
+                        "Washington"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the capital of Lithuania?",
+                    "options": [
+                        "Vilnius",
+                        "Tallinn",
+                        "Riga",
+                        "Helsinki"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the capital of the US State of New York?",
+                    "options": [
+                        "Buffalo",
+                        "Albany",
+                        "Rochester",
+                        "New York"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Approximately how long is a year on Uranus?",
+                    "options": [
+                        "62 Earth years",
+                        "47 Earth years",
+                        "109 Earth years",
+                        "84 Earth years"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "To the nearest minute, how long does it take for light to travel from the Sun to the Earth?",
+                    "options": [
+                        "6 Minutes",
+                        "2 Minutes",
+                        "8 Minutes",
+                        "12 Minutes"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The \"Tibia\" is found in which part of the body?",
+                    "options": [
+                        "Arm",
+                        "Head",
+                        "Leg",
+                        "Hand"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "By which name is Ramon Estevez better known as?",
+                    "options": [
+                        "Emilio Estevez",
+                        "Charlie Sheen",
+                        "Ramon Sheen",
+                        "Martin Sheen"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What was the cause of Marilyn Monroes suicide?",
+                    "options": [
+                        "Knife Attack",
+                        "Gunshot",
+                        "Drug Overdose",
+                        "House Fire"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which famous New York Yankees outfielder did Marilyn Monroe marry?",
+                    "options": [
+                        "Joe DiMaggio",
+                        "Babe Ruth",
+                        "Tino Martinez",
+                        "Mason Williams"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

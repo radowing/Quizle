@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-29",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the romanized Russian word for \"winter\"?",
+                    "options": [
+                        "Vesna",
+                        "Zima",
+                        "Osen'",
+                        "Leto"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of the extra pedal on a manual or standard transmission car?",
+                    "options": [
+                        "Parking Brake",
+                        "Booster",
+                        "Clutch",
+                        "Shifter"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Bob and Mike Bryan were well known brothers in which sport?",
+                    "options": [
+                        "Basketball",
+                        "Baseball",
+                        "Tennis",
+                        "Football"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does SSD stand for?",
+                    "options": [
+                        "Solution Source Disk",
+                        "Solid State Disk",
+                        "Source Solution Drive",
+                        "Solid State Drive"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "This mobile OS held the largest market share in 2012.",
+                    "options": [
+                        "BlackBerry",
+                        "iOS",
+                        "Android",
+                        "Symbian"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In the server hosting industry IaaS stands for...",
+                    "options": [
+                        "Infrastructure as a Server",
+                        "Internet and a Server",
+                        "Internet as a Service",
+                        "Infrastructure as a Service"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "What is the name given to the series of confrontations between the UK and Iceland over North Atlantic fishing rights?",
+                    "options": [
+                        "The Cod Wars",
+                        "The Mackerel Wars",
+                        "The Halibut Wars",
+                        "The Lobster Wars"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these landmarks is not included in the original 'Seven Wonders of the Ancient World'?",
+                    "options": [
+                        "Great Pyramid of Giza",
+                        "Hanging Gardens of Babylon",
+                        "Great Wall of China",
+                        "Colossus of Rhodes"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Against which country did the Dutch Republic fight the Eighty Years' War?",
+                    "options": [
+                        "Portugal",
+                        "France",
+                        "England",
+                        "Spain"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

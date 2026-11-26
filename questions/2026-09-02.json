@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-02",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "What element does the Zinogre use in Monster Hunter?",
+                    "options": [
+                        "Water",
+                        "Fire",
+                        "Thunder",
+                        "Ice"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which character in Undertale tells you that you're \"gonna have a bad time\"?",
+                    "options": [
+                        "Sans",
+                        "Asriel Dreemurr",
+                        "Undyne",
+                        "Asgore"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these is not a playable character in \"Enter The Gungeon?\"",
+                    "options": [
+                        "The Cultist",
+                        "The Heavy",
+                        "The Robot",
+                        "The Bullet"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is Hypernatremia?",
+                    "options": [
+                        "Decrease in blood potassium",
+                        "Increase in blood glucose",
+                        "Decrease in blood iron",
+                        "Increase in blood sodium"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "How many bones are in the human body?",
+                    "options": [
+                        "206",
+                        "200",
+                        "209",
+                        "203"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What did Gregory Mendel use to test genetic crossovers?",
+                    "options": [
+                        "Peas",
+                        "Parrots",
+                        "Cats",
+                        "Flowers"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Who discovered Penicillin?",
+                    "options": [
+                        "Alexander Flemming",
+                        "Marie Curie",
+                        "Alfred Nobel",
+                        "Louis Pasteur"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "According to legend, the ancient Greeks constructed a huge wooden model of which animal to gain entrance to Troy?",
+                    "options": [
+                        "Goat",
+                        "Wolf",
+                        "Elephant",
+                        "Horse"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "According to scholarly estimates, what percentage of the world population at the time died due to Tamerlane's conquests?",
+                    "options": [
+                        "<1%",
+                        "1%",
+                        "5%",
+                        "3%"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-01",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the capital of Peru?",
+                    "options": [
+                        "Buenos Aires",
+                        "Santiago",
+                        "Montevideo",
+                        "Lima"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the capital of the US state Nevada?",
+                    "options": [
+                        "Henderson",
+                        "Reno",
+                        "Las Vegas",
+                        "Carson City"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "How tall is One World Trade Center in New York City?",
+                    "options": [
+                        "1,960 ft",
+                        "1,776 ft",
+                        "1,225 ft",
+                        "1,888 ft"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "In 2012, which movie won every category in the 32nd \"Golden Raspberry Awards\"?",
+                    "options": [
+                        "The King's Speech",
+                        "Thor",
+                        "Jack and Jill",
+                        "The Girl with the Dragon Tattoo"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who is revealed to be the villain at the end of the first live action Scooby Doo movie?",
+                    "options": [
+                        "Fred",
+                        "Scrappy Doo",
+                        "Old Man Mason",
+                        "The Local News Team"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which musical artist had a prominent role in the 2017 film \"Kingsman: The Golden Circle\"?",
+                    "options": [
+                        "Lady Gaga",
+                        "Justin Bieber",
+                        "Elton John",
+                        "Rihanna"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "According to Japanese folklore, what is the favorite food of the Kappa.",
+                    "options": [
+                        "Soba",
+                        "Nasu",
+                        "Cucumbers",
+                        "Kabocha"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which Greek & Roman god was known as the god of music, truth and prophecy, healing, the sun and light, plague, poetry, and more?",
+                    "options": [
+                        "Aphrodite",
+                        "Athena",
+                        "Artemis",
+                        "Apollo"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who in Greek mythology, who led the Argonauts in search of the Golden Fleece?",
+                    "options": [
+                        "Odysseus",
+                        "Castor",
+                        "Daedalus",
+                        "Jason"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

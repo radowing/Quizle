@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-27",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who designed the Chupa Chups logo?",
+                    "options": [
+                        "Andy Warhol",
+                        "Vincent van Gogh",
+                        "Salvador Dali",
+                        "Pablo Picasso"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": " What color is produced by mixing black and white?",
+                    "options": [
+                        "Brown",
+                        "Black",
+                        "Grey",
+                        "White"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is a fundamental element of the Gothic style of architecture?",
+                    "options": [
+                        "coffered ceilings",
+                        "façades surmounted by a pediment ",
+                        "pointed arch",
+                        "internal frescoes"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "After which Danish city is the 72th element on the periodic table named?",
+                    "options": [
+                        "Herning",
+                        "Skagen",
+                        "Odense",
+                        "Copenhagen"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The moons, Miranda, Ariel, Umbriel, Titania and Oberon orbit which planet?",
+                    "options": [
+                        "Uranus",
+                        "Neptune",
+                        "Venus",
+                        "Jupiter"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "At what temperature does water boil?",
+                    "options": [
+                        "200°F",
+                        "181°F",
+                        "178°F",
+                        "212°F"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Which of these programming languages is a low-level language?",
+                    "options": [
+                        "C#",
+                        "Python",
+                        "Pascal",
+                        "Assembly"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What was the first commerically available computer processor?",
+                    "options": [
+                        "Intel 4004",
+                        "TMS 1000",
+                        "AMD AM386",
+                        "Intel 486SX"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The programming language 'Swift' was created to replace what other programming language?",
+                    "options": [
+                        "C++",
+                        "C#",
+                        "Ruby",
+                        "Objective-C"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

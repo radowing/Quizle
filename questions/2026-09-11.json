@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-11",
+    "categories": [
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the fastest  land animal?",
+                    "options": [
+                        "Thomson’s Gazelle",
+                        "Pronghorn Antelope",
+                        "Cheetah",
+                        "Lion"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which is the national animal of India?",
+                    "options": [
+                        "Tiger",
+                        "Horse",
+                        "Lion",
+                        "Camel"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Wombats are native to which Country?",
+                    "options": [
+                        "Palau",
+                        "Papua New Guinea",
+                        "New Zealand",
+                        "Australia"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Which of these is NOT a map included in the game Counter-Strike: Global Offensive?",
+                    "options": [
+                        "Cache",
+                        "Mirage",
+                        "Oilrig",
+                        "Assault"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Splatoon 2, who are the members of Off The Hook?",
+                    "options": [
+                        "Pearl & Marina",
+                        "DJ Octavio & Crusty Sean",
+                        "Callie & Marie",
+                        "Diamond & Aquamarina"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who is the main protagonist in Danganronpa 2: Goodbye Despair?",
+                    "options": [
+                        "Makoto Naegi",
+                        "Nagito Komaeda",
+                        "Hajime Hinata",
+                        "Junko Enoshima"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which one of these colors are not featured in Mondrian's Broadway Boogie-Woogie?",
+                    "options": [
+                        "Green",
+                        "Blue",
+                        "Red",
+                        "Yellow"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who sculpted the statue of David?",
+                    "options": [
+                        "Donatello",
+                        "Auguste Rodin",
+                        "Gian Lorenzo Bernini",
+                        "Michelangelo"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which artist is famous for cutting off his ear?",
+                    "options": [
+                        "Michelangelo",
+                        "Vincent van Gogh",
+                        "Salvador Dali",
+                        "Rembrandt"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

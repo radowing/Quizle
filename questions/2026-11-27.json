@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-27",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "What is the name of Death Grips Front Man, MC Ride?",
+                    "options": [
+                        "Zach Hill",
+                        "Andy Morin",
+                        "Stefan Burnett",
+                        "Stanley Burrell"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "From which album is the Gorillaz song, \"On Melancholy Hill\" featured in?",
+                    "options": [
+                        "Plastic Beach",
+                        "Demon Days",
+                        "The Fall",
+                        "Humanz"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The \"British Invasion\" was a cultural phenomenon in music where British boy bands became popular in the USA in what decade?",
+                    "options": [
+                        "30's",
+                        "60's",
+                        "50's",
+                        "40's"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the atomic mass of Carbon?",
+                    "options": [
+                        "12",
+                        "10",
+                        "16",
+                        "14"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The element involved in making human blood red is which of the following?",
+                    "options": [
+                        "Cobalt",
+                        "Iridium",
+                        "Iron",
+                        "Copper"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What lies at the center of our galaxy?",
+                    "options": [
+                        "A quasar",
+                        "A supernova",
+                        "A black hole",
+                        "A wormhole"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the capital of Brazil?",
+                    "options": [
+                        "Curitiba",
+                        "Rio de Janeiro",
+                        "Sao Paolo",
+                        "Brasilia"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which islands below have been claimed by both Japan and Russia?",
+                    "options": [
+                        "Paracel Islands",
+                        "Chagos Islands",
+                        "Kuril Islands",
+                        "Spratly Islands"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many provinces are in the Netherlands?",
+                    "options": [
+                        "10",
+                        "14",
+                        "13",
+                        "12"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

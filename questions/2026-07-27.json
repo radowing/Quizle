@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-27",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which of these artists do NOT originate from France?",
+                    "options": [
+                        "Air",
+                        "Justice",
+                        "The Chemical Brothers",
+                        "Daft Punk"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "When was the 3rd album \"Notes from the Underground\" of the band \"Hollywood Undead\" released?",
+                    "options": [
+                        "2014",
+                        "2013",
+                        "2011",
+                        "2009"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the first track on Kanye West's 808s & Heartbreak?",
+                    "options": [
+                        "Heartless",
+                        "Welcome to Heartbreak",
+                        "Street Lights",
+                        "Say You Will"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "How many legs do butterflies have?",
+                    "options": [
+                        "4",
+                        "6",
+                        "2",
+                        "0"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What does \"hippopotamus\" mean and in what langauge?",
+                    "options": [
+                        "Fat Pig (Greek)",
+                        "River Horse (Latin)",
+                        "River Horse (Greek)",
+                        "Fat Pig (Latin)"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which dog breed is named after a region in Croatia",
+                    "options": [
+                        "Dalmatian",
+                        "Pekingnese",
+                        "Chihuahua ",
+                        "Pomeranian"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the name of the peninsula containing Spain and Portugal?",
+                    "options": [
+                        "Scandinavian Peninsula",
+                        "European Peninsula",
+                        "Iberian Peninsula",
+                        "Peloponnesian Peninsula"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "All of the following are classified as Finno-Ugric languages EXCEPT:",
+                    "options": [
+                        "Finnish",
+                        "Hungarian",
+                        "Estonian",
+                        "Samoyedic"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The country of Belize borders which country?",
+                    "options": [
+                        "Laos",
+                        "Guatemala",
+                        "Perú",
+                        "Kenya"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

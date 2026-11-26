@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-05",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "What was the final score of the Germany vs. Brazil 2014 FIFA World Cup match?",
+                    "options": [
+                        "3 - 4",
+                        "16 - 0",
+                        "0 - 1",
+                        "7 - 1"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who won the premier league title in the 2015-2016 season following a fairy tale run?",
+                    "options": [
+                        "Watford",
+                        "Stoke City",
+                        "Leicester City",
+                        "Tottenham Hotspur"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many players are there in an association football/soccer team?",
+                    "options": [
+                        "9",
+                        "8",
+                        "10",
+                        "11"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Who was the only god from Greece who did not get a name change in Rome?",
+                    "options": [
+                        "Zeus",
+                        "Apollo",
+                        "Demeter",
+                        "Athena"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of the Greek god of blacksmiths?",
+                    "options": [
+                        "Hephaestus",
+                        "Dyntos",
+                        "Artagatus",
+                        "Vulcan"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the name of the Greek god of peaceful deaths?",
+                    "options": [
+                        "Moros",
+                        "Thanatos",
+                        "Hades",
+                        "Tartarus"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "When Donkey Kong died in the \"Donkey Kong Country\" episode \"It's a Wonderful Life\", who was his guardian angel?",
+                    "options": [
+                        "King K. Rool",
+                        "Kiddy Kong",
+                        "Diddy Kong",
+                        "Eddie the Mean Old Yeti"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In which year did the British television series \"The Bill\" end?",
+                    "options": [
+                        "2012",
+                        "2010",
+                        "2007",
+                        "2001"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The first half-hour CGI cartoon, ReBoot, aired on which year?",
+                    "options": [
+                        "1999",
+                        "1994",
+                        "1993",
+                        "1998"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

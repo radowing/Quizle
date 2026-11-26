@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-06",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which of these is NOT an Australian state or territory?",
+                    "options": [
+                        "Alberta",
+                        "Victoria",
+                        "New South Wales",
+                        "Queensland"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of the following is the longest river in Europe?",
+                    "options": [
+                        "Ural",
+                        "Volga",
+                        "Dnieper",
+                        "Danube"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How many independent countries are there within the continent of South America?",
+                    "options": [
+                        "9",
+                        "10",
+                        "12",
+                        "8"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Generally, which component of a computer draws the most power?",
+                    "options": [
+                        "Power Supply",
+                        "Hard Drive",
+                        "Processor",
+                        "Video Card"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "While Apple was formed in California, in which western state was Microsoft founded?",
+                    "options": [
+                        "New Mexico",
+                        "Washington",
+                        "Colorado",
+                        "Arizona"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The name of technology company HP stands for what?",
+                    "options": [
+                        "Hellman-Pohl",
+                        "Howard Packmann",
+                        "Hewlett-Packard",
+                        "Husker-Pollosk"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Joseph Stalin had a criminal past doing what?",
+                    "options": [
+                        "Murder for Hire",
+                        "Tax Evasion",
+                        "Identity Fraud",
+                        "Robbing Trains"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In what year was the M1911 pistol designed?",
+                    "options": [
+                        "1899",
+                        "1917",
+                        "1907",
+                        "1911"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "When did the Battle of the Somme begin?",
+                    "options": [
+                        "July 1st, 1916",
+                        "June 30th, 1916",
+                        "August 1st, 1916",
+                        "July 2nd, 1916"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-30",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "What is the name of the Japanese art of folding paper into decorative shapes and figures?",
+                    "options": [
+                        "Sumi-e",
+                        "Ukiyo-e",
+                        "Haiku",
+                        "Origami"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these are the name of a famous marker brand?",
+                    "options": [
+                        "Marx",
+                        "Cofix",
+                        "Copic",
+                        "Dopix"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which artist's style was to use small different colored dots to create a picture?",
+                    "options": [
+                        "Georges Seurat",
+                        "Henri Rousseau",
+                        "Paul Cézanne",
+                        "Vincent Van Gogh"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "How many moons does Pluto have?",
+                    "options": [
+                        "Five",
+                        "Three",
+                        "Two",
+                        "One"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of the following blood vessels carries deoxygenated blood?",
+                    "options": [
+                        "Pulmonary Vein",
+                        "Pulmonary Artery",
+                        "Aorta",
+                        "Coronary Artery"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the largest living organism currently known to man?",
+                    "options": [
+                        "Honey Fungus",
+                        "Blue Whale",
+                        "Redwood Tree",
+                        "The Coral Reef"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What was the nickname given to the Hughes H-4 Hercules, a heavy transport flying boat which achieved flight in 1947?",
+                    "options": [
+                        "Spruce Goose",
+                        "Trojan Horse",
+                        "Fat Man",
+                        "Noah's Ark"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The new One World Trade Center in Manhattan, New York City was designed by which architect? ",
+                    "options": [
+                        "David Childs",
+                        "Bjarke Ingels",
+                        "Michael Arad",
+                        "Fumihiko Maki"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Apple co-founder Steve Jobs died from complications of which form of cancer?",
+                    "options": [
+                        "Stomach",
+                        "Liver",
+                        "Pancreatic",
+                        "Bone"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

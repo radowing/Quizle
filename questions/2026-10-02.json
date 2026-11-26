@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-02",
+    "categories": [
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Which breed of dog is traditionally associated with firefighters?",
+                    "options": [
+                        "Dalmatians",
+                        "Mastiff",
+                        "Great Dane",
+                        "German Shepard"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the world's longest venomous snake?",
+                    "options": [
+                        "Yellow Bellied Sea Snake",
+                        "King Cobra",
+                        "Inland Taipan",
+                        "Green Anaconda"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of the following is NOT a venomous snake?",
+                    "options": [
+                        "Yellow bellied sea snake",
+                        "Black mamba",
+                        "Malayan Krait",
+                        "Reticulated python"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Who was the last Roman emperor in the Year of Four Emperors (69 AD)?",
+                    "options": [
+                        "Otho",
+                        "Vespasian",
+                        "Galba",
+                        "Vitellius"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "One of the deadliest pandemics, the \"Spanish Flu\", killed off what percentage of the human world population at the time?",
+                    "options": [
+                        "3 to 6 percent",
+                        "6 to 10 percent",
+                        "1 to 3 percent",
+                        "less than 1 percent"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which Roman Emperor led the Roman Empire to reach its maximum territorial extent?",
+                    "options": [
+                        "Trajan",
+                        "Constantine the Great",
+                        "Julius Caesar",
+                        "Claudius"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "What year was O.J. Simpson aquitted of his murder charges?",
+                    "options": [
+                        "1996",
+                        "1991",
+                        "1992",
+                        "1995"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which actress married Michael Douglas in 2000?",
+                    "options": [
+                        "Ruth Jones",
+                        "Catherine Zeta-Jones",
+                        "Pam Ferris",
+                        "Sara Sugarman"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which famous New York Yankees outfielder did Marilyn Monroe marry?",
+                    "options": [
+                        "Babe Ruth",
+                        "Mason Williams",
+                        "Joe DiMaggio",
+                        "Tino Martinez"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

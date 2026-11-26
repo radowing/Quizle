@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-22",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "What is the name of the fictional retro-mod band starring Austin Powers as the lead vocalist?",
+                    "options": [
+                        "Cough Fi",
+                        "Ming Tea",
+                        "Mister E",
+                        "Spear Mint"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What Queen song plays during the final fight scene of the film \"Hardcore Henry\"?",
+                    "options": [
+                        "Brighton Rock",
+                        "Another Bites the Dust",
+                        "Don't Stop Me Now",
+                        "We Will Rock You"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the assassin in the first \"Hellboy\" movie?",
+                    "options": [
+                        "Klaus Werner von Krupt",
+                        "Ilsa Haupstein",
+                        "Karl Ruprecht Kroenen",
+                        "Grigori Efimovich Rasputin"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Hippocampus is the Latin name for which marine creature?",
+                    "options": [
+                        "Dolphin",
+                        "Whale",
+                        "Octopus",
+                        "Seahorse"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these species is not extinct?",
+                    "options": [
+                        "Komodo dragon",
+                        "Tasmanian tiger",
+                        "Japanese sea lion",
+                        "Saudi gazelle"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "\"Decapods\" are an order of ten-footed crustaceans.  Which of these are NOT decapods?",
+                    "options": [
+                        "Krill",
+                        "Lobsters",
+                        "Crabs",
+                        "Shrimp"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What causes the sound of a heartbeat?",
+                    "options": [
+                        "Relaxation of the heart chambers",
+                        "Contraction of the heart chambers",
+                        "Blood exiting the heart",
+                        "Closure of the heart valves"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Coulrophobia is the irrational fear of what?",
+                    "options": [
+                        "Clowns",
+                        "Tunnels",
+                        "Needles",
+                        "Cemeteries"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In human biology, a circadium rhythm relates to a period of roughly how many hours?",
+                    "options": [
+                        "8",
+                        "24",
+                        "16",
+                        "32"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

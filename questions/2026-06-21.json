@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-21",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which of these countries is located the FURTHEST away from the South China Sea?",
+                    "options": [
+                        "Bangladesh",
+                        "Malaysia",
+                        "Philippines",
+                        "Vietnam"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the right way to spell the capital of Hungary?",
+                    "options": [
+                        "Budapest",
+                        "Boodapest",
+                        "Budapast",
+                        "Bhudapest"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which European city has the highest mileage of canals in the world?",
+                    "options": [
+                        "Venice",
+                        "Birmingham",
+                        "Berlin",
+                        "Amsterdam"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "How many carbon cars are there in Burnout Paradise?",
+                    "options": [
+                        "3",
+                        "6",
+                        "5",
+                        "4"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How many Chaos Emeralds are there in the \"Sonic the Hedgehog\" universe?",
+                    "options": [
+                        "8",
+                        "7",
+                        "14",
+                        "6"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The character Wario was first introduced in which game of the Mario video game franchise?",
+                    "options": [
+                        "Super Mario Land 2: 6 Golden Coins (1992)",
+                        "Super Mario Bros. 3 (1988)",
+                        "Mario Party (1998)",
+                        "Wario Land: Super Mario Land 3 (1994)"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Which of these Roman gods doesn't have a counterpart in Greek mythology?",
+                    "options": [
+                        "Janus",
+                        "Vulcan",
+                        "Mars",
+                        "Juno"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "How many heads does Cerberus have?",
+                    "options": [
+                        "2",
+                        "1",
+                        "5",
+                        "3"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following is not true about the life of Tiresias?",
+                    "options": [
+                        "Revealed to Oedipus that Oedipus had married his own mother",
+                        "Hera blinded him after he agreed with Zeus in an argument",
+                        "Athena turned him into a woman, and then years later back into a man",
+                        "Sailed with the Argonauts to find the golden fleece"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

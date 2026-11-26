@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-29",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Who released the 1991 album \"Out of Time\"?",
+                    "options": [
+                        "U2",
+                        "The Rolling Stones",
+                        "R.E.M.",
+                        "Coldplay"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which one of the following musical instruments is NOT a part of the Woodwind section?",
+                    "options": [
+                        "Clarinet",
+                        "Trumpet",
+                        "Oboe",
+                        "Alto Saxophone"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which Canadian reggae musician had a 1993 hit with the song 'Informer'?",
+                    "options": [
+                        "Hail",
+                        "Rain",
+                        "Snow",
+                        "Sleet"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which country claims ownership of the disputed state Kosovo?",
+                    "options": [
+                        "Albania",
+                        "Serbia",
+                        "Croatia",
+                        "Macedonia"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How many US states start with the letter K?",
+                    "options": [
+                        "None",
+                        "Two",
+                        "One",
+                        "Three"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of the following countries is an island?",
+                    "options": [
+                        "Cyprus",
+                        "Djibouti",
+                        "El Salvador",
+                        "Azerbaijan"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Who won the UEFA Champions League in 2017?",
+                    "options": [
+                        "Juventus F.C.",
+                        "AS Monaco FC",
+                        "Atletico Madrid",
+                        "Real Madrid C.F."
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "\"Stadium of Light\" is the home stadium for which soccer team?",
+                    "options": [
+                        "Paris Saints-Germain",
+                        "Sunderland FC",
+                        "Barcelona FC",
+                        "Manchester United"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the oldest team in Major League Baseball?",
+                    "options": [
+                        "St. Louis Cardinals",
+                        "Cincinnati Reds",
+                        "Chicago Cubs",
+                        "Atlanta Braves"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

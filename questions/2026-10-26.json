@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-26",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Nikki Diamond portrayed which Gladiator in the 1992 TV show \"Gladiators\"?",
+                    "options": [
+                        "Falcon",
+                        "Jet",
+                        "Nightshade",
+                        "Scorpio"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which actress's real name was Frances Ethel Gumm?",
+                    "options": [
+                        "Marilyn Monroe",
+                        "Doris Day",
+                        "Julie Andrews",
+                        "Judy Garland"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Paul McCartney has always used his middle name. What is his real first name? ",
+                    "options": [
+                        "Justin",
+                        "Jack",
+                        "James",
+                        "John"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "The greek god Poseidon was the god of what?",
+                    "options": [
+                        "War",
+                        "Sun",
+                        "Fire",
+                        "The Sea"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In most traditions, who was the wife of Zeus?",
+                    "options": [
+                        "Hera",
+                        "Hestia",
+                        "Aphrodite",
+                        "Athena"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In Norse Mythology, what is the name of the symbol commonly referred to as the \"Tree of Life\"?",
+                    "options": [
+                        "Odin's Roots",
+                        "Ymir",
+                        "Tree of the Earth",
+                        "Yggdrasil"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "The now extinct species \"Thylacine\" was native to where?",
+                    "options": [
+                        "Oregon, United States",
+                        "Tasmania, Australia",
+                        "Wallachia, Romania",
+                        "Baluchistan, Pakistan"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the scientific name for the \"Polar Bear\"?",
+                    "options": [
+                        "Ursus Spelaeus",
+                        "Polar Bear",
+                        "Ursus Maritimus",
+                        "Ursus Arctos"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the collective noun for rats?",
+                    "options": [
+                        "Race",
+                        "Drift",
+                        "Pack",
+                        "Mischief"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

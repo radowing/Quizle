@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-07",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which of these is not a member of the virtual band Gorillaz?",
+                    "options": [
+                        "Murdoc Niccals",
+                        "Russel Hobbs",
+                        "Phi Cypher",
+                        "Noodle"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was the best selling album of 2015?",
+                    "options": [
+                        "Justin Bieber, Purpose",
+                        "Taylor Swift, 1989",
+                        "Fetty Wap, Fetty Wap",
+                        "Adele, 25"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following guitarists recorded an album as a member of the Red Hot Chili Peppers?",
+                    "options": [
+                        "Tom Morello ",
+                        "Ed O'Brien",
+                        "Billy Corgan",
+                        "Dave Navarro"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Who was the first Chancellor of a united Germany in 1871? ",
+                    "options": [
+                        "Kaiser Wilhelm ",
+                        "Fredrick the 2nd",
+                        "Robert Koch",
+                        "Otto Von Bismark"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these countries was sea charted in 1500 by the Portuguese maritime explorations?",
+                    "options": [
+                        "Madagascar",
+                        "India",
+                        "Mozambique",
+                        "Brazil"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following is NOT classified as a Semetic language?",
+                    "options": [
+                        "Maltese",
+                        "Sumerian",
+                        "Akkadian",
+                        "Mandaic"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Which language is NOT Indo-European?",
+                    "options": [
+                        "Hungarian",
+                        "Latvian",
+                        "Greek",
+                        "Russian"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What company owns Outlook?",
+                    "options": [
+                        "Google",
+                        "Microsoft",
+                        "Yahoo",
+                        "Apple"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What do the letters of the fast food chain KFC stand for?",
+                    "options": [
+                        "Kiwi Food Cut",
+                        "Kentucky Fresh Cheese",
+                        "Kentucky Fried Chicken",
+                        "Kibbled Freaky Cow"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

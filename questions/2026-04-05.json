@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-05",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the capital of Canada?",
+                    "options": [
+                        "Toronto",
+                        "Vancouver",
+                        "Montreal",
+                        "Ottawa"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which African country has the largest population?",
+                    "options": [
+                        "Ethiopia",
+                        "South Africa",
+                        "Egypt",
+                        "Nigeria"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The Strait of Gibraltar separates Europe from which continent?",
+                    "options": [
+                        "Asia",
+                        "South America",
+                        "Australia",
+                        "Africa"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "How many planets are in our solar system?",
+                    "options": [
+                        "7",
+                        "8",
+                        "9",
+                        "10"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the chemical formula for water?",
+                    "options": [
+                        "HO",
+                        "H2O",
+                        "H2O2",
+                        "HO2"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The theory of evolution was proposed by which scientist?",
+                    "options": [
+                        "Gregor Mendel",
+                        "Louis Pasteur",
+                        "Charles Darwin",
+                        "Alfred Wallace"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which empire was ruled by Genghis Khan?",
+                    "options": [
+                        "Ottoman",
+                        "Byzantine",
+                        "Mongol",
+                        "Persian"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The Titanic sank in which year?",
+                    "options": [
+                        "1908",
+                        "1910",
+                        "1912",
+                        "1914"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who was the last pharaoh of ancient Egypt?",
+                    "options": [
+                        "Nefertiti",
+                        "Hatshepsut",
+                        "Cleopatra VII",
+                        "Ramesses II"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

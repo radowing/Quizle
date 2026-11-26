@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-02",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which animated film features a character named Simba?",
+                    "options": [
+                        "The Lion King",
+                        "Aladdin",
+                        "Toy Story",
+                        "Finding Nemo"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who directed the critically acclaimed film 'Pulp Fiction'?",
+                    "options": [
+                        "Steven Spielberg",
+                        "Martin Scorsese",
+                        "Quentin Tarantino",
+                        "Christopher Nolan"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which film was the first to win an Academy Award for Best Picture?",
+                    "options": [
+                        "Wings",
+                        "Sunrise: A Song of Two Humans",
+                        "The Jazz Singer",
+                        "All Quiet on the Western Front"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which ocean is the largest and deepest on Earth?",
+                    "options": [
+                        "Atlantic Ocean",
+                        "Indian Ocean",
+                        "Pacific Ocean",
+                        "Arctic Ocean"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Mount Everest, the world's highest peak, is located in which mountain range?",
+                    "options": [
+                        "Andes",
+                        "Rockies",
+                        "Himalayas",
+                        "Alps"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which country is home to the most time zones?",
+                    "options": [
+                        "Russia",
+                        "China",
+                        "United States",
+                        "France"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does 'URL' stand for in web browsing?",
+                    "options": [
+                        "Universal Resource Locator",
+                        "Uniform Resource Link",
+                        "Unified Remote Login",
+                        "User Response Log"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which company developed the first commercially successful graphical user interface (GUI) for personal computers?",
+                    "options": [
+                        "IBM",
+                        "Microsoft",
+                        "Apple",
+                        "Xerox"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the primary function of an 'operating system'?",
+                    "options": [
+                        "To run web browsers",
+                        "To manage computer hardware and software resources",
+                        "To create documents",
+                        "To connect to the internet"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

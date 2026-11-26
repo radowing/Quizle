@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-28",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "In the Sci-Fi television show Doctor Who, who plays the Tenth Doctor?",
+                    "options": [
+                        "Peter Capaldi",
+                        "Peter Davison",
+                        "David Tennant",
+                        "William Hartnell"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who played Agent Fox Mulder in the TV sci-fi drama \"The X-Files\"?",
+                    "options": [
+                        "Gillian Anderson",
+                        "Robert Patrick",
+                        "Mitch Pileggi",
+                        "David Duchovny"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In the show \"Futurama\" what is Fry's full name?",
+                    "options": [
+                        "Fry Rodríguez",
+                        "Fry Philip",
+                        "Philip J. Fry",
+                        "Fry J. Philip"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "\"The first rule is: you don't talk about it\" is a reference to which movie?",
+                    "options": [
+                        "Fight Club",
+                        "The Island",
+                        "Unthinkable",
+                        "American Pie"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In the movie “The Iron Giant,” this character is the protagonist.",
+                    "options": [
+                        "Hogarth Hughes",
+                        "Dean McCoppin",
+                        "Kent Mansley",
+                        "Annie Hughes"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In the Lord of the Rings: The Two Towers, where are the party of orcs taking the hobbits?",
+                    "options": [
+                        "Mordor",
+                        "Isengard",
+                        "Rivendell",
+                        "Moria"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In the video game franchise \"Halo\", what is the UNSC's main opposing faction called?",
+                    "options": [
+                        "The Peoples",
+                        "The Slaughterers",
+                        "The Covenant",
+                        "The Reckoning"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Five Nights at Freddy's 1, how can you make Golden Freddy disappear?",
+                    "options": [
+                        "Shut the door",
+                        "Turn on the light",
+                        "Enable cameras",
+                        "Do nothing"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Phil Fish was the designer of which game?",
+                    "options": [
+                        "FTL",
+                        "Hotline Miami",
+                        "Fez",
+                        "Super Meat Boy"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

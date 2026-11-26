@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-15",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does 'RAM' stand for in computing?",
+                    "options": [
+                        "Random Access Memory",
+                        "Read-Only Access Module",
+                        "Rapid Application Method",
+                        "Remote Access Management"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which programming language is often used for developing mobile apps on Apple's iOS platform?",
+                    "options": [
+                        "Java",
+                        "Python",
+                        "Swift",
+                        "C#"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The 'Internet of Things' (IoT) refers to what concept?",
+                    "options": [
+                        "A global network of supercomputers",
+                        "A system of interconnected computing devices, mechanical and digital machines, objects, animals or people that are provided with unique identifiers",
+                        "A new type of artificial intelligence",
+                        "A secure network for government communication"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "In Greek mythology, who was the king of the gods?",
+                    "options": [
+                        "Hades",
+                        "Poseidon",
+                        "Zeus",
+                        "Apollo"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which Egyptian goddess was often depicted with the head of a cat?",
+                    "options": [
+                        "Isis",
+                        "Hathor",
+                        "Bastet",
+                        "Sekhmet"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Hinduism, who is the preserver god, often depicted with four arms holding a conch, discus, mace, and lotus?",
+                    "options": [
+                        "Shiva",
+                        "Brahma",
+                        "Vishnu",
+                        "Indra"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which continent is home to the Amazon Rainforest?",
+                    "options": [
+                        "Africa",
+                        "Asia",
+                        "South America",
+                        "Australia"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the capital city of Canada?",
+                    "options": [
+                        "Toronto",
+                        "Vancouver",
+                        "Ottawa",
+                        "Montreal"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The Gobi Desert spans across which two major countries?",
+                    "options": [
+                        "China and India",
+                        "Mongolia and Russia",
+                        "China and Mongolia",
+                        "Kazakhstan and Uzbekistan"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

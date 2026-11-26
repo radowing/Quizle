@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-15",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Which NASA Space Shuttle broke apart during atmospheric re-entry on February 1, 2003? ",
+                    "options": [
+                        "Columbia",
+                        "Discovery",
+                        "Endeavour",
+                        "Challenger"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What produces the green colour of most plant leaves?",
+                    "options": [
+                        "UV radiation",
+                        "Natural pigments",
+                        "Light refraction",
+                        "Chlorophyll"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": " What is the chemical symbol for Helium?",
+                    "options": [
+                        "Hs",
+                        "Hg",
+                        "He",
+                        "H"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": " What color is produced by mixing black and white?",
+                    "options": [
+                        "Black",
+                        "Brown",
+                        "Grey",
+                        "White"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who painted \"The Scream\"?",
+                    "options": [
+                        "Edvard Munch",
+                        "Picasso",
+                        "Vincent Van Gogh",
+                        "Henri Matisse"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which one of these paintings is not by Caspar David Friedrich?",
+                    "options": [
+                        "Wanderer above the Sea of Fog",
+                        "The Monk by the Sea",
+                        "The Sea of Ice",
+                        "The Black Sea"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Who voices Max Payne in the 2001 game \"Max Payne\"?",
+                    "options": [
+                        "Troy Baker",
+                        "Hideo Kojima",
+                        "James McCaffrey",
+                        "Sam Lake"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The acronym DOTA stands for",
+                    "options": [
+                        "Defense of the Animated",
+                        "Defense of the Antiques",
+                        "Defense of the Artifacts",
+                        "Defense of the Ancients"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following characters from the game \"Overwatch\" was revealed to be homosexual in December of 2016?",
+                    "options": [
+                        "Sombra",
+                        "Tracer",
+                        "Symmetra",
+                        "Widowmaker"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

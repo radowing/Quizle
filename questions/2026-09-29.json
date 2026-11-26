@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-29",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Which of these Elements is a metalloid?",
+                    "options": [
+                        "Rubidium",
+                        "Bromine",
+                        "Tin",
+                        "Antimony"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The Sun consists of mostly which two elements?",
+                    "options": [
+                        "Carbon & Helium",
+                        "Hydrogen & Helium",
+                        "Hydrogen & Nitrogen",
+                        "Carbon & Nitrogen"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Down Syndrome is usually caused by an extra copy of which chromosome?",
+                    "options": [
+                        "24",
+                        "21",
+                        "15",
+                        "23"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "When was Pong released?",
+                    "options": [
+                        "November 29, 1970",
+                        "March 29, 2017",
+                        "December 14, 1974",
+                        "November 29, 1972"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Death Valley's Badwater Basin is North America's point of lowest elevation at how many feet below sea level?",
+                    "options": [
+                        "12,092 feet",
+                        "1,640 feet",
+                        "79 feet",
+                        "282 feet"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which item of clothing is usually worn by a Scotsman at a wedding?",
+                    "options": [
+                        "Dress",
+                        "Rhobes",
+                        "Skirt",
+                        "Kilt"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Which operating system was released first?",
+                    "options": [
+                        "Mac OS",
+                        "OS/2",
+                        "Windows",
+                        "Linux"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which computer hardware device provides an interface for all other connected devices to communicate?",
+                    "options": [
+                        "Central Processing Unit",
+                        "Random Access Memory",
+                        "Motherboard",
+                        "Hard Disk Drive"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What does the Prt Sc button do?",
+                    "options": [
+                        "Nothing",
+                        "Closes all windows",
+                        "Captures what's on the screen and copies it to your clipboard",
+                        "Saves a .png file of what's on the screen in your screenshots folder in photos"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

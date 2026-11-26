@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-09",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "In \"Hexadecimal\", what color would be displayed from the color code? \"#00FF00\"?",
+                    "options": [
+                        "Green",
+                        "Blue",
+                        "Yellow",
+                        "Red"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "This mobile OS held the largest market share in 2012.",
+                    "options": [
+                        "iOS",
+                        "Android",
+                        "Symbian",
+                        "BlackBerry"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What does the computer software acronym JVM stand for?",
+                    "options": [
+                        "Java Virtual Machine",
+                        "Java Vendor Machine",
+                        "Java Visual Machine",
+                        "Just Virtual Machine"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Who played Batman in the 1997 film \"Batman and Robin\"?",
+                    "options": [
+                        "Val Kilmer",
+                        "Michael Keaton",
+                        "Christian Bale",
+                        "George Clooney"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In the movie Gremlins, after what time of day should you not feed Mogwai?",
+                    "options": [
+                        "Evening",
+                        "Morning",
+                        "Afternoon",
+                        "Midnight"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What historical time period was the center of the Assassin’s Creed movie (2016)?",
+                    "options": [
+                        "French Revolution",
+                        "Spanish Inquisition",
+                        "Victorian England",
+                        "Colonial America"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which Van Gogh painting depicts the view from his asylum in Saint-Rémy-de-Provence in southern France?",
+                    "options": [
+                        "The Sower with Setting Sun",
+                        "Wheatfields with Crows",
+                        "The Church at Auvers",
+                        "The Starry Night"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is a fundamental element of the Gothic style of architecture?",
+                    "options": [
+                        "coffered ceilings",
+                        "internal frescoes",
+                        "pointed arch",
+                        "façades surmounted by a pediment "
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": " What color is produced by mixing black and white?",
+                    "options": [
+                        "White",
+                        "Grey",
+                        "Black",
+                        "Brown"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

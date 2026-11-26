@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-15",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does the term GPU stand for?",
+                    "options": [
+                        "Graphite Producing Unit",
+                        "Graphical Proprietary Unit",
+                        "Graphics Processing Unit",
+                        "Gaming Processor Unit"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which programming language shares its name with an island in Indonesia?",
+                    "options": [
+                        "C",
+                        "Java",
+                        "Jakarta",
+                        "Python"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How many cores does the Intel i7-6950X have?",
+                    "options": [
+                        "4",
+                        "10",
+                        "8",
+                        "12"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Hong Kong was a part of which country's territory before Britain regained it in 1945?",
+                    "options": [
+                        "French Indonesia",
+                        "Japan",
+                        "Phillipines",
+                        "China"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of the following was Brazil was a former colony under?",
+                    "options": [
+                        "Portugal",
+                        "France",
+                        "Spain",
+                        "The Netherlands"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "When is the Ides of March?",
+                    "options": [
+                        "March 14",
+                        "March 15",
+                        "March 31",
+                        "March 1"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the fastest animal?",
+                    "options": [
+                        "Horsefly",
+                        "Cheetah",
+                        "Golden Eagle",
+                        "Peregrine Falcon"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which dog breed is named after a region in Croatia",
+                    "options": [
+                        "Pomeranian",
+                        "Chihuahua ",
+                        "Pekingnese",
+                        "Dalmatian"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of the family that the domestic cat is a member of?",
+                    "options": [
+                        "Cat",
+                        "Felinae",
+                        "Felidae",
+                        "Felis"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

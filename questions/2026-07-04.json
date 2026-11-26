@@ -1,0 +1,229 @@
+{
+    "date": "2026-07-04",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What was the original name of the search engine \"Google\"?",
+                    "options": [
+                        "Netscape Navigator",
+                        "SearchPro",
+                        "BackRub",
+                        "CatMassage"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "What was William Frederick Cody better known as?",
+                    "options": [
+                        "Billy the Kid",
+                        "Buffalo Bill",
+                        "Pawnee Bill",
+                        "Wild Bill Hickok"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Deionized water is water with which of the following removed?",
+                    "options": [
+                        "Uncharged atoms",
+                        "Hydrogen",
+                        "Iron",
+                        "Oxygen"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which of these African regions does *not* directly border the Democratic Republic of The Congo?",
+                    "options": [
+                        "Zambia",
+                        "Tanzania",
+                        "Sudan",
+                        "Central African Republic"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which of the following pitchers was named National League Rookie of the Year for the 2013 season?",
+                    "options": [
+                        "Jacob deGrom",
+                        "Shelby Miller",
+                        "Jose Fernandez",
+                        "Matt Harvey"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Who was the Roman god of fire?",
+                    "options": [
+                        "Mercury",
+                        "Apollo",
+                        "Jupiter",
+                        "Vulcan"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which time signature is commonly known as “Cut Time?”",
+                    "options": [
+                        "2/2",
+                        "4/4",
+                        "3/4",
+                        "6/8"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Who is the main protagonist in, the 1985 film, Back to the Future?",
+                    "options": [
+                        "Biff Tannen",
+                        "George McFly",
+                        "Marty McFly",
+                        "Emmett \"Doc\" Brown"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Sting, the lead vocalist of The Police, primarily plays what instrument?",
+                    "options": [
+                        "Drums",
+                        "Bass Guitar",
+                        "Guitar",
+                        "Keyboards"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "What is Meg's full name in \"Family Guy\"?",
+                    "options": [
+                        "Who-Cares Griffin",
+                        "Megan Griffin",
+                        "Neil Griffin",
+                        "Megatron Griffin"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What kind of memory is used on memory cache?",
+                    "options": [
+                        "Flash",
+                        "DRAM",
+                        "SRAM",
+                        "ROM"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What colour is the female blackbird?",
+                    "options": [
+                        "Brown",
+                        "Black",
+                        "Yellow",
+                        "White"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Which of these is NOT the name of a rival gang in the video game Saint's Row 2?",
+                    "options": [
+                        "The Sons of Samedi",
+                        "The Brotherhood",
+                        "The Zin Empire",
+                        "The Ronin"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Who became the first person to run a mile in under 4 minutes, in 1954?",
+                    "options": [
+                        "Jim Ryun",
+                        "Sebastian Coe",
+                        "Jesse Owens",
+                        "Roger Bannister"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

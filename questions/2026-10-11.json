@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-11",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "How many soccer players should be on the field at the same time?",
+                    "options": [
+                        "20",
+                        "22",
+                        "26",
+                        "24"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which NFL team plays for New England?",
+                    "options": [
+                        "Chiefs",
+                        "49ers",
+                        "Patriots",
+                        "Dolphins"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "When was the FC Schalke 04 founded?",
+                    "options": [
+                        "1999",
+                        "1909",
+                        "1904",
+                        "2008"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "The biggest distinction between a eukaryotic cell and a prokaryotic cell is:",
+                    "options": [
+                        "The overall size",
+                        "The presence or absence of certain organelles",
+                        "The mode of reproduction",
+                        "The presence or absence of a nucleus"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What does DNA stand for?",
+                    "options": [
+                        "Deoxyribogenetic Atoms",
+                        "Detoxic Acid",
+                        "Deoxyribogenetic Acid",
+                        "Deoxyribonucleic Acid"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the study of the cells and tissues of plants and animals?",
+                    "options": [
+                        "Histology",
+                        "Microbiology",
+                        "Biochemistry",
+                        "Anatomy"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which country features a maple leaf on its flag?",
+                    "options": [
+                        "Brazil",
+                        "Canada",
+                        "Mexico",
+                        "India"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the official language in Liechtenstein?",
+                    "options": [
+                        "French",
+                        "Italian",
+                        "English",
+                        "German"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which small country is located between the borders of France and Spain?",
+                    "options": [
+                        "San Marino",
+                        "Vatican City",
+                        "Lichtenstein",
+                        "Andorra"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

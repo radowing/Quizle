@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-10",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "The Ottoman Empire was dissolved after their loss in which war?",
+                    "options": [
+                        "Serbian Revolution",
+                        "World War I",
+                        "Second Balkan War",
+                        "Crimean War"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which one of these tanks was designed and operated by the United Kingdom?",
+                    "options": [
+                        "T-34",
+                        "Tiger H1",
+                        "M4 Sherman",
+                        "Tog II"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "When did the British hand-over sovereignty of Hong Kong back to China?",
+                    "options": [
+                        "1997",
+                        "1999",
+                        "1900",
+                        "1841"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Which of the following languages is used as a scripting language in the Unity 3D game engine?",
+                    "options": [
+                        "Objective-C",
+                        "Java",
+                        "C#",
+                        "C++"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was the name given to Android 4.3?",
+                    "options": [
+                        "Froyo",
+                        "Nutella",
+                        "Jelly Bean",
+                        "Lollipop"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Moore's law originally stated that the number of transistors on a microprocessor chip would double every...",
+                    "options": [
+                        "Year",
+                        "Two Years",
+                        "Eight Years",
+                        "Four Years"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the collective noun for rats?",
+                    "options": [
+                        "Race",
+                        "Mischief",
+                        "Pack",
+                        "Drift"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the world's longest venomous snake?",
+                    "options": [
+                        "King Cobra",
+                        "Green Anaconda",
+                        "Yellow Bellied Sea Snake",
+                        "Inland Taipan"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "For what reason would a spotted hyena \"laugh\"?",
+                    "options": [
+                        "Aggression",
+                        "Nervousness",
+                        "Exhaustion",
+                        "Excitement"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

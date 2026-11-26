@@ -17,8 +17,6 @@
   <meta name="theme-color" content="#111110" />
   <link rel="icon" type="image/png" href="assets/favicon2.png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon-180.png" />
-  <!-- Preload quiz data so it starts downloading immediately during HTML parse -->
-  <link rel="preload" href="questions.json" as="fetch" crossorigin />
   <!-- Non-blocking Google Fonts: loads after paint so it never delays FCP -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -26,7 +24,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" /></noscript>
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/style.css?v=6" />
 </head>
 
 <body>
@@ -58,8 +56,9 @@
 
     <!-- ── LOADING SCREEN ─────────────────────────────────────────────── -->
     <div id="screenLoading" class="screen screen--active">
-      <div class="loading-spinner"></div>
-      <p class="loading-text">Loading today's quiz…</p>
+      <div class="loading-spinner" id="loadingSpinner"></div>
+      <p class="loading-text" id="loadingText">Loading today's quiz…</p>
+      <button class="btn btn--primary hidden" id="loadingRetryBtn">Retry</button>
     </div>
 
 
@@ -286,8 +285,8 @@
   <div class="toast" id="toast"></div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="js/icons.js"></script>
-  <script src="js/app.js" defer></script>
+  <script src="js/icons.js?v=6"></script>
+  <script src="js/app.js?v=6" defer></script>
 
   <!-- ─── VERCEL ANALYTICS & SPEED INSIGHTS ────────────────────────────────── -->
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>

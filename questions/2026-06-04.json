@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-04",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In \"Clash Royale\" what is Arena 4 called?",
+                    "options": [
+                        "P.E.K.K.A's Playhouse",
+                        "Barbarian Bowl",
+                        "Spell Valley",
+                        "Royal Arena"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Forza Motorsport 6, which of these track-exclusive cars was NOT featured in the game, either originally with the game or added as DLC?",
+                    "options": [
+                        "Ferrari FXX-K",
+                        "Lotus E23",
+                        "Aston Martin Vulcan",
+                        "McLaren P1 GTR"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which Game Development company made No Man's Sky?",
+                    "options": [
+                        "Dovetail Games",
+                        "Blizzard Entertainment",
+                        "Valve",
+                        "Hello Games"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "The song \"Old Town Road\" by American rapper Lil Nas X samples the song \"34 Ghosts IV\" by which band?",
+                    "options": [
+                        "Nine Inch Nails",
+                        "Death Grips",
+                        "Animal Collective",
+                        "Iron Maiden"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the real name of American rapper Pitbull?",
+                    "options": [
+                        "Benito Antonio Martinez Ocasio",
+                        "Armando Christian Pérez",
+                        "Belcalis Marlenis Almánzar",
+                        "Ramón Luis Ayala Rodríguez"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who had hits in the 70s with the songs \"Lonely Boy\" and \"Never Let Her Slip Away\"?",
+                    "options": [
+                        "Barry White ",
+                        "Andrew Gold",
+                        "Leo Sayer",
+                        "Elton John"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What scientific suborder does the family Hyaenidae belong to?",
+                    "options": [
+                        "Caniformia",
+                        "Haplorhini",
+                        "Ciconiiformes",
+                        "Feliformia"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What are the scales on all snakes and most lizards are made of?",
+                    "options": [
+                        "Ankyloglossia",
+                        "Epidermis",
+                        "Ecdysis",
+                        "Keratin"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following is NOT a venomous snake?",
+                    "options": [
+                        "Malayan Krait",
+                        "Yellow bellied sea snake",
+                        "Black mamba",
+                        "Reticulated python"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

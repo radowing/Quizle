@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-10",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "What is the name of the planet that the Doctor from television series \"Doctor Who\" comes from?",
+                    "options": [
+                        "Sontar",
+                        "Gallifrey",
+                        "Skaro",
+                        "Mondas"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How many seasons did the Sci-Fi television show \"Stargate Universe\" have?",
+                    "options": [
+                        "10",
+                        "2",
+                        "5",
+                        "3"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which actor was not a major character in TV Show Freaks and Geeks?",
+                    "options": [
+                        "James Franco",
+                        "Seth Rogen",
+                        "Jason Segel",
+                        "Jonah Hill"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which European city is known as the \"City of Light\"?",
+                    "options": [
+                        "Madrid",
+                        "London",
+                        "Paris",
+                        "Rome"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the only country in the world with a flag that doesn't have four right angles?",
+                    "options": [
+                        "Angola",
+                        "Panama",
+                        "Nepal",
+                        "Egypt"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Where are the Nazca Lines located?",
+                    "options": [
+                        "Brazil",
+                        "Peru",
+                        "Colombia",
+                        "Ecuador"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Along with Oxygen, which element is primarily responsible for the sky appearing blue?",
+                    "options": [
+                        "Nitrogen",
+                        "Helium",
+                        "Carbon",
+                        "Hydrogen"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which chemical element has the lowest boiling point?",
+                    "options": [
+                        "Helium",
+                        "Hydrogen",
+                        "Nitrogen",
+                        "Neon"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the standard SI unit for temperature?",
+                    "options": [
+                        "Fahrenheit",
+                        "Celsius",
+                        "Kelvin",
+                        "Rankine"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

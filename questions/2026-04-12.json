@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-12",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which country invented the game of rugby?",
+                    "options": [
+                        "Australia",
+                        "New Zealand",
+                        "England",
+                        "Ireland"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many players are on a volleyball team on the court?",
+                    "options": [
+                        "5",
+                        "6",
+                        "7",
+                        "8"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In F1, which team has won the most Constructors' Championships?",
+                    "options": [
+                        "McLaren",
+                        "Williams",
+                        "Ferrari",
+                        "Mercedes"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "What is the name of the three-headed dog guarding the underworld in Greek mythology?",
+                    "options": [
+                        "Argos",
+                        "Chimera",
+                        "Cerberus",
+                        "Orthrus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Norse mythology, what is the name of the ship made from dead men's nails?",
+                    "options": [
+                        "Sleipnir",
+                        "Naglfar",
+                        "Skidbladnir",
+                        "Draugen"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which Greek hero killed the Minotaur?",
+                    "options": [
+                        "Hercules",
+                        "Perseus",
+                        "Theseus",
+                        "Achilles"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Who invented the World Wide Web?",
+                    "options": [
+                        "Bill Gates",
+                        "Steve Jobs",
+                        "Tim Berners-Lee",
+                        "Vint Cerf"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Nelson Mandela was imprisoned on which island?",
+                    "options": [
+                        "Alcatraz",
+                        "Robben Island",
+                        "Devil's Island",
+                        "Elba"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which author created the detective Sherlock Holmes?",
+                    "options": [
+                        "Agatha Christie",
+                        "G.K. Chesterton",
+                        "Arthur Conan Doyle",
+                        "Edgar Allan Poe"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

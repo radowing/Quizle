@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-12",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which actor is known for his role as Captain Jack Sparrow in the 'Pirates of the Caribbean' film series?",
+                    "options": [
+                        "Johnny Depp",
+                        "Orlando Bloom",
+                        "Geoffrey Rush",
+                        "Keira Knightley"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In the film 'Forrest Gump', what is the name of Forrest's childhood friend and later love interest?",
+                    "options": [
+                        "Lieutenant Dan",
+                        "Bubba Blue",
+                        "Jenny Curran",
+                        "Mrs. Gump"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which classic 1942 film, set during World War II, features the iconic line 'Here's looking at you, kid'?",
+                    "options": [
+                        "The Maltese Falcon",
+                        "Citizen Kane",
+                        "Casablanca",
+                        "Gone with the Wind"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which iconic opera features the famous 'Habanera' aria and is set in Seville, Spain?",
+                    "options": [
+                        "La Traviata",
+                        "The Marriage of Figaro",
+                        "Carmen",
+                        "Aida"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The literary movement known as the 'Beat Generation' primarily emerged in which decade?",
+                    "options": [
+                        "1940s",
+                        "1950s",
+                        "1960s",
+                        "1970s"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which influential architect is known for designing the Guggenheim Museum in Bilbao, Spain, with its distinctive curvilinear forms?",
+                    "options": [
+                        "Le Corbusier",
+                        "Frank Gehry",
+                        "Zaha Hadid",
+                        "I. M. Pei"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Food & Drinks",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "Which popular Italian dessert is made with layers of coffee-soaked ladyfingers and mascarpone cheese?",
+                    "options": [
+                        "Panna Cotta",
+                        "Cannoli",
+                        "Tiramisu",
+                        "Gelato"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Saffron, one of the world's most expensive spices, is derived from the stigma of what type of flower?",
+                    "options": [
+                        "Rose",
+                        "Orchid",
+                        "Crocus",
+                        "Lily"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which fermented cabbage dish is a staple of Korean cuisine?",
+                    "options": [
+                        "Sushi",
+                        "Pho",
+                        "Kimchi",
+                        "Ramen"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

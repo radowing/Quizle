@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-29",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which of his six wives was Henry VIII married to the longest?",
+                    "options": [
+                        "Catherine of Aragon",
+                        "Catherine Parr",
+                        "Anne Boleyn",
+                        "Jane Seymour"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What were the first states to break away from Yugoslavia?",
+                    "options": [
+                        "Slovenia, Croatia",
+                        "Macedonia, Montenegro",
+                        "Slovenia, Macedonia",
+                        "Montenegro, Slovenia"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What number does the Roman numeral \"D\" stand for?",
+                    "options": [
+                        "500",
+                        "100",
+                        "50",
+                        "1000"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Who is the main character in the video game \"Just Cause 3\"?",
+                    "options": [
+                        "Mario Frigo",
+                        "Rico Rodriguez",
+                        "Tom Sheldon",
+                        "Marcus Holloway"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In \"Kingdom Hearts\", what mission are Donald and Goofy assigned by King Mickey?",
+                    "options": [
+                        "To find the Key bearer and kill him!",
+                        "To find the Key bearer and stick with him!",
+                        "To find the Key bearer and report back!",
+                        "To find the Key bearer and steal the key!"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In the original Spyro game who is the first villain?",
+                    "options": [
+                        "Ripto",
+                        "Cynder",
+                        "Sorceress",
+                        "Gnasty Gnorc"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "What is the name of the first human being in Norse mythology?",
+                    "options": [
+                        "Asger",
+                        "Asmund",
+                        "Ask",
+                        "Ake"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who is the God Loki's son? ",
+                    "options": [
+                        "Odin",
+                        "Hel",
+                        "Fenrir ",
+                        "Sigyn"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "An Ankh is the Egyptian Hieroglyph for what?",
+                    "options": [
+                        "Love",
+                        "Hatred",
+                        "Poison",
+                        "Life"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

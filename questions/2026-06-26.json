@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-26",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Who won the premier league title in the 2015-2016 season following a fairy tale run?",
+                    "options": [
+                        "Tottenham Hotspur",
+                        "Stoke City",
+                        "Leicester City",
+                        "Watford"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was Sir Donald Bradman's batting average in test matches?",
+                    "options": [
+                        "44.78",
+                        "100",
+                        "99.94",
+                        "69.51"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which year did Jenson Button won his first ever Formula One World Drivers' Championship?",
+                    "options": [
+                        "2007",
+                        "2006",
+                        "2010",
+                        "2009"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the name of the poker hand containing three of a kind and a pair?",
+                    "options": [
+                        "Full House",
+                        "High card",
+                        "Flush",
+                        "Straight"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these Marvel games was released on the Playstation 2?",
+                    "options": [
+                        "Silver Surfer",
+                        "Wolverine: Adamantium Rage",
+                        "Howard the Duck",
+                        "Spider-Man 2"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the defining characteristic of someone who is described as hirsute?",
+                    "options": [
+                        "Tall",
+                        "Hairy",
+                        "Rude",
+                        "Funny"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which of the following is not in the Indo-European language family?",
+                    "options": [
+                        "Russian",
+                        "Finnish",
+                        "English",
+                        "Hindi"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "All of the following are names of the Seven Warring States EXCEPT:",
+                    "options": [
+                        "Zhai (翟)",
+                        "Zhao (趙)",
+                        "Qi (齊)",
+                        "Qin (秦)"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In 1453, which important city fell?",
+                    "options": [
+                        "Rome",
+                        "Constantinople",
+                        "Athens",
+                        "Hamburg"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

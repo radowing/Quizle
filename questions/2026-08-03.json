@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-03",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does the \"MP\" stand for in MP3?",
+                    "options": [
+                        "Music Player",
+                        "Multi Pass",
+                        "Micro Point",
+                        "Moving Picture"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In programming, the ternary operator is mostly defined with what symbol(s)?",
+                    "options": [
+                        "??",
+                        "?:",
+                        "?",
+                        "if then"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What does the term MIME stand for, in regards to computing?",
+                    "options": [
+                        "Multipurpose Interleave Mail Exchange",
+                        "Multipurpose Internet Mail Extensions",
+                        "Mail Interleave Method Exchange",
+                        "Mail Internet Mail Exchange"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Which company has exclusive rights to air episodes of the \"The Grand Tour\"?",
+                    "options": [
+                        "CCTV",
+                        "BBC",
+                        "Amazon",
+                        "Netflix"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "On the show \"Rick and Morty\", in episode \"Total Rickall\", who was a parasite?",
+                    "options": [
+                        "Pencilvester",
+                        "Beth Smith",
+                        "Summer Smith",
+                        "Mr. Poopy Butthole"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "How many seasons did the TV show \"Donkey Kong Country\" last?",
+                    "options": [
+                        "1",
+                        "4",
+                        "2",
+                        "5"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which one of these countries was NOT in the Central Powers during WWI?",
+                    "options": [
+                        "Spain",
+                        "Germany",
+                        "Turkey",
+                        "Austria-Hungary"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Pol Pot was the former dictator of which country?",
+                    "options": [
+                        "Vietnam",
+                        "North Korea",
+                        "Laos",
+                        "Cambodia"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What war did George Orwell famously volunteer for and nearly died in?",
+                    "options": [
+                        "World War I",
+                        "World War II",
+                        "Spanish Civil War",
+                        "Russian Civil War"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

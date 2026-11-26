@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-06",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Which member of the Velvet Room is not a playable character in Persona 4 Arena Ultimax?",
+                    "options": [
+                        "Margaret",
+                        "Marie",
+                        "Elizabeth",
+                        "Theodore"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following Terran units from the RTS game Starcraft was first introduced in the expansion Brood War?",
+                    "options": [
+                        "SCV",
+                        "Wraith",
+                        "Medic",
+                        "Science Vessel"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was Frank West's job in \"Dead Rising\"?",
+                    "options": [
+                        "Chef",
+                        "Taxi Driver",
+                        "Janitor",
+                        "Photojournalist"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which of the following countries was not an axis power during World War II?",
+                    "options": [
+                        "Italy",
+                        " Soviet Union",
+                        "Japan",
+                        "Germany"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "America's Strategic Defense System during the Cold War was nicknamed after this famous movie.",
+                    "options": [
+                        "Blade Runner",
+                        "Jaws",
+                        "Star Wars",
+                        "Alien"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The \"Trail of Tears\" was a result of which United States President's Indian Removal Policy?",
+                    "options": [
+                        "Martin Van Buren",
+                        "Harry S. Truman",
+                        "Andrew Jackson",
+                        "John Quincy Adams"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Which American celebrity died in 1977 playing golf in La Moraleja, Madrid?",
+                    "options": [
+                        "Charlie Chaplin",
+                        "Elvis Presley",
+                        "Bing Crosby",
+                        "Groucho Marx"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Paul McCartney has always used his middle name. What is his real first name? ",
+                    "options": [
+                        "Justin",
+                        "John",
+                        "James",
+                        "Jack"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How much weight did Chris Pratt lose for his role as Star-Lord in \"Guardians of the Galaxy\"?",
+                    "options": [
+                        "30 lbs",
+                        "50 lbs",
+                        "60 lbs",
+                        "70 lbs"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-25",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does RAID stand for?",
+                    "options": [
+                        "Randomized Abstract Identification Description",
+                        "Redundant Array of Independent Disks",
+                        "Rapid Access for Indexed Devices",
+                        "Range of Applications with Identical Designs"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the most preferred image format used for logos in the Wikimedia database?",
+                    "options": [
+                        ".svg",
+                        ".png",
+                        ".gif",
+                        ".jpeg"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What does GHz stand for?",
+                    "options": [
+                        "Gigahertz",
+                        "Gigahetz",
+                        "Gigahatz",
+                        "Gigahotz"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "What is the oldest US state?",
+                    "options": [
+                        "Delaware",
+                        "Maine",
+                        "Rhode Island",
+                        "Virginia"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In what year was the famous 45 foot tall Hollywood sign first erected?",
+                    "options": [
+                        "1913",
+                        "1923",
+                        "1933",
+                        "1903"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What does the United States of America celebrate during the 4th of July?",
+                    "options": [
+                        "The signing of the Declaration of Independence",
+                        "The ratification of the Constitution",
+                        "The anniversary of the Battle of Gettysburg",
+                        "The crossing of the Delaware River"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which famous artist featured on Rowdy Rebel's 2015 song \"Computers\"?",
+                    "options": [
+                        "Kendrick Lamar",
+                        "Lil Wayne",
+                        "Will.I.AM",
+                        "Bobby Shmurda "
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Grand Theft Autumn/Where Is Your Boy is a song by which band?",
+                    "options": [
+                        "Blink-182",
+                        "Panic! At The Disco",
+                        "Fall Out Boy",
+                        "Paramore"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of the following is not a studio album by the band Pink Floyd?",
+                    "options": [
+                        "The Dark Side of the Moon",
+                        "Wish You Were Here",
+                        "Moving Pictures",
+                        "Animals"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-04",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which driver has been the Formula 1 world champion for a record 7 times?",
+                    "options": [
+                        "Michael Schumacher",
+                        "Ayrton Senna",
+                        "Fernando Alonso",
+                        "Jim Clark"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "How many points did LeBron James score in his first NBA game?",
+                    "options": [
+                        "19",
+                        "41",
+                        "25",
+                        "69"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which car manufacturer won the 2017 24 Hours of Le Mans?",
+                    "options": [
+                        "Porsche",
+                        "Toyota",
+                        "Chevrolet",
+                        "Audi"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Rhinoplasty is a surgical procedure on what part of the human body?",
+                    "options": [
+                        "Chin",
+                        "Neck",
+                        "Nose",
+                        "Ears"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many planets make up our Solar System?",
+                    "options": [
+                        "6",
+                        "7",
+                        "9",
+                        "8"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "An organism described as \"heliotropic\" has a tendancy to move towards which of these things?",
+                    "options": [
+                        "Trees",
+                        "Pollen",
+                        "Water",
+                        "Light"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "What 1970's American ballad referred to the 1959 plane crash as the \"the day the music died\"?",
+                    "options": [
+                        "American Pie",
+                        "Kentucky Rain",
+                        "I Will Always Love You",
+                        "Rock 'n' Roll Suicide"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "\"Grande Valse\" is a phrase from the song \"Gran Vals\". What is that song segment known as?",
+                    "options": [
+                        "Hello Moto [Motorola Ringtone]",
+                        "Microsoft Ringtone",
+                        "Nokia Tune",
+                        "Droid Ringtone"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of these bands are NOT from Australia?",
+                    "options": [
+                        "Tame Impala",
+                        "Empire of the Sun",
+                        "Cut Copy",
+                        "The Naked and Famous"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

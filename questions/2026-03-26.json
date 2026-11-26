@@ -1,0 +1,113 @@
+{
+    "date": "2026-03-26",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Albert Einstein was born in which country?",
+                    "options": [
+                        "Austria",
+                        "Germany",
+                        "Switzerland",
+                        "Poland"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who was the first woman to win a Nobel Prize?",
+                    "options": [
+                        "Rosalind Franklin",
+                        "Marie Curie",
+                        "Barbara McClintock",
+                        "Dorothy Hodgkin"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which US president abolished slavery?",
+                    "options": [
+                        "George Washington",
+                        "Thomas Jefferson",
+                        "Andrew Jackson",
+                        "Abraham Lincoln"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "How many sides does a hexagon have?",
+                    "options": [
+                        "5",
+                        "6",
+                        "7",
+                        "8"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the largest ocean on Earth?",
+                    "options": [
+                        "Atlantic",
+                        "Indian",
+                        "Arctic",
+                        "Pacific"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which element has the atomic number 1?",
+                    "options": [
+                        "Helium",
+                        "Hydrogen",
+                        "Oxygen",
+                        "Carbon"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which is the smallest country in the world?",
+                    "options": [
+                        "Monaco",
+                        "Liechtenstein",
+                        "San Marino",
+                        "Vatican City"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Mount Everest is located in which mountain range?",
+                    "options": [
+                        "Andes",
+                        "Alps",
+                        "Himalayas",
+                        "Rockies"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the longest river in the world?",
+                    "options": [
+                        "Amazon",
+                        "Mississippi",
+                        "Nile",
+                        "Yangtze"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-25",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Who won the 2015 College Football Playoff (CFP) National Championship? ",
+                    "options": [
+                        "Wisconsin Badgers",
+                        "Clemson Tigers",
+                        "Ohio State Buckeyes",
+                        "Alabama Crimson Tide"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which team was the 2015-2016 NBA Champions?",
+                    "options": [
+                        "Golden State Warriors",
+                        "Cleveland Cavaliers",
+                        "Oklahoma City Thunders",
+                        "Toronto Raptors"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which African American is in part responsible for integrating  Major League baseball?",
+                    "options": [
+                        "Curt Flood",
+                        "Satchell Paige",
+                        "Jackie Robinson",
+                        "Roy Campanella"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Which of the following Ivy League universities has its official motto in Hebrew as well as in Latin?",
+                    "options": [
+                        "Yale University",
+                        "Harvard University",
+                        "Columbia University",
+                        "Princeton University"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "All Souls and Merton are constituent colleges of what university?",
+                    "options": [
+                        "Leeds",
+                        "Cambridge",
+                        "Oxford",
+                        "Manchester"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "When was Nintendo founded?",
+                    "options": [
+                        "October 19th, 1891",
+                        "September 23rd, 1889",
+                        "March 4th, 1887",
+                        "December 27th, 1894"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "The derisive acronym \"PIIGS\" refers to which of the following European countries and their economic statuses?",
+                    "options": [
+                        "Portugal, Iceland, Ireland, Greece, Serbia",
+                        "Portugal, Ireland, Italy, Greece, Spain",
+                        "Poland, Iceland, Italy, Greece, Serbia",
+                        "Poland, Iceland, Italy, Greenland, Spain"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "On which continent does the Andes mountain range lie?",
+                    "options": [
+                        "Asia",
+                        "South America",
+                        "Europe",
+                        "Africa"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which country inside the United Kingdom does NOT appear on its flag, the Union Jack?",
+                    "options": [
+                        "Scotland",
+                        "Isle of Wight",
+                        "Ireland",
+                        "Wales"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-27",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "How many colors are there in a rainbow?",
+                    "options": [
+                        "10",
+                        "9",
+                        "8",
+                        "7"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which product did Nokia, the telecommunications company, originally sell?",
+                    "options": [
+                        "Paper",
+                        "Processors",
+                        "Phones",
+                        "Computers"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What fruit is a traditional ingredient of a Black Forest Gateau?",
+                    "options": [
+                        "Apples",
+                        "Apricots",
+                        "Raisins",
+                        "Cherries"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which actor plays the character \"Tommy Jarvis\" in \"Friday the 13th: The Final Chapter\" (1984)?",
+                    "options": [
+                        "Mark Hamill",
+                        "Corey Feldman",
+                        "Macaulay Culkin",
+                        "Mel Gibson"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which actor played the main character in the 1990 film \"Edward Scissorhands\"?",
+                    "options": [
+                        "Ben Stiller",
+                        " Clint Eastwood",
+                        "Leonardo DiCaprio",
+                        "Johnny Depp"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of the supercomputer located in the control room in \"Jurassic Park\" (1993)?",
+                    "options": [
+                        "IBM Blue Gene/Q",
+                        "Thinking Machines CM-5",
+                        "Cray X-MP",
+                        "Cray XK7"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Kanye West at 2009 VMA's interrupted which celebrity?",
+                    "options": [
+                        "MF DOOM",
+                        "Taylor Swift",
+                        "Beck",
+                        "Beyonce"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which brass instrument has the lowest pitch in an orchestra?",
+                    "options": [
+                        "Trombone",
+                        "Tuba",
+                        "Saxophone",
+                        "Trumpet"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of the following songs did Elton John perform following Princess Diane's passing?",
+                    "options": [
+                        "I Guess That's Why They Call It The Blues",
+                        "Candles in the Wind",
+                        "Your Song",
+                        "Island Girl"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

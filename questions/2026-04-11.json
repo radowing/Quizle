@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-11",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which country has the most official languages?",
+                    "options": [
+                        "India",
+                        "Switzerland",
+                        "South Africa",
+                        "Bolivia"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the capital of New Zealand?",
+                    "options": [
+                        "Auckland",
+                        "Christchurch",
+                        "Wellington",
+                        "Hamilton"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which two countries share the longest land border?",
+                    "options": [
+                        "USA & Mexico",
+                        "Russia & China",
+                        "USA & Canada",
+                        "Brazil & Argentina"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What year was the first iPhone released?",
+                    "options": [
+                        "2005",
+                        "2006",
+                        "2007",
+                        "2008"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which programming language is most used for web front-end development?",
+                    "options": [
+                        "Python",
+                        "Java",
+                        "JavaScript",
+                        "C#"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What does 'VPN' stand for?",
+                    "options": [
+                        "Virtual Private Network",
+                        "Virtual Public Node",
+                        "Verified Private Network",
+                        "Variable Protocol Node"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who wrote 'Pride and Prejudice'?",
+                    "options": [
+                        "Charlotte Brontë",
+                        "Mary Shelley",
+                        "Jane Austen",
+                        "George Eliot"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the longest epic poem in world literature?",
+                    "options": [
+                        "Iliad",
+                        "Mahabharata",
+                        "Aeneid",
+                        "Odyssey"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The ballet 'Swan Lake' was composed by whom?",
+                    "options": [
+                        "Stravinsky",
+                        "Prokofiev",
+                        "Tchaikovsky",
+                        "Chopin"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

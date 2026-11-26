@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-03",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "British actor David Morrissey stars as which role in \"The Walking Dead\"?",
+                    "options": [
+                        "Rick Grimes",
+                        "Daryl Dixon",
+                        "Negan",
+                        "The Governor"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "At which university do \"The Big Bang Theory\" characters Mr. Wolowitz and Drs. Cooper, Hofstadter and Koothrappali work?",
+                    "options": [
+                        "Caltech",
+                        "UC Berkeley ",
+                        "UCLA",
+                        "MIT"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In the show, Doctor Who, what does T.A.R.D.I.S stand for?",
+                    "options": [
+                        "Toilet Aid Rope Dog Is Soup",
+                        "Time And Resting Dimensions In Space",
+                        "Time And Relative Dimensions In Style",
+                        "Time And Relative Dimensions In Space"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What is the code name for the mobile operating system Android 7.0?",
+                    "options": [
+                        "Ice Cream Sandwich",
+                        "Marshmallow",
+                        "Nougat",
+                        "Jelly Bean"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many bits are commonly in a single byte?",
+                    "options": [
+                        " Fifteen bits",
+                        "Eight bits",
+                        "Twelve bits",
+                        "Six bits"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of these programming languages is a low-level language?",
+                    "options": [
+                        "Assembly",
+                        "C#",
+                        "Pascal",
+                        "Python"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "The killer in the 1981 film 'My Bloody Valentine' wears what sort of outfit?",
+                    "options": [
+                        "Clown costume",
+                        "Mining gear",
+                        "Police uniform",
+                        "Santa suit"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who did the score to the original Blade Runner?",
+                    "options": [
+                        "Enya",
+                        "Kitaro",
+                        "Yanni",
+                        "Vangelis"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who plays the Nemesis in the Resident Evil movies?",
+                    "options": [
+                        "Matthew Taylor",
+                        "Jason Dip",
+                        "Jimmy Matts",
+                        "Eric Mabius"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

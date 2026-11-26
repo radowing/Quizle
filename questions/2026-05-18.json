@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-18",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Which company is known for its 'ThinkPad' line of laptop computers?",
+                    "options": [
+                        "HP",
+                        "Dell",
+                        "Lenovo",
+                        "Acer"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What does 'HTTP' stand for in web addresses?",
+                    "options": [
+                        "HyperText Transfer Protocol",
+                        "High-Tech Terminal Program",
+                        "Home Tool Transfer Process",
+                        "Hyperlink Texting Technology"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which type of computer memory is volatile and loses its data when the power is turned off?",
+                    "options": [
+                        "ROM",
+                        "SSD",
+                        "RAM",
+                        "Hard Drive"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Mount Everest, the world's highest peak, is located in which mountain range?",
+                    "options": [
+                        "Andes",
+                        "Rockies",
+                        "Himalayas",
+                        "Alps"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which African country is completely surrounded by South Africa?",
+                    "options": [
+                        "Zimbabwe",
+                        "Namibia",
+                        "Lesotho",
+                        "Botswana"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the narrow strip of land that connects North and South America?",
+                    "options": [
+                        "Isthmus of Suez",
+                        "Bering Strait",
+                        "Isthmus of Panama",
+                        "Strait of Gibraltar"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which instrument is typically at the front of an orchestra and leads the string section?",
+                    "options": [
+                        "Cello",
+                        "Viola",
+                        "Violin",
+                        "Double Bass"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who wrote the opera 'The Magic Flute'?",
+                    "options": [
+                        "Ludwig van Beethoven",
+                        "Wolfgang Amadeus Mozart",
+                        "Johann Sebastian Bach",
+                        "Giuseppe Verdi"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which genre of music originated in the late 1960s and is characterized by heavy guitar riffs and powerful vocals?",
+                    "options": [
+                        "Jazz",
+                        "Blues",
+                        "Heavy Metal",
+                        "Reggae"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

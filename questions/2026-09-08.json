@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-08",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "On which day did the World Wide Web go online?",
+                    "options": [
+                        "December 20, 1990",
+                        "November 24, 1995",
+                        "December 17, 1996",
+                        "November 12, 1990"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these is the name for the failed key escrow device introduced by the National Security Agency in 1993?",
+                    "options": [
+                        "Enigma Machine",
+                        "Skipjack",
+                        "Nautilus",
+                        "Clipper Chip"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In programming, what do you call functions with the same name but different implementations?",
+                    "options": [
+                        "Overriding",
+                        "Abstracting",
+                        "Overloading",
+                        "Inheriting"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who painted the epic mural Guernica?",
+                    "options": [
+                        "Francisco Goya",
+                        "Leonardo da Vinci",
+                        "Pablo Picasso",
+                        "Henri Matisse"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who painted the biblical fresco The Creation of Adam?",
+                    "options": [
+                        "Caravaggio",
+                        "Rembrandt",
+                        "Leonardo da Vinci",
+                        "Michelangelo"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who sculpted the statue of David?",
+                    "options": [
+                        "Auguste Rodin",
+                        "Donatello",
+                        "Michelangelo",
+                        "Gian Lorenzo Bernini"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "What was the bloodiest single-day battle during the American Civil War?",
+                    "options": [
+                        "The Battles of Chancellorsville",
+                        "The Siege of Vicksburg",
+                        "The Battle of Antietam",
+                        "The Battle of Gettysburg"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the ship which was only a few miles away from the RMS Titanic when it struck an iceberg on April 14, 1912?",
+                    "options": [
+                        "Cristol",
+                        "Commerce",
+                        "Carpathia",
+                        "Californian"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "How old was Lyndon B. Johnson when he assumed the role of President of the United States?",
+                    "options": [
+                        "60",
+                        "50",
+                        "54",
+                        "55"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

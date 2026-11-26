@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-21",
+    "categories": [
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Which dog breed is named after a region in Croatia",
+                    "options": [
+                        "Chihuahua ",
+                        "Pekingnese",
+                        "Dalmatian",
+                        "Pomeranian"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of these animals are not real?",
+                    "options": [
+                        "Sea Dragon",
+                        "Nemean Lion",
+                        "Tasmanian Devil",
+                        "Giant Squid"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the scientific name for the \"Polar Bear\"?",
+                    "options": [
+                        "Ursus Maritimus",
+                        "Polar Bear",
+                        "Ursus Spelaeus",
+                        "Ursus Arctos"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Who won the 2018 Monaco Grand Prix?",
+                    "options": [
+                        "Kimi Raikkonen",
+                        "Daniel Ricciardo",
+                        "Sebastian Vettel",
+                        "Lewis Hamilton"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which Formula 1 driver switched teams in the middle of the 2017 season?",
+                    "options": [
+                        "Rio Haryanto",
+                        "Carlos Sainz Jr.",
+                        "Jolyon Palmer",
+                        "Daniil Kvyat"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of Manchester United's home stadium?",
+                    "options": [
+                        "St James Park",
+                        "Old Trafford",
+                        "City of Manchester Stadium",
+                        "Anfield"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What was the first Android version specifically optimized for tablets?",
+                    "options": [
+                        "Marshmellow",
+                        "Froyo",
+                        "Honeycomb",
+                        "Eclair"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The computer OEM manufacturer Clevo, known for its Sager notebook line, is based in which country?",
+                    "options": [
+                        "Germany",
+                        "Taiwan",
+                        "United States",
+                        "China (People's Republic of)"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What does the 'S' in the RSA encryption algorithm stand for?",
+                    "options": [
+                        "Shamir",
+                        "Stable",
+                        "Secure",
+                        "Schottky"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

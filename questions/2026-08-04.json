@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-04",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "In the 1992 film \"Army of Darkness\", what name does Ash give to his double-barreled shotgun?",
+                    "options": [
+                        "Bloomstick",
+                        "Boomstick",
+                        "2-Pump Chump",
+                        "Blastbranch"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What year did the movie \"Napoleon Dynamite\" come out?",
+                    "options": [
+                        "2003",
+                        "2005",
+                        "2004",
+                        "2002"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was the first James Bond film?",
+                    "options": [
+                        "Goldfinger",
+                        "From Russia With Love",
+                        "Thunderball",
+                        "Dr. No"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the scientific name for modern day humans?",
+                    "options": [
+                        "Homo Sapiens",
+                        "Homo Ergaster",
+                        "Homo Erectus",
+                        "Homo Neanderthalensis"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the fastest  land animal?",
+                    "options": [
+                        "Pronghorn Antelope",
+                        "Thomson’s Gazelle",
+                        "Cheetah",
+                        "Lion"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What type of animal is a natterjack?",
+                    "options": [
+                        "Toad",
+                        "Insect",
+                        "Fish",
+                        "Bird"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "The body of the Egyptian Sphinx was based on which animal?",
+                    "options": [
+                        "Dog",
+                        "Lion",
+                        "Bull",
+                        "Horse"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the state capital of South Dakota?",
+                    "options": [
+                        "Watertown",
+                        "Pierre",
+                        "Rapid City",
+                        "Sioux Falls"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of these places is a location in Cornwall?",
+                    "options": [
+                        "Lisbon",
+                        "Madrid",
+                        "Alicante",
+                        "Barcelona"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

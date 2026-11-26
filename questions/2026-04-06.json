@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-06",
+    "categories": [
+        {
+            "name": "Nature & Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Which animal has the longest lifespan?",
+                    "options": [
+                        "Tortoise",
+                        "Greenland Shark",
+                        "Bowhead Whale",
+                        "Ocean Quahog Clam"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "How many eyes does a bee have?",
+                    "options": [
+                        "2",
+                        "3",
+                        "4",
+                        "5"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the only mammal capable of true flight?",
+                    "options": [
+                        "Flying Squirrel",
+                        "Sugar Glider",
+                        "Bat",
+                        "Colugo"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which Renaissance artist sculpted 'David'?",
+                    "options": [
+                        "Donatello",
+                        "Raphael",
+                        "Michelangelo",
+                        "Bernini"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The Prado museum is located in which city?",
+                    "options": [
+                        "Lisbon",
+                        "Barcelona",
+                        "Madrid",
+                        "Seville"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What literary technique involves giving human traits to non-human things?",
+                    "options": [
+                        "Metaphor",
+                        "Simile",
+                        "Personification",
+                        "Alliteration"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does 'GPU' stand for?",
+                    "options": [
+                        "General Processing Unit",
+                        "Graphics Processing Unit",
+                        "Global Processing Unit",
+                        "Graphical Power Unit"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which company developed the Swift programming language?",
+                    "options": [
+                        "Google",
+                        "Microsoft",
+                        "Apple",
+                        "Meta"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the world's most visited website?",
+                    "options": [
+                        "Facebook",
+                        "YouTube",
+                        "Google",
+                        "Wikipedia"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-06",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Which American civil rights leader delivered the iconic 'I Have a Dream' speech?",
+                    "options": [
+                        "Martin Luther King Jr.",
+                        "Malcolm X",
+                        "Rosa Parks",
+                        "Thurgood Marshall"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which British Prime Minister was known as the 'Iron Lady'?",
+                    "options": [
+                        "Theresa May",
+                        "Margaret Thatcher",
+                        "Liz Truss",
+                        "Jacinda Ardern"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which renowned theoretical physicist, known for his work on black holes and general relativity, authored 'A Brief History of Time'?",
+                    "options": [
+                        "Neil deGrasse Tyson",
+                        "Michio Kaku",
+                        "Stephen Hawking",
+                        "Brian Cox"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which pop superstar is known for hits like 'Bad Romance' and 'Poker Face'?",
+                    "options": [
+                        "Rihanna",
+                        "Beyoncé",
+                        "Lady Gaga",
+                        "Taylor Swift"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which band released the album 'The Dark Side of the Moon'?",
+                    "options": [
+                        "Led Zeppelin",
+                        "The Rolling Stones",
+                        "Pink Floyd",
+                        "Queen"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which legendary jazz musician was known for his trumpet playing and improvisational skills, earning the nickname 'Satchmo'?",
+                    "options": [
+                        "Miles Davis",
+                        "Louis Armstrong",
+                        "John Coltrane",
+                        "Dizzy Gillespie"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the capital of Canada?",
+                    "options": [
+                        "Toronto",
+                        "Vancouver",
+                        "Ottawa",
+                        "Montreal"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which planet is known for its prominent ring system?",
+                    "options": [
+                        "Jupiter",
+                        "Mars",
+                        "Saturn",
+                        "Uranus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which historical event is often considered the start of World War I?",
+                    "options": [
+                        "The assassination of Archduke Franz Ferdinand",
+                        "The sinking of the Lusitania",
+                        "Germany's invasion of Poland",
+                        "The attack on Pearl Harbor"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

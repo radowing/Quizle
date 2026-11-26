@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-17",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "In which city is the Uffizi Gallery located?",
+                    "options": [
+                        "Rome",
+                        "Venice",
+                        "Florence",
+                        "Milan"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who wrote 'One Hundred Years of Solitude'?",
+                    "options": [
+                        "Mario Vargas Llosa",
+                        "Pablo Neruda",
+                        "Jorge Luis Borges",
+                        "Gabriel García Márquez"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What art movement did Claude Monet belong to?",
+                    "options": [
+                        "Cubism",
+                        "Expressionism",
+                        "Impressionism",
+                        "Surrealism"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which player has scored the most goals in UEFA Champions League history?",
+                    "options": [
+                        "Lionel Messi",
+                        "Robert Lewandowski",
+                        "Cristiano Ronaldo",
+                        "Raúl"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How long is an Olympic swimming pool in meters?",
+                    "options": [
+                        "25m",
+                        "50m",
+                        "75m",
+                        "100m"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In which sport is a 'birdie' a score of one under par?",
+                    "options": [
+                        "Tennis",
+                        "Badminton",
+                        "Golf",
+                        "Squash"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What does a seismograph measure?",
+                    "options": [
+                        "Wind speed",
+                        "Tidal waves",
+                        "Earthquakes",
+                        "Magnetic fields"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which vitamin does sunlight help the body produce?",
+                    "options": [
+                        "Vitamin A",
+                        "Vitamin B12",
+                        "Vitamin C",
+                        "Vitamin D"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of the nearest star to Earth (besides the Sun)?",
+                    "options": [
+                        "Sirius",
+                        "Vega",
+                        "Proxima Centauri",
+                        "Alpha Centauri A"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

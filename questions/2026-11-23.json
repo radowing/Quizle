@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-23",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "In which situation was musician John Lennon assassinated?",
+                    "options": [
+                        "Signing an autograph outside the Record Plant studio",
+                        "Waiting outside a music venue in Manhattan following a gig",
+                        "During an impromptu walk through Central Park",
+                        "Attempting to enter the Dakota Apartments building"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In what year did \"Bob Ross\" die?",
+                    "options": [
+                        "1995",
+                        "1986",
+                        "1989",
+                        "1997"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In 2014, this new top 100 rapper who featured in \"Computers\" and \"Body Dance\" was arrested in a NYPD sting for murder.",
+                    "options": [
+                        "Swae Lee",
+                        "Bobby Shmurda",
+                        "Young Thug",
+                        "DJ Snake"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Nvidia's headquarters are based in which Silicon Valley city?",
+                    "options": [
+                        "Palo Alto",
+                        "Santa Clara",
+                        "Cupertino",
+                        "Mountain View"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What does CPU stand for?",
+                    "options": [
+                        "Central Process Unit",
+                        "Central Processing Unit",
+                        "Computer Personal Unit",
+                        "Central Processor Unit"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In HTML, which non-standard tag used to be be used to make elements scroll across the viewport?",
+                    "options": [
+                        "<scroll></scroll>",
+                        "<marquee></marquee>",
+                        "<move></move>",
+                        "<slide></slide>"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Who directed the 2017 movie \"The Shape of Water\"?",
+                    "options": [
+                        "Martin Scorsese",
+                        "Steven Spielberg",
+                        "Guillermo del Toro",
+                        "James Cameron"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the film \"Requiem for a Dream\", what drug does Jared Leto's character get addicted to?",
+                    "options": [
+                        "Cocaine",
+                        "Marijuana",
+                        "Oxycodone",
+                        "Heroin"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In Big Hero 6, what fictional city is the Big Hero 6 from?",
+                    "options": [
+                        "San Tokyo",
+                        "Sankyo",
+                        "San Fransokyo",
+                        "Tokysisco"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

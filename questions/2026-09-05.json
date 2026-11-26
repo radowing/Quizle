@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-05",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In \"FTL: Faster Than Light\", how many races are there, including the Lanius?",
+                    "options": [
+                        "8",
+                        "7",
+                        "9",
+                        "10"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which character was introduced to the Super Smash Bros franchise in Super Smash Bros Melee?",
+                    "options": [
+                        "Sheik",
+                        "Mega Man",
+                        "Samus",
+                        "Lucas"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What two characters from the game Undertale are never in a relationship or not related?",
+                    "options": [
+                        "Sans & Papyrus",
+                        "Alphys & Undyne",
+                        "Frisk & Chara",
+                        "Toriel & Asgore"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "In computing, how many bits are in a nibble?",
+                    "options": [
+                        "4",
+                        "16",
+                        "2",
+                        "32"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What did the name of the Tor Anonymity Network orignially stand for?",
+                    "options": [
+                        "The Only Router",
+                        "The Ominous Router",
+                        "The Orange Router",
+                        "The Onion Router"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In CSS, which of these values CANNOT be used with the \"position\" property?",
+                    "options": [
+                        "static",
+                        "absolute",
+                        "relative",
+                        "center"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Which of these species is not extinct?",
+                    "options": [
+                        "Komodo dragon",
+                        "Japanese sea lion",
+                        "Tasmanian tiger",
+                        "Saudi gazelle"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The dish Fugu, is made from what family of fish?",
+                    "options": [
+                        "Salmon",
+                        "Bass",
+                        "Pufferfish",
+                        "Mackerel"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is Grumpy Cat's real name?",
+                    "options": [
+                        "Sauce",
+                        "Tardar Sauce",
+                        "Broccoli",
+                        "Minnie"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

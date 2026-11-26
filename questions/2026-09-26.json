@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-26",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which of these track-and-field events is NOT included in the Olympic men's decathlon?",
+                    "options": [
+                        "Long jump",
+                        "Hammer throw",
+                        "Pole vault",
+                        "Shot put"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who was the topscorer for England national football team?",
+                    "options": [
+                        "Michael Owen",
+                        "Wayne Rooney",
+                        "David Beckham",
+                        "Steven Gerrard"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of these English football clubs is based in Liverpool?",
+                    "options": [
+                        "Arsenal",
+                        "Everton",
+                        "West Ham United",
+                        "Crystal Palace"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Which of the following won the first season of American Idol in 2002?",
+                    "options": [
+                        "Ruben Studdard",
+                        "Chris Daughtry",
+                        "Kelly Clarkson",
+                        "Justin Guarini"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In \"Breaking Bad,\" which main character was planned to be killed in Season 1 but wasn't because the show creator liked the actor?",
+                    "options": [
+                        "Gus Fring",
+                        "Hank Schrader",
+                        "Saul Goodman",
+                        "Jesse Pinkman"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of the race horse that Tony Soprano becomes attached to?",
+                    "options": [
+                        "Man o' war",
+                        "Honest Earnings",
+                        "Pie-O-My",
+                        "Bada Bing"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "When was the website reddit founded ?",
+                    "options": [
+                        "2004",
+                        "2005",
+                        "2008",
+                        "2006"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the currency of Poland?",
+                    "options": [
+                        "Ruble",
+                        "Krone",
+                        "Złoty",
+                        "Euro"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which country developed the AK-47 assault rifle?",
+                    "options": [
+                        "Poland",
+                        "Israel",
+                        "Soviet Union",
+                        "Iran"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

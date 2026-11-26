@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-07",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "In Norse Mythology, what is the name of the symbol commonly referred to as the \"Tree of Life\"?",
+                    "options": [
+                        "Yggdrasil",
+                        "Ymir",
+                        "Tree of the Earth",
+                        "Odin's Roots"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who was the King of Gods in Ancient Greek mythology?",
+                    "options": [
+                        "Hermes",
+                        "Poseidon",
+                        "Apollo",
+                        "Zeus"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The Hippogriff, not to be confused with the Griffon, is a magical creature with the front half of an eagle, and the back half of what?",
+                    "options": [
+                        "A Lion",
+                        "A Tiger",
+                        "A Horse",
+                        "A Dragon"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Who published the 1998 video game Half-Life?",
+                    "options": [
+                        "EA",
+                        "Sierra On-Line",
+                        "Valve",
+                        "Blizzard"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In Cook, Serve, Delicious!, which food is NOT included in the game?",
+                    "options": [
+                        "Lasagna",
+                        "Hamburger",
+                        "Pie",
+                        "Shish Kabob"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the main protagonist in \"Xenoblade Chronicles\"?",
+                    "options": [
+                        "Fiora",
+                        "Dunban",
+                        "Shulk",
+                        "Reyn"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the standard atomic weight of a Plutonium nucleus?",
+                    "options": [
+                        "244",
+                        "128",
+                        "481",
+                        "94"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which portion of the Marijuana plant produces the psychoactive substance known as THC?",
+                    "options": [
+                        "Root Ball",
+                        "Female Flower",
+                        "Leaves",
+                        "Male Flower"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "When was the first mammal successfully cloned?",
+                    "options": [
+                        "1996",
+                        "1999",
+                        "1985",
+                        "2009"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

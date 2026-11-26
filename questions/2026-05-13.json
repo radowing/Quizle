@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-13",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which major tennis tournament is played on clay courts?",
+                    "options": [
+                        "Wimbledon",
+                        "US Open",
+                        "French Open",
+                        "Australian Open"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In which sport would you find positions like 'scrum-half' and 'fly-half'?",
+                    "options": [
+                        "American Football",
+                        "Rugby",
+                        "Soccer",
+                        "Hockey"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which individual holds the record for the most Olympic gold medals in swimming?",
+                    "options": [
+                        "Mark Spitz",
+                        "Ian Thorpe",
+                        "Michael Phelps",
+                        "Ryan Lochte"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which instrument is often referred to as the 'king of instruments'?",
+                    "options": [
+                        "Piano",
+                        "Violin",
+                        "Pipe Organ",
+                        "Guitar"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which British rock band released the hit song 'Bohemian Rhapsody'?",
+                    "options": [
+                        "The Rolling Stones",
+                        "Led Zeppelin",
+                        "Queen",
+                        "The Beatles"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who composed the famous opera 'The Marriage of Figaro'?",
+                    "options": [
+                        "Ludwig van Beethoven",
+                        "Wolfgang Amadeus Mozart",
+                        "Johann Sebastian Bach",
+                        "Giuseppe Verdi"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Who was the first President of the United States?",
+                    "options": [
+                        "Thomas Jefferson",
+                        "John Adams",
+                        "George Washington",
+                        "Benjamin Franklin"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The fall of the Berlin Wall in 1989 symbolized the end of what major historical period?",
+                    "options": [
+                        "World War II",
+                        "The Great Depression",
+                        "The Cold War",
+                        "The Renaissance"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which ancient Roman emperor famously 'fiddled while Rome burned'?",
+                    "options": [
+                        "Augustus",
+                        "Julius Caesar",
+                        "Nero",
+                        "Tiberius"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

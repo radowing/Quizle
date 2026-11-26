@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-24",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Which actress married Michael Douglas in 2000?",
+                    "options": [
+                        "Pam Ferris",
+                        "Sara Sugarman",
+                        "Ruth Jones",
+                        "Catherine Zeta-Jones"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In 2014, this new top 100 rapper who featured in \"Computers\" and \"Body Dance\" was arrested in a NYPD sting for murder.",
+                    "options": [
+                        "Bobby Shmurda",
+                        "DJ Snake",
+                        "Swae Lee",
+                        "Young Thug"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "When was Elvis Presley born?",
+                    "options": [
+                        "April 17, 1938",
+                        "January 8, 1935",
+                        "July 18, 1940",
+                        "December 13, 1931"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Who is the founder of Palantir?",
+                    "options": [
+                        "Peter Thiel",
+                        "Mark Zuckerberg",
+                        "Jack Dorsey",
+                        "Marc Benioff"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In the programming language \"Python\", which of these statements would display the string \"Hello World\" correctly?",
+                    "options": [
+                        "console.log(\"Hello World\")",
+                        "echo \"Hello World\"",
+                        "print(\"Hello World\")",
+                        "printf(\"Hello World\")"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Whistler was the codename of this Microsoft Operating System.",
+                    "options": [
+                        "Windows 7",
+                        "Windows XP",
+                        "Windows 95",
+                        "Windows 2000"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "The ancient city of Chichén Itzá was built by which civilization?",
+                    "options": [
+                        "Mayans",
+                        "Aztecs",
+                        "Toltecs",
+                        "Incas"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What was the total length of the Titanic?",
+                    "options": [
+                        "882 ft | 268.8 m",
+                        "825 ft | 251.5 m",
+                        "759 ft | 231.3 m",
+                        "1042 ft | 317.6 m"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The Tsar Bomba, the most powerful nuclear bomb ever tested, had a yield of 50 megatons but theoretically had a maximum yield of how much?",
+                    "options": [
+                        "100 Megatons",
+                        "75 Megatons",
+                        "150 Megatons",
+                        "200 Megatons"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

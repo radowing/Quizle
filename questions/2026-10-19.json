@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-19",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "In \"Spongebob Squarepants,\" what is Mr. Krabs' full name?",
+                    "options": [
+                        "Eugene G. Krabs",
+                        "Eugene D. Krabs",
+                        "Eugene H. Krabs",
+                        "Eugene J. Krabs"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In what year did \"The Big Bang Theory\" debut on CBS?",
+                    "options": [
+                        "2008",
+                        "2006",
+                        "2007",
+                        "2009"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What year was Netflix founded?",
+                    "options": [
+                        "2004",
+                        "1999",
+                        "2001",
+                        "1997"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which of the following films was NOT directed by Quentin Tarantino?",
+                    "options": [
+                        "Reservoir Dogs",
+                        "Jackie Brown",
+                        "From Dusk till Dawn",
+                        "Pulp Fiction"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the island that \"Jurassic Park\" is built on?",
+                    "options": [
+                        "Isla Sorna",
+                        "Isla Muerta",
+                        "Isla Nublar",
+                        "Isla Pena"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the 1979 British film \"Quadrophenia\" what is the name of the main protagonist?",
+                    "options": [
+                        "Jimmy Cooper",
+                        "Pete Townshend",
+                        "Archie Bunker",
+                        "Franc Roddam"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Aubrey Graham is better known as",
+                    "options": [
+                        "Lil Wayne",
+                        "Travis Scott",
+                        "2 Chainz",
+                        "Drake"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "When was Elvis Presley born?",
+                    "options": [
+                        "January 8, 1935",
+                        "July 18, 1940",
+                        "April 17, 1938",
+                        "December 13, 1931"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who is \"James Rolfe\" better known as?",
+                    "options": [
+                        "PeanutButterGamer",
+                        "TotalBiscuit",
+                        "PewDiePie",
+                        "The Angry Video Game Nerd"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

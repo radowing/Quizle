@@ -1,0 +1,113 @@
+{
+    "date": "2026-03-28",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which film features the line 'I'll be back'?",
+                    "options": [
+                        "RoboCop",
+                        "Die Hard",
+                        "The Terminator",
+                        "Predator"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the highest-grossing film of all time (unadjusted)?",
+                    "options": [
+                        "Avengers: Endgame",
+                        "Titanic",
+                        "Avatar: The Way of Water",
+                        "Avatar"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who plays Iron Man in the Marvel Cinematic Universe?",
+                    "options": [
+                        "Chris Evans",
+                        "Chris Hemsworth",
+                        "Robert Downey Jr.",
+                        "Mark Ruffalo"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Food & Drinks",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "What is the main ingredient in guacamole?",
+                    "options": [
+                        "Tomato",
+                        "Onion",
+                        "Avocado",
+                        "Pepper"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which country is the largest producer of coffee?",
+                    "options": [
+                        "Colombia",
+                        "Ethiopia",
+                        "Vietnam",
+                        "Brazil"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Brie and Camembert are types of what?",
+                    "options": [
+                        "Wine",
+                        "Cheese",
+                        "Ham",
+                        "Bread"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does 'AI' stand for in the context of computing?",
+                    "options": [
+                        "Advanced Interface",
+                        "Automated Input",
+                        "Artificial Intelligence",
+                        "Algorithmic Integration"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which company created the Android operating system?",
+                    "options": [
+                        "Apple",
+                        "Microsoft",
+                        "Samsung",
+                        "Google"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of the world's first general-purpose electronic computer?",
+                    "options": [
+                        "UNIVAC",
+                        "MARK I",
+                        "ENIAC",
+                        "Colossus"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

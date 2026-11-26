@@ -1,0 +1,113 @@
+{
+    "date": "2026-03-24",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "How many players are on a standard basketball team on the court?",
+                    "options": [
+                        "4",
+                        "5",
+                        "6",
+                        "7"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which country has won the most FIFA World Cups?",
+                    "options": [
+                        "Germany",
+                        "Argentina",
+                        "Italy",
+                        "Brazil"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In which sport would you perform a 'slam dunk'?",
+                    "options": [
+                        "Volleyball",
+                        "Baseball",
+                        "Basketball",
+                        "Tennis"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Nature & Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the fastest land animal?",
+                    "options": [
+                        "Lion",
+                        "Cheetah",
+                        "Pronghorn",
+                        "Greyhound"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How many hearts does an octopus have?",
+                    "options": [
+                        "1",
+                        "2",
+                        "3",
+                        "4"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the tallest animal on Earth?",
+                    "options": [
+                        "Elephant",
+                        "Giraffe",
+                        "Hippo",
+                        "Camel"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Food & Drinks",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "Which country did pizza originate from?",
+                    "options": [
+                        "Spain",
+                        "Greece",
+                        "France",
+                        "Italy"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is sake made from?",
+                    "options": [
+                        "Grapes",
+                        "Barley",
+                        "Rice",
+                        "Wheat"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which spice is the most expensive in the world by weight?",
+                    "options": [
+                        "Vanilla",
+                        "Cardamom",
+                        "Truffle",
+                        "Saffron"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

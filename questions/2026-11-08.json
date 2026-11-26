@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-08",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which British female singer and songwriter was sampled Eminem's hit single 'Stan'?",
+                    "options": [
+                        "Adele",
+                        "Dido",
+                        "Lily Allen",
+                        "Leona Lewis"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which artist released the 2012 single \"Harlem Shake\", which was used in numerous YouTube videos in 2013?",
+                    "options": [
+                        "Flosstradamus",
+                        "NGHTMRE",
+                        "Baauer",
+                        "RL Grime"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The tuba is a part of which musical family?",
+                    "options": [
+                        "Percussion",
+                        "Brass",
+                        "Woodwind",
+                        "Strings"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "In which fast food chain can you order a Jamocha Shake?",
+                    "options": [
+                        "Arby's",
+                        "Wendy's",
+                        "McDonald's",
+                        "Burger King"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Virgin Trains, Virgin Atlantic and Virgin Racing, are all companies owned by which famous entrepreneur?   ",
+                    "options": [
+                        "Bill Gates",
+                        "Donald Trump",
+                        "Richard Branson",
+                        "Alan Sugar"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Rolex is a company that specializes in what type of product?",
+                    "options": [
+                        "Computers",
+                        "Watches",
+                        "Sports equipment",
+                        "Cars"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "The Electron computer was released in Britain during 1983 for the home computing market, by which company? ",
+                    "options": [
+                        "Sinclair Research",
+                        "Acorn Computers",
+                        "Commodore Business Machines",
+                        "Amstrad PLC"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "When Gmail first launched, how much storage did it provide for your email?",
+                    "options": [
+                        "1GB",
+                        "512MB",
+                        "Unlimited",
+                        "5GB"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Unix Time is defined as the number of seconds that have elapsed since when?",
+                    "options": [
+                        "Midnight, January 1, 1970",
+                        "Midnight, July 4, 1976",
+                        "Midnight, July 4, 1980",
+                        "Midnight on the creator of Unix's birthday"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

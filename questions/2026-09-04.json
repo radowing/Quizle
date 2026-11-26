@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-04",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "By which name is Ramon Estevez better known as?",
+                    "options": [
+                        "Charlie Sheen",
+                        "Emilio Estevez",
+                        "Ramon Sheen",
+                        "Martin Sheen"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "How old was Muhammad Ali when he died?",
+                    "options": [
+                        "61",
+                        "56",
+                        "He's still alive",
+                        "74"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In which situation was musician John Lennon assassinated?",
+                    "options": [
+                        "Waiting outside a music venue in Manhattan following a gig",
+                        "Signing an autograph outside the Record Plant studio",
+                        "During an impromptu walk through Central Park",
+                        "Attempting to enter the Dakota Apartments building"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which U.S. President was famously 'attacked' by a swimming rabbit?",
+                    "options": [
+                        "Lydon B. Johnson",
+                        "Jimmy Carter",
+                        "Gerald Ford",
+                        "Ronald Reagan"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How long did World War II last?",
+                    "options": [
+                        "4 years",
+                        "6 years",
+                        "5 years",
+                        "7 years"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In which war did the atomic bombings of Hiroshima and Nagasaki occur?",
+                    "options": [
+                        "World War II",
+                        "First Sino-Japanese War",
+                        "World War I",
+                        "Russo-Japanese War"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "What is the exact length of one non-curved part in Lane 1 of an Olympic Track?",
+                    "options": [
+                        "100m",
+                        "84.39m",
+                        "100yd",
+                        "109.36yd"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The 1988 Formula 1 season had McLaren win all but one race, what race did they not win?",
+                    "options": [
+                        "Monaco Grand Prix",
+                        "Brazilian Grand Prix",
+                        "Italian Grand Prix",
+                        "Japanese Grand Prix"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who won the 2017 Formula One World Drivers' Championship?",
+                    "options": [
+                        "Max Verstappen",
+                        "Lewis Hamilton",
+                        "Nico Rosberg",
+                        "Sebastian Vettel"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

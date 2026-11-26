@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-03",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which Japanese art form involves the cultivation of miniature trees in containers?",
+                    "options": [
+                        "Ikebana",
+                        "Origami",
+                        "Bonsai",
+                        "Ukiyo-e"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which literary device involves a character speaking their thoughts aloud, often when alone on stage?",
+                    "options": [
+                        "Monologue",
+                        "Dialogue",
+                        "Soliloquy",
+                        "Aside"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The ancient city of Petra, famous for its rock-cut architecture, is located in which modern-day country?",
+                    "options": [
+                        "Egypt",
+                        "Jordan",
+                        "Syria",
+                        "Turkey"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which instrument is a common feature in mariachi music?",
+                    "options": [
+                        "Accordion",
+                        "Bagpipes",
+                        "Trumpet",
+                        "Sitar"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which American singer is known as the 'Queen of Soul'?",
+                    "options": [
+                        "Tina Turner",
+                        "Diana Ross",
+                        "Aretha Franklin",
+                        "Whitney Houston"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the term for a musical composition for a solo instrument or a small ensemble, typically in several movements?",
+                    "options": [
+                        "Symphony",
+                        "Concerto",
+                        "Sonata",
+                        "Oratorio"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the chemical symbol for water?",
+                    "options": [
+                        "O2",
+                        "CO2",
+                        "H2O",
+                        "NaCl"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which continent is home to the Amazon Rainforest?",
+                    "options": [
+                        "Africa",
+                        "Asia",
+                        "South America",
+                        "North America"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which famous oceanographer and filmmaker co-invented the Aqua-Lung?",
+                    "options": [
+                        "Sylvia Earle",
+                        "Jacques Cousteau",
+                        "Robert Ballard",
+                        "James Cameron"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

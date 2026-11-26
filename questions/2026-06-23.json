@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-23",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Foie gras is a French delicacy typically made from what part of a duck or goose?",
+                    "options": [
+                        "Liver",
+                        "Heart",
+                        "Intestines",
+                        "Stomach"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The Fields Medal, one of the most sought after awards in mathematics, is awarded every how many years?",
+                    "options": [
+                        "3",
+                        "6",
+                        "4",
+                        "5"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of these colours is NOT featured in the logo for Google?",
+                    "options": [
+                        "Green",
+                        "Yellow",
+                        "Pink",
+                        "Blue"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What was Bitcoin's block size limit in 2010?",
+                    "options": [
+                        "1 MB",
+                        "1 TB",
+                        "1GB",
+                        "1 KB"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The name of technology company HP stands for what?",
+                    "options": [
+                        "Husker-Pollosk",
+                        "Hellman-Pohl",
+                        "Hewlett-Packard",
+                        "Howard Packmann"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which SQL keyword is used to fetch data from a database?",
+                    "options": [
+                        "EXEC",
+                        "VALUES",
+                        "SELECT",
+                        "INDEX"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "What was James Coburn's last film role before his death?",
+                    "options": [
+                        "Monsters Inc",
+                        "Texas Rangers",
+                        "Snow Dogs",
+                        "American Gun"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who is \"James Rolfe\" better known as?",
+                    "options": [
+                        "PewDiePie",
+                        "TotalBiscuit",
+                        "The Angry Video Game Nerd",
+                        "PeanutButterGamer"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "By what name is Carlos Estevez better known? ",
+                    "options": [
+                        "Ricky Martin",
+                        "Bruno Mars",
+                        "Joaquin Phoenix",
+                        "Charlie Sheen"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

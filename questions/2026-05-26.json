@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-26",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the only state in the United States that does not have a flag in a shape with 4 edges?",
+                    "options": [
+                        "Florida",
+                        "New Mexico",
+                        "Idaho",
+                        "Ohio"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which Oceanian nation is known in Māori as Aotearoa?",
+                    "options": [
+                        "New Caledonia",
+                        "Australia",
+                        "Solomon Islands",
+                        "New Zealand"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "How many time zones does China have?",
+                    "options": [
+                        "1",
+                        "2",
+                        "4",
+                        "3"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "This Greek goddess's name was chosen for the dwarf planet responsible for discord on Pluto's classification amongst astronomers.",
+                    "options": [
+                        "Eris",
+                        "Dysnomia",
+                        "Ceres",
+                        "Charon"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which figure from Greek mythology traveled to the underworld to return his wife Eurydice to the land of the living?",
+                    "options": [
+                        "Orpheus",
+                        "Hercules",
+                        "Perseus",
+                        "Daedalus"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The Maori hold that which island nation was founded by Kupe, who discovered it under a long white cloud?",
+                    "options": [
+                        "Hawaii",
+                        "Vanuatu",
+                        "New Zealand",
+                        "Fiji"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In \"Phantasy Star Online 2\", which is the first area that you are granted access to?",
+                    "options": [
+                        "Plains",
+                        "Swamp",
+                        "Caves",
+                        "Forest"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What does IWHBYD stand for on the skull in the Halo series?",
+                    "options": [
+                        "I Would Have Been Your Daddy",
+                        "I Would Hate Being Your Driver",
+                        "I Would Have Bought Your Dog",
+                        "I Wanna Have Babies You Down"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In \"Call Of Duty: Zombies\", completing which map's main easter egg will reward you with the achievement, \"Little Lost Girl\"?",
+                    "options": [
+                        "Moon",
+                        "Tranzit",
+                        "Revelations",
+                        "Origins"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

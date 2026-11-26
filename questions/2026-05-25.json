@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-25",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Johnny Depp made his big-screen acting debut in which film?",
+                    "options": [
+                        "My Bloody Valentine",
+                        "A Nightmare on Elm Street",
+                        "Halloween",
+                        "Friday the 13th"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In the 2014 film \"Birdman\", what is the primary instrument in the score?",
+                    "options": [
+                        "Saxophone",
+                        "Actual Live Birds Singing",
+                        "Violin",
+                        "Drums"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who played the female lead in the 1933 film \"King Kong\"?",
+                    "options": [
+                        "Mae West",
+                        "Jean Harlow",
+                        "Fay Wray",
+                        "Vivien Leigh"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What scientific suborder does the family Hyaenidae belong to?",
+                    "options": [
+                        "Haplorhini",
+                        "Ciconiiformes",
+                        "Caniformia",
+                        "Feliformia"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The now extinct species \"Thylacine\" was native to where?",
+                    "options": [
+                        "Wallachia, Romania",
+                        "Baluchistan, Pakistan",
+                        "Tasmania, Australia",
+                        "Oregon, United States"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which animal was part of an Russian domestication experiment in 1959?",
+                    "options": [
+                        "Bears",
+                        "Foxes",
+                        "Pigeons",
+                        "Alligators"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What do sailors call the front of a boat?",
+                    "options": [
+                        "Starboard",
+                        "Port",
+                        "Bow",
+                        "Stern"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of the following is not the host of a program on NPR?",
+                    "options": [
+                        "Ben Shapiro",
+                        "Peter Sagal",
+                        "Terry Gross",
+                        "Ira Glass"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which language is most widely spoken in Switzerland?",
+                    "options": [
+                        "Swiss",
+                        "French",
+                        "Italian",
+                        "German"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

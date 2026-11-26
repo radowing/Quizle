@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-26",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Who is the main villain of the Crash Bandicoot series?",
+                    "options": [
+                        "Sir Cartex",
+                        "Dr. Evo-Cortex",
+                        "Dr. Cortox",
+                        "Dr. Neo Cortex"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In which series of games do you collect souls to empower you and buy weaponry and armor with?",
+                    "options": [
+                        "The Legend of Zelda",
+                        "Final Fantasy ",
+                        "Souls ",
+                        "Monster Hunter"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Excluding their instructor, how many members of Class VII are there in the game \"Legend of Heroes: Trails of Cold Steel\"?",
+                    "options": [
+                        "10",
+                        "9",
+                        "3",
+                        "6"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "In Greek Mythology, who killed Achilles?",
+                    "options": [
+                        "Helen",
+                        "Hector",
+                        "Pericles",
+                        "Paris"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "A minotaur is half human half what?",
+                    "options": [
+                        "Bull",
+                        "Cow",
+                        "Horse",
+                        "Eagle"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these Roman gods doesn't have a counterpart in Greek mythology?",
+                    "options": [
+                        "Mars",
+                        "Vulcan",
+                        "Janus",
+                        "Juno"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "What were Marcel Duchamp's readymades?",
+                    "options": [
+                        "a group of identical steel boxes jutting from the wall ",
+                        "utilitarian objects elevated to the status of art",
+                        "paintings with a barely visible outlined square",
+                        "a series focused on color and light as opposed to line and shape"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who sculpted the statue of David?",
+                    "options": [
+                        "Donatello",
+                        "Michelangelo",
+                        "Auguste Rodin",
+                        "Gian Lorenzo Bernini"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which painting was not made by Vincent Van Gogh?",
+                    "options": [
+                        "Starry Night",
+                        "Bedroom In Arles",
+                        "The Ninth Wave",
+                        "Café Terrace at Night"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

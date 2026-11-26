@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-07",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "In Hindu mythology, who is the god of destruction?",
+                    "options": [
+                        "Brahma",
+                        "Vishnu",
+                        "Shiva",
+                        "Indra"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was the name of Achilles' best friend in Greek mythology?",
+                    "options": [
+                        "Odysseus",
+                        "Ajax",
+                        "Patroclus",
+                        "Diomedes"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Aztec mythology, who is the feathered serpent god?",
+                    "options": [
+                        "Huitzilopochtli",
+                        "Quetzalcoatl",
+                        "Tlaloc",
+                        "Tezcatlipoca"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the capital city of Brazil?",
+                    "options": [
+                        "Rio de Janeiro",
+                        "São Paulo",
+                        "Brasília",
+                        "Salvador"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many time zones does Russia span?",
+                    "options": [
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the currency of Japan?",
+                    "options": [
+                        "Won",
+                        "Yuan",
+                        "Yen",
+                        "Baht"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which athlete has won the most Olympic gold medals?",
+                    "options": [
+                        "Carl Lewis",
+                        "Usain Bolt",
+                        "Michael Phelps",
+                        "Larisa Latynina"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the standard distance of a marathon?",
+                    "options": [
+                        "40 km",
+                        "41.195 km",
+                        "42.195 km",
+                        "43 km"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In cricket, how many players are in a team?",
+                    "options": [
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

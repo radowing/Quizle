@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-10",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "When did the online streaming service \"Mixer\" launch?",
+                    "options": [
+                        "2016",
+                        "2011",
+                        "2009",
+                        "2013"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which programming language was developed by Sun Microsystems in 1995?",
+                    "options": [
+                        "Java",
+                        "Solaris OS",
+                        "C++",
+                        "Python"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the name of Layer 7 of the OSI model?",
+                    "options": [
+                        "Application",
+                        "Network",
+                        "Present",
+                        "Session"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "How many moons does the Earth have?",
+                    "options": [
+                        "2",
+                        "3",
+                        "1",
+                        "0"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the official name of the star located closest to the North Celestial Pole?",
+                    "options": [
+                        "Eridanus",
+                        "Gamma Cephei",
+                        "Polaris",
+                        "Iota Cephei"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the standard SI unit for distance?",
+                    "options": [
+                        "Fathom",
+                        "Metre",
+                        "Angstrom",
+                        "Foot"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "The Alps are a mountain range on which continent?",
+                    "options": [
+                        "Europe",
+                        "Africa",
+                        "Asia",
+                        "North America"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which country does Austria not border?",
+                    "options": [
+                        "Slovenia",
+                        "Switzerland",
+                        "Slovakia",
+                        "France"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the capital of Bangladesh?",
+                    "options": [
+                        "London",
+                        "Khulna",
+                        "Dhaka",
+                        "Lahore"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

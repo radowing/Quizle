@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-26",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which documentary film maker wrote and starred in the film \"My Scientology Movie\" which first debuted in 2015?",
+                    "options": [
+                        "Adam Curtis",
+                        "Louis Theroux",
+                        "Joe Berlinger",
+                        "Errol Morris"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of the following movies was not based on a book?",
+                    "options": [
+                        "The Godfather",
+                        "Forrest Gump",
+                        "Citizen Kane",
+                        "Jurassic Park"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the 2002 film \"Kung Pow! Enter the Fist\", why was Wimp Lo purposely trained wrong?",
+                    "options": [
+                        "Revenge",
+                        "For cheating",
+                        "As a joke",
+                        "To test him"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Who is often called \"the Maestro\" in the men's tennis circuit?",
+                    "options": [
+                        "Roger Federer",
+                        "Bill Tilden",
+                        "Pete Sampras",
+                        "Boris Becker"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In baseball, how many fouls are an out?",
+                    "options": [
+                        "3",
+                        "2",
+                        "5",
+                        "0"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "With which team did Michael Schumacher make his Formula One debut at the 1991 Belgian Grand Prix?",
+                    "options": [
+                        "Mercedes",
+                        "Jordan",
+                        "Ferrari",
+                        "Benetton"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "How old was Adolf Hitler when he died?",
+                    "options": [
+                        "43",
+                        "65",
+                        "47",
+                        "56"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who was the main developer of the Suez Canal?",
+                    "options": [
+                        "Louis-Eugène Cavaignac",
+                        "John Milton",
+                        "Ferdinand de Lesseps",
+                        "Johann Lukas von Hildebrandt"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which modern country is known as \"The Graveyard of Empires\"?",
+                    "options": [
+                        "Afghanistan",
+                        "China",
+                        "Russia",
+                        "Iraq"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-12",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In \"A Hat In Time\" who is the final boss?",
+                    "options": [
+                        "Mafia Boss",
+                        "Snatcher",
+                        "Mustache Girl",
+                        "Conductor"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In \"The Binding of Isaac\", what is the name of the final boss that you fight in The Void?",
+                    "options": [
+                        "Delirium",
+                        "The Lamb",
+                        "Hush",
+                        "Mega Satan"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the name of the game developer who created \"Call Of Duty: Zombies\"?",
+                    "options": [
+                        "Sledgehammer Games",
+                        "Treyarch",
+                        "Infinity Ward",
+                        "Naughty Dog"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who painted the Mona Lisa?",
+                    "options": [
+                        "Pablo Picasso",
+                        "Michelangelo",
+                        " Vincent van Gogh",
+                        "Leonardo da Vinci "
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which artist’s studio was known as 'The Factory'?",
+                    "options": [
+                        "Roy Lichtenstein",
+                        "Andy Warhol",
+                        "Peter Blake",
+                        "David Hockney"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who painted The Starry Night?",
+                    "options": [
+                        "Pablo Picasso",
+                        "Michelangelo",
+                        "Leonardo da Vinci",
+                        "Vincent van Gogh"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What English word means to \"think deeply\"?",
+                    "options": [
+                        "Condensate",
+                        "Constipate",
+                        "Contemplate",
+                        "Confiscate"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Computer manufacturer Compaq was acquired for $25 billion dollars in 2002 by which company?",
+                    "options": [
+                        "Hewlett-Packard",
+                        "Asus",
+                        "Toshiba",
+                        "Dell"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What do sailors call the back of a boat?",
+                    "options": [
+                        "Port",
+                        "Bow",
+                        "Starboard",
+                        "Stern"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

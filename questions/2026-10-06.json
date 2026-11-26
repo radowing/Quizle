@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-06",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Which of the following games has the most playable characters?",
+                    "options": [
+                        "Timesplitters: Future Perfect",
+                        "Dragon Ball Z: Budokai Tenkaichi 3",
+                        "Marvel Vs. Capcom 2",
+                        "Mortal Kombat: Armageddon"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the perk that was introduced in the \"Call Of Duty: Zombies\" map, \"Mob Of The Dead\"?",
+                    "options": [
+                        "Quick Revive",
+                        "Vulture Aid",
+                        "Electric Cherry",
+                        "Tombstone"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Animal Crossing, who is the manager of the town shop?",
+                    "options": [
+                        "K.K. Slider",
+                        "Tom Nook",
+                        "Gracie",
+                        "Mr. Resetti"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which of these is NOT an island that is part of the Philippines?",
+                    "options": [
+                        "Java",
+                        "Palawan",
+                        "Luzon",
+                        "Mindanao"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the Capital of the United States?",
+                    "options": [
+                        "Washington, D.C.",
+                        "Los Angelas, CA",
+                        "New York City, NY",
+                        "Houston, TX"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which city is the biggest in Canada?",
+                    "options": [
+                        "Toronto",
+                        "Montreal",
+                        "Vancouver",
+                        "Ottawa"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Who directed the 1973 film \"American Graffiti\"?",
+                    "options": [
+                        "George Lucas",
+                        "Francis Ford Coppola",
+                        "Ron Howard",
+                        "Steven Spielberg"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What mutated animals act as monsters in the movie 'Night of the Lepus'?",
+                    "options": [
+                        "Dogs",
+                        "Bats",
+                        "Rabbits",
+                        "Rats"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Avengers: Infinity War, the Reality Stone (aka the Aether) was kept under safe possession by who?",
+                    "options": [
+                        "The Collector",
+                        "Doctor Strange",
+                        "Scarlet Witch",
+                        "The Grandmaster"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

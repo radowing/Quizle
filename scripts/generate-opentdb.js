@@ -8,12 +8,17 @@
 //   node scripts/generate-opentdb.js --days 14   # generates 14 days
 //
 // After running, commit and push:
-//   git add questions.json && git commit -m "chore: add generated questions" && git push
+//   git add questions/ && git commit -m "chore: add generated questions" && git push
 // ─────────────────────────────────────────────────────────────────
 
-const fs    = require('fs');
 const path  = require('path');
 const https = require('https');
+const {
+  addDaysToDateStr,
+  loadDailyQuizFiles,
+  buildUsedQuestionsSet,
+  writeDailyQuizFile,
+} = require('./lib/questions-store');
 
 // ── Category map: display name + emoji + OpenTDB category ID ──────
 const CATEGORIES = [
@@ -40,17 +45,8 @@ const DAYS_TO_GENERATE = parseInt(
   10
 );
 
-// ── Anchor: day index 0 = 2026-03-22 ─────────────────────────────
-const ANCHOR_DATE = new Date(Date.UTC(2026, 2, 22)); // months are 0-indexed
-
-// Returns "YYYY-MM-DD" for a given day index relative to the anchor
-function indexToDate(index) {
-  const d  = new Date(ANCHOR_DATE.getTime() + index * 86_400_000);
-  const y  = d.getUTCFullYear();
-  const m  = String(d.getUTCMonth() + 1).padStart(2, '0');
-  const dd = String(d.getUTCDate()).padStart(2, '0');
-  return `${y}-${m}-${dd}`;
-}
+// ── Default start date if questions/ is empty ───────────────────
+const DEFAULT_START_DATE = '2026-03-22';
 
 // ── Fisher-Yates shuffle ──────────────────────────────────────────
 function shuffle(array) {
@@ -181,16 +177,6 @@ async function fetchQuestions(category, tokenRef, totalApiCallsRef, usedQs) {
   return questions;
 }
 
-// ── Build a set of all question texts already in questions.json ──
-function buildUsedQuestionsSet(data) {
-  const used = new Set();
-  for (const day of data.days || [])
-    for (const cat of day.categories || [])
-      for (const q of cat.questions || [])
-        if (q.q) used.add(q.q.trim().toLowerCase());
-  return used;
-}
-
 // ── Main ──────────────────────────────────────────────────────────
 async function main() {
   console.log('🧩  Quizle Question Generator (OpenTDB)');
@@ -207,15 +193,23 @@ async function main() {
     console.warn(`⚠️  Could not obtain session token (${err.message}). Proceeding without one.\n`);
   }
 
-  const filePath = path.join(__dirname, '..', 'questions.json');
-  const existing = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+  const questionsDir = path.join(__dirname, '..', 'questions');
+  const existingDays = loadDailyQuizFiles(questionsDir);
 
-  // Cross-run deduplication: load all questions already in the file
-  const usedQs = buildUsedQuestionsSet(existing);
-  console.log(`📋  Loaded ${usedQs.size} existing questions into deduplication set.\n`);
+  // Cross-run deduplication: load all questions already in questions/*.json
+  const usedQs = buildUsedQuestionsSet(existingDays);
+  console.log(`📋  Loaded ${usedQs.size} existing questions across ${existingDays.length} day(s).\n`);
 
-  const recentCats       = [];
+  // Seed recent categories from the last 2 days so weekly batches don't immediately repeat
+  const recentCats = existingDays
+    .slice(-2)
+    .flatMap(d => (d.categories || []).map(c => c.name));
+  let nextDate = existingDays.length > 0
+    ? addDaysToDateStr(existingDays[existingDays.length - 1].date, 1)
+    : DEFAULT_START_DATE;
+
   const totalApiCallsRef = { count: 0 };
+  let addedCount = 0;
 
   for (let i = 0; i < DAYS_TO_GENERATE; i++) {
     const cats = pickCategories(recentCats.slice(-6));
@@ -245,19 +239,20 @@ async function main() {
     }
 
     if (dayCategories.length > 0) {
-      const dayDate = indexToDate(existing.days.length);
-      existing.days.push({ date: dayDate, categories: dayCategories });
+      const dayDate = nextDate;
+      nextDate = addDaysToDateStr(nextDate, 1);
+      writeDailyQuizFile(questionsDir, { date: dayDate, categories: dayCategories });
       recentCats.push(...cats.map(c => c.name));
-      console.log(`  ✅  Day ${i + 1} (${dayDate}) added (total: ${existing.days.length} days)\n`);
+      addedCount++;
+      console.log(`  ✅  Day ${i + 1} (${dayDate}) written (total: ${existingDays.length + addedCount} days)\n`);
     } else {
       console.error(`  ❌  Day ${i + 1} had no successful categories — skipped.\n`);
     }
   }
 
-  fs.writeFileSync(filePath, JSON.stringify(existing, null, 4), 'utf-8');
-  console.log(`\n✅  Done! questions.json now has ${existing.days.length} days.`);
+  console.log(`\n✅  Done! Added ${addedCount} day file(s) under questions/ (total: ${existingDays.length + addedCount} days).`);
   console.log('\nNext steps:');
-  console.log('  git add questions.json');
+  console.log('  git add questions/');
   console.log('  git commit -m "chore: add generated questions"');
   console.log('  git push');
 }

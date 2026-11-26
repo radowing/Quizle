@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-30",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "What is the name of the magical school Harry Potter attends?",
+                    "options": [
+                        "Hogwarts",
+                        "Beauxbatons",
+                        "Durmstrang",
+                        "Ilvermorny"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which actress won an Academy Award for Best Actress for her role as Queen Elizabeth II in 'The Queen'?",
+                    "options": [
+                        "Judi Dench",
+                        "Meryl Streep",
+                        "Helen Mirren",
+                        "Cate Blanchett"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the film 'Casablanca', what is Rick Blaine's full first name?",
+                    "options": [
+                        "Richard",
+                        "Rickard",
+                        "Frederick",
+                        "Ricardo"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does 'GPS' stand for?",
+                    "options": [
+                        "Global Positioning System",
+                        "General Public Satellite",
+                        "Geographic Pointing System",
+                        "Global Protocol Standard"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which company is known for developing the 'Ryzen' line of processors?",
+                    "options": [
+                        "Intel",
+                        "Qualcomm",
+                        "AMD",
+                        "Nvidia"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the primary function of a 'firewall' in computer networking?",
+                    "options": [
+                        "To boost internet speed",
+                        "To block unauthorized access",
+                        "To store data backups",
+                        "To create wireless networks"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Food & Drinks",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "Which popular breakfast food is made from mashed potatoes, often fried until crispy?",
+                    "options": [
+                        "Pancakes",
+                        "Waffles",
+                        "Hash Browns",
+                        "Oatmeal"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the main grain used to make traditional Japanese sake?",
+                    "options": [
+                        "Wheat",
+                        "Barley",
+                        "Rice",
+                        "Corn"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which type of pasta is shaped like small ears, commonly associated with the Puglia region of Italy?",
+                    "options": [
+                        "Farfalle",
+                        "Orecchiette",
+                        "Rigatoni",
+                        "Linguine"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

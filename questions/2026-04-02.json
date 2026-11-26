@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-02",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which band is known for the album 'Dark Side of the Moon'?",
+                    "options": [
+                        "Led Zeppelin",
+                        "The Rolling Stones",
+                        "Pink Floyd",
+                        "The Who"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In music, what does 'forte' mean?",
+                    "options": [
+                        "Slow",
+                        "Loud",
+                        "Soft",
+                        "Fast"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who sang 'Rolling in the Deep'?",
+                    "options": [
+                        "Beyoncé",
+                        "Rihanna",
+                        "Adele",
+                        "Amy Winehouse"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does 'URL' stand for?",
+                    "options": [
+                        "Uniform Resource Locator",
+                        "Universal Reference Link",
+                        "Unified Resource Locator",
+                        "Uniform Reference Label"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who founded Microsoft?",
+                    "options": [
+                        "Steve Jobs and Steve Wozniak",
+                        "Bill Gates and Paul Allen",
+                        "Mark Zuckerberg and Eduardo Saverin",
+                        "Larry Page and Sergey Brin"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of the first artificial satellite launched into space?",
+                    "options": [
+                        "Explorer 1",
+                        "Vostok 1",
+                        "Luna 1",
+                        "Sputnik 1"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Food & Drinks",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "Which fruit is known as the 'king of fruits' in Southeast Asia?",
+                    "options": [
+                        "Mango",
+                        "Papaya",
+                        "Rambutan",
+                        "Durian"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Sushi originates from which country?",
+                    "options": [
+                        "China",
+                        "Korea",
+                        "Thailand",
+                        "Japan"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the main ingredient in hummus?",
+                    "options": [
+                        "Lentils",
+                        "Chickpeas",
+                        "Broad Beans",
+                        "White Beans"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

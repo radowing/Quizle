@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-28",
+    "categories": [
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the fastest  land animal?",
+                    "options": [
+                        "Pronghorn Antelope",
+                        "Thomson’s Gazelle",
+                        "Cheetah",
+                        "Lion"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the national bird of Bahrain?",
+                    "options": [
+                        "Bulbul",
+                        "Sparrow",
+                        "Falcon",
+                        "Hummingbird"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What do you call a baby bat?",
+                    "options": [
+                        "Pup",
+                        "Chick",
+                        "Kid",
+                        "Cub"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Who is the main character in the show \"Burn Notice\"?",
+                    "options": [
+                        "Madeline Westen",
+                        "Michael Westen",
+                        "Sam Axe",
+                        "Fiona Glenanne"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In Game of Thrones, what continent lies across the Narrow Sea from Westeros?",
+                    "options": [
+                        "Easteros",
+                        "Esuntos",
+                        "Westereast",
+                        "Essos"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Dee from \"It's Always Sunny in Philadelphia\" has dated all of the following guys EXCEPT",
+                    "options": [
+                        "Colin the Thief",
+                        "Kevin Gallagher aka Lil' Kevin",
+                        "Ben the Soldier",
+                        "Matthew \"Rickety Cricket\" Mara"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Which of these stages is not playable in \"Super Smash Bros. for Wii U\"?",
+                    "options": [
+                        "75m",
+                        "Bridge of Eldin",
+                        "Miiverse",
+                        "Fountain of Dreams"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In Portal, what color is the Intelligence Core?",
+                    "options": [
+                        "Blue",
+                        "Orange",
+                        "Purple",
+                        "Red"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "When was \"Garry's Mod\" released?",
+                    "options": [
+                        "December 24, 2004",
+                        "December 13, 2004",
+                        "November 12, 2004",
+                        "November 13, 2004"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

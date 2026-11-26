@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-30",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Who is \"James Rolfe\" better known as?",
+                    "options": [
+                        "The Angry Video Game Nerd",
+                        "PewDiePie",
+                        "PeanutButterGamer",
+                        "TotalBiscuit"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the real name of \"moot\", founder of the imageboard 4chan?",
+                    "options": [
+                        "Catie Wayne",
+                        "Mark Zuckerberg",
+                        "Christopher Poole",
+                        "Allison Harvard"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "By what name is Carlos Estevez better known? ",
+                    "options": [
+                        "Charlie Sheen",
+                        "Ricky Martin",
+                        "Joaquin Phoenix",
+                        "Bruno Mars"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is Grumpy Cat's real name?",
+                    "options": [
+                        "Broccoli",
+                        "Minnie",
+                        "Tardar Sauce",
+                        "Sauce"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What are rhino's horn made of?",
+                    "options": [
+                        "Bone",
+                        "Keratin",
+                        "Skin",
+                        "Ivory"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "\"Decapods\" are an order of ten-footed crustaceans.  Which of these are NOT decapods?",
+                    "options": [
+                        "Crabs",
+                        "Lobsters",
+                        "Shrimp",
+                        "Krill"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which one of these rappers is NOT a member of the rap group Wu-Tang Clan?",
+                    "options": [
+                        "Ol' Dirty Bastard",
+                        "GZA",
+                        "Method Man",
+                        "Dr.Dre"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which Disney character sings the song \"A Dream is a Wish Your Heart Makes\"?",
+                    "options": [
+                        "Belle",
+                        "Pocahontas",
+                        "Snow White",
+                        "Cinderella"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these songs by artist Eminem contain the lyric \"Nice to meet you. Hi, my name is... I forgot my name!\"?",
+                    "options": [
+                        "Without Me",
+                        "Square Dance",
+                        "Rain Man",
+                        "Kim"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

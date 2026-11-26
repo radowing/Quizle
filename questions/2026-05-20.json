@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-20",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Who released the song \"Photograph\" in 2005?",
+                    "options": [
+                        "Coldplay",
+                        "Green Day",
+                        "Fall Out Boy",
+                        "Nickelback"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which rock band released the album \"The Bends\" in March 1995?",
+                    "options": [
+                        "Radiohead",
+                        "U2",
+                        "Coldplay",
+                        "Nirvana"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The Red Hot Chili Pepper song \"Give It Away\" is from what album?",
+                    "options": [
+                        "Stadium Arcadium",
+                        "By the Way",
+                        "Blood Sugar Sex Magik",
+                        "One Hot Minute"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "In Greek mythology, who is the god of wine?",
+                    "options": [
+                        "Dionysus",
+                        "Demeter",
+                        "Hephaestus",
+                        "Apollo"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The ancient Roman god of war was commonly known as which of the following?",
+                    "options": [
+                        "Juno",
+                        "Ares",
+                        "Jupiter",
+                        "Mars"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The greek god Poseidon was the god of what?",
+                    "options": [
+                        "Fire",
+                        "War",
+                        "The Sea",
+                        "Sun"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Who is considered the \"Father of Modern Philosophy\"?",
+                    "options": [
+                        "René Descartes",
+                        "Plato",
+                        "Albert Einstein",
+                        "Antoine Lavoiser"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The American company \"Campbell's\" is most well known for making what food product?",
+                    "options": [
+                        "Soft drinks",
+                        "Sausages",
+                        "Canned soups",
+                        "Chocolate"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What direction does the Statue of Liberty face?",
+                    "options": [
+                        "Northwest",
+                        "Southeast",
+                        "Southwest",
+                        "Northeast"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

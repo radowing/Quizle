@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-12",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In Pokemon Red & Blue, what is the name of HM05?",
+                    "options": [
+                        "Cut",
+                        "Strength",
+                        "Fly",
+                        "Flash"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which company made the Japanese RPG \"Dragon Quest\"?",
+                    "options": [
+                        "Square Enix",
+                        "Capcom",
+                        "Blizzard",
+                        "Konami"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In the 2002 video game \"Kingdom Hearts\", how many Keyblades are usable?",
+                    "options": [
+                        "18",
+                        "16",
+                        "15",
+                        "13"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the capital of Seychelles?",
+                    "options": [
+                        "Tripoli",
+                        "Luanda",
+                        "Victoria",
+                        "N'Djamena"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the capital of India?",
+                    "options": [
+                        "Tithi",
+                        "Beijing",
+                        "Montreal",
+                        "New Delhi"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What continent is the country Lesotho in?",
+                    "options": [
+                        "Asia",
+                        "South America",
+                        "Europe",
+                        "Africa"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "The file hosting service, \"Google Drive\" was launched on what day?",
+                    "options": [
+                        "April 24, 2012",
+                        "November 14, 2008",
+                        "January 12, 2014",
+                        "January 20, 2010"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the most frequently used letter in the english alphabet?",
+                    "options": [
+                        "E",
+                        "A",
+                        "O",
+                        "I"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which logical fallacy means to attack the character of your opponent rather than their arguments?",
+                    "options": [
+                        "Argumentum ad populum",
+                        "Tu quoque",
+                        "Post hoc ergo propter hoc",
+                        "Ad hominem"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

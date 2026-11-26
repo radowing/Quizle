@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-01",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "What mythology did the god \"Apollo\" come from?",
+                    "options": [
+                        "Greek and Roman",
+                        "Roman and Spanish",
+                        "Greek, Roman and Norse",
+                        "Greek and Chinese"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these Roman gods doesn't have a counterpart in Greek mythology?",
+                    "options": [
+                        "Janus",
+                        "Juno",
+                        "Vulcan",
+                        "Mars"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What mytological creatures have women's faces and vultures' bodies?",
+                    "options": [
+                        "Harpies",
+                        "Lilith",
+                        "Nymph",
+                        "Mermaids"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Who led the Communist Revolution of Russia?",
+                    "options": [
+                        "Vladimir Putin",
+                        "Joseph Stalin",
+                        "Vladimir Lenin",
+                        "Mikhail Gorbachev"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was the official German currency until 2002?",
+                    "options": [
+                        "Mark",
+                        "Pound sterling",
+                        "Frank",
+                        "Reichtoken"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is widely considered to be the oldest civilization known to mankind?",
+                    "options": [
+                        "Sumeria",
+                        "Phoenicia",
+                        "Babylon",
+                        "Assyria"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In Need for Speed: Most Wanted (2005), what was the name of the main antagonist?",
+                    "options": [
+                        "Clarence \"Razor\" Callahan",
+                        "Karl \"Baron\" Smit",
+                        "Toru \"Bull\" Sato",
+                        "Hector \"Ming\" Domingo"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In Call Of Duty: Black Ops II, who is the main antagonist?",
+                    "options": [
+                        "DeFalco",
+                        "Raul Menéndez ",
+                        "Vladimir Makarov ",
+                        "Frank Woods"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In Forza Motorsport 6, which of these track-exclusive cars was NOT featured in the game, either originally with the game or added as DLC?",
+                    "options": [
+                        "McLaren P1 GTR",
+                        "Ferrari FXX-K",
+                        "Aston Martin Vulcan",
+                        "Lotus E23"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

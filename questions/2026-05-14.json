@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-14",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Which American inventor is credited with inventing the light bulb and the phonograph?",
+                    "options": [
+                        "Alexander Graham Bell",
+                        "Thomas Edison",
+                        "Nikola Tesla",
+                        "Henry Ford"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which French fashion designer is credited with creating the 'little black dress' and popularizing women's trousers?",
+                    "options": [
+                        "Coco Chanel",
+                        "Christian Dior",
+                        "Yves Saint Laurent",
+                        "Hubert de Givenchy"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which Roman general and statesman played a critical role in the events that led to the demise of the Roman Republic and the rise of the Roman Empire?",
+                    "options": [
+                        "Augustus",
+                        "Julius Caesar",
+                        "Nero",
+                        "Constantine the Great"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the hardest natural substance on Earth?",
+                    "options": [
+                        "Gold",
+                        "Iron",
+                        "Diamond",
+                        "Quartz"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which fundamental force of nature is responsible for holding the nucleus of an atom together?",
+                    "options": [
+                        "Gravitational force",
+                        "Electromagnetic force",
+                        "Strong nuclear force",
+                        "Weak nuclear force"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In which part of the human eye are the rods and cones located?",
+                    "options": [
+                        "Cornea",
+                        "Lens",
+                        "Retina",
+                        "Iris"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which desert is the largest hot desert in the world?",
+                    "options": [
+                        "Gobi Desert",
+                        "Kalahari Desert",
+                        "Sahara Desert",
+                        "Arabian Desert"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the capital city of Australia?",
+                    "options": [
+                        "Sydney",
+                        "Melbourne",
+                        "Canberra",
+                        "Brisbane"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which strait separates the North American continent from the Asian continent?",
+                    "options": [
+                        "Strait of Gibraltar",
+                        "Bering Strait",
+                        "Strait of Hormuz",
+                        "Palk Strait"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

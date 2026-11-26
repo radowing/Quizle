@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-25",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Where was Abraham Lincoln when he was assassinated by John Wilkes Booth in 1865?",
+                    "options": [
+                        "In bed",
+                        "At the theatre",
+                        "On a boat",
+                        "On his horse"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In what year did the Great Northern War, between Russia and Sweden, end?",
+                    "options": [
+                        "1726",
+                        "1724",
+                        "1727",
+                        "1721"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who was the first ruler of Haiti after the country had gained its independence?",
+                    "options": [
+                        "Jean-Jacques Dessalines",
+                        "Henri Christophe",
+                        "Toussaint Louverture",
+                        "Alexandre Petion"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Which show is known for the songs \"You are a Pirate\", \"Cooking by the Book\" and \"We Are Number One\"?",
+                    "options": [
+                        "LazyTown",
+                        "Tom and Jerry",
+                        "Sofia the First",
+                        "DuckTales"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "How long was Ken Jennings' win streak on Jeopardy?",
+                    "options": [
+                        "49",
+                        "62",
+                        "74",
+                        "88"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the Doctor Who universe, how many times can a time lord normally regenerate?",
+                    "options": [
+                        "11",
+                        "15",
+                        "12",
+                        "13"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Who is \"James Rolfe\" better known as?",
+                    "options": [
+                        "PeanutButterGamer",
+                        "The Angry Video Game Nerd",
+                        "TotalBiscuit",
+                        "PewDiePie"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of these celebrities was not a member of the Jackson 5?",
+                    "options": [
+                        "Marlon Jackson",
+                        "Jermaine Jackson",
+                        "Tito Jackson",
+                        "Bo Jackson"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is generally considered to be William Shakespeare's birth date?",
+                    "options": [
+                        "September 29th, 1699",
+                        "December 1st, 1750",
+                        "April 23rd, 1564",
+                        "July 4th, 1409"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

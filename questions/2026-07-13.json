@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-13",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Who is the main antagonist of Christopher Nolan's 2012 film \"The Dark Knight Rises\"?",
+                    "options": [
+                        "The Joker",
+                        "Bane",
+                        "The Riddler",
+                        "CIA"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who wrote and directed the 1986 film 'Platoon'?",
+                    "options": [
+                        "Stanley Kubrick",
+                        "Michael Cimino",
+                        "Francis Ford Coppola",
+                        "Oliver Stone"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which animated movie was first to feature a celebrity as a voice actor?",
+                    "options": [
+                        "Toy Story",
+                        "James and the Giant Peach",
+                        "The Hunchback of Notre Dame",
+                        "Aladdin"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Hel was the daughter of which Norse Mythological figure?",
+                    "options": [
+                        "Balder",
+                        "Thor",
+                        "Loki",
+                        "Odin"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Norse Mythology, Baldr was killed by Loki with a magical spear made from what plant?",
+                    "options": [
+                        "Wolf's Bane",
+                        "Mistletoe",
+                        "Buckthorn",
+                        "Hemlock"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of these mythological creatures is said to be half-man and half-horse?",
+                    "options": [
+                        "Centaur",
+                        "Gorgon",
+                        "Pegasus",
+                        "Minotaur"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which player has scored the most goals in the England Premier League (EPL)?",
+                    "options": [
+                        "Lionel Messi",
+                        "Wayne Rooney",
+                        "Alan Shearer",
+                        "Didier Drogba"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of the following player scored a hat-trick during their Manchester United debut?",
+                    "options": [
+                        "Cristiano Ronaldo",
+                        "Robin Van Persie",
+                        "David Beckham",
+                        "Wayne Rooney"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In what country were the 2014 Winter Olympics held in the town of Sochi?",
+                    "options": [
+                        "Canada",
+                        "Norway",
+                        "South Korea",
+                        "Russia"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-13",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "What animal did Queen Pasipahe sleep with before she gave birth to the Minotaur in Greek Mythology?",
+                    "options": [
+                        "Ox",
+                        "Horse",
+                        "Pig",
+                        "Bull"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of the first human being in Norse mythology?",
+                    "options": [
+                        "Asmund",
+                        "Ake",
+                        "Ask",
+                        "Asger"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "According to the Egyptian Myth of Osiris, who murdered Osiris?",
+                    "options": [
+                        "Ra",
+                        "Anhur",
+                        "Horus",
+                        "Set"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "How many times was Albert Einstein married in his lifetime?",
+                    "options": [
+                        "Five",
+                        "Twice",
+                        "Once",
+                        "Thrice"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What was the first sport to have been played on the moon?",
+                    "options": [
+                        "Football",
+                        "Tennis",
+                        "Soccer",
+                        "Golf"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "During WWII, in 1945, the United States dropped atomic bombs on the two Japanese cities of Hiroshima and what other city?",
+                    "options": [
+                        "Kawasaki",
+                        "Tokyo",
+                        "Nagasaki",
+                        "Kagoshima"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Which of these Disney shows is classified as an anime?",
+                    "options": [
+                        "Cory in the House",
+                        "Hannah Montana",
+                        "The Emperor's New School",
+                        "Stitch!"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What year did the television company BBC officially launch the channel BBC One?",
+                    "options": [
+                        "1955",
+                        "1932",
+                        "1948",
+                        "1936"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In the show Stranger Things, what is Eleven's favorite breakfast food?",
+                    "options": [
+                        "Toast",
+                        "Bacon and Eggs",
+                        "Captain Crunch",
+                        "Eggo Waffles"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

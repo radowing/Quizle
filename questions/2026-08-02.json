@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-02",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which country hosted the 2018 FIFA World Cup?",
+                    "options": [
+                        "Germany",
+                        "Russia",
+                        "United States",
+                        "Saudi Arabia"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In the 2014 FIFA World Cup, what was the final score in the match Brazil - Germany?",
+                    "options": [
+                        "1-5",
+                        "2-6",
+                        "1-6",
+                        "1-7"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Edson Arantes do Nascimento is the full name of which legendary football player?",
+                    "options": [
+                        "Ronaldinho",
+                        "Zico",
+                        "Romário",
+                        "Pelé"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Which weapon that was cut from the game \"Half Life 2\" was going to replace the crowbar?",
+                    "options": [
+                        "Ice Axe",
+                        "Hunting Knife",
+                        "Fire Axe",
+                        "Wrench"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In the game The World Ends With You, all of these characters act as a game partner with Neku for a week except:",
+                    "options": [
+                        "Beat",
+                        "Joshua",
+                        "Rhyme",
+                        "Shiki"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "\"Rollercoaster Tycoon\" was programmed mostly entirely in...",
+                    "options": [
+                        "C++",
+                        "C",
+                        "ALGOL",
+                        "x86 Assembly"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Who is the lead singer of the band Coldplay?",
+                    "options": [
+                        "Chris Connelly",
+                        "Chris Isaak",
+                        "Chris Wallace",
+                        "Chris Martin"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the frontman's name of the metal band Megadeth?",
+                    "options": [
+                        "Vince Neil",
+                        "James Hetfield",
+                        "Rob Halford",
+                        "Dave Mustaine"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What was the name of singer Frank Ocean's second studio album, which was released on August 20, 2016?",
+                    "options": [
+                        "Black",
+                        "Brunette",
+                        "Burgundy",
+                        "Blonde"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-17",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the capital of the American state of Arizona?",
+                    "options": [
+                        "Tallahassee",
+                        "Montgomery",
+                        "Phoenix",
+                        "Raleigh"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the capital of Estonia?",
+                    "options": [
+                        "Tartu",
+                        "Helsinki",
+                        "Riga",
+                        "Tallinn"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the Polish city known to Germans as Danzig?",
+                    "options": [
+                        "Zakopane",
+                        "Gdańsk",
+                        "Poznań",
+                        "Warsaw"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What organ of the body produces bile?",
+                    "options": [
+                        "Liver",
+                        "Pancreas",
+                        "Stomach",
+                        "Gallbladder"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In which cardinal direction does the Sun rise from?",
+                    "options": [
+                        "East",
+                        "South",
+                        "North",
+                        "West"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the official language of Brazil?",
+                    "options": [
+                        "English",
+                        "Brazilian",
+                        "Spanish",
+                        "Portuguese"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "In what sport does Fanny Chmelar compete for Germany?",
+                    "options": [
+                        "Skiing",
+                        "Gymnastics",
+                        "Showjumping",
+                        "Swimming"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The song \"Three Lions\" by the Lightning Seeds was made for which major football event in 1996?",
+                    "options": [
+                        "World Cup",
+                        "European Championships",
+                        "Champions League",
+                        "Confederations Cup"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which wrestler won the 2019 Men’s Royal Rumble?",
+                    "options": [
+                        "Andrade",
+                        "Braun Strowman",
+                        "AJ Styles",
+                        "Seth Rollins"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

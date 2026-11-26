@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-11",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "How many Sister Ships were related to the TItanic?",
+                    "options": [
+                        "3",
+                        "1",
+                        "4",
+                        "2"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The 15th century conflicts between the Houses of York and Lancaster are known as the Wars of the what?",
+                    "options": [
+                        "Wars of the Daffodils",
+                        "Wars of the Roses",
+                        "Wars of the Tulips",
+                        "Wars of the Lillies"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What was the name commonly given to the ancient trade routes that connected the East and West of Eurasia?",
+                    "options": [
+                        "Salt Road",
+                        "Spice Road",
+                        "Clay Road",
+                        "Silk Road"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What do you call a baby bat?",
+                    "options": [
+                        "Pup",
+                        "Chick",
+                        "Cub",
+                        "Kid"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "About how much of their body weight in food do sea otters eat every day?",
+                    "options": [
+                        "45%",
+                        "80%",
+                        "25%",
+                        "10%"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which breed of dog is traditionally associated with firefighters?",
+                    "options": [
+                        "German Shepard",
+                        "Dalmatians",
+                        "Mastiff",
+                        "Great Dane"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "What was the name of Marilyn Monroe's first husband?",
+                    "options": [
+                        "Kirk Douglas",
+                        "James Dougherty",
+                        "Arthur Miller",
+                        "Joe Dimaggio"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which television show has Dan Gheesling been on?",
+                    "options": [
+                        "The Bachelor",
+                        "Jeopardy",
+                        "Survivor",
+                        "Big Brother"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which radio personality calls himself \"The King of All Media\"?",
+                    "options": [
+                        "Pete Tong",
+                        "Rush Limbaugh",
+                        "Howard Stern",
+                        "Ryan Seacrest"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

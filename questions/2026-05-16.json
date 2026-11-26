@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-16",
+    "categories": [
+        {
+            "name": "Nature & Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Which large flightless bird is native to Australia and is known for its long, powerful legs?",
+                    "options": [
+                        "Ostrich",
+                        "Emu",
+                        "Rhea",
+                        "Cassowary"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the collective term for a group of owls?",
+                    "options": [
+                        "Flight",
+                        "Parliament",
+                        "Hoot",
+                        "Nest"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of the following is the only marsupial native to North America?",
+                    "options": [
+                        "Kangaroo",
+                        "Koala",
+                        "Opossum",
+                        "Wombat"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which Renaissance artist painted the 'Mona Lisa'?",
+                    "options": [
+                        "Michelangelo",
+                        "Raphael",
+                        "Leonardo da Vinci",
+                        "Donatello"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The ancient city of Petra, famous for its rock-cut architecture, is located in which modern-day country?",
+                    "options": [
+                        "Egypt",
+                        "Jordan",
+                        "Greece",
+                        "Turkey"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which literary work features the character 'Odysseus' and his long journey home?",
+                    "options": [
+                        "The Iliad",
+                        "The Aeneid",
+                        "The Odyssey",
+                        "Oedipus Rex"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Food & Drinks",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "Which type of cheese is traditionally used in a Margherita pizza?",
+                    "options": [
+                        "Cheddar",
+                        "Parmesan",
+                        "Mozzarella",
+                        "Gouda"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the main ingredient in the Japanese alcoholic beverage 'sake'?",
+                    "options": [
+                        "Barley",
+                        "Rice",
+                        "Grapes",
+                        "Potatoes"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which popular spice is derived from the dried berries of a flowering vine and is commonly used to season food?",
+                    "options": [
+                        "Cinnamon",
+                        "Nutmeg",
+                        "Black Pepper",
+                        "Cumin"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

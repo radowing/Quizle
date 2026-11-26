@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-29",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What is the codename of the eighth generation Intel Core micro-architecture launched in October 2017?",
+                    "options": [
+                        "Coffee Lake",
+                        "Skylake",
+                        "Broadwell",
+                        "Sandy Bridge"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the domain name for the country Tuvalu?",
+                    "options": [
+                        ".tv",
+                        ".tu",
+                        ".tt",
+                        ".tl"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who is the original author of the realtime physics engine called PhysX?",
+                    "options": [
+                        "Nvidia",
+                        "Ageia",
+                        "AMD",
+                        "NovodeX"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "What was the code name for the \"Nintendo Gamecube\"?",
+                    "options": [
+                        "Atlantis",
+                        "Nitro",
+                        "Revolution",
+                        "Dolphin"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In Yakuza 4 who is the first character you play as?",
+                    "options": [
+                        "Shun Akiyama",
+                        "Taiga Saejima",
+                        "Goro Majima",
+                        "Kazuma Kiryu"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of the following is NOT one of the main characters in Grand Theft Auto V’s story mode?",
+                    "options": [
+                        "Trevor Phillips",
+                        "Tommy Vercetti",
+                        "Michael de Santa",
+                        "Franklin Clinton"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the region conjoining Pakistan, India, and China with unknown leadership called?",
+                    "options": [
+                        "Andorra",
+                        "Kashmir",
+                        "Quin",
+                        "Gibraltar"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How many independent countries are there within the continent of South America?",
+                    "options": [
+                        "12",
+                        "8",
+                        "10",
+                        "9"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "How many states are in Australia?",
+                    "options": [
+                        "8",
+                        "6",
+                        "7",
+                        "5"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

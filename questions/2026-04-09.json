@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-09",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the rarest blood type?",
+                    "options": [
+                        "A-",
+                        "B-",
+                        "AB-",
+                        "O-"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What part of the brain controls balance?",
+                    "options": [
+                        "Cerebrum",
+                        "Cerebellum",
+                        "Medulla",
+                        "Hypothalamus"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the half-life of Carbon-14?",
+                    "options": [
+                        "1,730 years",
+                        "5,730 years",
+                        "10,000 years",
+                        "57,300 years"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which country does the musical genre 'Flamenco' originate from?",
+                    "options": [
+                        "Portugal",
+                        "Italy",
+                        "Mexico",
+                        "Spain"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who composed 'The Four Seasons'?",
+                    "options": [
+                        "Bach",
+                        "Mozart",
+                        "Vivaldi",
+                        "Beethoven"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the highest male singing voice called?",
+                    "options": [
+                        "Tenor",
+                        "Baritone",
+                        "Countertenor",
+                        "Bass"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "In 'The Simpsons', what is the name of Homer's boss?",
+                    "options": [
+                        "Ned Flanders",
+                        "Chief Wiggum",
+                        "Montgomery Burns",
+                        "Apu"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which show features a chemistry teacher turned drug lord?",
+                    "options": [
+                        "Dexter",
+                        "Breaking Bad",
+                        "Narcos",
+                        "Ozark"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of the coffee shop in 'Friends'?",
+                    "options": [
+                        "The Perky Cup",
+                        "Coffee Bean",
+                        "Central Perk",
+                        "Java Joe's"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

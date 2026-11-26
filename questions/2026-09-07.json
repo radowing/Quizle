@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-07",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Amsterdam Centraal station is twinned with what station?",
+                    "options": [
+                        "Frankfurt (Main) Hauptbahnhof",
+                        "Paris Gare du Nord",
+                        "London Liverpool Street",
+                        "Brussels Midi"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which is the capital of Spain?",
+                    "options": [
+                        "Lisboa",
+                        "Barcelona",
+                        "Madrid",
+                        "Paris"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Out of these four buildings, which one is the tallest, with a height of 1,776 ft (541.3 m)?",
+                    "options": [
+                        "Taipei 101, Taiwan",
+                        "Jin Mao Tower, China",
+                        "One World Trade Center, United States",
+                        "Willis Tower, United States"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "\"Hallelujah\" is a song written by which Canadian recording artist?",
+                    "options": [
+                        "Justin Bieber ",
+                        "Ryan Letourneau ",
+                        "Leonard Cohen",
+                        "Kory Lefkowits"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which band released songs suchs as \"Rio\", \"Girls on Film\", and \"The Reflex\"?",
+                    "options": [
+                        "Duran Duran",
+                        "The Cure",
+                        "Depeche Mode",
+                        "New Order"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What collaborative album was released by Kanye West and Jay-Z in 2011?",
+                    "options": [
+                        "Watch the Throne",
+                        "What a Time to be Alive",
+                        "Distant Relatives",
+                        "Unfinished Business"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "What is the name of the \"Flash\" and \"Arrow\" spinoff featuring a team of characters that have appeared on both shows?",
+                    "options": [
+                        "Heroes of Tomorrow",
+                        "The Justice Society",
+                        "Legends of Tomorrow",
+                        "The Justice Society of America"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of the following awards do Matt Stone and Trey Parker NOT have?",
+                    "options": [
+                        "Emmy",
+                        "Grammy",
+                        "Oscar",
+                        "Tony"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the TV show \"Cheers\", Sam Malone was a former relief pitcher for which baseball team?",
+                    "options": [
+                        "Baltimore Orioles",
+                        "New York Mets",
+                        "Milwaukee Brewers",
+                        "Boston Red Sox"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

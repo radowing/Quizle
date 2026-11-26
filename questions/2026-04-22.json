@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-22",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Who painted the iconic Mona Lisa?",
+                    "options": [
+                        "Leonardo da Vinci",
+                        "Michelangelo",
+                        "Raphael",
+                        "Vincent van Gogh"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which American civil rights leader delivered the famous 'I Have a Dream' speech?",
+                    "options": [
+                        "Malcolm X",
+                        "Martin Luther King Jr.",
+                        "Rosa Parks",
+                        "Jesse Jackson"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who was the first woman to win a Nobel Prize?",
+                    "options": [
+                        "Marie Curie",
+                        "Rosalind Franklin",
+                        "Ada Lovelace",
+                        "Irène Joliot-Curie"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which musical instrument typically has 88 keys?",
+                    "options": [
+                        "Guitar",
+                        "Violin",
+                        "Piano",
+                        "Trumpet"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the common name for the musical symbol #, which raises a note by a semitone?",
+                    "options": [
+                        "Flat",
+                        "Natural",
+                        "Sharp",
+                        "Accidental"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which famous opera by Wolfgang Amadeus Mozart features the bird-catcher character Papageno?",
+                    "options": [
+                        "The Marriage of Figaro",
+                        "Don Giovanni",
+                        "The Magic Flute",
+                        "Così fan tutte"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "In American football, how many points is a touchdown worth before the extra point or two-point conversion?",
+                    "options": [
+                        "3",
+                        "5",
+                        "6",
+                        "7"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which country has won the most FIFA World Cups in men's football history?",
+                    "options": [
+                        "Germany",
+                        "Italy",
+                        "Argentina",
+                        "Brazil"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "According to the rules of golf, what is the maximum number of clubs a player is allowed to carry in their bag during a round?",
+                    "options": [
+                        "10",
+                        "12",
+                        "14",
+                        "16"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

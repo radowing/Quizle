@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-07",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What step in cellular respiration forms ATP?",
+                    "options": [
+                        "Calvin Cycle",
+                        "Glycolysis",
+                        "Pyruvate Oxidation",
+                        "Oxidative Phosphorylation"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Out of these four buildings, which one is the tallest, with a height of 2,717 ft (828 m)?",
+                    "options": [
+                        "Shanghai Tower, China",
+                        "Burj Khalifa, United Arab Emirates",
+                        "Lotte World Tower, South Korea",
+                        "Ping An Finance Centre, China"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What was the nickname given to the Hughes H-4 Hercules, a heavy transport flying boat which achieved flight in 1947?",
+                    "options": [
+                        "Fat Man",
+                        "Trojan Horse",
+                        "Noah's Ark",
+                        "Spruce Goose"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In \"Overwatch\", which hero is able to wallride?",
+                    "options": [
+                        "Mercy",
+                        "Reinhardt",
+                        "Sombra",
+                        "Lucio"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following is not a faction in Tom Clancy's The Division?",
+                    "options": [
+                        "Rikers",
+                        "Last Man Batallion",
+                        "Cleaners",
+                        "CDC"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The mobile game \"Jetpack Joyride\" was released in what year? ",
+                    "options": [
+                        "2011",
+                        "2014",
+                        "2009",
+                        "2012"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "In the  Rossini opera, what was the name of 'The Barber of Seville'?",
+                    "options": [
+                        "Angelo",
+                        "Figaro",
+                        "Fernando",
+                        "Dave"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the real name of Canadian electronic music producer deadmau5?",
+                    "options": [
+                        "Adam Richard Wiles",
+                        "Joel Zimmerman",
+                        "Thomas Wesley Pentz",
+                        "Sonny Moore"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Cryoshell, known for \"Creeping in My Soul\" did the advertising music for what Lego Theme?",
+                    "options": [
+                        "Star Wars",
+                        "Hero Factory",
+                        "Ben 10 Alien Force",
+                        "Bionicle"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

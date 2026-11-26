@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-20",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which music artist made the songs \"Heart\", \"It's a Sin\", and \"West End Girls\"?",
+                    "options": [
+                        "New Order",
+                        "Ultravox",
+                        "The Human League",
+                        "Pet Shop Boys"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which music publication is often abbreviated to NME?",
+                    "options": [
+                        "New Musical Express",
+                        "Next Musical Enterprise",
+                        "New Metro Entertainment",
+                        "North Manchester Express"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who is the lead singer of Green Day?",
+                    "options": [
+                        "Billie Joe Armstrong",
+                        "Tré Cool",
+                        "Mike Dirnt",
+                        "Sean Hughes"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the name of the only remaining Grand Duchy in the world ?",
+                    "options": [
+                        "Montenegro",
+                        "Liechtenstein",
+                        "Luxembourg",
+                        "Andorra"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Where is the world's oldest still operational space launch facility located?",
+                    "options": [
+                        "Iran",
+                        "Kazakhstan",
+                        "United States",
+                        "Russia"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Bikini Atoll is in which country?",
+                    "options": [
+                        "Fiji",
+                        "Marshall Islands",
+                        "Bahamas",
+                        "Christmas Islands"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Which mountain has the highest peak in Europe?",
+                    "options": [
+                        "Mount Elbrus, Russia",
+                        "Shkhara, Georgia",
+                        "Mont Blanc, France",
+                        "Mount Ararat, Turkey"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "When was the Declaration of Independence approved by the Second Continental Congress?",
+                    "options": [
+                        "July 4, 1776",
+                        "May 4, 1776",
+                        "July 2, 1776",
+                        "June 4, 1776"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What are the tallest twin buildings in the world, with a height of 1,483 ft (451.9 m)?",
+                    "options": [
+                        "Palm Towers, Qatar",
+                        "Emirates Towers, United Arab Emirates",
+                        "Huaguoyuan Towers, China",
+                        "Petronas Twin Towers, Malaysia"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

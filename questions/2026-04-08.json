@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-08",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Who wrote 'A Brief History of Time'?",
+                    "options": [
+                        "Carl Sagan",
+                        "Neil deGrasse Tyson",
+                        "Stephen Hawking",
+                        "Richard Feynman"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which artist had a famous rivalry with Pablo Picasso?",
+                    "options": [
+                        "Henri Matisse",
+                        "Salvador Dalí",
+                        "Marc Chagall",
+                        "Georges Braque"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who was the first female Prime Minister of the United Kingdom?",
+                    "options": [
+                        "Theresa May",
+                        "Margaret Thatcher",
+                        "Elizabeth II",
+                        "Nicola Sturgeon"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which director made 'Pulp Fiction'?",
+                    "options": [
+                        "Martin Scorsese",
+                        "Quentin Tarantino",
+                        "Oliver Stone",
+                        "David Fincher"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of the toy cowboy in 'Toy Story'?",
+                    "options": [
+                        "Buzz",
+                        "Rex",
+                        "Woody",
+                        "Hamm"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In which film does Keanu Reeves play Neo?",
+                    "options": [
+                        "John Wick",
+                        "Speed",
+                        "The Matrix",
+                        "Constantine"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which is the only country that borders both the North Sea and the Baltic Sea?",
+                    "options": [
+                        "Netherlands",
+                        "Denmark",
+                        "Germany",
+                        "Sweden"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the deepest lake in the world?",
+                    "options": [
+                        "Lake Superior",
+                        "Lake Titicaca",
+                        "Lake Baikal",
+                        "Caspian Sea"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The island of Greenland belongs to which country?",
+                    "options": [
+                        "Iceland",
+                        "Norway",
+                        "Canada",
+                        "Denmark"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

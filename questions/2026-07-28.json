@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-28",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "What is the highest belt you can get in Taekwondo?",
+                    "options": [
+                        "White",
+                        "Red",
+                        "Black",
+                        "Green"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The 1988 Formula 1 season had McLaren win all but one race, what race did they not win?",
+                    "options": [
+                        "Monaco Grand Prix",
+                        "Italian Grand Prix",
+                        "Brazilian Grand Prix",
+                        "Japanese Grand Prix"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which two teams played in Super Bowl XLII?",
+                    "options": [
+                        "The Seattle Seahawks & The Denver Broncos",
+                        "The New York Giants & The New England Patriots",
+                        "The Green Bay Packers & The Pittsburgh Steelers",
+                        "The Philadelphia Eagles & The New England Patriots"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Who plays the character of Dennis Reynolds on It's Always Sunny in Philadelphia?",
+                    "options": [
+                        "Danny DeVito",
+                        "Glenn Howerton",
+                        "Rob McElhenney",
+                        "Charlie Day"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In the Black Mirror episode \"Bandersnatch\", PAC-MAN stands for:",
+                    "options": [
+                        "Program And Control Man",
+                        "Physics & Astronomy Classification Man",
+                        "Political Action Committee Man",
+                        "Postgraduate Aplications Centre Man"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which character was played by Dustin Diamond in the sitcom 'Saved by the Bell'?",
+                    "options": [
+                        "Screech",
+                        "Zack",
+                        "Mr. Belding",
+                        "A.C. Slater"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Who directed Marvel's Avengers Endgame?",
+                    "options": [
+                        "Kevin Feige",
+                        "Zack Synder",
+                        "Josh Whedon",
+                        "The Russo Brothers"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": " In what movie does Eddie Murphy swap identities with Dan Aykroyd?",
+                    "options": [
+                        "Coming to America",
+                        "Trading Places",
+                        "Ghostbusters",
+                        "The Blues Brothers"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What does TIE stand for in reference to the TIE Fighter in \"Star Wars\"?",
+                    "options": [
+                        "Twin Ion Engine",
+                        "Twin Inception Engine",
+                        "Twin Intercepter Engine",
+                        "Twin Iron Engine"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

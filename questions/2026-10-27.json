@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-27",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "During the Mongolian invasions of Japan, what were the Mongol boats mostly stopped by?",
+                    "options": [
+                        "Typhoons",
+                        "Samurai",
+                        "Economic depression",
+                        "Tornados"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who was the leader of the Communist Party of Yugoslavia ?",
+                    "options": [
+                        "Karadjordje Petrovic",
+                        "Josip Broz Tito",
+                        "Aleskandar Petrovic",
+                        "Milos Obilic"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What was the code name for the German invasion of the Soviet Union in WW2?",
+                    "options": [
+                        "Operation Kaiserschlact",
+                        "Operation Molotov",
+                        "Operation Unthinkable",
+                        "Operation Barbarossa"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "In the TV show 'M*A*S*H', what was the nickname of Corporal Walter O'Reilly?",
+                    "options": [
+                        "Trapper",
+                        "Radar",
+                        "Hawkeye",
+                        "Hot Lips"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How many seasons did \"Stargate SG-1\" have?",
+                    "options": [
+                        "12",
+                        "3",
+                        "7",
+                        "10"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who was the original voice actor of Shaggy Rogers in Scooby-Doo?",
+                    "options": [
+                        "Dante Basco",
+                        "Casey Kasem",
+                        "Frank Welker",
+                        "Billy West"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "In the Mad Max franchise, what type of car is the Pursuit Special driven by Max?",
+                    "options": [
+                        "Chrysler Valiant Charger",
+                        "Pontiac Firebird",
+                        "Holden Monaro",
+                        "Ford Falcon"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who plays Alice in the Resident Evil movies?",
+                    "options": [
+                        "Madison Derpe",
+                        "Milla Jovovich",
+                        "Kim Demp",
+                        "Milla Johnson"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which Batman villain is Mark Hamill known for having voiced?",
+                    "options": [
+                        "Two-Face",
+                        "The Joker",
+                        "Hush",
+                        "Bane"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

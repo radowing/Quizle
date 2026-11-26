@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-12",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "In 1720, England was in massive debt and became involved in the South Sea Bubble. Who was the main mastermind behind it?",
+                    "options": [
+                        "John Churchill",
+                        "John Blunt",
+                        "Robert Harley",
+                        "Daniel Defoe"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What was the name of the African-American cultural explosion centered in upper Manhattan during the 1920s and 1930s?",
+                    "options": [
+                        "Upper East Renaissance",
+                        "Bed-Stuy Renaissance",
+                        "Harlem Renaissance",
+                        "Inwood Renaissance"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What event marked the start of World War II?",
+                    "options": [
+                        "Invasion of Normandy (1944)",
+                        "Invasion of Russia (1942)",
+                        "Invasion of Poland (1939)",
+                        "Battle of Britain (1940)"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Which element has the atomic number of 7?",
+                    "options": [
+                        "Hydrogen",
+                        "Oxygen",
+                        "Neon",
+                        "Nitrogen"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which is the longest bone in the human body? ",
+                    "options": [
+                        "Ulna",
+                        "Femur",
+                        "Fibula",
+                        "Scapula"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which part of the body does glaucoma affect?",
+                    "options": [
+                        "Eyes",
+                        "Blood",
+                        "Throat",
+                        "Stomach"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "The Queen song `A Kind Of Magic` is featured in which 1986 film?",
+                    "options": [
+                        "Highlander",
+                        "Labyrinth",
+                        "Howard the Duck",
+                        "Flash Gordon"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which Marvel superhero did Chris Evans play prior to his role as Captain America?",
+                    "options": [
+                        "Iceman",
+                        "Human Torch",
+                        "Cyclops",
+                        "Daredevil"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of the villian in the 2015 Russian-American Sci-Fi Movie \"Hardcore Henry\"?",
+                    "options": [
+                        "Henry",
+                        "Jimmy",
+                        "Estelle",
+                        "Akan"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

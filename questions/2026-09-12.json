@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-12",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "What is the stage name of English female rapper Mathangi Arulpragasam, who is known for the song \"Paper Planes\"?",
+                    "options": [
+                        "K.I.A.",
+                        "M.I.A.",
+                        "A.I.A.",
+                        "C.I.A."
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Saul Hudson (Slash) of the band Guns N' Roses is known for playing what type of guitar?",
+                    "options": [
+                        "Fender Stratocaster",
+                        "Les Paul Standard",
+                        "Gretsch Falcon",
+                        "LsL Mongrel"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which genre of music is John Coltrane primarily associated with?",
+                    "options": [
+                        "Jazz",
+                        "Death Metal",
+                        "Folk",
+                        "Rock and Roll"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "What is Tiger Woods' all-time best career golf-score?",
+                    "options": [
+                        "65",
+                        "63",
+                        "61",
+                        "67"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?",
+                    "options": [
+                        "2",
+                        "1",
+                        "4",
+                        "3"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In what sport is a \"shuttlecock\" used?",
+                    "options": [
+                        "Cricket",
+                        "Rugby",
+                        "Table Tennis",
+                        "Badminton"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Who was Hannibal?",
+                    "options": [
+                        "Greek philosopher",
+                        "British serial killer",
+                        "Carthaginian general",
+                        "French explorer"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which Las Vegas casino was originally constructed and operated by mobster Bugsy Siegel?",
+                    "options": [
+                        "The MGM Grand",
+                        "The Flamingo",
+                        "The Sahara",
+                        "The Sands"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The Fallingwater House, located in Pennsylvania, was designed by which architect?",
+                    "options": [
+                        "Frank Lloyd Wright",
+                        "Le Corbusier",
+                        "Antoni Gaudi",
+                        "Frank Gehry"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

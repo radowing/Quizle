@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-07",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "How many bytes are in a single Kibibyte?",
+                    "options": [
+                        "1024",
+                        "2400",
+                        "1240",
+                        "1000"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What language does Node.js use?",
+                    "options": [
+                        "Java Source",
+                        "Java",
+                        "JavaScript",
+                        "Joomla Source Code"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What amount of bits commonly equals one byte?",
+                    "options": [
+                        "64",
+                        "8",
+                        "1",
+                        "2"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "In Back to the Future Part II, Marty and Dr. Emmett Brown go to which future date?",
+                    "options": [
+                        "January 25, 2015",
+                        "October 21, 2015",
+                        "July 20, 2015",
+                        "August 28, 2015"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the correct phrase for the Latin saying \"Romanes Eunt Domus\" in Monty Python's Life of Brian?",
+                    "options": [
+                        "Tomate Ite Domum",
+                        "Romani Ite Domum",
+                        "Romans Go Home",
+                        "Roxani Ite Domum"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the correct spelling of the protagonist of the book in The NeverEnding Story (1984)?",
+                    "options": [
+                        "Atrayu",
+                        "Atraiyu",
+                        "Atreyu",
+                        "Atraeyu"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which soccer team won the Copa América Centenario 2016?",
+                    "options": [
+                        "Colombia",
+                        "Brazil",
+                        "Argentina",
+                        "Chile"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The Rio 2016 Summer Olympics held it's closing ceremony on what date?",
+                    "options": [
+                        "August 19",
+                        "August 17",
+                        "August 23",
+                        "August 21"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the most common type of pitch thrown by pitchers in baseball?",
+                    "options": [
+                        "Slowball",
+                        "Screwball",
+                        "Palmball",
+                        "Fastball"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

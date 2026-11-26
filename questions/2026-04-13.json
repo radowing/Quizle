@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-13",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which film won Best Picture at the 2020 Oscars?",
+                    "options": [
+                        "1917",
+                        "Joker",
+                        "Parasite",
+                        "The Irishman"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the fictional country in 'Black Panther'?",
+                    "options": [
+                        "Zamunda",
+                        "Genosha",
+                        "Wakanda",
+                        "Latveria"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Cate Blanchett won an Oscar for playing which character?",
+                    "options": [
+                        "Galadriel",
+                        "Katharine Hepburn",
+                        "Hela",
+                        "Lydia Tár"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "The Spanish Armada was defeated in which year?",
+                    "options": [
+                        "1566",
+                        "1578",
+                        "1588",
+                        "1598"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who was the first emperor of China?",
+                    "options": [
+                        "Liu Bang",
+                        "Qin Shi Huang",
+                        "Wu Zetian",
+                        "Kublai Khan"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In which city was Archduke Franz Ferdinand assassinated, triggering WWI?",
+                    "options": [
+                        "Vienna",
+                        "Prague",
+                        "Sarajevo",
+                        "Belgrade"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the name of the force that keeps electrons bound to the nucleus?",
+                    "options": [
+                        "Gravity",
+                        "Weak nuclear",
+                        "Strong nuclear",
+                        "Electromagnetic"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which gas makes up the majority of the Sun?",
+                    "options": [
+                        "Oxygen",
+                        "Helium",
+                        "Hydrogen",
+                        "Neon"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the unit of electrical resistance?",
+                    "options": [
+                        "Ampere",
+                        "Volt",
+                        "Ohm",
+                        "Watt"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

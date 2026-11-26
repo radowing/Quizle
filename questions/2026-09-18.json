@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-18",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "What country is Cory in the House set in?",
+                    "options": [
+                        "England",
+                        "Canada",
+                        "The United States of America",
+                        "Venezuala"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the television show Breaking Bad, what is the street name of Walter and Jesse's notorious product?",
+                    "options": [
+                        "Rock Candy",
+                        "Blue Sky",
+                        "Pure Glass",
+                        "Baby Blue"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which actor portrays \"Walter White\" in the series \"Breaking Bad\"?",
+                    "options": [
+                        "RJ Mitte",
+                        "Aaron Paul",
+                        " Bryan Cranston",
+                        "Andrew Lincoln"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which darts player has won the most World Championship titles?",
+                    "options": [
+                        "Phil Taylor",
+                        "Eric Bristow",
+                        "Raymond van Barneveld",
+                        "Michael van Gerwen"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which sport is NOT traditionally played during the Mongolian Naadam festival?",
+                    "options": [
+                        "Wrestling",
+                        "Horse-Racing",
+                        "American Football",
+                        "Archery"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which Formula One driver was nicknamed 'The Professor'?",
+                    "options": [
+                        "Niki Lauda",
+                        "Ayrton Senna",
+                        "Emerson Fittipaldi",
+                        "Alain Prost"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "The now extinct species \"Thylacine\" was native to where?",
+                    "options": [
+                        "Tasmania, Australia",
+                        "Baluchistan, Pakistan",
+                        "Oregon, United States",
+                        "Wallachia, Romania"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which animal was part of an Russian domestication experiment in 1959?",
+                    "options": [
+                        "Bears",
+                        "Pigeons",
+                        "Alligators",
+                        "Foxes"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "A carnivorous animal eats flesh, what does a nucivorous animal eat?",
+                    "options": [
+                        "Nothing",
+                        "Fruit",
+                        "Seaweed",
+                        "Nuts"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

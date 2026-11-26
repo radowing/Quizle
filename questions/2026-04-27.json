@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-27",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Which popular sitcom follows the lives of six friends living in New York City, often meeting at Central Perk?",
+                    "options": [
+                        "Friends",
+                        "Seinfeld",
+                        "The Big Bang Theory",
+                        "How I Met Your Mother"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In the acclaimed series 'Breaking Bad', what is the alias adopted by high school chemistry teacher Walter White when he enters the drug trade?",
+                    "options": [
+                        "Scarface",
+                        "Heisenberg",
+                        "The Cook",
+                        "Blue Man"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which historical drama series, created by Julian Fellowes, is set in a fictional Yorkshire country estate between 1912 and 1926?",
+                    "options": [
+                        "The Crown",
+                        "Downton Abbey",
+                        "Bridgerton",
+                        "Poldark"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "How many players are on a standard soccer (football) team on the field at one time?",
+                    "options": [
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which legendary basketball player is often referred to as 'Air Jordan'?",
+                    "options": [
+                        "LeBron James",
+                        "Kobe Bryant",
+                        "Shaquille O'Neal",
+                        "Michael Jordan"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the only Grand Slam tennis tournament that is played on a clay court?",
+                    "options": [
+                        "Wimbledon",
+                        "US Open",
+                        "Australian Open",
+                        "French Open"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Food & Drinks",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "Which fruit is famously associated with preventing scurvy for sailors on long voyages?",
+                    "options": [
+                        "Apple",
+                        "Banana",
+                        "Orange",
+                        "Lemon"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the main ingredient in the traditional Japanese soup, Miso Soup?",
+                    "options": [
+                        "Soy sauce",
+                        "Tofu",
+                        "Seaweed",
+                        "Miso paste"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which classic cocktail is traditionally made with gin, vermouth, and an olive or lemon twist?",
+                    "options": [
+                        "Old Fashioned",
+                        "Martini",
+                        "Manhattan",
+                        "Margarita"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

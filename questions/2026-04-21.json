@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-21",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the highest mountain in Africa?",
+                    "options": [
+                        "Mount Kilimanjaro",
+                        "Mount Kenya",
+                        "Mount Stanley",
+                        "Mount Meru"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which desert is the largest hot desert in the world?",
+                    "options": [
+                        "Gobi Desert",
+                        "Arabian Desert",
+                        "Sahara Desert",
+                        "Kalahari Desert"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The Strait of Hormuz connects which two bodies of water?",
+                    "options": [
+                        "Persian Gulf and Gulf of Oman",
+                        "Red Sea and Gulf of Aden",
+                        "Mediterranean Sea and Atlantic Ocean",
+                        "Black Sea and Sea of Marmara"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Food & Drinks",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "Which fruit is famously forbidden to consume in public transport in Singapore due to its strong smell?",
+                    "options": [
+                        "Durian",
+                        "Jackfruit",
+                        "Lychee",
+                        "Mango"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the primary spirit in a traditional Mojito cocktail?",
+                    "options": [
+                        "Vodka",
+                        "Tequila",
+                        "Rum",
+                        "Gin"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "From which plant is the spice saffron derived?",
+                    "options": [
+                        "Crocus sativus",
+                        "Curcuma longa",
+                        "Zingiber officinale",
+                        "Piper nigrum"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "In the TV series 'The Office' (US), what is the name of the paper company where the characters work?",
+                    "options": [
+                        "Dunder Mifflin",
+                        "Sterling Cooper",
+                        "Sabre",
+                        "Initech"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which science fiction series is known for its iconic TARDIS time machine and a regenerating alien protagonist?",
+                    "options": [
+                        "Star Trek",
+                        "Doctor Who",
+                        "The X-Files",
+                        "Battlestar Galactica"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which critically acclaimed HBO series is set in the criminal underworld of Baltimore and is often praised for its realistic portrayal of urban life?",
+                    "options": [
+                        "The Sopranos",
+                        "The Wire",
+                        "Boardwalk Empire",
+                        "Oz"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

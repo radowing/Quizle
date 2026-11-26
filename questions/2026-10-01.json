@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-01",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which Russian oblast forms a border with Poland?",
+                    "options": [
+                        "Omsk",
+                        "Samara",
+                        "Nizhny Novgorod",
+                        "Kaliningrad"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "On which continent/s is the entire country of Spain specifically located when taking into account all of its territory?",
+                    "options": [
+                        "Europe and Africa",
+                        "Europe",
+                        "Europe and Asia",
+                        "Europe, Africa and Asia"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is the capital of Romania?",
+                    "options": [
+                        "Belgrade",
+                        "Bratislava",
+                        "Bucharest",
+                        "Budapest"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Which of the following Zelda games did not feature Ganon as a final boss?",
+                    "options": [
+                        "Skyward Sword",
+                        "Majora's Mask",
+                        "Ocarina of Time",
+                        "Breath of the Wild"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "When was \"System Shock\" released?",
+                    "options": [
+                        "1995",
+                        "2000",
+                        "1998",
+                        "1994"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In vanilla Minecraft, which of the following cannot be made into a block?",
+                    "options": [
+                        "Coal",
+                        "String",
+                        "Charcoal",
+                        "Wheat"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which Van Gogh painting depicts the view from his asylum in Saint-Rémy-de-Provence in southern France?",
+                    "options": [
+                        "The Sower with Setting Sun",
+                        "Wheatfields with Crows",
+                        "The Church at Auvers",
+                        "The Starry Night"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who designed the Chupa Chups logo?",
+                    "options": [
+                        "Pablo Picasso",
+                        "Vincent van Gogh",
+                        "Salvador Dali",
+                        "Andy Warhol"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which artist painted the late 15th century mural 'The Last Supper'?",
+                    "options": [
+                        "Luca Pacioli",
+                        "Leonardo da Vinci",
+                        "Piero della Francesca",
+                        "Paolo Uccello"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

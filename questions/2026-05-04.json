@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-04",
+    "categories": [
+        {
+            "name": "Nature & Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Which large flightless bird is native to Africa and known for laying the largest eggs of any living bird?",
+                    "options": [
+                        "Emu",
+                        "Ostrich",
+                        "Rhea",
+                        "Cassowary"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the collective noun for a group of owls?",
+                    "options": [
+                        "A parliament",
+                        "A wisdom",
+                        "A hoot",
+                        "A congress"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these is a type of carnivorous plant that traps insects with sticky leaves?",
+                    "options": [
+                        "Venus Flytrap",
+                        "Pitcher Plant",
+                        "Sundew",
+                        "Bladderwort"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "In Greek mythology, who was the god of the sea, earthquakes, and horses?",
+                    "options": [
+                        "Zeus",
+                        "Hades",
+                        "Poseidon",
+                        "Apollo"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which mythical creature is a hybrid of a lion, goat, and serpent?",
+                    "options": [
+                        "Griffin",
+                        "Sphinx",
+                        "Minotaur",
+                        "Chimera"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of the ferryman who transports the souls of the dead across the river Styx in Greek mythology?",
+                    "options": [
+                        "Cerberus",
+                        "Charon",
+                        "Hades",
+                        "Orpheus"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Which popular animated sitcom is set in the fictional city of Springfield?",
+                    "options": [
+                        "Family Guy",
+                        "South Park",
+                        "The Simpsons",
+                        "Futurama"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the TV series 'The Office' (US), what is the name of the paper company where the characters work?",
+                    "options": [
+                        "Staples",
+                        "Dunder Mifflin",
+                        "Paper Street",
+                        "Office Depot"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which critically acclaimed historical drama series follows Queen Elizabeth II's reign from the 1940s to the present day?",
+                    "options": [
+                        "Victoria",
+                        "The Tudors",
+                        "Downton Abbey",
+                        "The Crown"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

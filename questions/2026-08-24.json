@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-24",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "By what name is Carlos Estevez better known? ",
+                    "options": [
+                        "Ricky Martin",
+                        "Joaquin Phoenix",
+                        "Charlie Sheen",
+                        "Bruno Mars"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "If he was still alive, in what year would Elvis Presley celebrate his 100th birthday?",
+                    "options": [
+                        "2035",
+                        "2045",
+                        "2030",
+                        "2040"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What does film maker Dan Bell typically focus his films on?",
+                    "options": [
+                        "Documentaries ",
+                        "Abandoned Buildings and Dead Malls",
+                        "Historic Landmarks",
+                        "Action Films"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which continent is considered the largest and most populous continent in the world?",
+                    "options": [
+                        "Europe",
+                        "North America",
+                        "Asia",
+                        "Africa"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What event led to Liechenstein adding a crown to its flag?",
+                    "options": [
+                        "Charles VI's decree in 1719",
+                        "The 1936 Olympics",
+                        "Signing of the 1862 Constitution of Liechtenstein",
+                        "Coronation of Prince Johann I Joseph in 1805"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In which English county is the city of Portsmouth?",
+                    "options": [
+                        "Oxfordshire",
+                        "Buckinghamshire",
+                        "Hampshire",
+                        "Surrey"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In which year was League of Legends released?",
+                    "options": [
+                        "2010",
+                        "2009",
+                        "2001",
+                        "2003"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How do you tame a horse in Minecraft?",
+                    "options": [
+                        "By feeding it Wheat",
+                        "By feeding it Sugar",
+                        "By continually mounting it",
+                        "By petting it"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What name does the little headcrab in \"Half Life 2\" have?",
+                    "options": [
+                        "Jumperr",
+                        "Drett",
+                        "Jerry",
+                        "Lamarr"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

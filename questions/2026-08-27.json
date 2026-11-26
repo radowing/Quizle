@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-27",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Hera is god of...",
+                    "options": [
+                        "Sea",
+                        "Marriage",
+                        "Agriculture",
+                        "War"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How many heads does Cerberus have?",
+                    "options": [
+                        "5",
+                        "2",
+                        "1",
+                        "3"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Hel was the daughter of which Norse Mythological figure?",
+                    "options": [
+                        "Odin",
+                        "Balder",
+                        "Thor",
+                        "Loki"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Which TV chef wrote an autobiography titled \"Humble Pie\"?",
+                    "options": [
+                        "Gordon Ramsay",
+                        "Antony Worrall Thompson",
+                        "Jamie Oliver",
+                        "Ainsley Harriott"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which actress's real name was Frances Ethel Gumm?",
+                    "options": [
+                        "Doris Day",
+                        "Judy Garland",
+                        "Marilyn Monroe",
+                        "Julie Andrews"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Gwyneth Paltrow has a daughter named...?",
+                    "options": [
+                        "Apple",
+                        "Lily",
+                        "French",
+                        "Dakota"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Which of these two plates are best know for forming earthquakes and tsunami's? ",
+                    "options": [
+                        "Oceanic & Continental Crust/Transform Plate Boundaries",
+                        "Divergent Plate Boundaries/Convergent/Oceanic Crust",
+                        "Transform Plate Boundaries/Divergent Plate Boundaries",
+                        "Convergent Plate Boundaries/Oceanic Crust"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the primary addictive substance found in tobacco?",
+                    "options": [
+                        "Ephedrine",
+                        "Cathinone",
+                        "Nicotine",
+                        "Glaucine"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What part of the body produces insulin?",
+                    "options": [
+                        "Liver",
+                        "Stomach",
+                        "Pancreas",
+                        "Kidney"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

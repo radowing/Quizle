@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-10",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Who was Julius Caesar's adopted son and heir?",
+                    "options": [
+                        "Mark Antony",
+                        "Brutus",
+                        "Octavian",
+                        "Cicero"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In which century did the Renaissance begin?",
+                    "options": [
+                        "13th",
+                        "14th",
+                        "15th",
+                        "16th"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The Meiji Restoration of 1868 modernized which country?",
+                    "options": [
+                        "China",
+                        "Korea",
+                        "Japan",
+                        "Vietnam"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Food & Drinks",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "Which country invented champagne?",
+                    "options": [
+                        "Italy",
+                        "Spain",
+                        "Germany",
+                        "France"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the main ingredient in a traditional paella?",
+                    "options": [
+                        "Pasta",
+                        "Barley",
+                        "Rice",
+                        "Couscous"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Kimchi is a traditional dish from which country?",
+                    "options": [
+                        "China",
+                        "Japan",
+                        "Korea",
+                        "Vietnam"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Nature & Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Which is the only continent with no native ant species?",
+                    "options": [
+                        "Greenland",
+                        "Iceland",
+                        "Antarctica",
+                        "Arctic"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How long is an elephant's gestation period?",
+                    "options": [
+                        "12 months",
+                        "16 months",
+                        "22 months",
+                        "26 months"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What colour is a polar bear's skin?",
+                    "options": [
+                        "White",
+                        "Pink",
+                        "Black",
+                        "Grey"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-16",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What is the name of Elon Musk's rocket company?",
+                    "options": [
+                        "Blue Origin",
+                        "Virgin Galactic",
+                        "SpaceX",
+                        "Rocket Lab"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which company created the ChatGPT AI?",
+                    "options": [
+                        "Google",
+                        "Meta",
+                        "OpenAI",
+                        "Microsoft"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What does 'RAM' stand for in computing?",
+                    "options": [
+                        "Rapid Access Memory",
+                        "Random Access Memory",
+                        "Read-only Addressable Memory",
+                        "Reconfigurable Array Module"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Who developed the polio vaccine?",
+                    "options": [
+                        "Alexander Fleming",
+                        "Jonas Salk",
+                        "Louis Pasteur",
+                        "Robert Koch"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which architect designed the Guggenheim Museum in Bilbao?",
+                    "options": [
+                        "Norman Foster",
+                        "Renzo Piano",
+                        "Frank Gehry",
+                        "Zaha Hadid"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In which city was Napoleon Bonaparte born?",
+                    "options": [
+                        "Paris",
+                        "Marseille",
+                        "Ajaccio",
+                        "Lyon"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which ancient civilization built Machu Picchu?",
+                    "options": [
+                        "Maya",
+                        "Aztec",
+                        "Inca",
+                        "Olmec"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In which decade was the United Nations founded?",
+                    "options": [
+                        "1930s",
+                        "1940s",
+                        "1950s",
+                        "1960s"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What was the name of the first space station?",
+                    "options": [
+                        "Mir",
+                        "Salyut 1",
+                        "Skylab",
+                        "ISS"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

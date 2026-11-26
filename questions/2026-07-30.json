@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-30",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "What name did Tom Hanks give to his volleyball companion in the film `Cast Away`?",
+                    "options": [
+                        "Friday",
+                        "Wilson",
+                        "Jones",
+                        "Billy"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which actor and martial artist starred as Colonel Guile in the 1994 action film adaptation of Street Fighter?",
+                    "options": [
+                        "Steven Seagal",
+                        "Scott Adkins",
+                        "Chuck Norris",
+                        "Jean-Claude Van Damme"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What was the name of the protagonist in the movie Commando (1985)?",
+                    "options": [
+                        "Ben Richards",
+                        "Douglas Quaid",
+                        "John Matrix",
+                        "Harry Tasker"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "In which country is the city of Rio de Janeiro?",
+                    "options": [
+                        "Venezuela",
+                        "Brazil",
+                        "Chile",
+                        "Peru"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In which Indian city can the Taj Mahal be found?",
+                    "options": [
+                        "Mumbai",
+                        "Thane",
+                        "Faridabad",
+                        "Agra"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The land of Gotland is located in which European country?",
+                    "options": [
+                        "Norway",
+                        "Germany",
+                        "Sweden",
+                        "Denmark"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which of these is not an Ed Sheeran album?",
+                    "options": [
+                        "X",
+                        "÷",
+                        "-",
+                        "+"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What animal is featured on the cover of English electronic music group The Prodigy's album, \"The Fat of the Land\"?",
+                    "options": [
+                        "Fox",
+                        "Tiger",
+                        "Crab",
+                        "Elephant"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which song made by MAN WITH A MISSION was used as the opening for the anime \"Log Horizon\"?",
+                    "options": [
+                        "\"Database\"",
+                        "\"Raise Your Flag\"",
+                        "\"Dead End in Tokyo\"",
+                        "\"Out of Control\""
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

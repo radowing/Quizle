@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-28",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "What was the name of the first permanent English settlement in America?",
+                    "options": [
+                        "St. John's",
+                        "Jamestown",
+                        "New York",
+                        "Plymouth"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "On what street did the 1666 Great Fire of London start?",
+                    "options": [
+                        "Baker Street",
+                        "Houses of Parliament",
+                        "Pudding Lane",
+                        "St Paul's Cathedral"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How was Socrates executed?",
+                    "options": [
+                        "Crucifixion ",
+                        "Poison",
+                        "Firing squad",
+                        "Decapitation"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "This Greek goddess's name was chosen for the dwarf planet responsible for discord on Pluto's classification amongst astronomers.",
+                    "options": [
+                        "Ceres",
+                        "Dysnomia",
+                        "Eris",
+                        "Charon"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the first human being in Norse mythology?",
+                    "options": [
+                        "Ake",
+                        "Asmund",
+                        "Asger",
+                        "Ask"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following is not true about the life of Tiresias?",
+                    "options": [
+                        "Revealed to Oedipus that Oedipus had married his own mother",
+                        "Sailed with the Argonauts to find the golden fleece",
+                        "Athena turned him into a woman, and then years later back into a man",
+                        "Hera blinded him after he agreed with Zeus in an argument"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "What is the name of the first \"Star Wars\" film by release order?",
+                    "options": [
+                        "The Phantom Menace",
+                        "Revenge of the Sith",
+                        "A New Hope",
+                        "The Force Awakens"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of these Movies was NOT released in 1996?",
+                    "options": [
+                        "Gladiator",
+                        "Mission: Impossible",
+                        "Independence Day",
+                        "The Rock"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In the movie \"Cast Away\" the main protagonist's best friend while on the island is named",
+                    "options": [
+                        "Jackson",
+                        "Wilson",
+                        "Carson",
+                        "Willy"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

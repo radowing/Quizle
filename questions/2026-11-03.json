@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-03",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "What caused Jake Lloyd who played Anakin Skywalker in The Phantom Menace to quit acting?",
+                    "options": [
+                        "Racism",
+                        "Criminal Record",
+                        "Bullying",
+                        "Nomination for Worst Actor"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "By what name is Carlos Estevez better known? ",
+                    "options": [
+                        "Charlie Sheen",
+                        "Bruno Mars",
+                        "Joaquin Phoenix",
+                        "Ricky Martin"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In which of these TV shows did the chef Gordon Ramsay not appear?",
+                    "options": [
+                        "Hotel Hell",
+                        "Auction Hunters",
+                        "Ramsay's Kitchen Nightmares",
+                        "Hell's Kitchen"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which of the following actors has only been in a Quentin Tarantino directed film once?",
+                    "options": [
+                        "John Travolta",
+                        "Harvey Keitel",
+                        "Samuel L. Jackson",
+                        "Christoph Waltz"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which year was the first official Youtube Rewind released?",
+                    "options": [
+                        "2010",
+                        "2011",
+                        "2012",
+                        "2013"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Peter Jackson's film series \"The Lord of the Rings\" was shot entirely in which country?",
+                    "options": [
+                        "Iceland",
+                        "Scotland",
+                        "Canada",
+                        "New Zealand"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Which greek god/goddess tossed a golden apple with the words \"for the fairest\" into the middle of the feast of the gods?",
+                    "options": [
+                        "Ares",
+                        "Hades",
+                        "Artemis",
+                        "Eris"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Hel was the daughter of which Norse Mythological figure?",
+                    "options": [
+                        "Balder",
+                        "Odin",
+                        "Loki",
+                        "Thor"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of the following is not one of the Greek Fates?",
+                    "options": [
+                        "Atropos",
+                        "Lachesis",
+                        "Narcissus",
+                        "Clotho"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

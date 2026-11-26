@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-01",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which sport uses terms like 'birdie', 'eagle', and 'bogey'?",
+                    "options": [
+                        "Tennis",
+                        "Golf",
+                        "Badminton",
+                        "Bowling"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In which Olympic event would you find competitors performing a 'triple axel'?",
+                    "options": [
+                        "Gymnastics",
+                        "Diving",
+                        "Figure Skating",
+                        "Ski Jumping"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which country has won the most FIFA World Cups?",
+                    "options": [
+                        "Germany",
+                        "Italy",
+                        "Argentina",
+                        "Brazil"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Nature & Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the primary food source for giant pandas?",
+                    "options": [
+                        "Fish",
+                        "Bamboo",
+                        "Berries",
+                        "Small Mammals"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of these is a type of cloud known for producing thunderstorms?",
+                    "options": [
+                        "Cirrus",
+                        "Stratus",
+                        "Cumulonimbus",
+                        "Altocumulus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The process by which plants convert light energy into chemical energy is called what?",
+                    "options": [
+                        "Respiration",
+                        "Transpiration",
+                        "Photosynthesis",
+                        "Germination"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the chemical symbol for gold?",
+                    "options": [
+                        "Ag",
+                        "Au",
+                        "Fe",
+                        "Pb"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which planet is known as the 'Red Planet'?",
+                    "options": [
+                        "Venus",
+                        "Mars",
+                        "Jupiter",
+                        "Saturn"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the smallest unit of matter that retains an element's chemical identity?",
+                    "options": [
+                        "Molecule",
+                        "Proton",
+                        "Atom",
+                        "Electron"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

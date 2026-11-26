@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-31",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "In \"Star Trek\", what is the Klingon death ritual?",
+                    "options": [
+                        "Split the deceased's earnings between bloodkin.",
+                        "Kiss the jagged forehead before burial.",
+                        "Shoot into space in a torpedo casing.",
+                        "Look into sky and yell loudly in mourning."
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In Supernatural, what's is Sam's brothers name?",
+                    "options": [
+                        "Steve",
+                        "Dave",
+                        "Dean",
+                        "Mike"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the show \"Dragonball Z\", what is the name of Cell's most powerful attack?",
+                    "options": [
+                        "Solar Kamehameha",
+                        "Android Kamehameha",
+                        "Super Kamehameha",
+                        "Cell Kamehameha"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which of these Japanese islands is the largest by area?",
+                    "options": [
+                        "Okinawa",
+                        "Shikoku",
+                        "Odaiba",
+                        "Iki"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of the following geographic features is a ring-shaped coral reef, island, or series of islets?",
+                    "options": [
+                        "Delta",
+                        "Peninsula",
+                        "Atoll",
+                        "Isthmus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the largest country in the world?",
+                    "options": [
+                        "Canada",
+                        "Russia",
+                        "China",
+                        "United States"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Which breed of dog is traditionally associated with firefighters?",
+                    "options": [
+                        "Great Dane",
+                        "Mastiff",
+                        "Dalmatians",
+                        "German Shepard"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the scientific name for the \"Polar Bear\"?",
+                    "options": [
+                        "Polar Bear",
+                        "Ursus Maritimus",
+                        "Ursus Spelaeus",
+                        "Ursus Arctos"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the fastest  land animal?",
+                    "options": [
+                        "Cheetah",
+                        "Thomson’s Gazelle",
+                        "Pronghorn Antelope",
+                        "Lion"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

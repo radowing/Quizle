@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-04",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "In Greek mythology, who is the king of the gods?",
+                    "options": [
+                        "Ares",
+                        "Poseidon",
+                        "Hades",
+                        "Zeus"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What was the name of the ship sailed by Jason in Greek mythology?",
+                    "options": [
+                        "Odyssey",
+                        "Argo",
+                        "Trireme",
+                        "Pegasus"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In Egyptian mythology, who is the god of the dead?",
+                    "options": [
+                        "Ra",
+                        "Horus",
+                        "Osiris",
+                        "Seth"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "In 'The Office' (US version), who plays Michael Scott?",
+                    "options": [
+                        "John Krasinski",
+                        "Steve Carell",
+                        "Rainn Wilson",
+                        "Ed Helms"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which show features dragons and the Iron Throne?",
+                    "options": [
+                        "The Witcher",
+                        "Rings of Power",
+                        "House of the Dragon",
+                        "Game of Thrones"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of the diner in 'Seinfeld'?",
+                    "options": [
+                        "Monk's Cafe",
+                        "Central Perk",
+                        "Paddy's Pub",
+                        "MacLaren's"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What does a barometer measure?",
+                    "options": [
+                        "Temperature",
+                        "Humidity",
+                        "Atmospheric Pressure",
+                        "Wind Speed"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the smallest prime number?",
+                    "options": [
+                        "0",
+                        "1",
+                        "2",
+                        "3"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In which hand does the Statue of Liberty hold her torch?",
+                    "options": [
+                        "Left",
+                        "Right",
+                        "Both hands",
+                        "Neither"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

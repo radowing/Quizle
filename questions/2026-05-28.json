@@ -1,0 +1,113 @@
+{
+    "date": "2026-05-28",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "If he was still alive, in what year would Elvis Presley celebrate his 100th birthday?",
+                    "options": [
+                        "2035",
+                        "2030",
+                        "2045",
+                        "2040"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What was the cause of Marilyn Monroes suicide?",
+                    "options": [
+                        "Gunshot",
+                        "Knife Attack",
+                        "Drug Overdose",
+                        "House Fire"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What does film maker Dan Bell typically focus his films on?",
+                    "options": [
+                        "Action Films",
+                        "Abandoned Buildings and Dead Malls",
+                        "Documentaries ",
+                        "Historic Landmarks"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "In \"Last Supper\" by Leonardo Da Vinci, what two colors were the robes worn by Jesus?",
+                    "options": [
+                        "Red and White",
+                        "Red and Blue",
+                        "Red and Black",
+                        "Red and Yellow"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Albrecht Dürer's birthplace and place of death were in...",
+                    "options": [
+                        "Augsburg",
+                        "Berlin",
+                        "Nürnberg",
+                        "Bamberg"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which painting was not made by Vincent Van Gogh?",
+                    "options": [
+                        "The Ninth Wave",
+                        "Bedroom In Arles",
+                        "Café Terrace at Night",
+                        "Starry Night"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Talos, the mythical giant bronze man, was the protector of which island?",
+                    "options": [
+                        "Sardinia",
+                        "Sicily",
+                        "Cyprus",
+                        "Crete"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who is the god of war in Polynesian mythology?",
+                    "options": [
+                        "'Oro",
+                        "Kohara",
+                        "Hina",
+                        "Māui"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Nidhogg is a mythical creature from what mythology?",
+                    "options": [
+                        "Hindu",
+                        "Norse",
+                        "Egyptian",
+                        "Greek"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

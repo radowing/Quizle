@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-26",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "What country hosted the 2014 Winter Olympics?",
+                    "options": [
+                        "Canada",
+                        "Germany",
+                        "Russia",
+                        "United States"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who was the British professional wrestler Shirley Crabtree better known as?",
+                    "options": [
+                        "Kendo Nagasaki",
+                        "Giant Haystacks",
+                        "Masambula",
+                        "Big Daddy"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which team won the 2015-16 English Premier League?",
+                    "options": [
+                        "Manchester United",
+                        "Leicester City",
+                        "Cheslea",
+                        "Liverpool"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "In the movie \"Blade Runner\", what is the term used for human-like androids ?",
+                    "options": [
+                        "Synthetics",
+                        "Cylons",
+                        "Skinjobs",
+                        "Replicants"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "This movie contains the quote, \"Nobody puts Baby in a corner.\"",
+                    "options": [
+                        "Pretty in Pink",
+                        "Ferris Bueller's Day Off",
+                        "Dirty Dancing",
+                        "Three Men and a Baby"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What was Bruce Campbell's iconic one-liner after getting a chainsaw hand in Evil Dead 2?",
+                    "options": [
+                        "Perfect.",
+                        "Gnarly.",
+                        "Nice.",
+                        "Groovy."
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Which celebrity announced his presidency in 2015?",
+                    "options": [
+                        "Kanye West",
+                        "Donald Trump",
+                        "Leonardo DiCaprio",
+                        "Miley Cyrus"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Neil Hamburger is played by which comedian?",
+                    "options": [
+                        "Nathan Fielder",
+                        "Gregg Turkington",
+                        "Tim Heidecker",
+                        "Todd Glass"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which actress married Michael Douglas in 2000?",
+                    "options": [
+                        "Catherine Zeta-Jones",
+                        "Sara Sugarman",
+                        "Ruth Jones",
+                        "Pam Ferris"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

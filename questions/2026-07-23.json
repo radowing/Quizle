@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-23",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "The likeness of which president is featured on the rare $2 bill of USA currency?",
+                    "options": [
+                        "John Quincy Adams",
+                        "Thomas Jefferson",
+                        "Martin Van Buren",
+                        "Ulysses Grant"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is a dead mall?",
+                    "options": [
+                        "A mall with no stores",
+                        "A mall after business hours",
+                        "A mall with high vacancy rates or low consumer foot traffic",
+                        "A mall that has been condemed"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How would one say goodbye in Spanish?",
+                    "options": [
+                        "Salir",
+                        "Au Revoir",
+                        "Adiós",
+                        " Hola"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Which game did \"Sonic The Hedgehog\" make his first appearance in?",
+                    "options": [
+                        "Super Mario 64",
+                        "Sonic The Hedgehog",
+                        "Rad Mobile",
+                        "Mega Man"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "League of Legends, DOTA 2, Smite and Heroes of the Storm are all part of which game genre?",
+                    "options": [
+                        "Role Playing Game (RPG)",
+                        "First Person Shooter (FPS)",
+                        "Multiplayer Online Battle Arena (MOBA)",
+                        "Real Time Strategy (RTS)"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who's the Captain of the S.T.A.R.S. Bravo Team in Resident Evil 1?",
+                    "options": [
+                        "Albert Wesker",
+                        "Rebecca Chambers",
+                        "Enrico Marini",
+                        "Richard Aiken"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which of these artists has NOT been a member of dancehall group Major Lazer?",
+                    "options": [
+                        "Skrillex",
+                        "Jillionaire",
+                        "Walshy Fire",
+                        "Diplo"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which member of the British pop group \"The Spice Girls\" was known as Ginger Spice?",
+                    "options": [
+                        "Geri Halliwell",
+                        "Victoria Beckham",
+                        "Emma Bunton",
+                        "Melanie Brown"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "\"Make You Feel My Love\" was originally written and performed by which singer-songwriter?",
+                    "options": [
+                        "Adele",
+                        "Bob Dylan",
+                        "Billy Joel",
+                        "Elvis"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-04-28",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "In what year did the United States declare its independence?",
+                    "options": [
+                        "1776",
+                        "1789",
+                        "1812",
+                        "1754"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which ancient Roman city was famously buried by the eruption of Mount Vesuvius in 79 AD?",
+                    "options": [
+                        "Ostia",
+                        "Pompeii",
+                        "Herculaneum",
+                        "Rome"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which Portuguese explorer led the first expedition to circumnavigate the Earth, though he died during the journey?",
+                    "options": [
+                        "Vasco da Gama",
+                        "Christopher Columbus",
+                        "Ferdinand Magellan",
+                        "Marco Polo"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which instrument is commonly associated with the genre of blues music and often has a distinct, twangy sound?",
+                    "options": [
+                        "Flute",
+                        "Trumpet",
+                        "Harmonica",
+                        "Violin"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which classical composer is famously known for composing the 'Moonlight Sonata'?",
+                    "options": [
+                        "Wolfgang Amadeus Mozart",
+                        "Ludwig van Beethoven",
+                        "Johann Sebastian Bach",
+                        "Frédéric Chopin"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which musical term describes a sudden, strong accent placed on a beat that is usually unaccented, creating a rhythmic surprise?",
+                    "options": [
+                        "Crescendo",
+                        "Staccato",
+                        "Syncopation",
+                        "Legato"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the capital city of Australia?",
+                    "options": [
+                        "Sydney",
+                        "Melbourne",
+                        "Canberra",
+                        "Perth"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which European country is famously shaped like a boot, extending into the Mediterranean Sea?",
+                    "options": [
+                        "Greece",
+                        "Spain",
+                        "Italy",
+                        "Portugal"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The vast Gobi Desert spans across parts of which two major Asian countries?",
+                    "options": [
+                        "China and Russia",
+                        "China and Mongolia",
+                        "Kazakhstan and Uzbekistan",
+                        "India and Pakistan"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

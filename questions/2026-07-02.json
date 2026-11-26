@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-02",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "What was the name of the the first episode of Doctor Who to air in 1963?",
+                    "options": [
+                        "An Unearthly Child",
+                        "The Daleks",
+                        "The Aztecs",
+                        "The Edge of Destruction"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Guy's Grocery Games is hosted by which presenter?",
+                    "options": [
+                        "Guy Ritchie",
+                        "Ainsley Harriott",
+                        "Guy Fieri",
+                        "Guy Martin"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the cartoon 'SpongeBob SquarePants', what did the acronym E.V.I.L stand for?",
+                    "options": [
+                        "Every Villain Is Limes",
+                        "Every Villain Is Lemonade",
+                        "Every Villain Is Lemons",
+                        "Each Villain Is Lemonade"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In the Yakuza series who is the Dragon of Dojima?",
+                    "options": [
+                        "Ryuji Goda",
+                        "Kazuma Kiryu",
+                        "Sohei Dojima",
+                        "Haruka Sawamura"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In the beginning of the game \"Sonic Adventure\", what color Chaos Emerald does Tails own?",
+                    "options": [
+                        "Blue",
+                        "Purple",
+                        "Red",
+                        "Green"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In which game did the Konami Code make its first appearance?",
+                    "options": [
+                        "Castlevania",
+                        "Gradius",
+                        "Dance Dance Revolution",
+                        "Contra"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "When did Norway get its constitution?",
+                    "options": [
+                        "1905",
+                        "1932",
+                        "1854",
+                        "1814"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who succeded Josef Stalin as the leader of the Soviet Union?",
+                    "options": [
+                        "Nikita Krushchev",
+                        "Vyacheslav Molotov",
+                        "Lavrentiy Beria",
+                        "Georgy Malenkov"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "How did the Vikings call their short-lived colony in today's Canada?",
+                    "options": [
+                        "Skåne",
+                        "Vínland",
+                        "Hålogaland",
+                        "Føroyar"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

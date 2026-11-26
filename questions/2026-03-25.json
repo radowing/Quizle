@@ -1,0 +1,113 @@
+{
+    "date": "2026-03-25",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who painted the Mona Lisa?",
+                    "options": [
+                        "Michelangelo",
+                        "Raphael",
+                        "Leonardo da Vinci",
+                        "Caravaggio"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The Louvre museum is located in which city?",
+                    "options": [
+                        "Rome",
+                        "London",
+                        "Berlin",
+                        "Paris"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which ancient wonder was located in Alexandria?",
+                    "options": [
+                        "Colossus of Rhodes",
+                        "Lighthouse of Alexandria",
+                        "Hanging Gardens",
+                        "Statue of Zeus"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "How many seasons does 'Game of Thrones' have?",
+                    "options": [
+                        "6",
+                        "7",
+                        "8",
+                        "9"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In 'Breaking Bad', what is Walter White's alter ego's name?",
+                    "options": [
+                        "Saul Goodman",
+                        "Heisenberg",
+                        "The Cook",
+                        "Mr. White"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which streaming platform produced 'Stranger Things'?",
+                    "options": [
+                        "HBO",
+                        "Amazon Prime",
+                        "Netflix",
+                        "Disney+"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Who is the Greek god of the sea?",
+                    "options": [
+                        "Zeus",
+                        "Hades",
+                        "Ares",
+                        "Poseidon"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In Roman mythology, who is the goddess of love?",
+                    "options": [
+                        "Juno",
+                        "Venus",
+                        "Diana",
+                        "Minerva"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What creature in Greek myth had snakes for hair and could turn people to stone?",
+                    "options": [
+                        "Sphinx",
+                        "Hydra",
+                        "Medusa",
+                        "Chimera"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

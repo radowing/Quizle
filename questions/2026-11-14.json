@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-14",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does the term USB stand for?",
+                    "options": [
+                        "Universal Simtex Blot",
+                        "Unityped Semtex Backer",
+                        "Universal Serial Bus",
+                        "Unified Signal Bus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of these people was NOT a founder of Apple Inc?",
+                    "options": [
+                        "Ronald Wayne",
+                        "Steve Jobs",
+                        "Jonathan Ive",
+                        "Steve Wozniak"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which internet company began life as an online bookstore called 'Cadabra'?",
+                    "options": [
+                        "Shopify",
+                        "eBay",
+                        "Amazon",
+                        "Overstock"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Which American celebrity died in 1977 playing golf in La Moraleja, Madrid?",
+                    "options": [
+                        "Groucho Marx",
+                        "Bing Crosby",
+                        "Charlie Chaplin",
+                        "Elvis Presley"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who out of these actresses is the youngest?",
+                    "options": [
+                        "Ariel Winter",
+                        "Bonnie Wright",
+                        "Emma Watson",
+                        "Kiernan Shipka"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which celebrity announced his presidency in 2015?",
+                    "options": [
+                        "Kanye West",
+                        "Donald Trump",
+                        "Miley Cyrus",
+                        "Leonardo DiCaprio"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "A classic 1976 song by Blue Oyster Cult features the advice “Don’t Fear The” what?",
+                    "options": [
+                        "Reaper",
+                        "Dark",
+                        "Silence",
+                        "Clowns"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What year was Red Hot Chill Pepper's album \"Californication\" released?",
+                    "options": [
+                        "2000",
+                        "1992",
+                        "1997",
+                        "1999"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What country did Shirley Bassey originate from?",
+                    "options": [
+                        "Wales",
+                        "America",
+                        "England",
+                        "Canada"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

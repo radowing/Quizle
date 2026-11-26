@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-28",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which US state is furthest north east?",
+                    "options": [
+                        "New York",
+                        "Florida",
+                        "Georgia",
+                        "Maine"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which country has the abbreviation \"CH\"?",
+                    "options": [
+                        "Canada",
+                        "China",
+                        "Switzerland",
+                        "No Country"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "How many federal states does Germany have?",
+                    "options": [
+                        "25",
+                        "32",
+                        "16",
+                        "13"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "What were Marcel Duchamp's readymades?",
+                    "options": [
+                        "utilitarian objects elevated to the status of art",
+                        "paintings with a barely visible outlined square",
+                        "a group of identical steel boxes jutting from the wall ",
+                        "a series focused on color and light as opposed to line and shape"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these paintings did Johannes Vermeer not paint?",
+                    "options": [
+                        "Bacchus",
+                        "The Milkmaid",
+                        "Girl with a Pearl Earring",
+                        "The Lacemaker"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which Greek sculptor designed the Athena Parthenos statue inside the Parthenon?",
+                    "options": [
+                        "Praxiteles",
+                        "Phidias",
+                        "Hesiod",
+                        "Scopas"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What does the letter 'S' stand for in 'NASA'?",
+                    "options": [
+                        "Space",
+                        "Society",
+                        "Star",
+                        "Science"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "On which mission did the Space Shuttle Columbia break up upon re-entry?",
+                    "options": [
+                        "STS-51-L",
+                        "STS-107",
+                        "STS-61-C",
+                        "STS-109"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the chemical makeup of water?",
+                    "options": [
+                        "CO2",
+                        "H20",
+                        "H",
+                        "C12H6O2"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-27",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the official language of Bhutan?",
+                    "options": [
+                        "Ladakhi",
+                        "Dzongkha",
+                        "Karen",
+                        "Groma"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of the following countries has a flag featuring a yellow lion wielding a sword on a dark red background?",
+                    "options": [
+                        "Scotland",
+                        "Bhutan",
+                        "Kiribati",
+                        "Sri Lanka"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "All of the following countries have official claims to territory in Antartica EXCEPT:",
+                    "options": [
+                        "Chile",
+                        "Australia",
+                        "United States",
+                        "Norway"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Aubrey Graham is better known as",
+                    "options": [
+                        "Lil Wayne",
+                        "2 Chainz",
+                        "Travis Scott",
+                        "Drake"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is generally considered to be William Shakespeare's birth date?",
+                    "options": [
+                        "April 23rd, 1564",
+                        "July 4th, 1409",
+                        "December 1st, 1750",
+                        "September 29th, 1699"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Where was Kanye West born?",
+                    "options": [
+                        "Detroit, Michigan",
+                        "Atlanta, Georgia",
+                        "Chicago, Illinois",
+                        "Los Angeles, California"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In the videogame Bully, what is the protagonist's last name?",
+                    "options": [
+                        "Hopkins",
+                        "Smith",
+                        "Kowalski",
+                        "Crabblesnitch"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In \"Civilization 5\", which civilization can only settle one city?",
+                    "options": [
+                        "India",
+                        "Portugal",
+                        "Venice",
+                        "Liechtenstein"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Portal 2, how did CEO of Aperture Science, Cave Johnson, presumably die?",
+                    "options": [
+                        "Accidentally sending a portal to the Moon",
+                        "Moon Rock Poisoning",
+                        "Slipped in the shower",
+                        "Asbestos Poisoning"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

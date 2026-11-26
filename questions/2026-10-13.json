@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-13",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Which movie served as the KTMA pilot episode for the show \"Mystery Science Theater 3000\"?",
+                    "options": [
+                        "The Green Slime",
+                        "Plan 9 From Outer Space",
+                        "The Robot Vs. The Aztec Mummy",
+                        "The Crawling Eye"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which track by \"Massive Attack\" is used for the theme of \"House\"? ",
+                    "options": [
+                        "Teardrop",
+                        "Protection",
+                        "Angel",
+                        "Black Milk"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who was Firestorm's rival during the original run of UK Robot Wars?",
+                    "options": [
+                        "Panic Attack",
+                        "Razer",
+                        "Hypno Disc",
+                        "Chaos 2"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who designed the Chupa Chups logo?",
+                    "options": [
+                        "Salvador Dali",
+                        "Vincent van Gogh",
+                        "Pablo Picasso",
+                        "Andy Warhol"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who painted the Mona Lisa?",
+                    "options": [
+                        "Claude Monet",
+                        "Vincent van Gogh",
+                        "Pablo Picasso",
+                        "Leonardo da Vinci"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": " What color is produced by mixing black and white?",
+                    "options": [
+                        "Brown",
+                        "Grey",
+                        "Black",
+                        "White"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Who was the King of Gods in Ancient Greek mythology?",
+                    "options": [
+                        "Zeus",
+                        "Poseidon",
+                        "Apollo",
+                        "Hermes"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What mytological creatures have women's faces and vultures' bodies?",
+                    "options": [
+                        "Lilith",
+                        "Nymph",
+                        "Mermaids",
+                        "Harpies"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In Greek Mythology, who killed Achilles?",
+                    "options": [
+                        "Helen",
+                        "Hector",
+                        "Paris",
+                        "Pericles"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

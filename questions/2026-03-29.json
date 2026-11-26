@@ -1,0 +1,113 @@
+{
+    "date": "2026-03-29",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which instrument has 88 keys?",
+                    "options": [
+                        "Organ",
+                        "Harpsichord",
+                        "Piano",
+                        "Synthesizer"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who is known as the 'King of Pop'?",
+                    "options": [
+                        "Elvis Presley",
+                        "Michael Jackson",
+                        "Prince",
+                        "David Bowie"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the best-selling music album of all time?",
+                    "options": [
+                        "Back in Black",
+                        "Rumours",
+                        "Thriller",
+                        "Dark Side of the Moon"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which artist cut off his own ear?",
+                    "options": [
+                        "Pablo Picasso",
+                        "Salvador Dalí",
+                        "Paul Gauguin",
+                        "Vincent van Gogh"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What art movement is characterized by dreamlike scenes and irrational imagery?",
+                    "options": [
+                        "Cubism",
+                        "Surrealism",
+                        "Impressionism",
+                        "Dadaism"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The 'Guernica' painting was made by which artist?",
+                    "options": [
+                        "Henri Matisse",
+                        "Paul Cézanne",
+                        "Pablo Picasso",
+                        "Claude Monet"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Nature & Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the largest mammal on Earth?",
+                    "options": [
+                        "African Elephant",
+                        "Blue Whale",
+                        "Orca",
+                        "Sperm Whale"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How many legs does a spider have?",
+                    "options": [
+                        "6",
+                        "8",
+                        "10",
+                        "12"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which animal sleeps standing up?",
+                    "options": [
+                        "Cow",
+                        "Dog",
+                        "Elephant",
+                        "Horse"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

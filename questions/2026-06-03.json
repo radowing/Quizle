@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-03",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "What was Nickelodeon's original name?",
+                    "options": [
+                        "KidsTV",
+                        "Pinwheel",
+                        "Splat!",
+                        "MTVKids"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In \"It's Always Sunny in Philadelphia\" what was the name of Frank's wrestling persona?",
+                    "options": [
+                        "Day Man",
+                        "The Trash Man",
+                        "Bird of War",
+                        "The Maniac"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "On the NBC show Community what was Star Burns' real name?",
+                    "options": [
+                        "Alex",
+                        "Grimus",
+                        "Neal",
+                        "Todd"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Darth Vader's famous reveal to Luke is iconic. But which of these is the right one?",
+                    "options": [
+                        "\"The truth is that I am your father.\"",
+                        "\"No. I am your father.\"",
+                        "\"Luke, I am your father.\"",
+                        "\"You're wrong. I am your father.\""
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who played Sgt. Gordon Elias in 'Platoon' (1986)?",
+                    "options": [
+                        "Charlie Sheen",
+                        "Johnny Depp",
+                        "Matt Damon",
+                        "Willem Dafoe"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which musical artist had a prominent role in the 2017 film \"Kingsman: The Golden Circle\"?",
+                    "options": [
+                        "Rihanna",
+                        "Justin Bieber",
+                        "Lady Gaga",
+                        "Elton John"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "When did Vesuvius destroy the city of Pompeii? ",
+                    "options": [
+                        "31 BC",
+                        "79 AD",
+                        "54 BC",
+                        "62 AD"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What was the real name of the Albanian national leader Skanderbeg?",
+                    "options": [
+                        "Gjergj Kastrioti",
+                        "Diturak Zhulati",
+                        "Iskander Bejko",
+                        "Mirash Krasniki"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What year did the Vietnam War end?",
+                    "options": [
+                        "1969",
+                        "1975",
+                        "1967",
+                        "1978"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

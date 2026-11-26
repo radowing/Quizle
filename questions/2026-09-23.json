@@ -1,0 +1,113 @@
+{
+    "date": "2026-09-23",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Neptune's greek name was...",
+                    "options": [
+                        "Ares",
+                        "Apollo",
+                        "Poseidon",
+                        "Zeus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What weakpoint of Achilles was expoited by the Trojan prince, Paris?",
+                    "options": [
+                        "Heel",
+                        "Calf",
+                        "Neck",
+                        "Back"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of the following Mesopotamian mythological figures was NOT a deity?",
+                    "options": [
+                        "Enkimdu",
+                        "Enlil",
+                        "Enkidu",
+                        "Enki"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What character was once considered to be the 27th letter of the alphabet?",
+                    "options": [
+                        "Tilde",
+                        "Pilcrow",
+                        "Interrobang",
+                        "Ampersand"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In a 1994 CBS interview, Microsoft co-founder Bill Gates performed what unusual trick on camera?",
+                    "options": [
+                        "Standing on his head",
+                        "Jumping over an office chair",
+                        "Jumping backwards over a desk",
+                        "Typing on a keyboard during a handstand"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What does a milliner make and sell?",
+                    "options": [
+                        "Belts",
+                        "Shirts",
+                        "Hats",
+                        "Shoes"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Who is the chemical element Curium named after?",
+                    "options": [
+                        "The Curiosity Rover",
+                        "Curious George",
+                        "Marie & Pierre Curie",
+                        "Stephen Curry"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Dry ice is the solid form of what substance?",
+                    "options": [
+                        "Nitrogen",
+                        "Carbon dioxide",
+                        "Oxygen",
+                        "Ammonia"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Au on the Periodic Table refers to which element?",
+                    "options": [
+                        "Gold",
+                        "Nickel",
+                        "Silver",
+                        "Oxygen"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

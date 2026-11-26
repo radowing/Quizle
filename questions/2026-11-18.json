@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-18",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In \"The Legend of Zelda: Ocarina of Time,\" what is the maximum amount of rupees that Link can carry?",
+                    "options": [
+                        "999",
+                        "5000",
+                        "500",
+                        "1000"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The “fairy” type made it’s debut in which generation of the Pokemon core series games?",
+                    "options": [
+                        "2nd",
+                        "7th",
+                        "4th",
+                        "6th"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Blinky, Pinky, Inky and Clyde are characters from which classic video game?",
+                    "options": [
+                        "Gauntlet",
+                        "Pac-Man",
+                        "Space Invaders",
+                        "Street Fighter"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which artist painted “The Treachery of Images,” a painting of a pipe with the description \"this is not a pipe\"?",
+                    "options": [
+                        "Munch ",
+                        "Modigliani",
+                        "Matisse",
+                        "Magritte"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which Greek sculptor designed the Athena Parthenos statue inside the Parthenon?",
+                    "options": [
+                        "Hesiod",
+                        "Praxiteles",
+                        "Scopas",
+                        "Phidias"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": " What color is produced by mixing black and white?",
+                    "options": [
+                        "White",
+                        "Brown",
+                        "Black",
+                        "Grey"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "On the NBC show Community, whose catch-phrase was \"Pop! Pop!\"?",
+                    "options": [
+                        "Magnitude",
+                        "Leonard",
+                        "Senoir Chang",
+                        "Star Burns"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "\"The A Team\" first aired in the USA and in the UK in what year?",
+                    "options": [
+                        "1983",
+                        "1985",
+                        "1981",
+                        "1987"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In the TV series \"Person of Interest\", who plays the character \"Harold Finch\"?",
+                    "options": [
+                        "Michael Emerson",
+                        "Jim Caviezel",
+                        "Kevin Chapman",
+                        "Taraji P. Henson"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

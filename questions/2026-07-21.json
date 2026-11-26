@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-21",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the smallest country in the world?",
+                    "options": [
+                        "Malta",
+                        "Monaco",
+                        "Vatican City",
+                        "Maldives"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Guyana is in which continent?",
+                    "options": [
+                        "Asia",
+                        "North America",
+                        "Africa",
+                        "South America"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In which ocean is the Réunion island?",
+                    "options": [
+                        "North Pacific Ocean",
+                        "South Pacific Ocean",
+                        "Indian Ocean",
+                        "Atlantic Ocean"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Which of these television shows makes everyone look under their chair?",
+                    "options": [
+                        "Larry Rubert",
+                        "Saturday Night Live",
+                        "Jimmy Fallon",
+                        "Oprah"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "From what show is the character \"James Doakes\"? ",
+                    "options": [
+                        "Boardwalk Empire",
+                        "The Walking Dead",
+                        "Dexter",
+                        "Marvel's Daredevil"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In Game of Thrones, what is Littlefinger's real name?",
+                    "options": [
+                        "Lancel Lannister",
+                        "Petyr Baelish",
+                        "Torrhen Karstark",
+                        "Podrick Payne"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "The dish Fugu, is made from what family of fish?",
+                    "options": [
+                        "Salmon",
+                        "Mackerel",
+                        "Pufferfish",
+                        "Bass"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of a rabbit's abode?",
+                    "options": [
+                        "Dray",
+                        "Nest",
+                        "Den",
+                        "Burrow"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What color is a Steller's Jay?",
+                    "options": [
+                        "blue and grey",
+                        "grey and black",
+                        "blue and white",
+                        "blue and black"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

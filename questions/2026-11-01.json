@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-01",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Whose greyscale face is on the kappa emoticon on Twitch?",
+                    "options": [
+                        "Josh DeSeno",
+                        "John DeSeno",
+                        "Justin DeSeno",
+                        "Jimmy DeSeno"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Only 9% of US Households owned a television in ",
+                    "options": [
+                        "1965",
+                        "1913",
+                        "1950",
+                        "1969"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of Poland in Polish?",
+                    "options": [
+                        "Pupcia",
+                        "Póland",
+                        "Polska",
+                        "Polszka"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does AD stand for in relation to Windows Operating Systems? ",
+                    "options": [
+                        "Automated Database",
+                        "Alternative Drive",
+                        "Active Department",
+                        "Active Directory"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Approximately how many Apple I personal computers were created?",
+                    "options": [
+                        "500",
+                        "100",
+                        "1000",
+                        "200"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What does the acronym CDN stand for in terms of networking?",
+                    "options": [
+                        "Content Distribution Network",
+                        "Computational Data Network",
+                        "Content Delivery Network",
+                        "Compressed Data Network"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which painting was not made by Vincent Van Gogh?",
+                    "options": [
+                        "Bedroom In Arles",
+                        "Café Terrace at Night",
+                        "Starry Night",
+                        "The Ninth Wave"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What nationality was the surrealist painter Salvador Dali?",
+                    "options": [
+                        "Italian",
+                        "Portuguese",
+                        "French",
+                        "Spanish"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which one of these colors are not featured in Mondrian's Broadway Boogie-Woogie?",
+                    "options": [
+                        "Red",
+                        "Yellow",
+                        "Blue",
+                        "Green"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

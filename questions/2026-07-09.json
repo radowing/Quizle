@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-09",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "The buried remains of which English explorer of Australia were found in London  in January 2019? ",
+                    "options": [
+                        "Abel Tasman",
+                        "William Bourke",
+                        "Dirk Hartog",
+                        "Matthew Flinders"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In \"Shrek\", what comedic actor voices Donkey?",
+                    "options": [
+                        "Richard Pryor",
+                        "Chris Rock",
+                        "Bernie Mac",
+                        "Eddie Murphy"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the largest organ of the human body?",
+                    "options": [
+                        "Liver",
+                        "Heart",
+                        "Skin",
+                        "large Intestine"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "A stimpmeter measures the speed of a ball over what surface?",
+                    "options": [
+                        "Golf Putting Green",
+                        "Cricket Outfield",
+                        "Pinball Table",
+                        " Football Pitch"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which country is hosting the 2022 FIFA World Cup?",
+                    "options": [
+                        "Vietnam",
+                        "Qatar",
+                        "Bolivia",
+                        "Uganda"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In bowling, what is the term used for getting three consecutive strikes?",
+                    "options": [
+                        "Birdie",
+                        "Eagle",
+                        "Flamingo",
+                        "Turkey"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Which of the following Autobot names in Michael Bay's movies was NOT a name for a Transformer in the original 1980's cartoon?",
+                    "options": [
+                        "Mudflap",
+                        "Sideswipe",
+                        "Ratchet",
+                        "Skids"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In Battlestar Galactica (2004), what is the name of the President of the Twelve Colonies?",
+                    "options": [
+                        "William Adama",
+                        "Harry Stills",
+                        "Laura Roslin",
+                        "Tricia Helfer"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the original Star Trek TV series, what was Captain James T. Kirk's middle name?",
+                    "options": [
+                        "Trevor",
+                        "Tiberius",
+                        "Tyrone",
+                        "Travis"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

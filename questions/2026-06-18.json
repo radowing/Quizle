@@ -1,0 +1,113 @@
+{
+    "date": "2026-06-18",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which of these are the name of a famous marker brand?",
+                    "options": [
+                        "Cofix",
+                        "Dopix",
+                        "Marx",
+                        "Copic"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What nationality was the surrealist painter Salvador Dali?",
+                    "options": [
+                        "Spanish",
+                        "Portuguese",
+                        "French",
+                        "Italian"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which Greek sculptor designed the Athena Parthenos statue inside the Parthenon?",
+                    "options": [
+                        "Scopas",
+                        "Praxiteles",
+                        "Hesiod",
+                        "Phidias"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Kuala Lumpur is the capital of which country?",
+                    "options": [
+                        "Indonesia",
+                        "Thailand",
+                        "Singapore",
+                        "Malaysia"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the nickname for the US state Delaware?",
+                    "options": [
+                        "The Second State",
+                        "The Fiftieth State",
+                        "The Sixteenth State",
+                        "The First State"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these Mediterranian islands is under the sovereign rule of France?",
+                    "options": [
+                        "Sardinia",
+                        "Corsica",
+                        "Malta",
+                        "Majorca"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "How many laws of thermodynamics are there?",
+                    "options": [
+                        "Three",
+                        "Four",
+                        "Two",
+                        "Five"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "After which Danish city is the 72th element on the periodic table named?",
+                    "options": [
+                        "Odense",
+                        "Copenhagen",
+                        "Skagen",
+                        "Herning"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which Apollo mission was the first one to land on the Moon?",
+                    "options": [
+                        "Apollo 10",
+                        "Apollo 13",
+                        "Apollo 9",
+                        "Apollo 11"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-08-30",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "What is the historical name of Sri Lanka?",
+                    "options": [
+                        "Badulla",
+                        "Myanmar",
+                        "Ceylon",
+                        "Colombo"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who was among those killed in the 2010 Smolensk, Russia plane crash tragedy?",
+                    "options": [
+                        "Pope John Paul II",
+                        "Albert Putin",
+                        "Bang-Ding Ow",
+                        "The Polish President"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "When did O, Canada officially become the national anthem?",
+                    "options": [
+                        "1950",
+                        "1880",
+                        "1920",
+                        "1980"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What do you study if you are studying entomology?",
+                    "options": [
+                        "Humans",
+                        "Insects",
+                        "Fish",
+                        "the Brain"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What are human nails made of?",
+                    "options": [
+                        "Keratin",
+                        "Calcium",
+                        "Chitin",
+                        "Bone"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What organelle aids in synthesis of DNA in cells?",
+                    "options": [
+                        "Nuclei",
+                        "Ribosomes",
+                        "Mitochondria",
+                        "Lysosomes"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In \"Rainbow Six: Siege\", which of the following operators cannot breach reinforced walls?",
+                    "options": [
+                        "Maverick",
+                        "Hibana",
+                        "Buck",
+                        "Thermite"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of these is NOT a player class in Team Fortress 2?",
+                    "options": [
+                        "Demoman",
+                        "Pyro",
+                        "Spy",
+                        "Healer"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these characters won the Super Smash Bros. Fighter Ballot in 2015?",
+                    "options": [
+                        "Ryu",
+                        "Cloud",
+                        "Megaman",
+                        "Bayonetta"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

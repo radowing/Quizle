@@ -1,0 +1,113 @@
+{
+    "date": "2026-11-07",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which area of Eastern Europe is famous for its association with vampires?",
+                    "options": [
+                        "Macedonia",
+                        "Silesia",
+                        "Transylvania",
+                        "Slovakia"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which two modern-day countries used to be known as the region of Rhodesia between the 1890s and 1980?",
+                    "options": [
+                        "Lesotho & Swaziland",
+                        "Zambia & Zimbabwe",
+                        "Rwanda & Burundi",
+                        "Togo & Benin"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which US state is nicknamed \"The Golden State\"?",
+                    "options": [
+                        "Alaska",
+                        "New Mexico",
+                        "California",
+                        "Florida"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which painting was not made by Vincent Van Gogh?",
+                    "options": [
+                        "The Ninth Wave",
+                        "Bedroom In Arles",
+                        "Café Terrace at Night",
+                        "Starry Night"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which Greek sculptor designed the Athena Parthenos statue inside the Parthenon?",
+                    "options": [
+                        "Phidias",
+                        "Hesiod",
+                        "Praxiteles",
+                        "Scopas"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who painted the biblical fresco The Creation of Adam?",
+                    "options": [
+                        "Caravaggio",
+                        "Leonardo da Vinci",
+                        "Rembrandt",
+                        "Michelangelo"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "The Kākāpō is a large, flightless, nocturnal parrot native to which country?",
+                    "options": [
+                        "South Africa",
+                        "New Zealand",
+                        "Australia",
+                        "Madagascar"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "For what reason would a spotted hyena \"laugh\"?",
+                    "options": [
+                        "Excitement",
+                        "Nervousness",
+                        "Exhaustion",
+                        "Aggression"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Snakes and lizards are known to flick their tongue, this behavior is to?",
+                    "options": [
+                        "Taste the sweet air",
+                        "Attract female mates",
+                        "Threaten other species",
+                        "Capture scent particles"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-21",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which of the following Japanese islands is the biggest?",
+                    "options": [
+                        "Hokkaido",
+                        "Honshu",
+                        "Kyushu",
+                        "Shikoku"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the capital of Spain?",
+                    "options": [
+                        "Barcelona",
+                        "Sevilla",
+                        "Madrid",
+                        "Toledo"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Where is the area commonly known as the Bermuda Triangle?",
+                    "options": [
+                        "North Atlantic Ocean, between Florida and Puerto Rico",
+                        "South Pacific Ocean, far off Chile",
+                        "North Pacific Ocean, between Japan and the USA",
+                        "In the Caribbean Sea"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In \"Overwatch\", Coalescence is the name for the ultimate of which hero?",
+                    "options": [
+                        "Zenyatta",
+                        "Symmetra",
+                        "Moira",
+                        "Torbjorn"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The starting pistol of the Terrorist team in a competitive match of Counter Strike: Global Offensive is what?",
+                    "options": [
+                        "Glock-18",
+                        "Dual Berretas",
+                        "Tec-9",
+                        "Desert Eagle"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": " Which of these champions from the MOBA 'League of Legends' is NOT a Yordle?",
+                    "options": [
+                        "Veigar",
+                        "Lulu",
+                        "Annie",
+                        "Tristana"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What is the correct term for the metal object in between the CPU and the CPU fan within a computer system?",
+                    "options": [
+                        "CPU Vent",
+                        "Heat Sink",
+                        "Temperature Decipator",
+                        "Heat Vent"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What does \"LCD\" stand for?",
+                    "options": [
+                        "Long Continuous Design",
+                        "Last Common Difference",
+                        "Liquid Crystal Display",
+                        "Language Control Design"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What programming language was GitHub written in?",
+                    "options": [
+                        "Python",
+                        "Lua",
+                        "Ruby",
+                        "JavaScript"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

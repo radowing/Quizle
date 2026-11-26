@@ -1,0 +1,113 @@
+{
+    "date": "2026-07-15",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which novelty band was best known for their UK chart hits \"Combine Harvester\" and \"I Am a Cider Drinker\" in 1976?",
+                    "options": [
+                        "The Firm",
+                        "Bonzo Dog Doo-Dah Band",
+                        "The Wurzels",
+                        "Goldie Lookin Chain"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In August 1964, who introduced the Beatles to cannabis?",
+                    "options": [
+                        "Jim Morrison",
+                        "Bob Dylan",
+                        "Jerry Garcia",
+                        "Brian Epstein"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What M83 was featured in Grand Theft Auto V's radio?",
+                    "options": [
+                        "Reunion",
+                        "Outro",
+                        "Wait",
+                        "Midnight City"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Wombats are native to which Country?",
+                    "options": [
+                        "Papua New Guinea",
+                        "Australia",
+                        "New Zealand",
+                        "Palau"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "The Kākāpō is a large, flightless, nocturnal parrot native to which country?",
+                    "options": [
+                        "Madagascar",
+                        "New Zealand",
+                        "South Africa",
+                        "Australia"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of these animals are not real?",
+                    "options": [
+                        "Giant Squid",
+                        "Sea Dragon",
+                        "Nemean Lion",
+                        "Tasmanian Devil"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "In blood typing, the (+) and (-) marker after an A, B, AB, or O is called Rh factor. Which of the following is the source of its discovery?",
+                    "options": [
+                        "Red-Haired People",
+                        "Rhesus Monkeys",
+                        "Rheumatism Patients",
+                        "Rhizomes"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What year was Apple Inc. founded?",
+                    "options": [
+                        "1980",
+                        "1974",
+                        "1976",
+                        "1978"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which American-owned brewery led the country in sales by volume in 2015?",
+                    "options": [
+                        "Anheuser Busch",
+                        "Boston Beer Company",
+                        "Miller Coors",
+                        "D. G. Yuengling and Son, Inc"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

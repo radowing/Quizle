@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-01",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the molecular formula of the active component of chili peppers(Capsaicin)?",
+                    "options": [
+                        "C13H25NO4",
+                        "C21H23NO3",
+                        "C6H4Cl2",
+                        "C18H27NO3"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "This element, when overcome with extreme heat and pressure, creates diamonds.",
+                    "options": [
+                        "Carbon",
+                        "Oxygen",
+                        "Nitrogen",
+                        "Hydrogen"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The human heart has how many chambers?",
+                    "options": [
+                        "3",
+                        "6",
+                        "2",
+                        "4"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "What is the orange and white bot's name in \"Star Wars: The Force Awakens\"?",
+                    "options": [
+                        "AA-A",
+                        "R2-D2",
+                        "BB-3",
+                        "BB-8"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these movies is NOT considered to be part of the Marvel Cinematic Universe?",
+                    "options": [
+                        "The Incredible Hulk (2008)",
+                        "Fantastic Four (2015)",
+                        " Spider-Man: Homecoming (2017)",
+                        "Captain Marvel (2019)"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In \"Jurassic World\", which company purchases InGen and creates Jurassic World?",
+                    "options": [
+                        "International Genetics Incorporated",
+                        "International Genetic Technologies",
+                        "Masrani Global Corporation ",
+                        "Biology Synthetics Technologies"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "In AMC's TV Series \"The Walking Dead\" what are \"Zombies\" referred to as?",
+                    "options": [
+                        "Walkers",
+                        "Hell Pigs",
+                        "Creepers",
+                        "Maggots"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In Two and a Half Men, what is Alan Harper's son's name?",
+                    "options": [
+                        "James",
+                        "John",
+                        "Jeremy",
+                        "Jake"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In the episode of SpongeBob SquarePants, \"Survival of the Idiots\", Spongebob called Patrick which nickname?",
+                    "options": [
+                        "Pinhead",
+                        "Larry",
+                        "Dirty Dan",
+                        "Starfish"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

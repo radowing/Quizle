@@ -1,0 +1,113 @@
+{
+    "date": "2026-10-24",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In the co-op shooter Payday 2, which contact helps you break out Hoxton?",
+                    "options": [
+                        "The Butcher",
+                        "The Dentist",
+                        "Vlad",
+                        "The Elephant"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What numbers did Sayaka Maizono write on the wall in Dangan Ronpa Trigger Happy Havoc?",
+                    "options": [
+                        "4, 8, 15, 16, 23, 42",
+                        "11037",
+                        "3, 9, 11, 12, 15, 17,",
+                        "55730"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In Super Smash Bros. Ultimate, which of the following pair of characters are NOT considered \"Echo Fighters\"?",
+                    "options": [
+                        "Peach & Daisy",
+                        "Marth & Lucina",
+                        "Link & Young Link",
+                        "Richter & Simon"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which Greek sculptor designed the Athena Parthenos statue inside the Parthenon?",
+                    "options": [
+                        "Phidias",
+                        "Scopas",
+                        "Praxiteles",
+                        "Hesiod"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What is a fundamental element of the Gothic style of architecture?",
+                    "options": [
+                        "internal frescoes",
+                        "façades surmounted by a pediment ",
+                        "pointed arch",
+                        "coffered ceilings"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who designed the Chupa Chups logo?",
+                    "options": [
+                        "Andy Warhol",
+                        "Pablo Picasso",
+                        "Vincent van Gogh",
+                        "Salvador Dali"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "How many officially recognized dwarf planets in the solar system are named after Polynesian deities?",
+                    "options": [
+                        "1",
+                        "5",
+                        "0",
+                        "2"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following men does not have a chemical element named after him?",
+                    "options": [
+                        "Niels Bohr",
+                        "Enrico Fermi",
+                        "Sir Isaac Newton",
+                        "Albert Einstein"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the scientific term for 'taste'?",
+                    "options": [
+                        "Gustatory Perception",
+                        "Somatosensation",
+                        "Auditory Perception",
+                        "Olfaction"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}
