@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-03",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What tiny principality lies between Spain and France?",
+                    "options": [
+                        "Liechtenstein",
+                        "Andorra",
+                        "Monaco",
+                        "San Marino"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What city  has the busiest airport in the world?",
+                    "options": [
+                        "Chicago,Illinois ISA",
+                        "Tokyo,Japan",
+                        "London, England",
+                        "Atlanta, Georgia USA"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the capital of the State of Washington, United States?",
+                    "options": [
+                        "Olympia",
+                        "Seattle",
+                        "Yukon",
+                        "Washington D.C."
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the highest number of Michelin stars a restaurant can receive?",
+                    "options": [
+                        "Four",
+                        "Six",
+                        "Five",
+                        "Three"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The tale of Robin Hood originates from which country?",
+                    "options": [
+                        "Scotland",
+                        "England",
+                        "Portugal",
+                        "France"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What was the name of Sqiudward's bad painting in the Spongebob episode \"Artist Unknown?\"",
+                    "options": [
+                        "Rippy Bits",
+                        "Squidward en Repose",
+                        "Tilted Perspectives",
+                        "Bold and Brash"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What color/colour is a polar bear's skin?",
+                    "options": [
+                        "Pink",
+                        "White",
+                        "Green",
+                        "Black"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What does \"hippopotamus\" mean and in what langauge?",
+                    "options": [
+                        "Fat Pig (Greek)",
+                        "River Horse (Greek)",
+                        "Fat Pig (Latin)",
+                        "River Horse (Latin)"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the common term for bovine spongiform encephalopathy (BSE)?",
+                    "options": [
+                        "Milk fever",
+                        "Weil's disease",
+                        "Foot-and-mouth disease",
+                        "Mad Cow disease"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}
