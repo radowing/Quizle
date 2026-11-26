@@ -6,7 +6,7 @@
 'use strict';
 
 // ── APP CONFIG ────────────────────────────────────────────
-const QUESTIONS_URL     = 'questions.json';
+const QUESTIONS_DIR     = 'questions';       // per-day JSON files: questions/YYYY-MM-DD.json
 const APP_TIMEZONE      = 'Europe/Athens';   // all date logic anchored here
 const MS_PER_DAY        = 86_400_000;
 const ANCHOR_EPOCH_DAY  = Math.floor(Date.UTC(2026, 2, 22) / MS_PER_DAY);
@@ -123,8 +123,7 @@ function isWorldCup() {
 
 // ── STATE ─────────────────────────────────────────────────
 const state = {
-  days:       [],     // loaded from questions.json
-  todayData:  null,   // { categories: [...] } for today
+  todayData:  null,   // { date, categories: [...] } loaded from questions/YYYY-MM-DD.json
   todayKey:   '',     // 'YYYY-MM-DD'
   catIndex:   0,      // current category index (0-based)
   qIndex:     0,      // current question index within the category
@@ -1313,28 +1312,26 @@ async function init() {
   const savedUser = getSavedUser();
   if (savedUser) fetchUserStreak(savedUser);
 
-  // Fetch questions
+  // Fetch today's questions from the per-day static file
   let data;
+  const dateKey = isEdition100Day() ? EDITION_100DAY_DATE : state.todayKey;
   try {
-    const res = await fetch(`${QUESTIONS_URL}?t=${Date.now()}`);
+    const res = await fetch(`${QUESTIONS_DIR}/${dateKey}.json?t=${Date.now()}`);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
     data = await res.json();
   } catch {
     showToast('Failed to load questions. Please refresh.', true);
     return;
   }
 
-  state.days      = data.days;
-  const dayIdx    = getDayIndex(state.days.length);
-  state.todayData = state.days[dayIdx];
+  state.todayData = data; // { date, categories: [...] }
 
   // ── 100-Day Edition ──────────────────────────────────────
   // Template: activate the visual/UI layer when the target date matches.
-  // The questions are already in questions.json; only the body class, badge,
+  // The questions live in questions/2026-07-04.json; only the body class, badge,
   // and banner are controlled here. Gameplay dimensions are set below.
   if (isEdition100Day()) {
     state.todayKey = EDITION_100DAY_DATE;
-    const celebDay = state.days.find(d => d.date === EDITION_100DAY_DATE);
-    if (celebDay) state.todayData = celebDay;
     document.body.classList.add('edition-100day');
     const badge  = $('edition100dayBadge');
     const banner = $('edition100dayBanner');
