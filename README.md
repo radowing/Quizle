@@ -10,12 +10,12 @@ Players are given **9 questions** spread across **3 different categories** each 
 
 ## ✨ Key Features
 
-- **Daily Challenges:** A fresh set of 9 trivia questions (3 categories) available every day, tied contextually to your local time.
-- **Progress Persistence:** Answers and streaks are securely saved to your browser's `localStorage`. You can leave the page and come back without losing your progress.
+- **Daily Challenges:** A fresh set of 9 trivia questions (3 categories) available every day, anchored to `Europe/Athens` time so all players stay in sync.
+- **Progress Persistence:** Answers and streaks are securely saved to your browser's `localStorage` (and synced to Supabase for logged-in players). You can leave the page and come back without losing your progress.
 - **Emoji Sharing:** Built-in sharing feature generates a Wordle-style spoiler-free emoji grid, utilizing Native Web Share API with a clipboard fallback.
 - **Themes & Icon Packs:** Choose from sleek light and dark modes, and cycle through 5 distinct scalable icon packs (`2-tone`, `2-tone-color`, `filled`, `sketch`, `emoji`).
-- **Question Generation:** A custom Node.js script (`generate-opentdb.js`) fetches trivia from the **Open Trivia Database** (free, no API key required), shuffles answer options, and appends them to the dataset in the correct format.
-- **Automated Workflows:** A scheduled GitHub Action runs every Monday to append a fresh week of questions. Can also be triggered manually from any branch via `workflow_dispatch`.
+- **Question Generation:** A custom Node.js script (`scripts/generate-opentdb.js`) fetches trivia from the **Open Trivia Database** (free, no API key required), shuffles answer options, deduplicates against all existing days, and writes daily JSON files under `questions/YYYY-MM-DD.json`.
+- **Automated Workflows:** A scheduled GitHub Action runs every Monday to generate 7 new daily files under `questions/`. Can also be triggered manually from any branch via `workflow_dispatch`.
 - **Vercel Analytics:** Built-in integration for simple, privacy-friendly site analytics.
 
 ## 🎉 Special Editions
@@ -72,13 +72,13 @@ No API key needed. Node.js 18+ required.
 node scripts/generate-opentdb.js           # generates 7 days (default)
 node scripts/generate-opentdb.js --days 14 # generates 14 days
 ```
-The script fetches a session token from OpenTDB to prevent duplicate questions within the same run, requests only multiple-choice questions, and stores everything in the same format as the existing dataset.
+The script uses an OpenTDB session token plus cross-file deduplication (`scripts/lib/questions-store.js`) across all existing `questions/*.json` files, requests only multiple-choice questions, and writes one file per day.
 
 ### Legacy: Gemini AI generator
-The original AI-powered script (`generate.js`) is kept intact and can still be used if you prefer AI-generated questions:
+The original AI-powered script (`scripts/generate-gemini.legacy.js`) is kept for reference (note: it targets the legacy single-file format):
 ```bash
 export GEMINI_API_KEY="your_api_key_here"
-node generate.js --days 7
+node scripts/generate-gemini.legacy.js --days 7
 ```
 
 ## 🤖 About this Project
