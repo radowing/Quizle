@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-09",
+    "categories": [
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What color/colour is a polar bear's skin?",
+                    "options": [
+                        "White",
+                        "Pink",
+                        "Green",
+                        "Black"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these species is not extinct?",
+                    "options": [
+                        "Komodo dragon",
+                        "Tasmanian tiger",
+                        "Saudi gazelle",
+                        "Japanese sea lion"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Hippocampus is the Latin name for which marine creature?",
+                    "options": [
+                        "Whale",
+                        "Seahorse",
+                        "Dolphin",
+                        "Octopus"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What was the African nation of Zimbabwe formerly known as?",
+                    "options": [
+                        " Bulawayo",
+                        "Zambia",
+                        "Mozambique",
+                        "Rhodesia"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In which country is located the municipality of Arteijo?",
+                    "options": [
+                        "France",
+                        "Spain",
+                        "Belgium",
+                        "Morocco"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In which English county is Stonehenge?",
+                    "options": [
+                        "Cumbria",
+                        "Wiltshire",
+                        "Herefordshire",
+                        "Somerset"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "What was the year of estabilishment of the Bari Italian Football Club?",
+                    "options": [
+                        "2014",
+                        "1908",
+                        "1895",
+                        "1945"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who is Manchester United's top premier league goal scorer?",
+                    "options": [
+                        "Sir Bobby Charlton",
+                        "Wayne Rooney",
+                        "Ryan Giggs",
+                        "David Beckham"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which car manufacturer won the 2016 24 Hours of Le Mans?",
+                    "options": [
+                        "Ferrari",
+                        "Porsche",
+                        "Audi",
+                        "Toyota"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

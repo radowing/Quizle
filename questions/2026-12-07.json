@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-07",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Human cells typically have how many copies of each gene?",
+                    "options": [
+                        "4",
+                        "3",
+                        "1",
+                        "2"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which type of rock is created by intense heat AND pressure?",
+                    "options": [
+                        "Sedimentary",
+                        "Diamond",
+                        "Igneous",
+                        "Metamorphic"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What does CPR, the emergency procedure to assist someone who has suffered cardiac arrest, stand for?",
+                    "options": [
+                        "Chronic pain relief",
+                        "Cardiopulmonary resuscitation",
+                        "Cancer pain release",
+                        "Contraceptive prevalence rate"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "What is the name of the queen's pet in A Bug's Life?",
+                    "options": [
+                        "Aphie",
+                        "Flik",
+                        "Hopper",
+                        "Dot"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "According to the Star Wars lore, what is Han Solo's home planet?",
+                    "options": [
+                        "Corellia",
+                        "Coruscant",
+                        "Naboo",
+                        "Tatooine"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In the 1979 British film \"Quadrophenia\" what is the name of the seaside city the mods are visiting?",
+                    "options": [
+                        "Bridlington",
+                        "Mousehole",
+                        "Brighton",
+                        "Eastbourne"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "In \"The Simpsons\", what is the real name of \"Comic Book Guy\"?",
+                    "options": [
+                        "Edward Stone",
+                        "Jack Richardson",
+                        "Comic Book Guy",
+                        "Jeff Albertson"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What actor portrays Hogan \"Wash\" Washburne in the TV Show Firefly?",
+                    "options": [
+                        "Adam Baldwin",
+                        "Nathan Fillion",
+                        "Alan Tudyk",
+                        "Sean Maher"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who was the winner of the 2016 WWE Royal Rumble?",
+                    "options": [
+                        "Dean Ambrose",
+                        "AJ Styles",
+                        "Roman Reigns",
+                        "Triple H"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

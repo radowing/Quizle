@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-10",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which iconic character is featured in movies such as \"The Enforcer\", \"Sudden Impact\", and \"The Dead Pool\"?",
+                    "options": [
+                        "Dirty Harry",
+                        "James Bond",
+                        "Indiana Jones",
+                        "Harry Potter"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who directed \"E.T. the Extra-Terrestrial\" (1982)?",
+                    "options": [
+                        "Tim Burton",
+                        "Stanley Kubrick",
+                        "James Cameron",
+                        "Steven Spielberg"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "About how much money did it cost for Tommy Wiseau to make his masterpiece \"The Room\" (2003)?",
+                    "options": [
+                        "$10 Million",
+                        "$20,000",
+                        "$6 Million",
+                        "$1 Million"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "In Greek Mythology, who killed Achilles?",
+                    "options": [
+                        "Paris",
+                        "Helen",
+                        "Pericles",
+                        "Hector"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What animal did Queen Pasipahe sleep with before she gave birth to the Minotaur in Greek Mythology?",
+                    "options": [
+                        "Ox",
+                        "Horse",
+                        "Bull",
+                        "Pig"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the wildman that Gilgamesh befriends and goes on adventures with?",
+                    "options": [
+                        "Enkidu",
+                        "Ishtar",
+                        "Inanna",
+                        "Agga"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "These two countries held a commonwealth from the 16th to 18th century.",
+                    "options": [
+                        "Poland and Lithuania",
+                        "Hutu and Rwanda",
+                        "North Korea and South Korea",
+                        "Bangladesh and Bhutan"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The Panama Canal was finished under the administration of which U.S. president?",
+                    "options": [
+                        "Franklin Delano Roosevelt",
+                        "Theodore Roosevelt",
+                        "Woodrow Wilson",
+                        "Herbert Hoover"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the bloodiest event in United States history, in terms of casualties?",
+                    "options": [
+                        "September 11th",
+                        "D-Day",
+                        "Battle of Antietam",
+                        "Pearl Harbor"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

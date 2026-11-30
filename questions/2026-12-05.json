@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-05",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Who is the leader of the Brotherhood of Nod in the Command and Conquer series?",
+                    "options": [
+                        "Kane",
+                        "CABAL",
+                        "Yuri",
+                        "Joseph Stalin"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these games was NOT a Nintendo Switch launch title in the United States? ",
+                    "options": [
+                        "Fast RMX",
+                        "Voez",
+                        "Snipperclips",
+                        "Just Dance 2017"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which franchise does the creature \"Slowpoke\" originate from?",
+                    "options": [
+                        "Sonic The Hedgehog",
+                        "Pokemon",
+                        "Dragon Ball",
+                        "Yugioh"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "In which year did the Invasion of Kuwait by Iraq occur?",
+                    "options": [
+                        "1986",
+                        "1992",
+                        "1990",
+                        "1988"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In what dialogue did Socrates defend himself to the court of Athens? ",
+                    "options": [
+                        "The Republic",
+                        "The Apology",
+                        "The Laws",
+                        "The Euthyphro"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which country was Josef Stalin born in?",
+                    "options": [
+                        "Russia",
+                        "Germany",
+                        "Georgia",
+                        "Poland"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "In networking, what does OSPF stand for?",
+                    "options": [
+                        "Order State Part First",
+                        "Open Signal Path Finder",
+                        "Open Shortest Path First",
+                        "Order Sense Ping Find"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which one of these is not an official development name for a Ubuntu release?",
+                    "options": [
+                        "Wily Werewolf",
+                        "Utopic Unicorn",
+                        "Trusty Tahr",
+                        "Mystic Mansion"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "HTML is what type of language?",
+                    "options": [
+                        "Markup Language",
+                        "Programming Language",
+                        "Macro Language",
+                        "Scripting Language"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

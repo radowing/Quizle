@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-08",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who painted \"The Starry Night\"?",
+                    "options": [
+                        "Edvard Munch",
+                        "Claude Monet",
+                        "Pablo Picasso",
+                        "Vincent van Gogh"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these paintings did Johannes Vermeer not paint?",
+                    "options": [
+                        "The Milkmaid",
+                        "Bacchus",
+                        "The Lacemaker",
+                        "Girl with a Pearl Earring"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who painted the epic mural Guernica?",
+                    "options": [
+                        "Francisco Goya",
+                        "Leonardo da Vinci",
+                        "Henri Matisse",
+                        "Pablo Picasso"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Which computer hardware device provides an interface for all other connected devices to communicate?",
+                    "options": [
+                        "Motherboard",
+                        "Central Processing Unit",
+                        "Hard Disk Drive",
+                        "Random Access Memory"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What does the DOS in Microsoft's first operating system \"MS-DOS\" stand for?",
+                    "options": [
+                        "Disk Operating System",
+                        "Driver Oriented System",
+                        "Dumb Operating System",
+                        "Diskless Operating System"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Color model CMYK stands for?",
+                    "options": [
+                        "Cream, Maroon, Yellow, and Khaki",
+                        "Cyan, Magenta, Yellow, and Black",
+                        "Cyan, Magenta, Yellow, and Khaki",
+                        "Cream, Maroon, Yellow, and Black"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "What was George Michael's chart-topping 1987 debut studio album?",
+                    "options": [
+                        "Faith",
+                        "Songs from the Last Century",
+                        "Patience",
+                        "Older"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which of these artists was NOT a member of the electronic music supergroup Swedish House Mafia, which split up in 2013?",
+                    "options": [
+                        "Sebastian Ingrosso",
+                        "Alesso",
+                        "Steve Angello",
+                        "Axwell"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Whose albums included \"Back in Black\" and \"Ballbreaker\"?",
+                    "options": [
+                        "Black Sabbath",
+                        "Metallica",
+                        "AC/DC",
+                        "Iron Maiden"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

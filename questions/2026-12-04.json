@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-04",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which animated film did Steven Lisberger direct in 1980 before going on to direct Tron?",
+                    "options": [
+                        "The Great Mouse Detecive",
+                        "The Fox and the Hound",
+                        "The Black Cauldron",
+                        "Animalympics"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Before getting the shotgun, what did the titular hobo in 'Hobo with a Shotgun' want to purchase?",
+                    "options": [
+                        "a lawnmower",
+                        "a guitar",
+                        "a revolver",
+                        "a suit"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who directed the 2015 movie \"The Revenant\"?",
+                    "options": [
+                        "Wes Anderson",
+                        "Alejandro G. Iñárritu",
+                        "David Fincher",
+                        "Christopher Nolan"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which of these are the name of a famous marker brand?",
+                    "options": [
+                        "Cofix",
+                        "Copic",
+                        "Dopix",
+                        "Marx"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who painted \"The Scream\"?",
+                    "options": [
+                        "Picasso",
+                        "Edvard Munch",
+                        "Henri Matisse",
+                        "Vincent Van Gogh"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What nationality was the surrealist painter Salvador Dali?",
+                    "options": [
+                        "Italian",
+                        "French",
+                        "Spanish",
+                        "Portuguese"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Alan Reed is known for providing the voice of which character?",
+                    "options": [
+                        "Fred Flintstone",
+                        "Fangface",
+                        "G.I. Joe",
+                        "Bugs Bunny"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In the Netflix show, Stranger Things, what song would Will sing to himself as he was missing?",
+                    "options": [
+                        "Love Will Tear Us Apart",
+                        "This Charming Man",
+                        "Should I Stay or Should I Go?",
+                        "Africa"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the show \"The Office\" who does Michael Scott eventually end up with?",
+                    "options": [
+                        "Angela Martin",
+                        "Holly Flax",
+                        "Pam Beesly",
+                        "Jan Levinson"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-06",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Who was the top scorer of the 2014 FIFA World Cup?",
+                    "options": [
+                        "Thomas Müller",
+                        "James Rodríguez",
+                        "Neymar",
+                        "Lionel Messi"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which NBA player has the most games played over the course of their career?",
+                    "options": [
+                        "Kobe Bryant",
+                        "Kareem Abdul-Jabbar",
+                        "Kevin Garnett",
+                        "Robert Parish"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What cricketing term denotes a batsman being dismissed with a score of zero?",
+                    "options": [
+                        "Duck",
+                        "Bye",
+                        "Carry",
+                        "Beamer"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What planet is not named after a Greek or Roman god?",
+                    "options": [
+                        "Jupiter",
+                        "Mercury",
+                        "Mars",
+                        "Earth"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who is a co-founder of music streaming service Spotify?",
+                    "options": [
+                        "Sean Parker",
+                        "Felix Miller",
+                        "Michael Breidenbruecker",
+                        "Daniel Ek"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Out of these four buildings, which one is the tallest, with a height of 1,483 ft (451.9 m)?",
+                    "options": [
+                        "Trump Intl. Hotel & Tower, United States",
+                        "Petronas Twin Towers, Malaysia",
+                        "Al Hamra Tower, Kuwait",
+                        "Zifeng Tower, China"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What is the capital of Greenland?",
+                    "options": [
+                        "Nuuk",
+                        "Sisimiut",
+                        "Narsaq",
+                        "Maniitsoq"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What African country has Portuguese as its official language?",
+                    "options": [
+                        "Botswana",
+                        "Gabon",
+                        "Mozambique",
+                        "Togo"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What's the first National Park designated in the United States?",
+                    "options": [
+                        "Rocky Mountain",
+                        "Yosemite",
+                        "Sequoia ",
+                        "Yellowstone"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}
