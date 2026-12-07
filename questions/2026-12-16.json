@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-16",
+    "categories": [
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "The ancient Roman god of war was commonly known as which of the following?",
+                    "options": [
+                        "Juno",
+                        "Ares",
+                        "Jupiter",
+                        "Mars"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "The ancient Roman god of war was commonly known as which of the following?",
+                    "options": [
+                        "Jupiter",
+                        "Mars",
+                        "Ares",
+                        "Juno"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who in Greek mythology, who led the Argonauts in search of the Golden Fleece?",
+                    "options": [
+                        "Castor",
+                        "Daedalus",
+                        "Odysseus",
+                        "Jason"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "How many countries are inside the United Kingdom?",
+                    "options": [
+                        "Two",
+                        "Three",
+                        "One",
+                        "Four"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": " What is the only nation that borders both Uruguay and Venezuela?",
+                    "options": [
+                        "Chile",
+                        "Mexico",
+                        "Panama",
+                        "Brazil"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these countries is not written in its native language?",
+                    "options": [
+                        "Suomi",
+                        "Schweiz",
+                        "Slovaško",
+                        "Elláda"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "By what name is Carlos Estevez better known? ",
+                    "options": [
+                        "Ricky Martin",
+                        "Joaquin Phoenix",
+                        "Charlie Sheen",
+                        "Bruno Mars"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which television show has Dan Gheesling been on?",
+                    "options": [
+                        "The Bachelor",
+                        "Jeopardy",
+                        "Survivor",
+                        "Big Brother"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What does film maker Dan Bell typically focus his films on?",
+                    "options": [
+                        "Action Films",
+                        "Historic Landmarks",
+                        "Abandoned Buildings and Dead Malls",
+                        "Documentaries "
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

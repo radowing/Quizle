@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-13",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "The Principality of Sealand is an unrecognized micronation off the coast of what country?",
+                    "options": [
+                        "Argentina",
+                        "Austrailia",
+                        "Japan",
+                        "The United Kingdom"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Where is the ancient city of Petra located?",
+                    "options": [
+                        "Italy",
+                        "Jordan",
+                        "Israel",
+                        "Egypt"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Bridgetown is the capital of which island country in the Carribean?",
+                    "options": [
+                        "Dominica",
+                        "Barbados",
+                        "Jamaica‎",
+                        "Cuba"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Why was The Green Monster at Fenway Park was originally built?",
+                    "options": [
+                        "To prevent viewing games from outside the park.",
+                        "To display advertisements.",
+                        "To provide extra seating.",
+                        "To make getting home runs harder."
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which German sportswear company's logo is the 'Formstripe'?",
+                    "options": [
+                        "Adidas",
+                        "Puma",
+                        "Nike",
+                        "Reebok"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who did Steven Gerrard win the Champions League with?",
+                    "options": [
+                        "Liverpool",
+                        "Chelsea",
+                        "Man City",
+                        "Real Madrid"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "During what war did the \"Cuban Missile Crisis\" occur?",
+                    "options": [
+                        "Cold War",
+                        "World War I",
+                        "Revolutionary War",
+                        "World War II"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In what year did Kentucky become the 15th state to join the union?",
+                    "options": [
+                        "1782",
+                        "1792",
+                        "1798",
+                        "1788"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Where was Portuguese explorer Ferdinand Magellan killed in 1521?",
+                    "options": [
+                        "Argentina",
+                        "The Phillipines",
+                        "Canary Islands",
+                        "Guam"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

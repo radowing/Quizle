@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-17",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which of the following is NOT a quote from the 1942 film Casablanca? ",
+                    "options": [
+                        "“Of all the gin joints, in all the towns, in all the world, she walks into mine…”",
+                        "\"Round up the usual suspects.\"",
+                        "\"Frankly, my dear, I don't give a damn.\"",
+                        "\"Here's lookin' at you, kid.\""
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which stand-up comedian voiced the talking parrot \"Iago\" in Disney's 1992 adaptation of Aladdin?",
+                    "options": [
+                        "Jonathan Freeman",
+                        "Gilbert Gottfried",
+                        "Robin Williams",
+                        "Pauly Shore"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What breed of dog was Marley in the film \"Marley & Me\" (2008)?",
+                    "options": [
+                        "Labrador Retriever",
+                        "Golden Retriever",
+                        "Dalmatian",
+                        "Shiba Inu"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "How many seasons did the Sci-Fi television show \"Stargate Atlantis\" have?",
+                    "options": [
+                        "7",
+                        "2",
+                        "5",
+                        "10"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the real name of the famous spanish humorist, El Risitas?",
+                    "options": [
+                        "Ernesto Guevara",
+                        "Gabriel Garcia Marquez",
+                        "Jesus Quintero",
+                        "Juan Joya Borga"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What breed of dog is \"Scooby Doo\"?",
+                    "options": [
+                        "Doberman Pinscher",
+                        "Pit bull",
+                        "Boxer",
+                        "Great Dane"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "A positron is an antiparticle of a what?",
+                    "options": [
+                        "Electron",
+                        "Proton",
+                        "Neutron",
+                        "Photon"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which chemical element was originally known as Alabamine?",
+                    "options": [
+                        "Molybdenum",
+                        "Astatine",
+                        "Selenium",
+                        "Antimony"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of these is NOT a part of the structure of a typical neuron?",
+                    "options": [
+                        "Schwann cell",
+                        "Islets of Langerhans",
+                        "Node of Ranvier",
+                        "Myelin sheath"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

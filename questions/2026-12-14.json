@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-14",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Which one of these is NOT a character in the video game Overwatch",
+                    "options": [
+                        "Hana Song",
+                        "Garen",
+                        "Tracer",
+                        "Reaper"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "How many permanent companions are there in the base game version of Fallout: New Vegas?",
+                    "options": [
+                        "8",
+                        "6",
+                        "9",
+                        "7"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which Game Boy from the Game Boy series of portable video game consoles was released first?",
+                    "options": [
+                        "Game Boy Advance SP",
+                        "Game Boy Color",
+                        "Game Boy Micro",
+                        "Game Boy Advance"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "In \"Star Trek\", what is the Ferengi's First Rule of Acquisition?",
+                    "options": [
+                        "Greed is Eternal",
+                        "Never place friendship above profit",
+                        "Never allow family to stand in the way of opportunity",
+                        "Once you have their money, you never give it back. "
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In the TV show \"Mad Men\", what was Donald Draper's birthname?",
+                    "options": [
+                        "John Ashbury",
+                        "Donald Draper",
+                        "Michael \"Mikey\" Wilhelm",
+                        "Richard \"Dick\" Whitman"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of Chris's brother in \"Everybody Hates Chris\"?",
+                    "options": [
+                        "Joe",
+                        "Drew",
+                        "Greg",
+                        "Jerome"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "In \"ALF\", what was ALF's real name?",
+                    "options": [
+                        "Gordon Milipp",
+                        "Gordon Foster",
+                        "Gordon von Gam",
+                        "Gordon Shumway"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What movie starring Bruce Willis contains the line \"I see dead people\"? ",
+                    "options": [
+                        "The Fifth Element",
+                        "Die Hard",
+                        "The Sixth Sense",
+                        "Armageddon"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "For the film \"Raiders of The Lost Ark\", what was Harrison Ford sick with during the filming of the Cairo chase?",
+                    "options": [
+                        "Anemia",
+                        "Acid Reflux ",
+                        "Constipation",
+                        "Dysentery"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

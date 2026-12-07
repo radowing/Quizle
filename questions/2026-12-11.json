@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-11",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who painted the biblical fresco The Creation of Adam?",
+                    "options": [
+                        "Rembrandt",
+                        "Michelangelo",
+                        "Caravaggio",
+                        "Leonardo da Vinci"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which artist painted the late 15th century mural 'The Last Supper'?",
+                    "options": [
+                        "Piero della Francesca",
+                        "Paolo Uccello",
+                        "Luca Pacioli",
+                        "Leonardo da Vinci"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What were Marcel Duchamp's readymades?",
+                    "options": [
+                        "paintings with a barely visible outlined square",
+                        "a group of identical steel boxes jutting from the wall ",
+                        "a series focused on color and light as opposed to line and shape",
+                        "utilitarian objects elevated to the status of art"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "What album did Gorillaz release in 2017?",
+                    "options": [
+                        "Plastic Beach",
+                        "Humanz",
+                        "The Fall",
+                        "Demon Days"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which band, with Boy George on lead vocals, won the Brit Awards in 1984?",
+                    "options": [
+                        "Eurythmics",
+                        "UB40",
+                        "The Police",
+                        "Culture Club\t"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Whose signature guitar technique is called the \"windmill\"?",
+                    "options": [
+                        "Eddie Van Halen",
+                        "Jimmy Page",
+                        "Pete Townshend",
+                        "Jimi Hendrix"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "The most graphically violent game to precede the creation of the ESRB (Entertainment Software Rating Board) was...",
+                    "options": [
+                        "Resident Evil",
+                        "Doom",
+                        "Duke Nukem",
+                        "Mortal Kombat"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who are the original creators of Rachet & Clank?",
+                    "options": [
+                        "PixelTail Games",
+                        "Insomniac Games",
+                        "Bethesda",
+                        "Rare"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which psychopath(s) in Dead Rising 1 gave you the small chainsaw?",
+                    "options": [
+                        "Adam the Clown",
+                        "Larry the butcher",
+                        "The convicts",
+                        "Cliff Hudson"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-15",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "According to the BBPA, what is the most common pub name in the UK?",
+                    "options": [
+                        "King's Head",
+                        "Royal Oak",
+                        "Red Lion",
+                        "White Hart"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the currency of India and Pakistan as well as a few other Asian countries?",
+                    "options": [
+                        "Rupee",
+                        "Riyal",
+                        "Dinar",
+                        "Peso"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What year was the first Apple iPod introduced?",
+                    "options": [
+                        "1999",
+                        "2001",
+                        "2000",
+                        "1998"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the scientific name for the \"Polar Bear\"?",
+                    "options": [
+                        "Ursus Spelaeus",
+                        "Polar Bear",
+                        "Ursus Arctos",
+                        "Ursus Maritimus"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the common term for bovine spongiform encephalopathy (BSE)?",
+                    "options": [
+                        "Weil's disease",
+                        "Milk fever",
+                        "Mad Cow disease",
+                        "Foot-and-mouth disease"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the fastest animal?",
+                    "options": [
+                        "Horsefly",
+                        "Cheetah",
+                        "Golden Eagle",
+                        "Peregrine Falcon"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which classical composer wrote the \"Moonlight Sonata\"?",
+                    "options": [
+                        "Wolfgang Amadeus Mozart",
+                        "Chief Keef",
+                        "Johannes Brahms",
+                        "Ludvig Van Beethoven"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of these is NOT the name of an album released by English singer-songwriter Adele?",
+                    "options": [
+                        "12",
+                        "25",
+                        "19",
+                        "21"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Korean girl group TWICE is under which Entertainment Label?",
+                    "options": [
+                        "YG",
+                        "JYP",
+                        "Stone Music",
+                        "MBK"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}
