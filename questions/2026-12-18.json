@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-18",
+    "categories": [
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "What is the name of the AHL affiliate of the Toronto Maple Leafs?",
+                    "options": [
+                        "Toronto Rock",
+                        "Toronto Argonauts",
+                        "Toronto Marlies",
+                        "Toronto Wolfpack"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of these NHL teams originally played in Atlanta?",
+                    "options": [
+                        "Calgary Flames",
+                        "St. Louis Blues",
+                        "Minnesota Wild",
+                        "Vancouver Canucks"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What national team won the 2016 edition of UEFA European Championship?",
+                    "options": [
+                        "England",
+                        "Germany",
+                        "France",
+                        "Portugal"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What style of beer will typically have a higher than average hop content?",
+                    "options": [
+                        "India Pale Ale",
+                        "Extra Special Bitter",
+                        "Stout",
+                        "Scotch Ale"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The website \"Shut Up & Sit Down\" reviews which form of media?",
+                    "options": [
+                        "Video Games",
+                        "Television Shows",
+                        "Films",
+                        "Board Games"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "This field is sometimes known as “The Dismal Science.”",
+                    "options": [
+                        "Economics",
+                        "Philosophy",
+                        "Physics",
+                        "Politics"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "What disease crippled President Franklin D. Roosevelt and led him to help the nation find a cure? ",
+                    "options": [
+                        "HIV",
+                        "Polio",
+                        "Cancer",
+                        "Meningitis"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the mnemonic device for remembering the fates of the wives of Henry VIII?",
+                    "options": [
+                        "Died, Beheaded, Divorced, Beheaded, Survived, Divorced",
+                        "Survived, Beheaded, Died, Divorced, Divorced, Beheaded",
+                        "Divorced, Beheaded, Died, Divorced, Beheaded, Survived",
+                        "Beheaded, Died, Divorced, Divorced, Beheaded, Survived"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which American civilization is the source of the belief that the world would end or drastically change on December 21st, 2012?",
+                    "options": [
+                        "The Incas",
+                        "The Mayans",
+                        "The Aztecs",
+                        "The Navajos"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-23",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "How many planets are there in the Solar System?",
+                    "options": [
+                        "9",
+                        "11",
+                        "8",
+                        "10"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which planet in the Solar System is the closest to the Sun?",
+                    "options": [
+                        "Mars",
+                        "Venus",
+                        "Earth",
+                        "Mercury"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which of the following is NOT a passive electrical component?",
+                    "options": [
+                        "Inductor",
+                        "Resistor",
+                        "Transistor",
+                        "Capacitor"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which of these NHL teams have never moved since their inception?",
+                    "options": [
+                        "New Jersey Devils",
+                        "St. Louis Blues",
+                        "Carolina Hurricanes",
+                        "Dallas Stars"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which player holds the NHL record of 2,857 points?",
+                    "options": [
+                        "Wayne Gretzky",
+                        "Sidney Crosby",
+                        "Mario Lemieux ",
+                        "Gordie Howe"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What sport features the terms love, deuce, match and volley?",
+                    "options": [
+                        "Curling",
+                        "Tennis",
+                        "Cricket",
+                        "Basketball"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which of the following ancient Near Eastern peoples still exists as a modern ethnic group?",
+                    "options": [
+                        "Babylonians",
+                        "Hittites",
+                        "Assyrians",
+                        "Elamites"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which one of these was not a beach landing site in the Invasion of Normandy?",
+                    "options": [
+                        "Gold",
+                        "Silver",
+                        "Sword",
+                        "Juno"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which Greek god was the god of the Sun?",
+                    "options": [
+                        "Poseidon",
+                        "Hades",
+                        "Helios",
+                        "Zeus"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-22",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the name of the company in Lethal Company?",
+                    "options": [
+                        "Lethal Robotics",
+                        "Gordian Shipping Co.",
+                        "The Company",
+                        "Planet Scrap Co."
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What type of animal was Harambe, who was shot after a child fell into it's enclosure at the Cincinnati Zoo?",
+                    "options": [
+                        "Tiger",
+                        "Panda",
+                        "Gorilla",
+                        "Crocodile"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The phrase \"accident waiting to happen\" is an example of what type of figure of speech?",
+                    "options": [
+                        "Simile",
+                        "Metaphor",
+                        "Idiom",
+                        "Analogy"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What is the average lifespan of a domestic rabbit?",
+                    "options": [
+                        "14-20 years",
+                        "4-7 years",
+                        "8-12 years",
+                        "1-2 years"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The dish Fugu, is made from what family of fish?",
+                    "options": [
+                        "Mackerel",
+                        "Bass",
+                        "Salmon",
+                        "Pufferfish"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What do you call a baby bat?",
+                    "options": [
+                        "Cub",
+                        "Chick",
+                        "Pup",
+                        "Kid"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Who composed the theme song for The Simpsons?",
+                    "options": [
+                        "Danny Elfman",
+                        "Hans Zimmer",
+                        "Ennio Morricone",
+                        "John Williams"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In DuckTales, what is the name of the city where all the main characters live?",
+                    "options": [
+                        "Tailspin",
+                        "Wingford",
+                        "Duckwing",
+                        "Duckburg"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In the original Doctor Who series (1963), fourth doctor Tom Baker's scarf was how long?",
+                    "options": [
+                        "5 Meters",
+                        "10 Meters",
+                        "2 Meters",
+                        "7 Meters"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

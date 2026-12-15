@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-24",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Who is the main antagonist in the Portal franchise?",
+                    "options": [
+                        "Wheatley",
+                        "Rick",
+                        "GLaDOS",
+                        "Chell"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the game \"Persona 4\", what is the canonical name of the protagonist?",
+                    "options": [
+                        "Tunki Sunada",
+                        "Chino Mashido",
+                        "Yu Narukami",
+                        "Masaki Narinaka"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the name of the talking cat in Persona 5?",
+                    "options": [
+                        "Ryuji",
+                        "Teddie",
+                        "Marie",
+                        "Morgana"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Which of these Roman gods doesn't have a counterpart in Greek mythology?",
+                    "options": [
+                        "Juno",
+                        "Mars",
+                        "Vulcan",
+                        "Janus"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who was the Roman god of fire?",
+                    "options": [
+                        "Mercury",
+                        "Vulcan",
+                        "Apollo",
+                        "Jupiter"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What weakpoint of Achilles was expoited by the Trojan prince, Paris?",
+                    "options": [
+                        "Back",
+                        "Neck",
+                        "Calf",
+                        "Heel"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which artist is famous for cutting off his ear?",
+                    "options": [
+                        "Vincent van Gogh",
+                        "Rembrandt",
+                        "Michelangelo",
+                        "Salvador Dali"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Who painted the Sistine Chapel?",
+                    "options": [
+                        "Leonardo da Vinci",
+                        "Michelangelo",
+                        "Raphael",
+                        "Pablo Picasso"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who painted the Sistine Chapel?",
+                    "options": [
+                        "Raphael",
+                        "Pablo Picasso",
+                        "Leonardo da Vinci",
+                        "Michelangelo"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

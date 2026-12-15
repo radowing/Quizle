@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-19",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Who is the vocalist and frontman of rock band \"Guns N' Roses\"?",
+                    "options": [
+                        "Kurt Cobain",
+                        "Slash",
+                        "Bono",
+                        "Axl Rose"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of Finnish DJ Darude's hit single released in October 1999?",
+                    "options": [
+                        "Sandstorm",
+                        "Sirocco",
+                        "Khamsin",
+                        "Dust Devil"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which artist or group did John Lennon consider \"son(s) of the Beatles\"?",
+                    "options": [
+                        "The Rolling Stones",
+                        "Jeff Lynne's Electric Light Orchestra",
+                        "The Who",
+                        "Pink Floyd"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which city is the capital of the United States of America?",
+                    "options": [
+                        "Seattle",
+                        "Los Angeles",
+                        "Albany",
+                        "Washington D.C"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Where is Hadrian's Wall located?",
+                    "options": [
+                        "Rome, Italy",
+                        "Carlisle, England",
+                        "Alexandria, Egypt",
+                        "Dublin, Ireland"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "About how many countries are there in the world?",
+                    "options": [
+                        "200",
+                        "100",
+                        "300",
+                        "500"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "In African mythology, Anansi is a trickster and storyteller who takes the shape of which animal?",
+                    "options": [
+                        "Crocodile",
+                        "Wild dog",
+                        "Monkey",
+                        "Spider"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "How many heads does Cerberus have?",
+                    "options": [
+                        "2",
+                        "5",
+                        "3",
+                        "1"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The Norse god Odin has two pet crows named \"Huginn\" and \"Muninn\".  What do their names mean?",
+                    "options": [
+                        "Sleeping & Waking",
+                        "Power & Peace",
+                        "Thought & Memory",
+                        "War & Learning"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

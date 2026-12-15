@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-20",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "At the end of the 2001 film \"Rat Race\", whose concert do the contestants crash?",
+                    "options": [
+                        "Linkin Park",
+                        "Sum 41",
+                        "Bowling for Soup",
+                        "Smash Mouth"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Where does the original Friday The 13th movie take place?",
+                    "options": [
+                        "Camp Forest Green",
+                        "Camp Crystal Lake",
+                        "Packanack",
+                        "Higgins Haven"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Leonardo Di Caprio won his first Best Actor Oscar for his performance in which film?",
+                    "options": [
+                        "The Revenant",
+                        "The Wolf Of Wall Street",
+                        "Inception",
+                        "Shutter Island"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Which color cannot be produced in Roses, even through genetic alteration?",
+                    "options": [
+                        "Brown",
+                        "Orange",
+                        "Blue",
+                        "Black"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "About what percentage of the Earth's surface is water? ",
+                    "options": [
+                        "70%",
+                        "30%",
+                        "90%",
+                        "50%"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The Axiom of Preventive Medicine states that people with ___ risk for a disease should be screened and we should treat ___ of those people.",
+                    "options": [
+                        "low, some",
+                        "low, all",
+                        "high, some",
+                        "high, all"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Which artist's style was to use small different colored dots to create a picture?",
+                    "options": [
+                        "Henri Rousseau",
+                        "Georges Seurat",
+                        "Vincent Van Gogh",
+                        "Paul Cézanne"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Who painted the biblical fresco The Creation of Adam?",
+                    "options": [
+                        "Michelangelo",
+                        "Rembrandt",
+                        "Caravaggio",
+                        "Leonardo da Vinci"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "Which painting was not made by Vincent Van Gogh?",
+                    "options": [
+                        "Bedroom In Arles",
+                        "Starry Night",
+                        "Café Terrace at Night",
+                        "The Ninth Wave"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}
