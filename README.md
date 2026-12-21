@@ -6,14 +6,15 @@ Players are given **9 questions** spread across **3 different categories** each 
 
 🌐 **Live at [quizle.me](https://quizle.me)**
 
-![Logo](https://raw.githubusercontent.com/radowing/Quizle/refs/heads/main/favicon.png?token=GHSAT0AAAAAADYNEBPADF664Z7JDEVWOLWE2OUDBMA)
+<img src="assets/apple-touch-icon-180.png" alt="Quizle logo" width="120" height="120">
 
 ## ✨ Key Features
 
 - **Daily Challenges:** A fresh set of 9 trivia questions (3 categories) available every day, anchored to `Europe/Athens` time so all players stay in sync.
-- **Progress Persistence:** Answers and streaks are securely saved to your browser's `localStorage` (and synced to Supabase for logged-in players). You can leave the page and come back without losing your progress.
+- **Progress Persistence:** Answers and streaks are saved in your browser's `localStorage`, so you can leave the page and come back without losing your progress. For signed-in players, scores and streaks are also stored in Supabase.
+- **Leaderboards:** Sign in with a username and 4-digit PIN to save your score and see daily, weekly and past-week leaderboards. The quiz stays playable when Supabase or its library can't be reached.
 - **Emoji Sharing:** Built-in sharing feature generates a Wordle-style spoiler-free emoji grid, utilizing Native Web Share API with a clipboard fallback.
-- **Themes & Icon Packs:** Choose from sleek light and dark modes, and cycle through 5 distinct scalable icon packs (`2-tone`, `2-tone-color`, `filled`, `sketch`, `emoji`).
+- **Themes & Icon Packs:** Choose from sleek light and dark modes, and cycle through five icon packs: four SVG sets (`2-tone`, `2-tone-color`, `filled`, `sketch`) and native `emoji`.
 - **Question Generation:** A custom Node.js script (`scripts/generate-opentdb.js`) fetches trivia from the **Open Trivia Database** (free, no API key required), shuffles answer options, deduplicates against all existing days, and writes daily JSON files under `questions/YYYY-MM-DD.json`.
 - **Automated Workflows:** A scheduled GitHub Action runs every Monday to generate 7 new daily files under `questions/`. Can also be triggered manually from any branch via `workflow_dispatch`.
 - **Vercel Analytics:** Built-in integration for simple, privacy-friendly site analytics.
@@ -23,15 +24,19 @@ Players are given **9 questions** spread across **3 different categories** each 
 Quizle supports custom theme-decorated editions for milestone celebrations and special events.
 
 ### ✦ 100-Day Celebration Edition
-To celebrate the milestone of 100 days of daily trivia, a special edition is active on **July 4, 2026**:
+To celebrate the milestone of 100 days of daily trivia, a special edition ran on **July 4, 2026**:
 - **Expanded Gameplay:** Answer **14 questions** across **14 distinct categories** (all categories in the system) with exactly **1 question per category**.
 - **Celebratory Skin:** A warm, elegant gold and amber color scheme, custom header badge, and intro banner.
 - **Compact Sharing:** Displays final scores with an ultra-compact emoji sharing grid (3 categories per row).
-- **Preview Parameter:** During local testing, you can preview this layout on any date by appending `?edition100day=1` (add `&reset=1` to clear previous test progress).
+- **Preview Parameter:** During local testing, you can preview this layout on any date by appending `?edition100day=1` (add `&reset=1` to clear previous test progress). Scores and streaks are not saved in preview mode.
+
+### ⚽ World Cup Skin
+A visual skin (background, favicon, share emoji and result icons) that ran from **July 13 to July 20, 2026**. Preview it with `?worldcup=1`.
 
 ## 🛠️ Tech Stack
 
 - **Frontend:** Vanilla HTML5, CSS3, JavaScript (ES6+), mobile-first design.
+- **Database:** Supabase (free tier). `supabase-js` is loaded on demand from jsDelivr, pinned to an exact version with Subresource Integrity.
 - **Backend/CI:** Node.js, GitHub Actions (for automated content pipelines).
 - **Question Source:** [Open Trivia Database](https://opentdb.com) (free, CC BY-SA 4.0).
 - **Hosting:** Vercel.

@@ -9,7 +9,6 @@
 const QUESTIONS_DIR     = 'questions';       // per-day JSON files: questions/YYYY-MM-DD.json
 const APP_TIMEZONE      = 'Europe/Athens';   // all date logic anchored here
 const MS_PER_DAY        = 86_400_000;
-const ANCHOR_EPOCH_DAY  = Math.floor(Date.UTC(2026, 2, 22) / MS_PER_DAY);
 const AUTO_ADVANCE_MS   = 1500;              // delay before auto-advancing after an answer
 const TOAST_DURATION_MS = 2500;             // how long a toast notification stays visible
 const ACTIVE_USER_DAYS  = 30;              // look-back window for "active users" in the Save flow
@@ -17,7 +16,62 @@ const ACTIVE_USER_DAYS  = 30;              // look-back window for "active users
 // ── SUPABASE ──────────────────────────────────────────────
 const SUPABASE_URL      = 'https://hdoikttjsbdtnbsinyxb.supabase.co';
 const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imhkb2lrdHRqc2JkdG5ic2lueXhiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ0NDM0ODAsImV4cCI6MjA5MDAxOTQ4MH0.gyaxk7C9KwhB1VO2dXvp83d7w0ai2vs5q0dde6HD160';
-const supabaseClient    = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+// supabase-js is pinned and checked with Subresource Integrity. To upgrade, change
+// the version and the hash together:
+//   openssl dgst -sha384 -binary dist/umd/supabase.js | openssl base64 -A
+const SUPABASE_JS_URL   = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js';
+const SUPABASE_JS_SRI   = 'sha384-8iyj9fdzaHyaEbnrpV+/XO7DfQDpyCLUCXjvf8ZUSCdo2V6Tl2aFEkgp+PKsaN+p';
+const SUPABASE_LOAD_TIMEOUT_MS = 8000;
+const SUPABASE_UNAVAILABLE_MSG = 'Leaderboard is unavailable right now. Try again later.';
+
+class SupabaseUnavailableError extends Error {}
+
+let supabasePromise = null;
+
+/**
+ * Loads supabase-js on first use and resolves to the shared client. The quiz
+ * itself never depends on it. A failed load is forgotten, so the next call retries.
+ */
+function getSupabase() {
+  supabasePromise ??= loadSupabase().catch(err => {
+    supabasePromise = null;
+    throw err;
+  });
+  return supabasePromise;
+}
+
+function loadSupabase() {
+  return new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    const fail = reason => {
+      clearTimeout(timer);
+      script.remove();
+      console.warn('Supabase is unavailable:', reason);
+      reject(new SupabaseUnavailableError(reason));
+    };
+    const timer = setTimeout(() => fail('supabase-js timed out'), SUPABASE_LOAD_TIMEOUT_MS);
+
+    script.onload = () => {
+      clearTimeout(timer);
+      try {
+        resolve(window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY));
+      } catch (e) {
+        fail(e.message);
+      }
+    };
+    script.onerror     = () => fail('supabase-js failed to load');
+    script.src         = SUPABASE_JS_URL;
+    script.integrity   = SUPABASE_JS_SRI;
+    script.crossOrigin = 'anonymous';
+    document.head.appendChild(script);
+  });
+}
+
+/** Picks the message to show when a Supabase-backed action fails. */
+function supabaseErrorMessage(err, fallback) {
+  return err instanceof SupabaseUnavailableError ? SUPABASE_UNAVAILABLE_MSG : fallback;
+}
 
 // ── THEME ─────────────────────────────────────────────────
 function initTheme() {
@@ -107,6 +161,11 @@ function isEdition100Day() {
   return getTodayKey() === EDITION_100DAY_DATE;
 }
 
+/** True when the URL forces the edition on a day other than its own. Nothing is saved then. */
+function isEditionPreview() {
+  return window.location.search.includes('edition100day=1') && getTodayKey() !== EDITION_100DAY_DATE;
+}
+
 // ── World Cup Skin ────────────────────────────────────────
 // Active from: 2026-07-13 → 2026-07-20 (inclusive; one day after the WC final).
 // Visual overlay only — no gameplay or question changes.
@@ -151,27 +210,11 @@ const screens = {
 // ── UTILITIES ─────────────────────────────────────────────
 function getTodayKey() {
   // All users share the same "today" regardless of local timezone
-  const athensTimeStr = new Date().toLocaleString('en-US', { timeZone: APP_TIMEZONE });
-  const d  = new Date(athensTimeStr);
-  const y  = d.getFullYear();
-  const m  = String(d.getMonth() + 1).padStart(2, '0');
-  const dd = String(d.getDate()).padStart(2, '0');
-  return `${y}-${m}-${dd}`;
-}
-
-function getDayIndex(totalDays) {
-  const key = getTodayKey();
-  const [y, m, d]       = key.split('-').map(Number);
-  const epochDays        = Math.floor(Date.UTC(y, m - 1, d) / MS_PER_DAY);
-  const daysSinceAnchor  = epochDays - ANCHOR_EPOCH_DAY;
-
-  // Wrap cyclically when the question bank has been exhausted
-  if (daysSinceAnchor >= totalDays) return daysSinceAnchor % totalDays;
-
-  // Before the anchor — shouldn't happen in practice
-  if (daysSinceAnchor < 0) return 0;
-
-  return daysSinceAnchor;
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: APP_TIMEZONE, year: 'numeric', month: '2-digit', day: '2-digit',
+  }).formatToParts(new Date());
+  const get = type => parts.find(p => p.type === type).value;
+  return `${get('year')}-${get('month')}-${get('day')}`;
 }
 
 function formatDateLabel(key) {
@@ -187,6 +230,7 @@ function showScreen(name) {
 }
 
 function goHome() {
+  if (!state.todayData) return; // still loading, or the questions failed to load
   if (hasPlayedToday()) {
     renderResults();
     showScreen('results');
@@ -245,12 +289,9 @@ function hasPlayedToday() {
 }
 
 function updateStreak() {
-  const user = getSavedUser();
-  if (user) {
-    updateStreakInSupabase(user); // async, fire-and-forget
-    return;
-  }
-  // Anonymous fallback: localStorage-based streak tracking
+  if (isEditionPreview()) return;
+
+  // Kept for signed-in players too, so the badge stays right if Supabase is unreachable
   const lastKey  = localStorage.getItem(LS_STREAK_LAST);
   let   streak   = parseInt(localStorage.getItem(LS_STREAK_KEY) || '0', 10);
   const todayKey = state.todayKey;
@@ -268,16 +309,24 @@ function updateStreak() {
   localStorage.setItem(LS_STREAK_KEY, String(streak));
   localStorage.setItem(LS_STREAK_LAST, todayKey);
   renderStreak();
+
+  const user = getSavedUser();
+  if (user) updateStreakInSupabase(user); // async, fire-and-forget
 }
 
+/** The stored streak, or 0 once a whole day has been missed. */
 function getStreak() {
-  if (supabaseStreak !== null) return supabaseStreak.streak;
-  return parseInt(localStorage.getItem(LS_STREAK_KEY) || '0', 10);
+  const { streak, streak_last } = supabaseStreak ?? {
+    streak:      parseInt(localStorage.getItem(LS_STREAK_KEY) || '0', 10),
+    streak_last: localStorage.getItem(LS_STREAK_LAST),
+  };
+  const yesterday = addDaysToDateStr(getTodayKey(), -1);
+  return streak_last && streak_last >= yesterday ? streak : 0;
 }
 
 async function fetchUserStreak(user) {
   try {
-    const { data, error } = await supabaseClient
+    const { data, error } = await (await getSupabase())
       .from('users')
       .select('streak, streak_last')
       .eq('id', user.id)
@@ -296,7 +345,7 @@ async function fetchUserStreak(user) {
 
 async function updateStreakInSupabase(user) {
   try {
-    const { data, error } = await supabaseClient
+    const { data, error } = await (await getSupabase())
       .from('users')
       .select('streak, streak_last')
       .eq('id', user.id)
@@ -324,7 +373,7 @@ async function updateStreakInSupabase(user) {
       }
     }
 
-    const { error: updateError } = await supabaseClient
+    const { error: updateError } = await (await getSupabase())
       .from('users')
       .update({ streak, streak_last: todayKey })
       .eq('id', user.id);
@@ -389,14 +438,7 @@ function switchLbTab(tab) {
 }
 
 function getThisMonday() {
-  const athensStr = new Date().toLocaleString('en-US', { timeZone: APP_TIMEZONE });
-  const d   = new Date(athensStr);
-  const day = d.getDay(); // 0 = Sunday
-  d.setDate(d.getDate() + (day === 0 ? -6 : 1 - day));
-  const y  = d.getFullYear();
-  const m  = String(d.getMonth() + 1).padStart(2, '0');
-  const dd = String(d.getDate()).padStart(2, '0');
-  return `${y}-${m}-${dd}`;
+  return getMondayOfDateStr(getTodayKey());
 }
 
 async function loadLeaderboardData(tab) {
@@ -408,14 +450,14 @@ async function loadLeaderboardData(tab) {
     } else {
       await loadWeeklyLeaderboard(currentUser);
     }
-  } catch {
-    showLbState('empty', 'Failed to load leaderboard. Try again.');
+  } catch (e) {
+    showLbState('empty', supabaseErrorMessage(e, 'Failed to load leaderboard. Try again.'));
   }
 }
 
 async function loadDailyLeaderboard(currentUser) {
   const today = getTodayKey();
-  const { data, error } = await supabaseClient
+  const { data, error } = await (await getSupabase())
     .from('scores')
     .select('score, users(id, username)')
     .eq('played_at', today)
@@ -429,7 +471,7 @@ async function loadDailyLeaderboard(currentUser) {
 
 async function loadWeeklyLeaderboard(currentUser) {
   const monday = getThisMonday();
-  const { data, error } = await supabaseClient
+  const { data, error } = await (await getSupabase())
     .from('scores')
     .select('user_id, score, users(id, username)')
     .gte('played_at', monday);
@@ -532,7 +574,7 @@ async function openPastLeaderboards() {
   body.innerHTML = '<div class="lb-state"><div class="loading-spinner"></div><p class="loading-text">Loading weeks…</p></div>';
 
   try {
-    const { data: firstRow, error: firstErr } = await supabaseClient
+    const { data: firstRow, error: firstErr } = await (await getSupabase())
       .from('scores')
       .select('played_at')
       .order('played_at', { ascending: true })
@@ -551,7 +593,7 @@ async function openPastLeaderboards() {
     // Fetch all scores for every past week in one query to determine winners
     const firstMonday = pastWeeks[0].monday;
     const lastSunday  = pastWeeks[pastWeeks.length - 1].sunday;
-    const { data: allScores, error: scoresErr } = await supabaseClient
+    const { data: allScores, error: scoresErr } = await (await getSupabase())
       .from('scores')
       .select('user_id, score, played_at, users(id, username)')
       .gte('played_at', firstMonday)
@@ -580,8 +622,8 @@ async function openPastLeaderboards() {
     }
 
     renderPastWeekList(pastWeeks, body, weekWinners);
-  } catch {
-    body.innerHTML = '<p class="lb-empty-msg">Failed to load. Try again.</p>';
+  } catch (e) {
+    body.innerHTML = `<p class="lb-empty-msg">${supabaseErrorMessage(e, 'Failed to load. Try again.')}</p>`;
   }
 }
 
@@ -627,7 +669,7 @@ async function openPastWeekScores(week, pastWeeks, weekWinners = new Map()) {
   $('lbPastBackBtn')._weekWinners = weekWinners;
 
   try {
-    const { data, error } = await supabaseClient
+    const { data, error } = await (await getSupabase())
       .from('scores')
       .select('user_id, score, users(id, username)')
       .gte('played_at', week.monday)
@@ -674,8 +716,8 @@ async function openPastWeekScores(week, pastWeeks, weekWinners = new Map()) {
 
     body.innerHTML = '';
     body.appendChild(ol);
-  } catch {
-    body.innerHTML = '<p class="lb-empty-msg">Failed to load. Try again.</p>';
+  } catch (e) {
+    body.innerHTML = `<p class="lb-empty-msg">${supabaseErrorMessage(e, 'Failed to load. Try again.')}</p>`;
   }
 }
 
@@ -728,7 +770,13 @@ function showSavePanel(name) {
   $(`savePanel${name}`).classList.remove('hidden');
 }
 
+const PREVIEW_NO_SAVE_MSG = 'Preview mode: scores are not saved.';
+
 async function openSaveFlow() {
+  if (isEditionPreview()) {
+    showToast(PREVIEW_NO_SAVE_MSG, true);
+    return;
+  }
   showScreen('saveScore');
   // Block re-saving once a score is already locked in for today
   if (hasSavedToday()) {
@@ -750,17 +798,15 @@ async function loadSaveUserList() {
     const users = await fetchActiveUsers();
     renderUserList(users);
     showSavePanel('Users');
-  } catch {
-    showToast('Failed to load users. Try again.', true);
+  } catch (e) {
+    showToast(supabaseErrorMessage(e, 'Failed to load users. Try again.'), true);
     showScreen('results');
   }
 }
 
 async function fetchActiveUsers() {
-  const cutoff = new Date();
-  cutoff.setDate(cutoff.getDate() - ACTIVE_USER_DAYS);
-  const cutoffStr = cutoff.toISOString().slice(0, 10);
-  const { data, error } = await supabaseClient
+  const cutoffStr = addDaysToDateStr(getTodayKey(), -ACTIVE_USER_DAYS);
+  const { data, error } = await (await getSupabase())
     .from('scores')
     .select('user_id, played_at, users(id, username)')
     .gte('played_at', cutoffStr);
@@ -812,7 +858,7 @@ async function onLoginSubmit() {
   btn.disabled = true; btn.textContent = 'Checking…';
   try {
     const hashed = await hashPIN(pin);
-    const { data, error } = await supabaseClient
+    const { data, error } = await (await getSupabase())
       .from('users')
       .select('id, username, pin_hash')
       .eq('username_normalized', saveFlowSelectedUser.username.toLowerCase())
@@ -827,8 +873,8 @@ async function onLoginSubmit() {
     const user = { id: data.id, username: data.username };
     saveUser(user);
     await trySaveScore(user);
-  } catch {
-    showToast('Something went wrong. Try again.', true);
+  } catch (e) {
+    showToast(supabaseErrorMessage(e, 'Something went wrong. Try again.'), true);
   } finally {
     btn.disabled = false; btn.textContent = 'Confirm';
   }
@@ -848,29 +894,35 @@ async function onRegisterSubmit() {
   const btn = $('regSubmitBtn');
   btn.disabled = true; btn.textContent = 'Creating…';
   try {
-    const { data: existing } = await supabaseClient
+    const { data: existing } = await (await getSupabase())
       .from('users').select('id').eq('username_normalized', usernameNormalized).maybeSingle();
     if (existing) return fail('Username already taken.');
     const pin_hash = await hashPIN(pin);
-    const { data: newUser, error } = await supabaseClient
+    const { data: newUser, error } = await (await getSupabase())
       .from('users')
       .insert({ username: usernameRaw, username_normalized: usernameNormalized, pin_hash, created_at: new Date().toISOString() })
       .select('id, username').single();
     if (error) throw error;
     saveUser(newUser);
     await trySaveScore(newUser);
-  } catch {
-    if ($('regError').classList.contains('hidden')) showToast('Registration failed. Try again.', true);
+  } catch (e) {
+    if ($('regError').classList.contains('hidden')) showToast(supabaseErrorMessage(e, 'Registration failed. Try again.'), true);
   } finally {
     btn.disabled = false; btn.textContent = 'Create & Save Score';
   }
 }
 
 async function trySaveScore(user) {
+  if (isEditionPreview()) {
+    showToast(PREVIEW_NO_SAVE_MSG, true);
+    showScreen('results');
+    return;
+  }
   showSavePanel('Loading');
-  const today = getTodayKey();
+  // The day the answers belong to, even if midnight has passed since the page loaded
+  const today = state.todayKey;
   try {
-    const { data: existing } = await supabaseClient
+    const { data: existing } = await (await getSupabase())
       .from('scores').select('id, score').eq('user_id', user.id).eq('played_at', today).maybeSingle();
     if (existing) {
       // Score already exists — sync the DB value locally so the results screen
@@ -884,14 +936,14 @@ async function trySaveScore(user) {
       return;
     }
     const totalCorrect = state.answers.reduce((s, arr) => s + arr.filter(Boolean).length, 0);
-    const { error } = await supabaseClient
+    const { error } = await (await getSupabase())
       .from('scores').insert({ user_id: user.id, score: totalCorrect, played_at: today });
     if (error) throw error;
     localStorage.setItem(LS_SAVED_KEY(today), '1');
     await updateStreakInSupabase(user); // sync streak now that the user is confirmed logged in
     showSaveDone(true, user, totalCorrect);
-  } catch {
-    showToast('Could not save score. Try again.', true);
+  } catch (e) {
+    showToast(supabaseErrorMessage(e, 'Could not save score. Try again.'), true);
     showScreen('results');
   }
 }
@@ -997,7 +1049,7 @@ function renderIntroScreen() {
   state.todayData.categories.forEach(cat => {
     const pill = document.createElement('div');
     pill.className = 'intro-cat-pill';
-    pill.innerHTML = `<span class="icon-slot">${getCategoryIcon(cat.name)}</span><span>${cat.name}</span>`;
+    pill.innerHTML = `<span class="icon-slot">${getCategoryIcon(cat.name)}</span><span>${escapeHtml(cat.name)}</span>`;
     preview.appendChild(pill);
   });
 }
@@ -1021,7 +1073,7 @@ function renderCategoryTabs() {
 
     tab.innerHTML = `
       <span class="tab-emoji icon-slot">${getCategoryIcon(cat.name)}</span>
-      <span class="tab-label">${cat.name}</span>
+      <span class="tab-label">${escapeHtml(cat.name)}</span>
       <div class="tab-dots">${dotsHtml}</div>`;
     tabsEl.appendChild(tab);
   });
@@ -1063,7 +1115,7 @@ function renderQuestion() {
     const btn     = document.createElement('button');
     btn.className = 'option-btn';
     btn.id        = `opt_${i}`;
-    btn.innerHTML = `<span class="option-letter">${letters[i]}</span><span class="option-text">${opt}</span>`;
+    btn.innerHTML = `<span class="option-letter">${letters[i]}</span><span class="option-text">${escapeHtml(opt)}</span>`;
     btn.addEventListener('click', () => onOptionClick(i, q.answer, btn));
     grid.appendChild(btn);
   });
@@ -1154,7 +1206,7 @@ function renderResults() {
       row.className = 'result-category-row';
       row.innerHTML = `
         <span class="result-cat-emoji icon-slot">${getCategoryIcon(cat.name)}</span>
-        <span class="result-cat-name">${cat.name}</span>
+        <span class="result-cat-name">${escapeHtml(cat.name)}</span>
         <div class="result-cat-dots"></div>
         <span class="result-cat-score">—</span>`;
       catEl.appendChild(row);
@@ -1174,7 +1226,7 @@ function renderResults() {
       ).join('');
       row.innerHTML = `
         <span class="result-cat-emoji icon-slot">${getCategoryIcon(cat.name)}</span>
-        <span class="result-cat-name">${cat.name}</span>
+        <span class="result-cat-name">${escapeHtml(cat.name)}</span>
         <div class="result-cat-dots">${dotsHtml}</div>
         <span class="result-cat-score">${cc}/${state.qPerCat}</span>`;
       catEl.appendChild(row);
@@ -1304,13 +1356,29 @@ async function init() {
     return;
   }
 
-  state.todayKey = getTodayKey();
   initTheme();
-  renderHeader();
 
   // Non-blocking: fetch Supabase streak for logged-in users
   const savedUser = getSavedUser();
   if (savedUser) fetchUserStreak(savedUser);
+
+  await loadQuiz();
+}
+
+function showLoadingState(failed) {
+  $('loadingSpinner').classList.toggle('hidden', failed);
+  $('loadingRetryBtn').classList.toggle('hidden', !failed);
+  $('loadingText').textContent = failed
+    ? "Couldn't load today's quiz. Check your connection and try again."
+    : 'Loading today\'s quiz…';
+}
+
+/** Loads the day's questions and opens the right screen. Safe to call again after a failure. */
+async function loadQuiz() {
+  showLoadingState(false);
+  state.todayKey = getTodayKey();
+  renderHeader();
+  const savedUser = getSavedUser();
 
   // Fetch today's questions from the per-day static file
   let data;
@@ -1320,7 +1388,7 @@ async function init() {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     data = await res.json();
   } catch {
-    showToast('Failed to load questions. Please refresh.', true);
+    showLoadingState(true);
     return;
   }
 
@@ -1387,7 +1455,7 @@ async function init() {
   // and show the results screen with the leaderboard button visible.
   if (savedUser) {
     try {
-      const { data: existingScore } = await supabaseClient
+      const { data: existingScore } = await (await getSupabase())
         .from('scores')
         .select('score, played_at')
         .eq('user_id', savedUser.id)
@@ -1440,6 +1508,8 @@ $('btnStartQuiz').addEventListener('click', () => {
   renderProgress();
   renderQuestion();
 });
+
+$('loadingRetryBtn').addEventListener('click', loadQuiz);
 
 $('btnCopyShare').addEventListener('click', () => shareResults(buildEmojiText()));
 
