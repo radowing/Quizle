@@ -145,6 +145,7 @@ class OpenTDBClient {
     this.calls     = 0;
     this.buffers   = new Map(); // queryKey → decoded questions not yet consumed
     this.exhausted = new Set(); // queryKeys with nothing left
+    this.lowStock  = new Set(); // queryKeys with fewer than BATCH_SIZE left: ask one at a time
     this.initialized = false;
   }
 
@@ -200,8 +201,10 @@ class OpenTDBClient {
     if (buffer && buffer.length) return buffer.shift();
 
     // Ask for a batch first; when fewer than BATCH_SIZE are left the API
-    // answers with code 1 or 4, so fall back to single questions.
-    for (const amount of [BATCH_SIZE, 1]) {
+    // answers with code 1 or 4, so fall back to single questions and keep
+    // asking one at a time for this query from then on.
+    const amounts = this.lowStock.has(key) ? [1] : [BATCH_SIZE, 1];
+    for (const amount of amounts) {
       let url = `https://opentdb.com/api.php?amount=${amount}&category=${cat.id}` +
                 `&difficulty=${difficulty}&type=multiple&encode=base64`;
       if (this.token) url += `&token=${this.token}`;
@@ -222,6 +225,7 @@ class OpenTDBClient {
       if (res.response_code !== 1 && res.response_code !== 4) {
         throw new Error(`OpenTDB error for "${cat.name}" (${difficulty}): response_code ${res.response_code}`);
       }
+      this.lowStock.add(key);
     }
 
     this.exhausted.add(key);
