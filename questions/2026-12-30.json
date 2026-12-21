@@ -38,38 +38,38 @@
             ]
         },
         {
-            "name": "Technology",
-            "emoji": "💻",
+            "name": "Geography",
+            "emoji": "🌍",
             "questions": [
                 {
-                    "q": "What does the acronym CDN stand for in terms of networking?",
+                    "q": "What is the largest country, by area, that has only one time zone?",
                     "options": [
-                        "Content Distribution Network",
-                        "Compressed Data Network",
-                        "Computational Data Network",
-                        "Content Delivery Network"
-                    ],
-                    "answer": 3
-                },
-                {
-                    "q": "In computing terms, typically what does CLI stand for?",
-                    "options": [
-                        "Common Language Interface",
-                        "Command Line Interface",
-                        "Control Line Interface",
-                        "Common Language Input"
+                        "Canada",
+                        "China",
+                        "Russia",
+                        "India"
                     ],
                     "answer": 1
                 },
                 {
-                    "q": "On a standard American QWERTY keyboard, what symbol will you enter if you hold the shift key and press 1?",
+                    "q": "Which of the following cities is the capital of Latvia?",
                     "options": [
-                        "Asterisk",
-                        "Dollar Sign",
-                        "Percent Sign",
-                        "Exclamation Mark"
+                        "Riga",
+                        "Tallinn",
+                        "Minsk",
+                        "Vilnius"
                     ],
-                    "answer": 3
+                    "answer": 0
+                },
+                {
+                    "q": "Eritrea, which became the 182nd member of the UN in 1993, is in the continent of?",
+                    "options": [
+                        "Europe",
+                        "Africa",
+                        "Asia",
+                        "South America"
+                    ],
+                    "answer": 1
                 }
             ]
         },

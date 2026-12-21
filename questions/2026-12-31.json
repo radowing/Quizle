@@ -38,36 +38,36 @@
             ]
         },
         {
-            "name": "Famous People",
-            "emoji": "🌟",
+            "name": "TV & Series",
+            "emoji": "📺",
             "questions": [
                 {
-                    "q": "What was the cause of Marilyn Monroes suicide?",
+                    "q": "What does Bart sell his soul for in The Simpsons episode 'Bart Sells His Soul'?",
                     "options": [
-                        "Knife Attack",
-                        "House Fire",
-                        "Gunshot",
-                        "Drug Overdose"
+                        "$100",
+                        "A Copy of Bonestorm 2",
+                        "A Giant Gobstopper",
+                        "$5"
                     ],
                     "answer": 3
                 },
                 {
-                    "q": "Gwyneth Paltrow has a daughter named...?",
+                    "q": "Who is the star of the AMC series Breaking Bad?",
                     "options": [
-                        "Lily",
-                        "Apple",
-                        "Dakota",
-                        "French"
+                        "Walter White",
+                        "Jesse Pinkman",
+                        "Saul Goodman",
+                        "Skyler White"
                     ],
-                    "answer": 1
+                    "answer": 0
                 },
                 {
-                    "q": "Which celebrity announced his presidency in 2015?",
+                    "q": "What episode of \"Mr. Bean\" saw him trying to prevent people from seeing him naked?",
                     "options": [
-                        "Leonardo DiCaprio",
-                        "Donald Trump",
-                        "Kanye West",
-                        "Miley Cyrus"
+                        "Back to School Mr. Bean",
+                        "The Trouble with Mr. Bean",
+                        "Mr. Bean in Room 426",
+                        "Mr. Bean Goes to Town"
                     ],
                     "answer": 2
                 }

@@ -52,12 +52,12 @@
                     "answer": 1
                 },
                 {
-                    "q": "Which player holds the NHL record of 2,857 points?",
+                    "q": "How many scoring zones are there on a conventional dart board?",
                     "options": [
-                        "Wayne Gretzky",
-                        "Sidney Crosby",
-                        "Mario Lemieux ",
-                        "Gordie Howe"
+                        "82",
+                        "42",
+                        "62",
+                        "102"
                     ],
                     "answer": 0
                 },

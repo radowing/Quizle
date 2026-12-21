@@ -2,38 +2,38 @@
     "date": "2026-12-29",
     "categories": [
         {
-            "name": "Art & Culture",
-            "emoji": "🎨",
+            "name": "History",
+            "emoji": "📜",
             "questions": [
                 {
-                    "q": "Who painted the Mona Lisa?",
+                    "q": "Which Nation did NOT have a Colony in modern-day North America?",
                     "options": [
-                        "Michelangelo",
-                        "Pablo Picasso",
-                        " Vincent van Gogh",
-                        "Leonardo da Vinci "
+                        "Sweden",
+                        "Portugal",
+                        "Spain",
+                        "Netherlands"
                     ],
-                    "answer": 3
+                    "answer": 1
                 },
                 {
-                    "q": "Who painted \"Swans Reflecting Elephants\", \"Sleep\", and \"The Persistence of Memory\"?",
+                    "q": "When was \"The Gadget\", the first nuclear device to be detonated, tested?",
                     "options": [
-                        "Edgar Degas",
-                        "Jackson Pollock",
-                        "Salvador Dali",
-                        "Vincent van Gogh"
+                        "July 16, 1945",
+                        "August 6, 1945",
+                        "June 22, 1945",
+                        "April 5, 1945"
                     ],
-                    "answer": 2
+                    "answer": 0
                 },
                 {
-                    "q": "Which artist's style was to use small different colored dots to create a picture?",
+                    "q": "The catastrophic nuclear accident that occurred in Ukraine in 1986 occurred at which power plant?",
                     "options": [
-                        "Vincent Van Gogh",
-                        "Paul Cézanne",
-                        "Georges Seurat",
-                        "Henri Rousseau"
+                        "Mayak",
+                        "Chernobyl",
+                        "Kursk",
+                        "Ignalina"
                     ],
-                    "answer": 2
+                    "answer": 1
                 }
             ]
         },

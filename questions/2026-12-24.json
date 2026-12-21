@@ -38,74 +38,74 @@
             ]
         },
         {
-            "name": "Mythology",
-            "emoji": "⚡",
+            "name": "TV & Series",
+            "emoji": "📺",
             "questions": [
                 {
-                    "q": "Which of these Roman gods doesn't have a counterpart in Greek mythology?",
+                    "q": "In which British seaside town was the BBC sitcom \"Fawlty Towers\" set?",
                     "options": [
-                        "Juno",
-                        "Mars",
-                        "Vulcan",
-                        "Janus"
+                        "Great Yarmouth",
+                        "Bournemouth",
+                        "Blackpool",
+                        "Torquay"
                     ],
                     "answer": 3
                 },
                 {
-                    "q": "Who was the Roman god of fire?",
+                    "q": "What is the setting of the show \"Parks and Recreation\"?",
                     "options": [
-                        "Mercury",
-                        "Vulcan",
-                        "Apollo",
-                        "Jupiter"
-                    ],
-                    "answer": 1
-                },
-                {
-                    "q": "What weakpoint of Achilles was expoited by the Trojan prince, Paris?",
-                    "options": [
-                        "Back",
-                        "Neck",
-                        "Calf",
-                        "Heel"
+                        "Pasadena, California",
+                        "Eagleton, Indiana",
+                        "London, England",
+                        "Pawnee, Indiana"
                     ],
                     "answer": 3
+                },
+                {
+                    "q": "Grant Gustin plays which superhero on the CW show of the same name?",
+                    "options": [
+                        "The Flash",
+                        "Daredevil",
+                        "Black Canary",
+                        "The Arrow"
+                    ],
+                    "answer": 0
                 }
             ]
         },
         {
-            "name": "Art & Culture",
-            "emoji": "🎨",
+            "name": "Music",
+            "emoji": "🎵",
             "questions": [
                 {
-                    "q": "Which artist is famous for cutting off his ear?",
+                    "q": "Ellie Goulding's earliest album was named?",
                     "options": [
-                        "Vincent van Gogh",
-                        "Rembrandt",
-                        "Michelangelo",
-                        "Salvador Dali"
+                        "Halcyon",
+                        "Halcyon Days",
+                        "Bright Lights",
+                        "Lights"
                     ],
-                    "answer": 0
+                    "answer": 3
                 },
                 {
-                    "q": "Who painted the Sistine Chapel?",
+                    "q": "Which of these is NOT considered a woodwind instrument?",
                     "options": [
-                        "Leonardo da Vinci",
-                        "Michelangelo",
-                        "Raphael",
-                        "Pablo Picasso"
+                        "Clarinet",
+                        "Trombone",
+                        "Bassoon",
+                        "Oboe"
                     ],
                     "answer": 1
                 },
                 {
-                    "q": "Who painted the Sistine Chapel?",
+                    "q": "Which of these are NOT a Men at Work song?",
                     "options": [
-                        "Raphael",
-                        "Pablo Picasso",
-                        "Leonardo da Vinci",
-                        "Michelangelo"
+                        "Basket Case",
+                        "Be Good Johnny",
+                        "Dr. Heckyll and Mr. Jive",
+                        "Who Can It Be Now?"
                     ],
-                    "answer": 3
+                    "answer": 0
                 }
             ]
         }

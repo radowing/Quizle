@@ -38,38 +38,38 @@
             ]
         },
         {
-            "name": "Animals",
-            "emoji": "🦁",
+            "name": "Sports",
+            "emoji": "⚽",
             "questions": [
                 {
-                    "q": "Which of these species is not extinct?",
+                    "q": "Which of these countries' national teams qualified for the 2018 FIFA World Cup in Russia?",
                     "options": [
-                        "Japanese sea lion",
-                        "Tasmanian tiger",
-                        "Saudi gazelle",
-                        "Komodo dragon"
-                    ],
-                    "answer": 3
-                },
-                {
-                    "q": "By definition, where does an abyssopelagic animal live?",
-                    "options": [
-                        "In the desert",
-                        "At the bottom of the ocean",
-                        "On top of a mountain",
-                        "Inside a tree"
+                        "United States of America",
+                        "Tunisia",
+                        "Netherlands",
+                        "Italy"
                     ],
                     "answer": 1
                 },
                 {
-                    "q": "What is the name of a rabbit's abode?",
+                    "q": "How many games did Arsenal FC go unbeaten during the 2003-2004 season of the English Premier League",
                     "options": [
-                        "Burrow",
-                        "Dray",
-                        "Den",
-                        "Nest"
+                        "51",
+                        "22",
+                        "49",
+                        "38"
                     ],
-                    "answer": 0
+                    "answer": 3
+                },
+                {
+                    "q": "What is the name of the \"tool\" used to hit the white ball in snooker or billiards?",
+                    "options": [
+                        "Mallet",
+                        "Cue",
+                        "Racquet",
+                        "Bat"
+                    ],
+                    "answer": 1
                 }
             ]
         },
