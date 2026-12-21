@@ -4,6 +4,7 @@ const fs   = require('fs');
 const path = require('path');
 
 const DATE_FILE_RE = /^\d{4}-\d{2}-\d{2}\.json$/;
+const APP_TIMEZONE = 'Europe/Athens';
 
 /**
  * Adds a signed integer number of days to a "YYYY-MM-DD" string in UTC.
@@ -13,6 +14,34 @@ function addDaysToDateStr(dateStr, days) {
   const dt = new Date(Date.UTC(y, m - 1, d));
   dt.setUTCDate(dt.getUTCDate() + days);
   return dt.toISOString().slice(0, 10);
+}
+
+/**
+ * Returns today's "YYYY-MM-DD" in the app's timezone (Europe/Athens),
+ * the same "today" the frontend uses.
+ */
+function getTodayInAppTimezone(now = new Date()) {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: APP_TIMEZONE, year: 'numeric', month: '2-digit', day: '2-digit',
+  }).formatToParts(now);
+  const get = type => parts.find(p => p.type === type).value;
+  return `${get('year')}-${get('month')}-${get('day')}`;
+}
+
+/**
+ * Canonical form of a question used for duplicate detection.
+ * Case, accents, punctuation, quotes and repeated whitespace are ignored, so
+ * "What is the fastest  land animal?" and "what is the fastest land animal"
+ * compare equal.
+ */
+function normalizeQuestionText(text) {
+  return String(text || '')
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')   // strip diacritics
+    .toLowerCase()
+    .replace(/&[a-z]+;|&#\d+;/g, ' ')  // stray HTML entities
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
 }
 
 /**
@@ -29,14 +58,14 @@ function loadDailyQuizFiles(questionsDir) {
 }
 
 /**
- * Builds a lowercase Set of all question texts across an array of day objects.
+ * Builds a Set of normalized question texts across an array of day objects.
  */
 function buildUsedQuestionsSet(days) {
   const used = new Set();
   for (const day of days || []) {
     for (const cat of day.categories || []) {
       for (const q of cat.questions || []) {
-        if (q.q) used.add(q.q.trim().toLowerCase());
+        if (q.q) used.add(normalizeQuestionText(q.q));
       }
     }
   }
@@ -54,9 +83,11 @@ function writeDailyQuizFile(questionsDir, dayObj) {
 }
 
 module.exports = {
+  APP_TIMEZONE,
   addDaysToDateStr,
+  getTodayInAppTimezone,
+  normalizeQuestionText,
   loadDailyQuizFiles,
   buildUsedQuestionsSet,
   writeDailyQuizFile,
 };
-
