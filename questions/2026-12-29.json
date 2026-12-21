@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-29",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎨",
+            "questions": [
+                {
+                    "q": "Who painted the Mona Lisa?",
+                    "options": [
+                        "Michelangelo",
+                        "Pablo Picasso",
+                        " Vincent van Gogh",
+                        "Leonardo da Vinci "
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who painted \"Swans Reflecting Elephants\", \"Sleep\", and \"The Persistence of Memory\"?",
+                    "options": [
+                        "Edgar Degas",
+                        "Jackson Pollock",
+                        "Salvador Dali",
+                        "Vincent van Gogh"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which artist's style was to use small different colored dots to create a picture?",
+                    "options": [
+                        "Vincent Van Gogh",
+                        "Paul Cézanne",
+                        "Georges Seurat",
+                        "Henri Rousseau"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Which American president appears on a one dollar bill?",
+                    "options": [
+                        "Abraham Lincoln",
+                        "George Washington",
+                        "Thomas Jefferson",
+                        "Benjamin Franklin"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which American manufactured submachine gun was informally known by the American soldiers that used it as \"Grease Gun\"?",
+                    "options": [
+                        "M3",
+                        "MAC-10",
+                        "Colt 9mm",
+                        "Thompson"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What machine element is located in the center of fidget spinners?",
+                    "options": [
+                        "Bearings",
+                        "Gears",
+                        "Axles",
+                        "Belts"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "In the 2002 film \"Kung Pow! Enter the Fist\", Master Pain changes his name to what?",
+                    "options": [
+                        "Amy",
+                        "Sally",
+                        "Kitty",
+                        "Betty"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "This trope refers to minor characters that are killed off to show how a monster works.",
+                    "options": [
+                        "Minions",
+                        "Cannon Fodder",
+                        "Red Shirt",
+                        "Expendables"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who plays Jack Burton in the movie \"Big Trouble in Little China?\"",
+                    "options": [
+                        "Harrison Ford",
+                        "John Cusack",
+                        "Patrick Swayze",
+                        "Kurt Russell"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

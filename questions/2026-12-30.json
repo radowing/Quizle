@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-30",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In the game series \"The Legend of Zelda\", what was the first 3D game?",
+                    "options": [
+                        "A Link to the Past",
+                        "Ocarina of Time",
+                        "The Wind Waker",
+                        "Majora's Mask"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What was the name of the device used by Scarecrow in Batman: Arkham Knight to cover Gotham in fear gas?",
+                    "options": [
+                        "Cloud Dispersal System",
+                        "The Fear Bomb",
+                        "The Fearburst",
+                        "The Cloudburst"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What household item make the characters of \"Steins; Gate\" travel through time?",
+                    "options": [
+                        "Computer",
+                        "Televison",
+                        "Microwave",
+                        "Refrigerator"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What does the acronym CDN stand for in terms of networking?",
+                    "options": [
+                        "Content Distribution Network",
+                        "Compressed Data Network",
+                        "Computational Data Network",
+                        "Content Delivery Network"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "In computing terms, typically what does CLI stand for?",
+                    "options": [
+                        "Common Language Interface",
+                        "Command Line Interface",
+                        "Control Line Interface",
+                        "Common Language Input"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "On a standard American QWERTY keyboard, what symbol will you enter if you hold the shift key and press 1?",
+                    "options": [
+                        "Asterisk",
+                        "Dollar Sign",
+                        "Percent Sign",
+                        "Exclamation Mark"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the \"powerhouse\" of the Eukaryotic animal cell?",
+                    "options": [
+                        "Endoplasmic Reticulum",
+                        "Nucleus",
+                        "Mitochondria",
+                        "Chloroplast"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "The humerus, paired radius, and ulna come together to form what joint?",
+                    "options": [
+                        "Sholder",
+                        "Knee",
+                        "Elbow",
+                        "Ankle"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "What is the common name of the chemical compound \"dihydrogen monoxide\"?",
+                    "options": [
+                        "Water",
+                        "Laughing Gas",
+                        "Ammonia ",
+                        "Methane"
+                    ],
+                    "answer": 0
+                }
+            ]
+        }
+    ]
+}

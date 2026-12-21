@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-26",
+    "categories": [
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which of the following European languages is classified as a \"language isolate?\"",
+                    "options": [
+                        "Galician",
+                        "Hungarian",
+                        "Basque",
+                        "Maltese"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Which of the following is not a megadiverse country - one that harbors a high number of the earth's endemic species?",
+                    "options": [
+                        "Mexico",
+                        "South Africa",
+                        "Peru",
+                        "Thailand"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Greenland is a part of which kingdom?",
+                    "options": [
+                        "Norway",
+                        "Denmark",
+                        "Sweden",
+                        "United Kingdom"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "Neil Hamburger is played by which comedian?",
+                    "options": [
+                        "Tim Heidecker",
+                        "Nathan Fielder",
+                        "Todd Glass",
+                        "Gregg Turkington"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What was James Coburn's last film role before his death?",
+                    "options": [
+                        "American Gun",
+                        "Monsters Inc",
+                        "Snow Dogs",
+                        "Texas Rangers"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What caused Jake Lloyd who played Anakin Skywalker in The Phantom Menace to quit acting?",
+                    "options": [
+                        "Nomination for Worst Actor",
+                        "Criminal Record",
+                        "Bullying",
+                        "Racism"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Which company was established on April 1st, 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne?",
+                    "options": [
+                        "Atari",
+                        "Apple",
+                        "Commodore",
+                        "Microsoft"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Approximately how many Apple I personal computers were created?",
+                    "options": [
+                        "1000",
+                        "200",
+                        "100",
+                        "500"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which of these is the name for the failed key escrow device introduced by the National Security Agency in 1993?",
+                    "options": [
+                        "Nautilus",
+                        "Enigma Machine",
+                        "Clipper Chip",
+                        "Skipjack"
+                    ],
+                    "answer": 2
+                }
+            ]
+        }
+    ]
+}

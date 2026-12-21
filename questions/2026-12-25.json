@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-25",
+    "categories": [
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Ed Koch, the Mayor of New York in 1984, played himself in which Muppets movie?",
+                    "options": [
+                        "The Muppet Movie",
+                        "The Great Muppet Caper",
+                        "The Muppet Christmas Carol",
+                        "The Muppets Take Manhattan"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What were the Chilled Monkey Brains made from during Indiana Jones and the Temple of Doom?",
+                    "options": [
+                        "Cherry Yogurt",
+                        "Raspberry Sorbet",
+                        "Custard and Raspberry Sauce",
+                        "Strawberry Ice Cream"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Who is frozen at the end of the movie \"Goldeneye\"?",
+                    "options": [
+                        "Alec Travelyan",
+                        "Boris Grishenko",
+                        "James Bond",
+                        "Natalya Simonova"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "Which of these species is not extinct?",
+                    "options": [
+                        "Japanese sea lion",
+                        "Tasmanian tiger",
+                        "Saudi gazelle",
+                        "Komodo dragon"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "By definition, where does an abyssopelagic animal live?",
+                    "options": [
+                        "In the desert",
+                        "At the bottom of the ocean",
+                        "On top of a mountain",
+                        "Inside a tree"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the name of a rabbit's abode?",
+                    "options": [
+                        "Burrow",
+                        "Dray",
+                        "Den",
+                        "Nest"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Which type of cutlery is most suited for eating soup?",
+                    "options": [
+                        "Knife",
+                        "Spoon",
+                        "Chopsticks",
+                        "Fork"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "After how many years would you celebrate your crystal anniversary?",
+                    "options": [
+                        "20",
+                        "10",
+                        "15",
+                        "25"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "According to the United States' CDC, one in how many Americans die annually due to smoking?",
+                    "options": [
+                        "Ten",
+                        "One hundred",
+                        "Twenty",
+                        "Five"
+                    ],
+                    "answer": 3
+                }
+            ]
+        }
+    ]
+}

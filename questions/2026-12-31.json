@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-31",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Where and when was the first cardboard box made for industrial use?",
+                    "options": [
+                        "England, 1917",
+                        "United States, 1817",
+                        "United States, 1917",
+                        "England, 1817"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Which South American country fought Great Britain over the Falkland Islands in 1982?",
+                    "options": [
+                        "Argentina",
+                        "Chile",
+                        "Venezuela",
+                        "Brazil"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The Battle of the Somme in World War I took place in which country?",
+                    "options": [
+                        "Austria",
+                        "Germany",
+                        "Italy",
+                        "France"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "🌟",
+            "questions": [
+                {
+                    "q": "What was the cause of Marilyn Monroes suicide?",
+                    "options": [
+                        "Knife Attack",
+                        "House Fire",
+                        "Gunshot",
+                        "Drug Overdose"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Gwyneth Paltrow has a daughter named...?",
+                    "options": [
+                        "Lily",
+                        "Apple",
+                        "Dakota",
+                        "French"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "Which celebrity announced his presidency in 2015?",
+                    "options": [
+                        "Leonardo DiCaprio",
+                        "Donald Trump",
+                        "Kanye West",
+                        "Miley Cyrus"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "What genre of EDM is the Dutch DJ, musician, and remixer Armin van Buuren most well-known for?",
+                    "options": [
+                        "Drum and Bass",
+                        "Trance",
+                        "Dubstep",
+                        "House"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What was The Velvet Underground's first album called?",
+                    "options": [
+                        "Loaded",
+                        "White Light / White Heat",
+                        "The Velvet Underground",
+                        "The Velvet Underground & Nico"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "When was Gangnam Style uploaded to YouTube?",
+                    "options": [
+                        "2014",
+                        "2012",
+                        "2011",
+                        "2013"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

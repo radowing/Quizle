@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-27",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "The human right lung has how many lobes?",
+                    "options": [
+                        "3",
+                        "4",
+                        "2",
+                        "1"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "What polymer is used to make CDs, safety goggles and riot shields?",
+                    "options": [
+                        "Bakelite",
+                        "Polycarbonate",
+                        "Rubber",
+                        "Nylon"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is the standard SI unit for electric current?",
+                    "options": [
+                        "Watt",
+                        "Volt",
+                        "Ampere",
+                        "Ohm"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "How much does the 'AWP' cost in Counter-Strike: Global Offensive?",
+                    "options": [
+                        "$4650",
+                        "$5000",
+                        "$4750",
+                        "$4500"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "In the video game DOTA 2, which of these is NOT a hero?",
+                    "options": [
+                        "Dragon Champion",
+                        "Keeper of the Light",
+                        "Dark Seer",
+                        "Mirana"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "In Splatoon, what is the age that inklings can freely change between squid and humanoid forms?",
+                    "options": [
+                        "14",
+                        "10",
+                        "16",
+                        "13"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "name": "Mythology",
+            "emoji": "⚡",
+            "questions": [
+                {
+                    "q": "Which of these mythological creatures is said to be half-man and half-horse?",
+                    "options": [
+                        "Gorgon",
+                        "Minotaur",
+                        "Centaur",
+                        "Pegasus"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "q": "Hera is god of...",
+                    "options": [
+                        "War",
+                        "Marriage",
+                        "Agriculture",
+                        "Sea"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "In Greek mythology, who is the god of wine?",
+                    "options": [
+                        "Apollo",
+                        "Dionysus",
+                        "Hephaestus",
+                        "Demeter"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

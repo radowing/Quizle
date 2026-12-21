@@ -1,0 +1,113 @@
+{
+    "date": "2026-12-28",
+    "categories": [
+        {
+            "name": "Animals",
+            "emoji": "🦁",
+            "questions": [
+                {
+                    "q": "What do you call a baby bat?",
+                    "options": [
+                        "Pup",
+                        "Kid",
+                        "Cub",
+                        "Chick"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "The dish Fugu, is made from what family of fish?",
+                    "options": [
+                        "Mackerel",
+                        "Pufferfish",
+                        "Bass",
+                        "Salmon"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What is Grumpy Cat's real name?",
+                    "options": [
+                        "Broccoli",
+                        "Sauce",
+                        "Minnie",
+                        "Tardar Sauce"
+                    ],
+                    "answer": 3
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Moby, an American DJ, singer, and musician, achieved worldwide success for the 1999 release of which of the following albums?",
+                    "options": [
+                        "18",
+                        "Everything Is Wrong",
+                        "Moby",
+                        "Play"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What is the real name of American rapper Eminem, also known as Slim Shady?",
+                    "options": [
+                        "Shawn Carter",
+                        "Calvin Broadus",
+                        "Nasir Jones",
+                        "Marshall Mathers"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "Who was the oldest member of The Beatles?",
+                    "options": [
+                        "Paul McCartney",
+                        "Ringo Starr",
+                        "John Lennon",
+                        "George Harrison"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Who sang the theme song for the TV show 'Rawhide'?",
+                    "options": [
+                        "Frankie Laine",
+                        "Slim Whitman",
+                        " Tennessee Ernie Ford",
+                        "Guy Mitchell"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "q": "When did Spongebob Squarepants first air?",
+                    "options": [
+                        "February 6, 2003",
+                        "May 1, 1999",
+                        "June 27, 1997",
+                        "July 20, 2000"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "q": "What TV show is about a grandfather dragging his grandson around on adventures?",
+                    "options": [
+                        "South Park",
+                        "Rick & Morty",
+                        "Family Guy",
+                        "American Dad"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}
