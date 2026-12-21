@@ -74,38 +74,38 @@
             ]
         },
         {
-            "name": "Mythology",
-            "emoji": "⚡",
+            "name": "Movies",
+            "emoji": "🎬",
             "questions": [
                 {
-                    "q": "Which of these mythological creatures is said to be half-man and half-horse?",
+                    "q": "Who played Deputy Marshal Samuel Gerard in the 1993 film \"The Fugitive\"?",
                     "options": [
-                        "Gorgon",
-                        "Minotaur",
-                        "Centaur",
-                        "Pegasus"
+                        "Harrison Ford",
+                        "Harvey Keitel",
+                        "Tommy Lee Jones",
+                        "Martin Landau"
                     ],
                     "answer": 2
                 },
                 {
-                    "q": "Hera is god of...",
+                    "q": "In the 1999 movie Fight Club, which of these is not a rule of the \"fight club\"?",
                     "options": [
-                        "War",
-                        "Marriage",
-                        "Agriculture",
-                        "Sea"
+                        "Fights will go on as long as they have to",
+                        "Only two guys to a fight",
+                        "You do not talk about FIGHT CLUB",
+                        "Always wear a shirt"
                     ],
-                    "answer": 1
+                    "answer": 3
                 },
                 {
-                    "q": "In Greek mythology, who is the god of wine?",
+                    "q": "Who starred as Bruce Wayne and Batman in Tim Burton's 1989 movie \"Batman\"?",
                     "options": [
-                        "Apollo",
-                        "Dionysus",
-                        "Hephaestus",
-                        "Demeter"
+                        "Michael Keaton",
+                        "Adam West",
+                        "George Clooney",
+                        "Val Kilmer"
                     ],
-                    "answer": 1
+                    "answer": 0
                 }
             ]
         }

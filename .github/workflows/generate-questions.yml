@@ -1,7 +1,12 @@
 # Workflow to generate weekly quiz questions
 # Source: Open Trivia Database (opentdb.com) — no API key required
-# To switch back to Gemini: change the run step below to call generate.js
-#   and restore the GEMINI_API_KEY env var from repo secrets.
+#
+# Each run:
+#   1. repairs repeated questions in upcoming days (tomorrow onwards, Europe/Athens),
+#   2. appends new days,
+#   3. validates every file (no commit if validation fails),
+#   4. commits whatever was generated, then fails the run if the generator
+#      reported a problem, so GitHub emails a notification.
 name: Generate Weekly Questions
 
 on:
@@ -12,9 +17,18 @@ on:
   workflow_dispatch:
     inputs:
       days:
-        description: 'Number of days to generate'
+        description: 'Number of new days to append'
         default: '7'
         required: false
+      repair_from:
+        description: 'Repair repeats in days from this date (YYYY-MM-DD or "tomorrow")'
+        default: 'tomorrow'
+        required: false
+
+# Never let two runs write questions on the same branch at the same time.
+concurrency:
+  group: generate-questions-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   generate:
@@ -32,9 +46,15 @@ jobs:
           node-version: '20'
 
       - name: Generate questions
-        run: |
-          DAYS="${{ github.event.inputs.days || '7' }}"
-          node scripts/generate-opentdb.js --days $DAYS
+        id: generate
+        continue-on-error: true
+        env:
+          DAYS: ${{ github.event.inputs.days || '7' }}
+          REPAIR_FROM: ${{ github.event.inputs.repair_from || 'tomorrow' }}
+        run: node scripts/generate-opentdb.js --repair-from "$REPAIR_FROM" --days "$DAYS"
+
+      - name: Validate questions
+        run: node scripts/validate-questions.js
 
       - name: Commit and push if changed
         run: |
@@ -45,5 +65,12 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "chore: add $(date '+%Y-%m-%d') generated questions"
-            git push
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
+
+      - name: Fail if the generator reported problems
+        if: steps.generate.outcome == 'failure'
+        run: |
+          echo "::error::The question generator finished with problems; see the 'Generate questions' step log."
+          exit 1

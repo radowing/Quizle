@@ -2,36 +2,36 @@
     "date": "2026-12-28",
     "categories": [
         {
-            "name": "Animals",
-            "emoji": "🦁",
+            "name": "Geography",
+            "emoji": "🌍",
             "questions": [
                 {
-                    "q": "What do you call a baby bat?",
+                    "q": "Which US state has the highest population?",
                     "options": [
-                        "Pup",
-                        "Kid",
-                        "Cub",
-                        "Chick"
+                        "Florida",
+                        "New York",
+                        "California",
+                        "Texas"
                     ],
-                    "answer": 0
+                    "answer": 2
                 },
                 {
-                    "q": "The dish Fugu, is made from what family of fish?",
+                    "q": "Montreal is in which Canadian province?",
                     "options": [
-                        "Mackerel",
-                        "Pufferfish",
-                        "Bass",
-                        "Salmon"
+                        "Nova Scotia",
+                        "Alberta",
+                        "Quebec",
+                        "Ontario"
                     ],
-                    "answer": 1
+                    "answer": 2
                 },
                 {
-                    "q": "What is Grumpy Cat's real name?",
+                    "q": "The Gambia is a nation found on which continent?",
                     "options": [
-                        "Broccoli",
-                        "Sauce",
-                        "Minnie",
-                        "Tardar Sauce"
+                        "South America",
+                        "Asia",
+                        "Europe",
+                        "Africa"
                     ],
                     "answer": 3
                 }

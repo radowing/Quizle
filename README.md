@@ -64,15 +64,27 @@ http://localhost:3000/?reset=1
 Questions are persisted as daily files under `questions/YYYY-MM-DD.json` and sourced from the [Open Trivia Database](https://opentdb.com).
 
 ### Automatic (GitHub Action)
-The workflow in `.github/workflows/generate-questions.yml` runs every **Monday at 06:00 UTC** and generates 7 new daily files under `questions/`. It can also be triggered manually from the **Actions** tab on any branch via `workflow_dispatch`.
+The workflow in `.github/workflows/generate-questions.yml` runs every **Monday at 06:00 UTC**. Each run:
+1. repairs repeated questions in upcoming days (from tomorrow, `Europe/Athens`),
+2. appends 7 new daily files under `questions/`,
+3. validates every file with `scripts/validate-questions.js` and commits only if validation passes,
+4. fails the run (so GitHub sends a notification) if the generator could not finish, e.g. when too few categories have unused questions left.
+
+It can also be triggered manually from the **Actions** tab via `workflow_dispatch`, with the number of days and the repair start date as inputs.
 
 ### Manual (local)
 No API key needed. Node.js 18+ required.
 ```bash
-node scripts/generate-opentdb.js           # generates 7 days (default)
-node scripts/generate-opentdb.js --days 14 # generates 14 days
+node scripts/generate-opentdb.js                         # appends 7 days (default)
+node scripts/generate-opentdb.js --days 14               # appends 14 days
+node scripts/generate-opentdb.js --repair-from tomorrow  # fixes repeats in upcoming days only
+node scripts/validate-questions.js                       # structure + repeat checks
 ```
-The script uses an OpenTDB session token plus cross-file deduplication (`scripts/lib/questions-store.js`) across all existing `questions/*.json` files, requests only multiple-choice questions, and writes one file per day.
+How repeats are prevented:
+- Every question already in `questions/*.json` counts as used. Questions are compared after normalization (case, punctuation, accents and spacing are ignored).
+- A single OpenTDB session token is kept for the whole run and never reset. When OpenTDB says a category has nothing left for the token, that category is skipped for the rest of the run and another one is picked. A repeated question is never used as a fallback.
+- Categories from the previous day are avoided; the rest are weighted by how long ago they were last used.
+- `--repair-from` only rewrites files on or after the given date. It replaces repeated questions from the same category when possible, otherwise swaps the whole category. Past days (already played) are never changed.
 
 ### Legacy: Gemini AI generator
 The original AI-powered script (`scripts/generate-gemini.legacy.js`) is kept for reference (note: it targets the legacy single-file format):

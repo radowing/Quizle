@@ -38,74 +38,74 @@
             ]
         },
         {
-            "name": "Famous People",
-            "emoji": "🌟",
+            "name": "Music",
+            "emoji": "🎵",
             "questions": [
                 {
-                    "q": "Neil Hamburger is played by which comedian?",
+                    "q": "Which musical instrument is nicknamed 'the clown of the orchestra'?",
                     "options": [
-                        "Tim Heidecker",
-                        "Nathan Fielder",
-                        "Todd Glass",
-                        "Gregg Turkington"
+                        "Flute",
+                        "Bassoon",
+                        "Tuba",
+                        "Piccolo"
                     ],
-                    "answer": 3
+                    "answer": 1
                 },
                 {
-                    "q": "What was James Coburn's last film role before his death?",
+                    "q": "According to a Beatles song, who kept her face in a jar by the door?",
                     "options": [
-                        "American Gun",
-                        "Monsters Inc",
-                        "Snow Dogs",
-                        "Texas Rangers"
+                        "Lady Madonna",
+                        "Molly Jones",
+                        "Eleanor Rigby",
+                        "Loretta Martin"
                     ],
-                    "answer": 0
+                    "answer": 2
                 },
                 {
-                    "q": "What caused Jake Lloyd who played Anakin Skywalker in The Phantom Menace to quit acting?",
+                    "q": "EDM record label Monstercat is based in which country?",
                     "options": [
-                        "Nomination for Worst Actor",
-                        "Criminal Record",
-                        "Bullying",
-                        "Racism"
+                        "Australia",
+                        "United States",
+                        "Canada",
+                        "United Kingdom"
                     ],
                     "answer": 2
                 }
             ]
         },
         {
-            "name": "Technology",
-            "emoji": "💻",
+            "name": "History",
+            "emoji": "📜",
             "questions": [
                 {
-                    "q": "Which company was established on April 1st, 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne?",
+                    "q": "Which Louis was known as 'The Sun King of France'?",
                     "options": [
-                        "Atari",
-                        "Apple",
-                        "Commodore",
-                        "Microsoft"
-                    ],
-                    "answer": 1
-                },
-                {
-                    "q": "Approximately how many Apple I personal computers were created?",
-                    "options": [
-                        "1000",
-                        "200",
-                        "100",
-                        "500"
-                    ],
-                    "answer": 1
-                },
-                {
-                    "q": "Which of these is the name for the failed key escrow device introduced by the National Security Agency in 1993?",
-                    "options": [
-                        "Nautilus",
-                        "Enigma Machine",
-                        "Clipper Chip",
-                        "Skipjack"
+                        "Louis XVI",
+                        "Louis XIII",
+                        "Louis XIV",
+                        "Louis XV"
                     ],
                     "answer": 2
+                },
+                {
+                    "q": "Which famous world leader is famed for the saying, \"Let them eat cake\", yet is rumored that he/she never said it at all?",
+                    "options": [
+                        "Henry VIII",
+                        "Elizabeth I",
+                        "Czar Nicholas II",
+                        "Marie Antoinette"
+                    ],
+                    "answer": 3
+                },
+                {
+                    "q": "What happened on June 6, 1944?",
+                    "options": [
+                        "D-Day",
+                        "The Liberation of Paris",
+                        "Atomic bombings of Hiroshima and Nagasaki",
+                        "Attack on Pearl Harbor"
+                    ],
+                    "answer": 0
                 }
             ]
         }
