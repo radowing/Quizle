@@ -21,3 +21,6 @@ build/
 # Playwright
 test-results/
 playwright-report/
+
+# Vercel CLI
+.vercel/

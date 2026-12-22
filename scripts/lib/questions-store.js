@@ -45,21 +45,6 @@ function loadDailyQuizFiles(questionsDir) {
 }
 
 /**
- * Builds a Set of normalized question texts across an array of day objects.
- */
-function buildUsedQuestionsSet(days) {
-  const used = new Set();
-  for (const day of days || []) {
-    for (const cat of day.categories || []) {
-      for (const q of cat.questions || []) {
-        if (q.q) used.add(normalizeQuestionText(q.q));
-      }
-    }
-  }
-  return used;
-}
-
-/**
  * Writes a single day quiz file to questions/YYYY-MM-DD.json.
  */
 function writeDailyQuizFile(questionsDir, dayObj) {
@@ -75,6 +60,5 @@ module.exports = {
   getTodayInAppTimezone,
   normalizeQuestionText,
   loadDailyQuizFiles,
-  buildUsedQuestionsSet,
   writeDailyQuizFile,
 };
