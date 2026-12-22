@@ -1,40 +1,56 @@
-# Workflow to generate weekly quiz questions
-# Source: Open Trivia Database (opentdb.com) — no API key required
+# Weekly question pipeline
+# Source: Open Trivia Database (opentdb.com), no API key required
 #
 # Each run:
-#   1. repairs repeated questions in upcoming days (tomorrow onwards, Europe/Athens),
-#   2. appends new days,
-#   3. validates every file (no commit if validation fails),
-#   4. commits whatever was generated, then fails the run if the generator
-#      reported a problem, so GitHub emails a notification.
+#   1. rebuilds the local question bank (bank/opentdb.json) from OpenTDB and
+#      commits it if it changed; if OpenTDB is down, the existing bank is used,
+#   2. repairs repeated questions in upcoming days (tomorrow onwards, Europe/Athens),
+#   3. appends new days, picked from the bank only,
+#   4. validates every file (no commit if validation fails),
+#   5. commits whatever was generated and writes the inventory to the job summary,
+#   6. fails the run (so GitHub emails a notification) if the generator or the
+#      bank rebuild reported a problem, fewer than 7 upcoming days are ready,
+#      or a category has less than 4 weeks of questions left.
 name: Generate Weekly Questions
 
 on:
   schedule:
-    # Every Monday at 06:00 UTC
+    # Every Monday at 06:00 UTC (scheduled runs only ever use main)
     - cron: '0 6 * * 1'
-  # Allow manual trigger from GitHub Actions UI
+  # Manual trigger from the Actions tab, on any branch
   workflow_dispatch:
     inputs:
       days:
-        description: 'Number of new days to append'
+        description: 'Number of new days to append (0 = none)'
         default: '7'
         required: false
       repair_from:
-        description: 'Repair repeats in days from this date (YYYY-MM-DD or "tomorrow")'
+        description: 'Repair repeats in days from this date (YYYY-MM-DD, "tomorrow", or empty for no repair)'
         default: 'tomorrow'
         required: false
+      rebuild_bank:
+        description: 'Rebuild the question bank from OpenTDB first'
+        type: boolean
+        default: true
 
-# Never let two runs write questions on the same branch at the same time.
+# Never let two runs write on the same branch at the same time.
 concurrency:
   group: generate-questions-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   generate:
+    # Scheduled runs only on main; manual runs on any branch.
+    if: github.event_name != 'schedule' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     permissions:
       contents: write
+
+    env:
+      DAYS: ${{ github.event_name == 'schedule' && '7' || inputs.days }}
+      REPAIR_FROM: ${{ github.event_name == 'schedule' && 'tomorrow' || inputs.repair_from }}
+      REBUILD_BANK: ${{ github.event_name == 'schedule' && 'true' || inputs.rebuild_bank }}
 
     steps:
       - name: Checkout repository
@@ -45,21 +61,43 @@ jobs:
         with:
           node-version: '20'
 
+      - name: Configure git
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: Rebuild question bank
+        id: bank
+        if: env.REBUILD_BANK == 'true'
+        continue-on-error: true
+        run: node scripts/build-bank.js
+
+      - name: Commit question bank if changed
+        if: env.REBUILD_BANK == 'true'
+        run: |
+          git add bank/
+          if git diff --staged --quiet; then
+            echo "Question bank unchanged."
+          else
+            git commit -m "chore: rebuild OpenTDB question bank"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
       - name: Generate questions
         id: generate
+        if: env.DAYS != '0' || env.REPAIR_FROM != ''
         continue-on-error: true
-        env:
-          DAYS: ${{ github.event.inputs.days || '7' }}
-          REPAIR_FROM: ${{ github.event.inputs.repair_from || 'tomorrow' }}
-        run: node scripts/generate-opentdb.js --repair-from "$REPAIR_FROM" --days "$DAYS"
+        run: |
+          args=(--days "${DAYS:-0}")
+          if [ -n "$REPAIR_FROM" ]; then args+=(--repair-from "$REPAIR_FROM"); fi
+          node scripts/generate-questions.js "${args[@]}"
 
       - name: Validate questions
         run: node scripts/validate-questions.js
 
-      - name: Commit and push if changed
+      - name: Commit and push questions if changed
         run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add questions/
           if git diff --staged --quiet; then
             echo "No changes to commit."
@@ -69,8 +107,30 @@ jobs:
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
 
-      - name: Fail if the generator reported problems
-        if: steps.generate.outcome == 'failure'
+      - name: Inventory
+        id: inventory
+        if: always() && hashFiles('scripts/inventory.js') != ''
+        continue-on-error: true
+        run: node scripts/inventory.js --check --summary "$GITHUB_STEP_SUMMARY"
+
+      - name: Fail if anything reported problems
+        if: always()
+        env:
+          BANK: ${{ steps.bank.outcome }}
+          GENERATE: ${{ steps.generate.outcome }}
+          INVENTORY: ${{ steps.inventory.outcome }}
         run: |
-          echo "::error::The question generator finished with problems; see the 'Generate questions' step log."
-          exit 1
+          status=0
+          if [ "$BANK" = "failure" ]; then
+            echo "::error::The question bank could not be rebuilt; the previous bank was used. See the 'Rebuild question bank' step."
+            status=1
+          fi
+          if [ "$GENERATE" = "failure" ]; then
+            echo "::error::The question generator finished with problems; see the 'Generate questions' step."
+            status=1
+          fi
+          if [ "$INVENTORY" = "failure" ]; then
+            echo "::error::Fewer than 7 upcoming days are ready or a category has less than 4 weeks left; see the job summary."
+            status=1
+          fi
+          exit $status
