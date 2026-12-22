@@ -15,7 +15,8 @@
   <meta property="og:type" content="website" />
   <link rel="manifest" href="manifest.json" />
   <meta name="theme-color" content="#111110" />
-  <link rel="icon" type="image/png" href="assets/favicon2.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon-180.png" />
   <!-- Non-blocking Google Fonts: loads after paint so it never delays FCP -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -32,12 +33,12 @@
   <header class="site-header">
     <div class="header-inner">
       <div class="logo">
-        <span class="logo-text">Quizle</span>
+        <button type="button" class="logo-text" aria-label="Quizle home">Quizle</button>
         <span class="edition-100day-badge hidden" id="edition100dayBadge"><span class="icon-slot" id="iconSparkle"></span> 100 Days</span>
       </div>
-      <div class="streak-badge" id="streakBadge" title="Current streak">
-        <span class="streak-icon icon-slot" id="uiStreakIcon"></span>
-        <span class="streak-count" id="streakCount">0</span>
+      <div class="streak-badge" id="streakBadge" title="Current streak" role="img" aria-label="Current streak: 0">
+        <span class="streak-icon icon-slot" id="uiStreakIcon" aria-hidden="true"></span>
+        <span class="streak-count" id="streakCount" aria-hidden="true">0</span>
       </div>
       <div class="header-right">
         <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
@@ -56,8 +57,8 @@
 
     <!-- ── LOADING SCREEN ─────────────────────────────────────────────── -->
     <div id="screenLoading" class="screen screen--active">
-      <div class="loading-spinner" id="loadingSpinner"></div>
-      <p class="loading-text" id="loadingText">Loading today's quiz…</p>
+      <div class="loading-spinner" id="loadingSpinner" aria-hidden="true"></div>
+      <p class="loading-text" id="loadingText" role="status">Loading today's quiz…</p>
       <button class="btn btn--primary hidden" id="loadingRetryBtn">Retry</button>
     </div>
 
@@ -71,7 +72,7 @@
           <p class="edition-100day-intro-sub">All 14 categories · One question each</p>
         </div>
 
-        <h1 class="intro-title">Quizle</h1>
+        <h1 class="intro-title" tabindex="-1">Quizle</h1>
         <p class="intro-sub" id="introSubLabel">9 questions · 3 categories · 1 chance per day</p>
         <div class="intro-categories" id="introCategoryPreview"></div>
         <button class="btn btn--primary btn--large" id="btnStartQuiz">
@@ -83,8 +84,9 @@
 
     <!-- ── GAME SCREEN ─────────────────────────────────────────────────── -->
     <div id="screenGame" class="screen">
+      <h1 class="sr-only">Today's quiz</h1>
       <!-- Progress bar across all 9 questions -->
-      <div class="progress-container">
+      <div class="progress-container" aria-hidden="true">
         <div class="progress-track">
           <div class="progress-fill" id="progressFill"></div>
         </div>
@@ -93,12 +95,12 @@
 
       <!-- Category header -->
       <div class="category-header" id="categoryHeader">
-        <div class="category-tabs" id="categoryTabs"></div>
+        <ol class="category-tabs" id="categoryTabs" aria-label="Categories"></ol>
       </div>
 
       <!-- Current category banner -->
       <div class="category-banner" id="categoryBanner">
-        <span class="category-emoji" id="catEmoji"></span>
+        <span class="category-emoji" id="catEmoji" aria-hidden="true"></span>
         <div class="category-info">
           <span class="category-name" id="catName"></span>
           <span class="category-qcount" id="catQCount"></span>
@@ -108,8 +110,9 @@
       <!-- Question card -->
       <div class="card question-card" id="questionCard">
         <div class="question-number" id="questionNumber"></div>
-        <p class="question-text" id="questionText"></p>
-        <div class="options-grid" id="optionsGrid"></div>
+        <h2 class="question-text" id="questionText" tabindex="-1"></h2>
+        <div class="options-grid" id="optionsGrid" role="group" aria-labelledby="questionText"></div>
+        <p class="keyboard-hint" id="keyboardHint">Tip: press 1–4 or A–D to answer.</p>
       </div>
     </div>
 
@@ -117,11 +120,11 @@
     <div id="screenResults" class="screen">
       <div class="card results-card">
         <div class="results-header">
-          <div class="results-trophy" id="resultsTrophy"></div>
+          <div class="results-trophy" id="resultsTrophy" aria-hidden="true"></div>
           <div class="edition-100day-results-banner hidden" id="edition100dayResultsBanner">
             <span class="icon-slot" id="uiCelebration2"></span> 100 Days of Quizle!
           </div>
-          <h1 class="results-title">Today's Results</h1>
+          <h1 class="results-title" tabindex="-1">Today's Results</h1>
           <div class="results-score" id="resultsScore"></div>
         </div>
 
@@ -149,14 +152,14 @@
         <div class="card lb-card">
           <div class="lb-header">
             <button class="lb-back-btn" id="lbBackBtn"><span class="icon-slot" id="iconBackLb"></span> Results</button>
-            <h2 class="lb-title"><span class="icon-slot" id="uiTrophy2"></span> Leaderboard</h2>
+            <h1 class="lb-title" tabindex="-1"><span class="icon-slot" id="uiTrophy2" aria-hidden="true"></span> Leaderboard</h1>
             <div id="lbUserChip" class="lb-user-chip-wrap"></div>
           </div>
           <div class="lb-tabs" role="tablist">
-            <button class="lb-tab lb-tab--active" id="lbTabDay" role="tab">Today</button>
-            <button class="lb-tab" id="lbTabWeek" role="tab">This Week</button>
+            <button class="lb-tab lb-tab--active" id="lbTabDay" role="tab" aria-selected="true" aria-controls="lbBody">Today</button>
+            <button class="lb-tab" id="lbTabWeek" role="tab" aria-selected="false" aria-controls="lbBody">This Week</button>
           </div>
-          <div class="lb-body" id="lbBody">
+          <div class="lb-body" id="lbBody" role="tabpanel" aria-live="polite">
             <div class="lb-state" id="lbLoading">
               <div class="loading-spinner"></div>
               <p class="loading-text">Loading leaderboard…</p>
@@ -175,10 +178,10 @@
         <div class="card lb-card">
           <div class="lb-header lb-header--centered">
             <button class="lb-back-btn" id="lbPastBackBtn"><span class="icon-slot" id="iconBackLbPast"></span> Back</button>
-            <h2 class="lb-title" id="lbPastTitle">Past Leaderboards</h2>
+            <h1 class="lb-title" id="lbPastTitle" tabindex="-1">Past Leaderboards</h1>
             <div></div>
           </div>
-          <div class="lb-past-body" id="lbPastBody"></div>
+          <div class="lb-past-body" id="lbPastBody" aria-live="polite"></div>
         </div>
       </div>
 
@@ -189,7 +192,7 @@
       <div class="card lb-card" id="saveFlowCard">
         <div class="lb-header lb-header--centered">
           <button class="lb-back-btn" id="saveBackBtn"><span class="icon-slot" id="iconBackSave"></span> Results</button>
-          <h2 class="lb-title">Save Score</h2>
+          <h1 class="lb-title" tabindex="-1">Save Score</h1>
           <div></div>
         </div>
 
@@ -223,13 +226,13 @@
         <!-- PIN entry -->
         <div class="save-panel hidden" id="savePanelPin">
           <p class="save-sub">PIN for <strong id="pinUsername"></strong></p>
-          <div class="pin-inputs">
-            <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="pinD1">
-            <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="pinD2">
-            <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="pinD3">
-            <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="pinD4">
+          <div class="pin-inputs" role="group" aria-label="PIN">
+            <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="pinD1" aria-label="PIN digit 1 of 4">
+            <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="pinD2" aria-label="PIN digit 2 of 4">
+            <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="pinD3" aria-label="PIN digit 3 of 4">
+            <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="pinD4" aria-label="PIN digit 4 of 4">
           </div>
-          <p class="save-error hidden" id="pinError"></p>
+          <p class="save-error hidden" id="pinError" role="alert"></p>
           <button class="btn btn--primary save-submit-btn" id="pinSubmitBtn">Confirm</button>
           <button class="save-switch-link" id="pinBackBtn"><span class="icon-slot" id="iconBackPin"></span> Choose different user</button>
         </div>
@@ -242,24 +245,24 @@
             <input type="text" id="regUsername" class="save-input" maxlength="30" autocomplete="off" spellcheck="false" placeholder="e.g. QuizMaster">
           </div>
           <div class="save-field">
-            <label class="save-label">4-digit PIN</label>
-            <div class="pin-inputs">
-              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regPinD1">
-              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regPinD2">
-              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regPinD3">
-              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regPinD4">
+            <span class="save-label" id="regPinLabel">4-digit PIN</span>
+            <div class="pin-inputs" role="group" aria-labelledby="regPinLabel">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regPinD1" aria-label="PIN digit 1 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regPinD2" aria-label="PIN digit 2 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regPinD3" aria-label="PIN digit 3 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regPinD4" aria-label="PIN digit 4 of 4">
             </div>
           </div>
           <div class="save-field">
-            <label class="save-label">Confirm PIN</label>
-            <div class="pin-inputs">
-              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regConD1">
-              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regConD2">
-              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regConD3">
-              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regConD4">
+            <span class="save-label" id="regConLabel">Confirm PIN</span>
+            <div class="pin-inputs" role="group" aria-labelledby="regConLabel">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regConD1" aria-label="Confirm PIN digit 1 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regConD2" aria-label="Confirm PIN digit 2 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regConD3" aria-label="Confirm PIN digit 3 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="regConD4" aria-label="Confirm PIN digit 4 of 4">
             </div>
           </div>
-          <p class="save-error hidden" id="regError"></p>
+          <p class="save-error hidden" id="regError" role="alert"></p>
           <button class="btn btn--primary save-submit-btn" id="regSubmitBtn">Create &amp; Save Score</button>
           <button class="save-switch-link" id="regBackBtn"><span class="icon-slot" id="iconBackReg"></span> Choose existing user</button>
         </div>
@@ -267,8 +270,8 @@
         <!-- Done -->
         <div class="save-panel hidden" id="savePanelDone">
           <div class="save-done-wrap">
-            <div class="save-done-icon" id="saveDoneIcon"></div>
-            <p class="save-done-msg" id="saveDoneMsg"></p>
+            <div class="save-done-icon" id="saveDoneIcon" aria-hidden="true"></div>
+            <p class="save-done-msg" id="saveDoneMsg" tabindex="-1"></p>
           </div>
           <button class="btn btn--primary save-submit-btn" id="saveDoneLbBtn"><span class="btn-icon icon-slot" id="uiTrophy3"></span> View Leaderboard</button>
           <button class="save-switch-link" id="saveDoneResultsBtn"><span class="icon-slot" id="iconBackSaveDone"></span> Back to Results</button>
@@ -279,10 +282,13 @@
   </main>
 
   <!-- ─── DATE FOOTER ─────────────────────────────────────────────────── -->
-  <div class="date-footer" id="dateBadge"></div>
+  <footer class="date-footer" id="dateBadge"></footer>
 
   <!-- ─── TOAST NOTIFICATION ────────────────────────────────────────────── -->
-  <div class="toast" id="toast"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ─── SCREEN READER ANNOUNCEMENTS (answer feedback) ─────────────────── -->
+  <div class="sr-only" id="srAnnouncer" aria-live="assertive" aria-atomic="true"></div>
 
   <script type="module" src="js/main.js"></script>
 

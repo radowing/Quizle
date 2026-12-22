@@ -13,9 +13,25 @@ const SCREEN_IDS = {
   saveScore:   'screenSaveScore',
 };
 
+/**
+ * Shows one screen and moves focus to its heading, so keyboard and screen
+ * reader users start at the top of the new screen. The game screen focuses
+ * its question instead (render/game.js), and the first load keeps focus
+ * where the browser put it.
+ */
 export function showScreen(name) {
+  const firstLoad = isScreenActive('loading');
   for (const id of Object.values(SCREEN_IDS)) $(id).classList.remove('screen--active');
-  $(SCREEN_IDS[name]).classList.add('screen--active');
+  const screen = $(SCREEN_IDS[name]);
+  screen.classList.add('screen--active');
+  if (!firstLoad && name !== 'game') focusHeading(screen);
+}
+
+/** Focuses the first visible heading inside `container`. */
+export function focusHeading(container) {
+  const heading = [...container.querySelectorAll('h1[tabindex], h2[tabindex]')]
+    .find(h => h.offsetParent !== null);
+  heading?.focus({ preventScroll: true });
 }
 
 export function isScreenActive(name) {
@@ -26,13 +42,21 @@ let toastTimer = null;
 
 export function showToast(msg, isError = false) {
   const t = $('toast');
-  t.textContent       = msg;
-  t.style.background  = isError ? 'rgba(239,68,68,0.2)' : 'rgba(34,197,94,0.2)';
-  t.style.borderColor = isError ? 'rgba(239,68,68,0.5)' : 'rgba(34,197,94,0.5)';
-  t.style.color       = isError ? '#f87171'              : '#4ade80';
+  t.textContent = msg;
+  t.classList.toggle('toast--error', isError);
+  t.classList.toggle('toast--ok', !isError);
   t.classList.add('toast--show');
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => t.classList.remove('toast--show'), TOAST_DURATION_MS);
+}
+
+/** Reads `msg` out to screen readers (an assertive live region). */
+export function announce(msg) {
+  const el = $('srAnnouncer');
+  if (!el) return;
+  // Clear first so the same message twice in a row is still read
+  el.textContent = '';
+  requestAnimationFrame(() => { el.textContent = msg; });
 }
 
 export function escapeHtml(str) {

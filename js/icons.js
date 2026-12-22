@@ -105,7 +105,8 @@ const CATEGORY_KEY_MAP = {
  * @param {string} [opts.className='icon'] - CSS class(es) on the <svg> element
  */
 export function getIcon(key, opts = {}) {
-  if (activePack === 'emoji' && EMOJI_MAP[key]) return EMOJI_MAP[key];
+  // Icons are decorative: screen readers skip them
+  if (activePack === 'emoji' && EMOJI_MAP[key]) return `<span aria-hidden="true">${EMOJI_MAP[key]}</span>`;
   const { size = 20, className = 'icon' } = opts;
   const pack = activePack === 'emoji' ? 'sketch' : activePack;
   return `<svg width="${size}" height="${size}" class="${className}" aria-hidden="true" fill="none"><use href="assets/packs/${pack}.svg#icon-${key}"></use></svg>`;

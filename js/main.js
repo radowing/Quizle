@@ -13,7 +13,7 @@ import { formatDateLabel } from './dates.js';
 import { loadQuiz, goHome, startQuiz, showResults } from './quiz.js';
 import { injectUIIcons } from './render/icons.js';
 import { renderIntroScreen } from './render/intro.js';
-import { renderCategoryTabs, renderCategoryBanner } from './render/game.js';
+import { renderCategoryTabs, renderCategoryBanner, pickOption } from './render/game.js';
 import { renderResults } from './render/results.js';
 import {
   openLeaderboard, switchLbTab, openPastLeaderboards, onPastBackBtn, renderLbUserChip, refreshLeaderboard,
@@ -88,7 +88,19 @@ function shareText() {
   });
 }
 
+// ── Keyboard answers ─────────────────────────────────────
+// 1–4 or A–D pick an option on the game screen.
+const ANSWER_KEYS = { 1: 0, 2: 1, 3: 2, 4: 3, a: 0, b: 1, c: 2, d: 3 };
+
+function onKeydown(e) {
+  if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
+  if (!isScreenActive('game') || e.target.closest?.('input, textarea')) return;
+  const index = ANSWER_KEYS[e.key.toLowerCase()];
+  if (index !== undefined && pickOption(index)) e.preventDefault();
+}
+
 function bindEvents() {
+  document.addEventListener('keydown', onKeydown);
   document.querySelector('.logo-text').addEventListener('click', goHome);
   $('btnStartQuiz').addEventListener('click', startQuiz);
   $('loadingRetryBtn').addEventListener('click', loadQuiz);

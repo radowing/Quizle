@@ -11,7 +11,7 @@ Work on a new branch <branch> from the latest main. Read docs/PLAN.md (Conventio
 
 - **Language:** everything committed to git is in English. Talk to the owner in Greek.
 - **Free only:** completely free, no credit card. No paid APIs, no LLM-generated questions, no services that ask for a card on a free plan.
-- **End of phase:** mark it done here (same PR), open a PR to `main`, and tell the owner the recommended model for the next phase.
+- **End of phase:** mark it done here and shrink its section to a short note under Done phases (same PR), open a PR to `main`, and tell the owner the recommended model for the next phase.
 - **Out of scope (owner's decision):** server-side answer checking, hiding answers, preventing replays (players are trusted), an answer review screen, quality or datedness of OpenTDB questions.
 - **Network:** cloud containers can't reach `opentdb.com`. Run anything that calls it through the GitHub Action (`workflow_dispatch` on the phase's branch).
 - **Supabase:** Claude has no dashboard access. Write migrations under `supabase/migrations/`; the owner runs them.
@@ -26,7 +26,7 @@ Work on a new branch <branch> from the latest main. Read docs/PLAN.md (Conventio
 | 4 | Split `app.js`, tests, lint | `refactor/app-modules` | Opus 5.6 | ✅ Done |
 | 5 | Leaderboard in SQL | `perf/leaderboard-sql` | Sonnet 5.6 | ✅ Done (owner runs the migration) |
 | 6 | Protect PINs (light) | `security/server-side-auth` | Opus 5.6 | ✅ Done (owner runs the migration) |
-| 7 | Accessibility and assets | `feat/accessibility-polish` | Sonnet 5.6 | Low |
+| 7 | Accessibility and assets | `feat/accessibility-polish` | Sonnet 5.6 | ✅ Done |
 | 8 | Player stats (optional) | `feat/player-stats` | Sonnet 5.6 | Low |
 | 9 | Second question source | `feat/second-question-source` | Opus 5.6 | **Needed by ~May 2027** (see Phase 3 result) |
 | Final | README refresh | `docs/readme-refresh` | Sonnet 5.6 | After the last phase |
@@ -40,16 +40,7 @@ Work on a new branch <branch> from the latest main. Read docs/PLAN.md (Conventio
 - **4 — modules, tests, lint:** native ES modules (`js/main.js`, layout in the README), ESLint, `node:test` unit tests, Playwright smoke tests (`tests/e2e/helpers.js` mocks Supabase), CI in `.github/workflows/ci.yml`.
 - **5 — leaderboard in SQL:** `daily_leaderboard`, `weekly_leaderboard`, `past_week_winners`, `active_users` (`SECURITY INVOKER`, need anon read of `scores` and `users.id, users.username`). Migrations are tested in CI by `supabase/tests/run.sh`.
 - **6 — protect PINs (light, owner's choice for 3 players):** `check_pin()` checks the PIN in the database with a 15-minute lock after 5 wrong tries; column grants hide `pin_hash` and stop anon updates of anything but streaks and any change to scores. No sessions or bcrypt: players stay trusted and nobody re-enters their PIN. Signed-in Supabase data for Phase 8: `users.streak, streak_last` and `scores` stay readable.
-
-## Phase 7 — Accessibility and assets
-
-1. Right/wrong visible without colour (✓/✗).
-2. `aria-live` for question and result; focus handling per question and screen.
-3. Keys 1–4 / A–D.
-4. Contrast in light and dark; `prefers-reduced-motion`.
-5. Icons at 32, 180, 192, 512 and maskable (favicons are 124 KB and 316 KB today); update `manifest.json`.
-
-**Done when:** Lighthouse accessibility ≥ 95 (report before and after) and the quiz is playable by keyboard only.
+- **7 — accessibility and assets:** Lighthouse accessibility 94 → 100; `tests/e2e/accessibility.spec.js` runs axe-core on every screen (light and dark) and plays a keyboard-only game, so keep it green when changing the UI (new text colours: use `--clr-text-muted`, not `--clr-text-dim`). Icons: `assets/favicon-32.png`, `apple-touch-icon-180.png`, `icon-192/512.png`, `icon-maskable-192/512.png`.
 
 ## Phase 8 — Player stats (optional)
 

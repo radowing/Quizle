@@ -13,6 +13,7 @@ export const DEFAULT_SETTINGS = {
   scrollTabs:  false,                    // scroll the active category tab into view
   hit:         '🟩',                     // result dots and share text
   miss:        '🟥',
+  dotMarks:    true,                     // draw ✓/✗ over the result dots (for hit/miss that differ only by colour)
   hatTricks:   false,                    // add a "Hat-tricks" line for perfect categories
   trophies:    ['◆', '◈', '◇', '○'],     // results icon for 100%, ≥70%, ≥40%, less
   introSubLabel: null,                   // totalCats → intro sub-label text
@@ -49,6 +50,7 @@ export const EDITIONS = [
     settings: {
       hit: '⚽',
       miss: '🧤',
+      dotMarks: false,             // ball and glove already differ in shape
       hatTricks: true,
       trophies: ['🏆', '⚽', '🌍', '🥅'],
       leaderboardIcon: '⚽',

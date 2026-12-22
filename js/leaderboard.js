@@ -2,7 +2,7 @@
 // Totals and ranks are computed in the database (see the SQL functions in
 // supabase/migrations/); the app only renders the rows it gets back.
 
-import { $, showScreen, escapeHtml } from './ui.js';
+import { $, showScreen, escapeHtml, focusHeading } from './ui.js';
 import { state } from './state.js';
 import { getTodayKey, getMondayOfDateStr, formatWeekRange } from './dates.js';
 import { rpc, supabaseErrorMessage } from './supabase.js';
@@ -58,8 +58,10 @@ function showLbState(st, msg = '') {
 
 export function switchLbTab(tab) {
   currentLbTab = tab;
-  $('lbTabDay').classList.toggle('lb-tab--active', tab === 'day');
-  $('lbTabWeek').classList.toggle('lb-tab--active', tab === 'week');
+  for (const [id, name] of [['lbTabDay', 'day'], ['lbTabWeek', 'week']]) {
+    $(id).classList.toggle('lb-tab--active', tab === name);
+    $(id).setAttribute('aria-selected', String(tab === name));
+  }
   loadLeaderboardData(tab);
 }
 
@@ -100,6 +102,7 @@ export async function openPastLeaderboards() {
   $('lbMainView').classList.add('hidden');
   $('lbPastPanel').classList.remove('hidden');
   $('lbPastTitle').textContent = 'Past Leaderboards';
+  $('lbPastTitle').focus({ preventScroll: true });
 
   const body = $('lbPastBody');
   body.innerHTML = loadingHtml('Loading weeks…');
@@ -119,6 +122,7 @@ export async function openPastLeaderboards() {
 function renderPastWeekList() {
   pastPanelView = 'list';
   $('lbPastTitle').textContent = 'Past Leaderboards';
+  $('lbPastTitle').focus({ preventScroll: true });
 
   const container = document.createElement('div');
   container.className = 'lb-week-list';
@@ -135,7 +139,7 @@ function renderPastWeekList() {
       `<span class="lb-week-num">Week ${week.week_num}</span>` +
       `<span class="lb-week-range">${formatWeekRange(week.monday, week.sunday)}</span>` +
       `<span class="lb-week-winners-wrap"><span class="lb-week-winners-inner">${winnerChips}</span></span>` +
-      `<span class="lb-week-arrow">›</span>`;
+      `<span class="lb-week-arrow" aria-hidden="true">›</span>`;
     btn.addEventListener('click', () => openPastWeekScores(week));
     container.appendChild(btn);
   });
@@ -148,6 +152,7 @@ function renderPastWeekList() {
 async function openPastWeekScores(week) {
   pastPanelView = 'week';
   $('lbPastTitle').textContent = `Week ${week.week_num}`;
+  $('lbPastTitle').focus({ preventScroll: true });
 
   const body = $('lbPastBody');
   body.innerHTML = loadingHtml('Loading…');
@@ -174,5 +179,6 @@ export function onPastBackBtn() {
   } else {
     $('lbPastPanel').classList.add('hidden');
     $('lbMainView').classList.remove('hidden');
+    focusHeading($('lbMainView'));
   }
 }

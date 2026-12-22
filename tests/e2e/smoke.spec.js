@@ -186,7 +186,8 @@ test('World Cup skin: trophy, dots and share text', async ({ page }) => {
   await expect(page.locator('#screenResults')).toHaveClass(/screen--active/);
   await expect(page.locator('#resultsTrophy')).toHaveText('🌍');
   await expect(page.locator('#leaderboardBtn')).toHaveText('⚽');
-  await expect(page.locator('link[rel="icon"]')).toHaveAttribute('href', 'assets/favicon-worldcup.png');
+  expect(await page.locator('link[rel="icon"], link[rel="apple-touch-icon"]').evaluateAll(links => links.map(l => l.getAttribute('href'))))
+    .toEqual(['assets/favicon-worldcup.png', 'assets/favicon-worldcup.png', 'assets/favicon-worldcup.png']);
   await expect(page.locator('.result-category-row').first().locator('.result-dot')).toHaveText(['⚽', '🧤', '⚽']);
 
   expect(await sharedText(page)).toBe([

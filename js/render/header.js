@@ -6,7 +6,9 @@ import { formatDateLabel } from '../dates.js';
 import { getStreak } from '../progress.js';
 
 export function renderStreak() {
-  $('streakCount').textContent = getStreak();
+  const streak = getStreak();
+  $('streakCount').textContent = streak;
+  $('streakBadge').setAttribute('aria-label', `Current streak: ${streak} day${streak === 1 ? '' : 's'}`);
 }
 
 export function renderHeader() {
