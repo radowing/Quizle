@@ -22,34 +22,24 @@ Work on a new branch <branch> from the latest main. Read docs/PLAN.md (Conventio
 |---|---|---|---|---|
 | 1 | Fix repeated questions | `fix/question-duplicates` | Opus 5.6 | ✅ Done |
 | 2 | Quick fixes | `fix/quick-wins` | Sonnet 5.6 | ✅ Done |
-| 3 | Local question bank | `feat/question-bank` | Opus 5.6 | **High, soon** |
+| 3 | Local question bank | `feat/question-bank` | Opus 5.6 | ✅ Done |
 | 4 | Split `app.js`, tests, lint | `refactor/app-modules` | Opus 5.6 | Medium |
 | 5 | Leaderboard in SQL | `perf/leaderboard-sql` | Sonnet 5.6 | Medium |
 | 6 | Secure sign-in | `security/server-side-auth` | Opus 5.6 (or Fable 5.2) | High, after 4–5 |
 | 7 | Accessibility and assets | `feat/accessibility-polish` | Sonnet 5.6 | Low |
 | 8 | Player stats (optional) | `feat/player-stats` | Sonnet 5.6 | Low |
-| 9 | Second question source (optional) | `feat/second-question-source` | Opus 5.6 | Only if Phase 3 shows a shortage |
+| 9 | Second question source | `feat/second-question-source` | Opus 5.6 | **Needed by ~May 2027** (see Phase 3 result) |
 | Final | README refresh | `docs/readme-refresh` | Sonnet 5.6 | After the last phase |
 
 Phase 4 comes before 5 and 6 because both change `app.js` a lot.
 
 ---
 
-## Phase 3 — Local question bank and safer workflow
+## Phase 3 — Local question bank and safer workflow ✅
 
-**Why:** Art & Culture, Mythology, Famous People, Animals, Technology and Sports have run out of easy/medium questions. The generator skips them, leaving 8 categories.
+Done. `scripts/build-bank.js` keeps all of OpenTDB in `bank/opentdb.json` (4,501 questions on 2026-12-22, rebuilt weekly by the Action); `scripts/generate-questions.js` reads only the bank and skips repeats, near duplicates (word Jaccard ≥ 0.8) and answers used within 60 days; `scripts/inventory.js` writes unused questions and weeks left per category to the job summary; the workflow fails when fewer than 7 days are ready or a category drops below 4 weeks. Category mapping is in `scripts/lib/categories.js` (12 active categories; Mythology and Animals retired and merged into Art & Culture and Science).
 
-**Start** by building the bank and showing the owner the inventory per category **before** deciding the category mapping.
-
-1. `scripts/build-bank.js`: download all of OpenTDB (per category, session token, `amount=50`, all difficulties, multiple choice) to `bank/opentdb.json`, with a stable id per question (hash of normalized text). Runs in the Action.
-2. Map Quizle categories to OpenTDB ids: Art & Culture = 25, 10, 13 · Famous People = 26, 24 · Technology = 18, 30, 19 · Animals = 27 · Mythology = 20 · Sports = 21. Consider adding (Comics, Board Games, Vehicles…) or retiring categories. Use `hard` only where needed.
-3. The generator reads from the bank: unused questions only, from categories with enough left.
-4. Near-duplicate check (word Jaccard ≈ 0.8). Same correct answer not again within ~60 days.
-5. `scripts/inventory.js`: unused questions and weeks left per category, shown in the job summary.
-6. Workflow: schedule only on `main`, weekly bank rebuild, fail when < 7 days are ready or a category drops below 4 weeks.
-7. Update README. Remove or move `generate-gemini.legacy.js` and `generate-edition-100day.js` to `scripts/legacy/`.
-
-**Done when:** 28 days generate locally in under a minute, zero repeats per the validator, inventory shows in the Action.
+**Result:** about 1,900 usable questions were left. A dry run built 151 more days (to the end of May 2027) before too few categories were left, and small categories (Famous People, Technology, Geography, Movies) drop below 4 weeks first, from about February 2027. When the Action fails for a category, retire or merge it in `categories.js`. Phase 9 (second source) is needed before the bank runs out.
 
 ## Phase 4 — Modules, tests, lint
 
@@ -102,9 +92,11 @@ Phase 4 comes before 5 and 6 because both change `app.js` a lot.
 
 Wordle-style stats screen: games, average, score distribution 0–9, current/best streak, best/worst category. From localStorage, plus Supabase for signed-in players (after Phase 6). Propose a mockup first.
 
-## Phase 9 — Second question source (optional)
+## Phase 9 — Second question source
 
-Candidate: The Trivia API. **First** confirm the free tier needs no card, allows this use, its licence, and question counts per category; report before integrating. Same bank, duplicate checks across sources.
+**Why:** Phase 3 showed the OpenTDB bank lasts only until about May 2027.
+
+Candidate: The Trivia API. **First** confirm the free tier needs no card, allows this use, its licence, and question counts per category; report before integrating. Add it as another file under `bank/` read by the same generator, so the repeat, near-duplicate and answer checks work across sources.
 
 ## Final — README refresh
 
