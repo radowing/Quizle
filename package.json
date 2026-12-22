@@ -1,0 +1,23 @@
+{
+  "name": "quizle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Wordle-style daily trivia quiz",
+  "license": "MIT",
+  "scripts": {
+    "serve": "node tests/e2e/static-server.js",
+    "lint": "eslint .",
+    "test": "node --test tests/unit/",
+    "test:e2e": "playwright test --trace off",
+    "check": "npm run lint && npm test && npm run test:e2e"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.63.0",
+    "eslint": "10.17.0",
+    "globals": "17.15.1"
+  }
+}
