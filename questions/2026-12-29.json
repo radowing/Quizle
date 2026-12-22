@@ -6,14 +6,14 @@
             "emoji": "📜",
             "questions": [
                 {
-                    "q": "Which Nation did NOT have a Colony in modern-day North America?",
+                    "q": "Who was the first president of Kenya?",
                     "options": [
-                        "Sweden",
-                        "Portugal",
-                        "Spain",
-                        "Netherlands"
+                        "Tom Mboya",
+                        "Oginga Odinga",
+                        "Daniel Moi",
+                        "Jomo Kenyatta"
                     ],
-                    "answer": 1
+                    "answer": 3
                 },
                 {
                     "q": "When was \"The Gadget\", the first nuclear device to be detonated, tested?",

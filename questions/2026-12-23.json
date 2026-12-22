@@ -62,14 +62,14 @@
                     "answer": 0
                 },
                 {
-                    "q": "What sport features the terms love, deuce, match and volley?",
+                    "q": "Which of the following vehicles featured a full glass roof at base model?",
                     "options": [
-                        "Curling",
-                        "Tennis",
-                        "Cricket",
-                        "Basketball"
+                        "Mercedes-Benz A-Class",
+                        "Honda Odyssey",
+                        "Renault Avantime",
+                        "Chevy Volt"
                     ],
-                    "answer": 1
+                    "answer": 2
                 }
             ]
         },

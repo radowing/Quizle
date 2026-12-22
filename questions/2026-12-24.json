@@ -16,12 +16,12 @@
                     "answer": 2
                 },
                 {
-                    "q": "In the game \"Persona 4\", what is the canonical name of the protagonist?",
+                    "q": "Which game was the first time Mario was voiced by Charles Martinet?",
                     "options": [
-                        "Tunki Sunada",
-                        "Chino Mashido",
-                        "Yu Narukami",
-                        "Masaki Narinaka"
+                        "Dr. Mario 64",
+                        "Super Mario 64",
+                        "Mario's Game Gallery",
+                        "Mario Tennis"
                     ],
                     "answer": 2
                 },

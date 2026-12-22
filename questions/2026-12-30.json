@@ -62,14 +62,14 @@
                     "answer": 0
                 },
                 {
-                    "q": "Eritrea, which became the 182nd member of the UN in 1993, is in the continent of?",
+                    "q": "Which of these is NOT a city in Saudi Arabia?",
                     "options": [
-                        "Europe",
-                        "Africa",
-                        "Asia",
-                        "South America"
+                        "Medina",
+                        "Riyadh",
+                        "Dubai",
+                        "Mecca"
                     ],
-                    "answer": 1
+                    "answer": 2
                 }
             ]
         },

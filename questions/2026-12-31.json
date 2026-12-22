@@ -26,14 +26,14 @@
                     "answer": 0
                 },
                 {
-                    "q": "The Battle of the Somme in World War I took place in which country?",
+                    "q": "The United States Army Air Corps became the United States Air Force on what date?",
                     "options": [
-                        "Austria",
-                        "Germany",
-                        "Italy",
-                        "France"
+                        "September 18, 1947",
+                        "December 14, 1946",
+                        "October 27, 1945",
+                        "November 08, 1944"
                     ],
-                    "answer": 3
+                    "answer": 0
                 }
             ]
         },
