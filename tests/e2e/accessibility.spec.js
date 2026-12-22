@@ -79,6 +79,10 @@ for (const dark of [false, true]) {
     await page.locator('#saveCreateBtn').click();
     await expect(page.locator('#regUsername')).toBeVisible();
     expect.soft(await violations(page)).toEqual([]);
+
+    await page.locator('#statsBtn').click();
+    await expect(page.locator('#statsBody .stats-grid')).toBeVisible();
+    expect.soft(await violations(page)).toEqual([]);
   });
 }
 

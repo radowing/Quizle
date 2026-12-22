@@ -19,6 +19,7 @@ import {
   openLeaderboard, switchLbTab, openPastLeaderboards, onPastBackBtn, renderLbUserChip, refreshLeaderboard,
 } from './leaderboard.js';
 import { initSaveFlow, refreshSaveDoneIcon } from './save-flow.js';
+import { openStats, closeStats, refreshStats } from './stats-screen.js';
 
 // ── Theme ─────────────────────────────────────────────────
 function updateThemeButton(isDark) {
@@ -50,6 +51,7 @@ function initStyleToggle() {
     }
     if (isScreenActive('results')) renderResults();
     if (isScreenActive('leaderboard')) refreshLeaderboard();
+    refreshStats();
     refreshSaveDoneIcon();
   });
 }
@@ -107,6 +109,9 @@ function bindEvents() {
   $('btnCopyShare').addEventListener('click', () => shareResults(shareText()));
 
   $('leaderboardBtn').addEventListener('click', openLeaderboard);
+  $('statsBtn').addEventListener('click', openStats);
+  $('btnStats').addEventListener('click', openStats);
+  $('statsBackBtn').addEventListener('click', closeStats);
   $('lbBackBtn').addEventListener('click', showResults);
   $('lbTabDay').addEventListener('click', () => switchLbTab('day'));
   $('lbTabWeek').addEventListener('click', () => switchLbTab('week'));

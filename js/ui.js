@@ -11,6 +11,7 @@ const SCREEN_IDS = {
   results:     'screenResults',
   leaderboard: 'screenLeaderboard',
   saveScore:   'screenSaveScore',
+  stats:       'screenStats',
 };
 
 /**
@@ -32,6 +33,11 @@ export function focusHeading(container) {
   const heading = [...container.querySelectorAll('h1[tabindex], h2[tabindex]')]
     .find(h => h.offsetParent !== null);
   heading?.focus({ preventScroll: true });
+}
+
+/** The name of the screen on show. */
+export function activeScreen() {
+  return Object.keys(SCREEN_IDS).find(isScreenActive);
 }
 
 export function isScreenActive(name) {

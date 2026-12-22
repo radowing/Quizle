@@ -27,7 +27,7 @@ Work on a new branch <branch> from the latest main. Read docs/PLAN.md (Conventio
 | 5 | Leaderboard in SQL | `perf/leaderboard-sql` | Sonnet 5.6 | ✅ Done (owner runs the migration) |
 | 6 | Protect PINs (light) | `security/server-side-auth` | Opus 5.6 | ✅ Done (owner runs the migration) |
 | 7 | Accessibility and assets | `feat/accessibility-polish` | Sonnet 5.6 | ✅ Done |
-| 8 | Player stats (optional) | `feat/player-stats` | Sonnet 5.6 | Low |
+| 8 | Player stats | `feat/player-stats` | Sonnet 5.6 | ✅ Done |
 | 9 | Second question source | `feat/second-question-source` | Opus 5.6 | **Needed by ~May 2027** (see Phase 3 result) |
 | Final | README refresh | `docs/readme-refresh` | Sonnet 5.6 | After the last phase |
 
@@ -41,10 +41,7 @@ Work on a new branch <branch> from the latest main. Read docs/PLAN.md (Conventio
 - **5 — leaderboard in SQL:** `daily_leaderboard`, `weekly_leaderboard`, `past_week_winners`, `active_users` (`SECURITY INVOKER`, need anon read of `scores` and `users.id, users.username`). Migrations are tested in CI by `supabase/tests/run.sh`.
 - **6 — protect PINs (light, owner's choice for 3 players):** `check_pin()` checks the PIN in the database with a 15-minute lock after 5 wrong tries; column grants hide `pin_hash` and stop anon updates of anything but streaks and any change to scores. No sessions or bcrypt: players stay trusted and nobody re-enters their PIN. Signed-in Supabase data for Phase 8: `users.streak, streak_last` and `scores` stay readable.
 - **7 — accessibility and assets:** Lighthouse accessibility 94 → 100; `tests/e2e/accessibility.spec.js` runs axe-core on every screen (light and dark) and plays a keyboard-only game, so keep it green when changing the UI (new text colours: use `--clr-text-muted`, not `--clr-text-dim`). Icons: `assets/favicon-32.png`, `apple-touch-icon-180.png`, `icon-192/512.png`, `icon-maskable-192/512.png`.
-
-## Phase 8 — Player stats (optional)
-
-Wordle-style stats screen: games, average, score distribution 0–9, current/best streak, best/worst category. From localStorage, plus Supabase for signed-in players. Propose a mockup first.
+- **8 — player stats:** `js/stats.js` (pure, unit-tested) and `js/stats-screen.js`; category names per day are cached in `quizle_day_categories` (saved at finish, older days read once from `questions/`). Every pack has an `icon-stats` symbol; a new UI icon needs one in all four `assets/packs/*.svg` plus `EMOJI_MAP`.
 
 ## Phase 9 — Second question source
 

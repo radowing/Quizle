@@ -58,6 +58,7 @@ const EMOJI_MAP = {
   back: '←',
   back_hook: '↩',
   sparkles: '✨',
+  stats: '📊',
   
   cat_geography: '🌍',
   cat_science: '🔬',

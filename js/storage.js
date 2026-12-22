@@ -9,6 +9,7 @@ const KEYS = {
   streak:      'quizle_streak',
   streakLast:  'quizle_streak_last',
   user:        'quizle_user',
+  dayCats:     'quizle_day_categories',             // { day: [category names] } for stats
   dark:        'quizle_dark',
   version:     'quizle_version',
   iconPack:    'activeIconPack',
@@ -29,6 +30,31 @@ export const isSaved         = day => !!localStorage.getItem(KEYS.saved(day));
 export const markSaved       = day => localStorage.setItem(KEYS.saved(day), '1');
 export const isCrossDevice   = day => !!localStorage.getItem(KEYS.crossDevice(day));
 export const markCrossDevice = day => localStorage.setItem(KEYS.crossDevice(day), '1');
+
+const FINISHED_KEY = new RegExp(`^${PREFIX}finished_(\\d{4}-\\d{2}-\\d{2})$`);
+
+/** Every day finished on this device, oldest first. */
+export function finishedDays() {
+  const days = [];
+  for (let i = 0; i < localStorage.length; i++) {
+    const day = localStorage.key(i)?.match(FINISHED_KEY)?.[1];
+    if (day) days.push(day);
+  }
+  return days.sort();
+}
+
+// ── Category names per day (for stats) ───────────────────
+export function loadDayCategories() {
+  try { return JSON.parse(localStorage.getItem(KEYS.dayCats) || '{}') || {}; } catch { return {}; }
+}
+
+export const storeDayCategories = map => localStorage.setItem(KEYS.dayCats, JSON.stringify(map));
+
+export function rememberDayCategories(day, names) {
+  const map = loadDayCategories();
+  map[day] = names;
+  storeDayCategories(map);
+}
 
 // ── Streak ────────────────────────────────────────────────
 export function loadStreak() {

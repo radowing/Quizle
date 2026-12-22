@@ -68,6 +68,14 @@ export async function fetchStreakRow(userId) {
   return data;
 }
 
+/** Every score the user has saved: [{ day, score }]. */
+export async function fetchUserScores(userId) {
+  const { data, error } = await (await getSupabase())
+    .from('scores').select('score, played_at').eq('user_id', userId);
+  if (error) throw error;
+  return (data || []).map(r => ({ day: String(r.played_at).slice(0, 10), score: r.score }));
+}
+
 /** The user's score for a day, or null. */
 export async function fetchScoreForDay(userId, day) {
   const { data } = await (await getSupabase())
