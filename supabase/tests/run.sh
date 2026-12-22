@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Tests the leaderboard migration on a local PostgreSQL, for both likely
+# Tests the migrations on a local PostgreSQL, for both likely
 # column types. Needs psql and a server reachable with the PG* variables
 # (CI uses a postgres service container).
 #   bash supabase/tests/run.sh
@@ -13,10 +13,13 @@ run_variant() {
   echo "── users.id $id_type, played_at $date_type"
   "${PSQL[@]}" -v id_type="$id_type" -v id_column="$id_column" -v date_type="$date_type" -f schema.sql
   sed "s/DATE_TYPE_PLACEHOLDER/$date_type/" seed.sql | "${PSQL[@]}"
-  # Twice: the migration must be safe to re-run
-  "${PSQL[@]}" -f ../migrations/20261222000000_leaderboard_functions.sql
-  "${PSQL[@]}" -f ../migrations/20261222000000_leaderboard_functions.sql
+  # Twice each: every migration must be safe to re-run
+  for migration in ../migrations/*.sql; do
+    "${PSQL[@]}" -f "$migration"
+    "${PSQL[@]}" -f "$migration"
+  done
   "${PSQL[@]}" -f assertions.sql
+  "${PSQL[@]}" -f pin_assertions.sql
   local checks
   checks=$("${PSQL[@]}" -A -F '|' -t -f ../checks/leaderboard_checks.sql)
   echo "$checks" | sed 's/^/   /'

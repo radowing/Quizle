@@ -1,6 +1,6 @@
 # Quizle — Improvement plan
 
-Each phase runs in **its own chat and its own branch**. Read only Conventions, Summary and your phase.
+Each phase runs in **its own chat and its own branch**. Read only Conventions, Summary, Done phases and your phase.
 
 Kickoff message for a new chat:
 ```
@@ -25,13 +25,11 @@ Work on a new branch <branch> from the latest main. Read docs/PLAN.md (Conventio
 | 3 | Local question bank | `feat/question-bank` | Opus 5.6 | ✅ Done |
 | 4 | Split `app.js`, tests, lint | `refactor/app-modules` | Opus 5.6 | ✅ Done |
 | 5 | Leaderboard in SQL | `perf/leaderboard-sql` | Sonnet 5.6 | ✅ Done (owner runs the migration) |
-| 6 | Secure sign-in | `security/server-side-auth` | Opus 5.6 (or Fable 5.2) | High, after 4–5 |
+| 6 | Protect PINs (light) | `security/server-side-auth` | Opus 5.6 | ✅ Done (owner runs the migration) |
 | 7 | Accessibility and assets | `feat/accessibility-polish` | Sonnet 5.6 | Low |
 | 8 | Player stats (optional) | `feat/player-stats` | Sonnet 5.6 | Low |
 | 9 | Second question source | `feat/second-question-source` | Opus 5.6 | **Needed by ~May 2027** (see Phase 3 result) |
 | Final | README refresh | `docs/readme-refresh` | Sonnet 5.6 | After the last phase |
-
-Phase 4 comes before 5 and 6 because both change `app.js` a lot.
 
 ---
 
@@ -41,20 +39,7 @@ Phase 4 comes before 5 and 6 because both change `app.js` a lot.
 - **3 — question bank:** all of OpenTDB is in `bank/opentdb.json`, rebuilt weekly; `scripts/generate-questions.js` reads only the bank (no repeats, near duplicates or answers used within 60 days). Category mapping: `scripts/lib/categories.js`. **The bank lasts only until about May 2027**; small categories run low from about February 2027: when the Action fails for a category, retire or merge it there.
 - **4 — modules, tests, lint:** native ES modules (`js/main.js`, layout in the README), ESLint, `node:test` unit tests, Playwright smoke tests (`tests/e2e/helpers.js` mocks Supabase), CI in `.github/workflows/ci.yml`.
 - **5 — leaderboard in SQL:** `daily_leaderboard`, `weekly_leaderboard`, `past_week_winners`, `active_users` (`SECURITY INVOKER`, need anon read of `scores` and `users.id, users.username`). Migrations are tested in CI by `supabase/tests/run.sh`.
-
-## Phase 6 — Secure sign-in
-
-**Why:** the anon key can read `users.pin_hash` (unsalted SHA-256 of 4 digits); editing `quizle_user` in localStorage impersonates anyone; RLS has no `auth.uid()`. Goal: nobody can take over or impersonate an account (scores may still be computed client-side).
-
-**Start ONLY with a design proposal and wait for approval.**
-
-1. Compare at least: (a) Edge Function `login(username, pin)` with bcrypt, rate limiting and own JWT (`sub` = user id); (b) Supabase Auth, e.g. anonymous sign-in linked to username + PIN by RPC. Keep username + PIN, free plan.
-2. Existing users are re-hashed with bcrypt on next login; no resets.
-3. RLS: no anon `select` on `pin_hash`; write only your own scores and streak; usernames public via a view.
-4. Frontend stores the session token and logs out on expiry.
-5. Document settings, secrets and a no-downtime deployment order.
-
-**Done when:** with anon key + `curl` you can't read `pin_hash` or write another user's score/streak, and login/save works.
+- **6 — protect PINs (light, owner's choice for 3 players):** `check_pin()` checks the PIN in the database with a 15-minute lock after 5 wrong tries; column grants hide `pin_hash` and stop anon updates of anything but streaks and any change to scores. No sessions or bcrypt: players stay trusted and nobody re-enters their PIN. Signed-in Supabase data for Phase 8: `users.streak, streak_last` and `scores` stay readable.
 
 ## Phase 7 — Accessibility and assets
 
@@ -68,7 +53,7 @@ Phase 4 comes before 5 and 6 because both change `app.js` a lot.
 
 ## Phase 8 — Player stats (optional)
 
-Wordle-style stats screen: games, average, score distribution 0–9, current/best streak, best/worst category. From localStorage, plus Supabase for signed-in players (after Phase 6). Propose a mockup first.
+Wordle-style stats screen: games, average, score distribution 0–9, current/best streak, best/worst category. From localStorage, plus Supabase for signed-in players. Propose a mockup first.
 
 ## Phase 9 — Second question source
 

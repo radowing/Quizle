@@ -53,7 +53,7 @@ export function supabaseErrorMessage(err, fallback) {
   return err instanceof SupabaseUnavailableError ? SUPABASE_UNAVAILABLE_MSG : fallback;
 }
 
-/** Calls a database function (supabase/migrations/) and returns its rows. */
+/** Calls a database function (supabase/migrations/) and returns its result (rows, or an object). */
 export async function rpc(name, args) {
   const { data, error } = await (await getSupabase()).rpc(name, args);
   if (error) throw error;

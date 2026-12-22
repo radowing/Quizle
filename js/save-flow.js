@@ -109,6 +109,11 @@ function onSelectUser(user) {
   $('pinD1').focus();
 }
 
+function lockedMessage(lockedUntil) {
+  const minutes = Math.max(1, Math.ceil((new Date(lockedUntil) - Date.now()) / 60000));
+  return `Too many wrong PINs. Try again in ${minutes} minute${minutes === 1 ? '' : 's'}.`;
+}
+
 async function onLoginSubmit() {
   const pin   = getPinValue(PIN_IDS);
   const errEl = $('pinError');
@@ -120,20 +125,19 @@ async function onLoginSubmit() {
   const btn = $('pinSubmitBtn');
   btn.disabled = true; btn.textContent = 'Checking…';
   try {
-    const hashed = await hashPIN(pin);
-    const { data, error } = await (await getSupabase())
-      .from('users')
-      .select('id, username, pin_hash')
-      .eq('username_normalized', selectedUser.username.toLowerCase())
-      .single();
-    if (error || !data || data.pin_hash !== hashed) {
-      errEl.textContent = 'Wrong PIN.';
+    // The PIN is checked in the database (check_pin); pin_hash is not readable
+    const result = await rpc('check_pin', {
+      p_username_normalized: selectedUser.username.toLowerCase(),
+      p_pin_hash: await hashPIN(pin),
+    });
+    if (!result?.ok) {
+      errEl.textContent = result?.locked_until ? lockedMessage(result.locked_until) : 'Wrong PIN.';
       errEl.classList.remove('hidden');
       clearPinInputs(PIN_IDS);
       $('pinD1').focus();
       return;
     }
-    const user = { id: data.id, username: data.username };
+    const user = { id: result.id, username: result.username };
     storage.saveUser(user);
     await trySaveScore(user);
   } catch (e) {

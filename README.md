@@ -64,7 +64,7 @@ http://localhost:4173/?reset=1
 ```bash
 npm run lint         # ESLint
 npm test             # unit tests (node:test): dates, streak, scores, share text, editions, questions store
-npm run test:e2e     # Playwright: intro → quiz → results → share text, editions, failure states, leaderboards (mocked Supabase)
+npm run test:e2e     # Playwright: intro → quiz → results → share text, editions, failure states, leaderboards and sign-in (mocked Supabase)
 npm run check        # all of the above
 ```
 The first `test:e2e` run may need `npx playwright install chromium`. `bash supabase/tests/run.sh` tests the SQL migrations on a local PostgreSQL (see below). The GitHub Action in `.github/workflows/ci.yml` runs all of these and the question validator on every push and pull request.
@@ -76,7 +76,8 @@ The first `test:e2e` run may need `npx playwright install chromium`. `bash supab
 
 Scores, players and streaks live in Supabase (free tier). The app talks to it with the public anon key.
 
-- **Tables** (created in the Supabase dashboard, not in git): `users` (`id`, `username`, `username_normalized`, `pin_hash`, `created_at`, `streak`, `streak_last`) and `scores` (`id`, `user_id`, `score`, `played_at`).
+- **Tables** (created in the Supabase dashboard, not in git): `users` (`id`, `username`, `username_normalized`, `pin_hash`, `created_at`, `streak`, `streak_last`, plus `pin_failures` and `pin_locked_until` from the PIN migration) and `scores` (`id`, `user_id`, `score`, `played_at`).
+- **PINs** are checked in the database by `check_pin(username_normalized, pin_hash)` (`supabase/migrations/20261223000000_protect_pins.sql`). The anon key cannot read or change `pin_hash`; after 5 wrong PINs in a row a player's sign-in is locked for 15 minutes. Of `users` the anon key can read only `id`, `username`, `username_normalized`, `created_at`, `streak` and `streak_last`, insert new players and update streaks; it can read and insert scores but not change or delete them. Players are trusted otherwise: scores and streaks are still written by the browser.
 - **Leaderboards** are computed in the database by the functions in `supabase/migrations/20261222000000_leaderboard_functions.sql`: `daily_leaderboard(day)`, `weekly_leaderboard(monday)`, `past_week_winners(current_monday)` and `active_users(days, today)`. They return ranked rows (`rank()`: ties share a rank), so the app never downloads the whole `scores` table and never hits PostgREST's 1000-row limit.
 
 ### Running a migration
@@ -87,8 +88,16 @@ Migrations are plain SQL files in `supabase/migrations/`, applied by hand in the
 3. Open another new query, paste `supabase/checks/leaderboard_checks.sql` and press **Run**. Every row should show `ok = true` and `mismatches = 0`. The `scores rows` line shows the table size: above 1000, the old app was already missing data in its past leaderboards.
 4. Only then deploy (merge) the app version that uses the new functions.
 
+The PIN migration (`20261223000000_protect_pins.sql`) goes the same way: run it, then merge the app version that calls `check_pin` right away (until then, players who are not signed in can't sign in; signed-in players are not affected). To check it worked, these should both fail with `permission denied` (the anon key is in `js/config.js`):
+```bash
+curl "https://<project>.supabase.co/rest/v1/users?select=pin_hash" -H "apikey: <anon key>"
+```
+```bash
+curl -X PATCH "https://<project>.supabase.co/rest/v1/users?username_normalized=eq.<name>" -H "apikey: <anon key>" -H "Content-Type: application/json" -d '{"pin_hash":"x"}'
+```
+
 ### Testing migrations locally
-`bash supabase/tests/run.sh` builds a stand-in schema (`supabase/tests/schema.sql`) twice, with uuid/date and bigint/text columns, seeds more than 1000 scores, runs the migration twice and checks the results with `supabase/tests/assertions.sql` and the checks file. It needs `psql` and a PostgreSQL server reachable through the usual `PG*` variables; CI uses a `postgres:15` service.
+`bash supabase/tests/run.sh` builds a stand-in schema (`supabase/tests/schema.sql`) twice, with uuid/date and bigint/text columns, seeds more than 1000 scores, runs every migration twice and checks the results with `supabase/tests/assertions.sql`, `supabase/tests/pin_assertions.sql` (privileges and PIN lockout) and the checks file. It needs `psql` and a PostgreSQL server reachable through the usual `PG*` variables; CI uses a `postgres:15` service.
 
 ## 🗂️ Code layout
 

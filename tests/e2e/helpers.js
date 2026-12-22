@@ -79,20 +79,34 @@ const CORS = {
 /**
  * Serves the real supabase-js (the same file as on jsDelivr, so the SRI hash
  * matches) and answers the REST API from `handlers`:
- *   rpc: { name: args => rows }   database functions
- *   calls                          array that receives every { rpc, args }
+ *   rpc:   { name: args => result }             database functions
+ *   rest:  { 'METHOD table': req => rows }      table requests; rows is an
+ *                                               array (single() gets its first row)
+ *   calls                                       array that receives every
+ *                                               { rpc, args } or { rest, url, body }
  */
-async function mockSupabase(page, { rpc = {}, calls = [] }) {
+async function mockSupabase(page, { rpc = {}, rest = {}, calls = [] }) {
   await page.route('https://cdn.jsdelivr.net/npm/@supabase/**', route =>
     route.fulfill({ body: SUPABASE_JS, contentType: 'application/javascript', headers: CORS }));
   await page.route('https://*.supabase.co/rest/v1/**', async route => {
     const req = route.request();
     if (req.method() === 'OPTIONS') return route.fulfill({ status: 204, headers: CORS });
-    const name = new URL(req.url()).pathname.match(/\/rest\/v1\/rpc\/(\w+)$/)?.[1];
+    const url  = new URL(req.url());
+    const name = url.pathname.match(/\/rest\/v1\/rpc\/(\w+)$/)?.[1];
     if (name && rpc[name]) {
       const args = req.postDataJSON() || {};
       calls.push({ rpc: name, args });
       return route.fulfill({ json: await rpc[name](args), headers: CORS });
+    }
+    const key = `${req.method()} ${url.pathname.match(/\/rest\/v1\/(\w+)$/)?.[1]}`;
+    if (rest[key]) {
+      const body = req.postData() ? req.postDataJSON() : null;
+      calls.push({ rest: key, url: decodeURIComponent(url.search), body });
+      const rows = await rest[key]({ url, body });
+      if (!(req.headers().accept || '').includes('vnd.pgrst.object')) return route.fulfill({ json: rows, headers: CORS });
+      return rows.length === 1
+        ? route.fulfill({ json: rows[0], headers: CORS })
+        : route.fulfill({ status: 406, json: { code: 'PGRST116', message: 'not one row' }, headers: CORS });
     }
     return route.fulfill({ status: 404, json: { message: `no mock for ${req.method()} ${req.url()}` }, headers: CORS });
   });

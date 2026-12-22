@@ -34,4 +34,5 @@ create table public.scores (
   played_at :date_type not null
 );
 
-grant select on public.users, public.scores to anon, authenticated;
+-- Supabase's default: the API roles get every privilege on new tables.
+grant all on public.users, public.scores to anon, authenticated;
