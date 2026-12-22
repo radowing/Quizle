@@ -5,11 +5,15 @@
 // Usage:
 //   node scripts/validate-questions.js                    # strict from tomorrow (Athens)
 //   node scripts/validate-questions.js --from 2026-12-23  # strict from a given date
+//   node scripts/validate-questions.js --questions-dir DIR # check another folder
 //
 // Every file must have a valid structure. Files dated on or after --from
-// must also be free of repeated questions: no question may appear twice in
-// the same day or match any question of an earlier day. Repeats in older
-// files (already played) are only reported as a count.
+// must also follow the generator's rules (see lib/usage.js) against every
+// earlier question (earlier days, and earlier in the same day):
+//   • no repeated question (normalized text),
+//   • no near duplicate (word Jaccard ≥ 0.8),
+//   • no correct answer that was already used within the previous 60 days.
+// Problems in older files (already played) are only reported as a count.
 //
 // Exits with code 1 if any error is found.
 // ─────────────────────────────────────────────────────────────────
@@ -21,16 +25,17 @@ const path = require('path');
 const {
   addDaysToDateStr,
   getTodayInAppTimezone,
-  normalizeQuestionText,
 } = require('./lib/questions-store');
+const { UsageIndex, correctAnswerOf } = require('./lib/usage');
 
 const DATE_FILE_RE = /^\d{4}-\d{2}-\d{2}\.json$/;
 
 function parseArgs(argv) {
-  const args = { from: null };
+  const args = { from: null, questionsDir: null };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === '--from') args.from = argv[++i];
+    else if (a === '--questions-dir') args.questionsDir = argv[++i];
     else if (a.startsWith('--from=')) args.from = a.slice('--from='.length);
     else throw new Error(`Unknown argument: ${a}`);
   }
@@ -77,12 +82,12 @@ function validateStructure(fileName, day) {
 function main() {
   const args = parseArgs(process.argv.slice(2));
   const strictFrom = args.from || addDaysToDateStr(getTodayInAppTimezone(), 1);
-  const questionsDir = path.join(__dirname, '..', 'questions');
+  const questionsDir = path.resolve(args.questionsDir || path.join(__dirname, '..', 'questions'));
 
   const files = fs.readdirSync(questionsDir).filter(n => DATE_FILE_RE.test(n)).sort();
   const errors = [];
-  const seen = new Map(); // normalized question → first date it appeared
-  let pastRepeats = 0;
+  const earlier = new UsageIndex(); // every question seen so far, in date order
+  const pastProblems = {};
   let strictFiles = 0;
 
   for (const fileName of files) {
@@ -100,28 +105,25 @@ function main() {
 
     const strict = date >= strictFrom;
     if (strict) strictFiles++;
-    const sameDay = new Set();
 
     for (const cat of day.categories) {
       for (const q of (cat && cat.questions) || []) {
         if (!q || typeof q.q !== 'string') continue;
-        const key = normalizeQuestionText(q.q);
-        let problem = null;
-        if (sameDay.has(key)) problem = 'appears twice on the same day';
-        else if (seen.has(key)) problem = `already used on ${seen.get(key)}`;
-
+        const answer = correctAnswerOf(q);
+        const problem = earlier.problemWith(q.q, answer, date);
         if (problem) {
-          if (strict) errors.push(`${fileName}: [${cat.name}] "${q.q.slice(0, 70)}" ${problem}`);
-          else pastRepeats++;
+          if (strict) errors.push(`${fileName}: [${cat.name}] ${problem}: "${q.q.slice(0, 70)}"` +
+                                  (problem === 'repeated answer' ? ` (answer "${answer}")` : ''));
+          else pastProblems[problem] = (pastProblems[problem] || 0) + 1;
         }
-        sameDay.add(key);
-        if (!seen.has(key)) seen.set(key, date);
+        earlier.add(q.q, answer, date);
       }
     }
   }
 
   console.log(`Checked ${files.length} file(s); ${strictFiles} dated ${strictFrom} or later checked for repeats.`);
-  if (pastRepeats) console.log(`Note: ${pastRepeats} repeated question(s) in files before ${strictFrom} (already played, not an error).`);
+  const past = Object.entries(pastProblems).map(([k, n]) => `${n} ${k}`).join(', ');
+  if (past) console.log(`Note: in files before ${strictFrom} (already played, not an error): ${past}.`);
 
   if (errors.length) {
     console.error(`\n❌  ${errors.length} error(s):`);

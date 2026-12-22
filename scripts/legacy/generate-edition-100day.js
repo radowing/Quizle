@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 // ─────────────────────────────────────────────────────────────────
-// scripts/generate-edition-100day.js  –  Quizle 100-Day Edition Generator
+// scripts/legacy/generate-edition-100day.js  –  Quizle 100-Day Edition Generator
 //
 // Fetches 1 question from ALL 14 categories via Open Trivia Database
 // and writes (or replaces) the celebration day file in questions/2026-07-04.json.
 //
 // Usage:
-//   node scripts/generate-edition-100day.js
+//   node scripts/legacy/generate-edition-100day.js
 //
 // Target date: 2026-07-04.
 // ─────────────────────────────────────────────────────────────────
@@ -19,7 +19,7 @@ const {
   loadDailyQuizFiles,
   buildUsedQuestionsSet,
   writeDailyQuizFile,
-} = require('./lib/questions-store');
+} = require('../lib/questions-store');
 
 const CELEBRATION_DATE = '2026-07-04';
 
@@ -123,7 +123,7 @@ async function main() {
   console.log('🎉  Quizle 100-Day Edition Generator');
   console.log(`📅  Target date: ${CELEBRATION_DATE}\n`);
 
-  const questionsDir = path.join(__dirname, '..', 'questions');
+  const questionsDir = path.join(__dirname, '..', '..', 'questions');
   const existingDays = loadDailyQuizFiles(questionsDir);
 
   const usedQs = buildUsedQuestionsSet(existingDays);

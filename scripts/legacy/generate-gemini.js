@@ -1,15 +1,15 @@
 #!/usr/bin/env node
 // ─────────────────────────────────────────────────────────────────
-// scripts/generate-gemini.legacy.js  –  Quizle question generator (Gemini)
+// scripts/legacy/generate-gemini.js  –  Quizle question generator (Gemini)
 //
 // NOTE: This generator is no longer the active CI script.
-//       The active generator is: scripts/generate-opentdb.js
+//       The active generator is: scripts/generate-questions.js
 //       This file is kept for reference in case you want to switch
 //       back to AI-generated questions via the Google Gemini API.
 //
 // Usage:
-//   node scripts/generate-gemini.legacy.js              # generates 7 days (default)
-//   node scripts/generate-gemini.legacy.js --days 14   # generates 14 days
+//   node scripts/legacy/generate-gemini.js              # generates 7 days (default)
+//   node scripts/legacy/generate-gemini.js --days 14   # generates 14 days
 //
 // Required env var:
 //   GEMINI_API_KEY=your_key_here
@@ -168,7 +168,7 @@ async function main() {
   console.log('🧩  Quizle Question Generator (Gemini — legacy)');
   console.log(`📅  Generating ${DAYS_TO_GENERATE} day(s)...\n`);
 
-  const filePath = path.join(__dirname, '..', 'questions.json');
+  const filePath = path.join(__dirname, '..', '..', 'questions.json');
   const existing = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
   const recentCats = [];
 

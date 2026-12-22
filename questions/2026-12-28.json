@@ -6,14 +6,14 @@
             "emoji": "🌍",
             "questions": [
                 {
-                    "q": "Which US state has the highest population?",
+                    "q": "Lake Titicaca is located between which two nations?",
                     "options": [
-                        "Florida",
-                        "New York",
-                        "California",
-                        "Texas"
+                        "Mexico and the United States",
+                        "India and Bangladesh",
+                        "Kenya and Uganda",
+                        "Peru and Bolivia"
                     ],
-                    "answer": 2
+                    "answer": 3
                 },
                 {
                     "q": "Montreal is in which Canadian province?",
@@ -26,14 +26,14 @@
                     "answer": 2
                 },
                 {
-                    "q": "The Gambia is a nation found on which continent?",
+                    "q": "What is the official national language of Pakistan?",
                     "options": [
-                        "South America",
-                        "Asia",
-                        "Europe",
-                        "Africa"
+                        "Pashto",
+                        "Urdu",
+                        "Indian",
+                        "Punjabi"
                     ],
-                    "answer": 3
+                    "answer": 1
                 }
             ]
         },
