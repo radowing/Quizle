@@ -80,7 +80,7 @@ body.dark {
    WORLD CUP SKIN  (template for future special events)
    ─────────────────────────────────────────────────────────
    Active 2026-07-13 → 2026-07-20. Visual-only overlay.
-   Controlled via the .world-cup class set by js/app.js.
+   Controlled via the .world-cup class set by js/quiz.js (js/editions.js).
 
    Background: tri-nation radial mesh (Mexico green /
    Canada red / USA blue) on deep navy.
