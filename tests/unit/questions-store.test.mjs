@@ -20,7 +20,7 @@ test('date helpers match the app', () => {
   assert.equal(store.getTodayInAppTimezone(new Date('2026-03-10T22:30:00Z')), '2026-03-11');
 });
 
-test('daily files: write, load in date order, used-question set', () => {
+test('daily files: write and load in date order', () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'quizle-'));
   const day = (date, q) => ({ date, categories: [{ name: 'Music', emoji: '🎵', questions: [{ q, options: ['a', 'b', 'c', 'd'], answer: 0 }] }] });
   store.writeDailyQuizFile(dir, day('2026-03-11', 'Second?'));
@@ -29,7 +29,7 @@ test('daily files: write, load in date order, used-question set', () => {
 
   const days = store.loadDailyQuizFiles(dir);
   assert.deepEqual(days.map(d => d.date), ['2026-03-10', '2026-03-11']);
-  assert.deepEqual([...store.buildUsedQuestionsSet(days)], ['first', 'second']);
+  assert.deepEqual(days.flatMap(d => d.categories.flatMap(c => c.questions.map(q => q.q))), ['First?', 'Second?']);
   assert.deepEqual(store.loadDailyQuizFiles(path.join(dir, 'missing')), []);
   fs.rmSync(dir, { recursive: true });
 });

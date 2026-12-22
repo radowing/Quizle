@@ -1,96 +1,174 @@
 # Quizle
 
-🎮 **Quizle** is a daily, minimalist trivia quiz game inspired by Wordle. 
+<img src="assets/apple-touch-icon-180.png" alt="Quizle logo" width="96" height="96" align="right">
 
-Players are given **9 questions** spread across **3 different categories** each day. You have one chance per day to test your knowledge, keep up your streak, and share your results with friends using a spoiler-free emoji grid.
+Quizle is a small daily trivia game I've been building for fun, inspired by Wordle. Every day there are **9 questions in 3 categories**, the same for everyone. You get one go: keep your streak alive, see how your friends did on the leaderboard, and share a spoiler-free emoji grid.
 
-🌐 **Live at [quizle.me](https://quizle.me)**
+🌐 **Play it at [quizle.me](https://quizle.me)**
 
-<img src="assets/apple-touch-icon-180.png" alt="Quizle logo" width="120" height="120">
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/intro-dark.png">
+  <img src="docs/screenshots/intro-light.png" alt="The start screen with the day's three categories" width="200">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/question-dark.png">
+  <img src="docs/screenshots/question-light.png" alt="A question after a wrong answer: ✗ on the pick, ✓ on the right one" width="200">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/results-dark.png">
+  <img src="docs/screenshots/results-light.png" alt="The results screen with the score per category" width="200">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/stats-dark.png">
+  <img src="docs/screenshots/stats-light.png" alt="The statistics screen" width="200">
+</picture>
+</p>
 
-## ✨ Key Features
+It's a hobby project I've been working on for a long time now, purely out of enthusiasm. There are no ads, no email sign-ups and nothing to pay for, and I want to keep it that way.
 
-- **Daily Challenges:** A fresh set of 9 trivia questions (3 categories) available every day, anchored to `Europe/Athens` time so all players stay in sync.
-- **Progress Persistence:** Answers and streaks are saved in your browser's `localStorage`, so you can leave the page and come back without losing your progress. For signed-in players, scores and streaks are also stored in Supabase.
-- **Leaderboards:** Sign in with a username and 4-digit PIN to save your score and see daily, weekly and past-week leaderboards. The quiz stays playable when Supabase or its library can't be reached.
-- **Statistics:** A Wordle-style stats screen (📊 in the header, next to the leaderboard): games played, average score, the 0–9 score distribution with today's score highlighted, current and best streak, and your best and worst category. It uses this device's games; for signed-in players, scores saved from other devices count too (categories come from this device only, as Supabase keeps only each day's total). Special-edition days count as played but stay out of the average and distribution.
-- **Emoji Sharing:** Built-in sharing feature generates a Wordle-style spoiler-free emoji grid, utilizing Native Web Share API with a clipboard fallback.
-- **Accessible:** Playable by keyboard only (Tab/Enter, or keys `1`–`4` / `A`–`D` to answer). Right and wrong answers show ✓/✗, not only colour; answers, questions and screen changes are announced to screen readers; colours meet WCAG AA contrast in light and dark modes; animations are turned off with `prefers-reduced-motion`. Lighthouse accessibility score: 100.
-- **Themes & Icon Packs:** Choose from sleek light and dark modes, and cycle through five icon packs: four SVG sets (`2-tone`, `2-tone-color`, `filled`, `sketch`) and native `emoji`.
-- **Question Generation:** Questions come from two free sources that need no API key, kept as local question banks: the whole **Open Trivia Database** (`bank/opentdb.json`) and **The Trivia API**'s multiple-choice questions (`bank/the-trivia-api.json`). `scripts/generate-questions.js` picks unused questions from both, avoiding repeats, near duplicates and recently used answers across sources, and writes daily JSON files under `questions/YYYY-MM-DD.json`.
-- **Automated Workflows:** A scheduled GitHub Action runs every Monday on `main`: it updates both banks, generates 7 new daily files and reports how many weeks of questions each category has left. Can also be triggered manually from any branch via `workflow_dispatch`.
-- **Vercel Analytics:** Built-in integration for simple, privacy-friendly site analytics.
+## ✨ What it does
 
-## 🎉 Special Editions
+- **One quiz a day.** Three categories, three questions each, one category at a time and no going back. A new quiz starts at midnight Athens time (`Europe/Athens`) for everyone. If you close the page halfway, it picks up where you left off.
+- **Streaks.** The 🔥 counter grows each day you finish and drops to 0 when you miss a whole day.
+- **Sharing.** At the end you get your score per category and a Wordle-style emoji grid to share (Web Share API, or copy to clipboard).
+- **Leaderboards.** Pick a username and a 4-digit PIN to save your score and show up on the daily, weekly and past-week leaderboards. The quiz never depends on them: it keeps working when the database can't be reached.
+- **Statistics.** 📊 in the header opens your stats: games played, average score, how your scores are spread from 0 to 9, current and best streak, and your best and worst category. It counts the games on your device; if you're signed in, scores you saved on other devices count too (categories come from this device only, since the database keeps just each day's total).
+- **Accessible.** You can play with the keyboard alone (Tab and Enter, or `1`–`4` / `A`–`D` to answer). Right and wrong answers show ✓/✗, not just colours; screen readers hear the questions, answers and screen changes; colours meet WCAG AA contrast in both themes; animations stop if your device asks for reduced motion. Lighthouse gives it 100 for accessibility.
+- **Your look.** Light or dark mode, and five icon packs to cycle through: `2-tone-color` (the default), `2-tone`, `filled`, `sketch` and plain `emoji`.
+- **Installable.** Add it to your phone's home screen like an app.
+- **Special editions.** Now and then a themed day, like the [100-Day Edition](#-special-editions).
 
-Quizle supports custom theme-decorated editions for milestone celebrations and special events. Editions are data in `js/editions.js` (dates, preview parameter, body class, share and result settings); to add one, add an entry there plus CSS scoped to its body class.
+## 💸 Free, on purpose
 
-### ✦ 100-Day Celebration Edition
-To celebrate the milestone of 100 days of daily trivia, a special edition ran on **July 4, 2026**:
-- **Expanded Gameplay:** Answer **14 questions** across **14 distinct categories** (all categories in the system) with exactly **1 question per category**.
-- **Celebratory Skin:** A warm, elegant gold and amber color scheme, custom header badge, and intro banner.
-- **Compact Sharing:** Displays final scores with an ultra-compact emoji sharing grid (3 categories per row).
-- **Preview Parameter:** During local testing, you can preview this layout on any date by appending `?edition100day=1` (add `&reset=1` to clear previous test progress). Scores and streaks are not saved in preview mode.
+Everything Quizle uses is free and needs no credit card: Vercel hosts it, Supabase's free plan keeps the scores, GitHub Actions makes the new questions every week, and both question sources need no account or API key. No paid APIs, and no AI-generated questions any more (the very first days were, before I moved to open trivia databases).
 
-### ⚽ World Cup Skin
-A visual skin (background, favicon, share emoji and result icons) that ran from **July 13 to July 20, 2026**. Preview it with `?worldcup=1`.
+One of the question sources, The Trivia API, is free for **non-commercial use only**, so Quizle stays non-commercial: no ads, no paid features.
 
-## 🛠️ Tech Stack
+## 🛠️ How it's built
 
-- **Frontend:** Vanilla HTML5, CSS3 and JavaScript as native ES modules (no bundler, no build step), mobile-first design. `js/main.js` is the entry point; see [Code layout](#-code-layout).
-- **Database:** Supabase (free tier). `supabase-js` is loaded on demand from jsDelivr, pinned to an exact version with Subresource Integrity.
-- **Backend/CI:** Node.js, GitHub Actions (for automated content pipelines).
-- **Question Sources:** [Open Trivia Database](https://opentdb.com) (free, CC BY-SA 4.0) and [The Trivia API](https://the-trivia-api.com) (free for non-commercial use, CC BY-NC 4.0). Because of the second licence, **Quizle must stay non-commercial** (no ads, no paid features). Both are credited on the Statistics screen.
-- **Hosting:** Vercel.
+- **Frontend:** plain HTML, CSS and JavaScript (native ES modules). No framework, no bundler, no build step. `js/main.js` is where it starts.
+- **Database:** Supabase, used from the browser with its public anon key. `supabase-js` is loaded from jsDelivr only when needed, pinned to an exact version and checked with Subresource Integrity.
+- **Questions:** Node.js scripts that build each day's file from local question banks, run every week by a GitHub Action.
+- **Hosting:** Vercel, with Vercel Web Analytics and Speed Insights.
 
-## 🚀 Running Locally
+### Where things are
 
-Node.js 22.12+ is needed for the scripts and tests; the app itself is static files.
+| Path | What's in it |
+|---|---|
+| `index.html`, `css/style.css` | The page and its styles |
+| `js/main.js` | Entry point: wiring, theme and icon pack toggles, keyboard answers, version check |
+| `js/quiz.js` | Loads the day's questions, applies editions, runs the quiz |
+| `js/state.js`, `js/storage.js`, `js/progress.js`, `js/streak.js` | Game state, what's kept in `localStorage`, progress and streaks |
+| `js/supabase.js`, `js/leaderboard.js`, `js/save-flow.js` | The database client, the leaderboards, and saving a score with a PIN |
+| `js/stats.js`, `js/stats-screen.js` | Statistics: the calculations and the screen |
+| `js/editions.js`, `js/share.js`, `js/icons.js`, `js/dates.js`, `js/config.js` | Special editions, the share text, icon packs, dates in Athens time, settings |
+| `js/render/`, `js/ui.js` | The screens, and small DOM helpers (focus, toasts, screen-reader announcements) |
+| `questions/` | One file per day, `YYYY-MM-DD.json` |
+| `bank/` | The local question banks |
+| `scripts/` | The question pipeline (see [Questions](#-questions)) |
+| `supabase/` | SQL migrations, data checks and their tests |
+| `tests/` | Unit tests and Playwright tests |
+| `assets/` | App icons and the SVG icon packs |
+| `docs/` | The improvement plan I worked through (`PLAN.md`) and the README screenshots |
+
+## 🚀 Running it locally
+
+You need Node.js 22.12 or newer for the scripts and tests. The app itself is just static files.
 
 ```bash
 git clone https://github.com/radowing/Quizle.git
 cd Quizle
-npm install          # dev tools only: ESLint and Playwright
+npm install          # dev tools only: ESLint, Playwright, axe-core, and supabase-js for the tests
 npm run serve        # http://localhost:4173
 ```
 
-Any static file server works too (the app uses ES modules, so open it over HTTP, not `file://`).
+Any static file server works too, as long as it's over HTTP (ES modules don't load from `file://`). Add `?reset=1` to the URL to wipe your local progress while testing.
 
-### Resetting Progress
-To clear your local progress and reset the daily quiz during testing, append `?reset=1` to the URL:
-```
-http://localhost:4173/?reset=1
-```
-
-### Tests and lint
+### Tests
 ```bash
 npm run lint         # ESLint
-npm test             # unit tests (node:test): dates, streak, scores, share text, editions, questions store, statistics
-npm run test:e2e     # Playwright: intro → quiz → results → share text, editions, failure states, leaderboards and sign-in (mocked Supabase), accessibility (axe-core on every screen, light and dark), a keyboard-only game and the statistics screen
+npm test             # unit tests: dates, streaks, scores, share text, editions, statistics, question store, the question collector
+npm run test:e2e     # Playwright: a full day, editions, failure states, leaderboards and sign-in, statistics, accessibility checks on every screen, a keyboard-only game
 npm run check        # all of the above
 ```
-The first `test:e2e` run may need `npx playwright install chromium`. `bash supabase/tests/run.sh` tests the SQL migrations on a local PostgreSQL (see below). The GitHub Action in `.github/workflows/ci.yml` runs all of these and the question validator on every push and pull request.
+The first Playwright run may need `npx playwright install chromium`. The tests mock Supabase, so they need no network. `bash supabase/tests/run.sh` tests the SQL migrations on a local PostgreSQL. CI (`.github/workflows/ci.yml`) runs all of this, plus the question validator, on every push and pull request.
 
-### App version
-`version.json` is the only place the app version lives. Bump it when a release must reach players who have the app installed: on the next visit the page sees the new version and reloads once. JavaScript and CSS are served with `must-revalidate` (see `vercel.json`), so no `?v=` query strings are needed.
+### Releasing a change
+`version.json` holds the app version. Bump it when a change has to reach people who installed the app: on their next visit the page notices and reloads once. JavaScript, CSS and question files are served with `must-revalidate` (`vercel.json`), so there are no `?v=` query strings to update.
+
+## 🧠 Questions
+
+### Where they come from
+Two free sources, each kept as a local "bank" so that making a new day needs no network:
+
+- **[Open Trivia Database](https://opentdb.com)** (CC BY-SA 4.0). `scripts/build-bank.js` downloads every multiple-choice question into `bank/opentdb.json`. OpenTDB allows one request every 5 seconds, so this takes about ten minutes.
+- **[The Trivia API](https://the-trivia-api.com)** (CC BY-NC 4.0). `scripts/build-bank-tta.js` collects its English multiple-choice questions into `bank/the-trivia-api.json`. Without a key it only hands out random questions (50 at a time, 20 requests every 5 seconds), so the script goes through one category and difficulty at a time, asks how many there are, and keeps drawing until it has them all. It remembers the counts, so the weekly run only fetches what's new.
+
+### How a day is made
+`scripts/generate-questions.js` picks from both banks and writes `questions/YYYY-MM-DD.json`:
+
+```json
+{
+  "date": "2026-12-22",
+  "categories": [
+    {
+      "name": "Geography",
+      "emoji": "🌍",
+      "questions": [
+        { "q": "What is the capital of Wales?", "options": ["Cardiff", "Gloucester", "Swansea", "Chester"], "answer": 0, "source": "tta" }
+      ]
+    }
+  ]
+}
+```
+
+`answer` is the index of the right option, and `source` says which bank the question came from. A question only goes in if:
+- **it's new:** it hasn't been used before (case, punctuation, accents and spacing don't count as differences);
+- **it's not a near copy:** no used question shares 80% or more of its words (Jaccard similarity), whichever source it came from;
+- **its answer isn't recent:** the same right answer hasn't been used in the last 60 days (small numbers like "3" are exempt; years still count).
+
+Categories rotate for variety: yesterday's are avoided and the rest are weighted by how long ago they last came up. A category that runs dry is skipped, never filled with a repeat. `--repair-from DATE` fixes upcoming days that break a rule, without touching days already played.
+
+### Categories
+`scripts/lib/categories.js` maps the sources onto Quizle's categories: OpenTDB categories by id (Art & Culture, for example, is Art + Books + Musicals & Theatres + Mythology), and The Trivia API's by its categories and tags (`film_and_tv` with the `topic:film` tag goes to Movies, the rest to TV & Series, anything tagged `animal:` to Science, and so on). Easy and medium questions come first; a few categories also use hard ones. Mythology and Animals are retired as categories and feed Art & Culture and Science instead. The Trivia API's Food & Drink questions aren't used yet.
+
+### Every Monday
+A GitHub Action (`.github/workflows/generate-questions.yml`) runs every Monday at 06:00 UTC. It updates both banks, fixes upcoming days if needed, adds 7 new days, validates every file, commits, and writes a stock report to the job summary. It fails, so GitHub lets me know, if a source was down, anything didn't validate, fewer than 7 days are ready, or a category has less than 4 weeks of questions left (that's my cue to retire or merge it). It can also be started by hand from the Actions tab.
+
+### By hand
+```bash
+node scripts/generate-questions.js                         # add 7 days
+node scripts/generate-questions.js --days 28               # add 28 days
+node scripts/generate-questions.js --repair-from tomorrow  # fix upcoming days only
+node scripts/validate-questions.js                         # check every file
+node scripts/inventory.js --all                            # what's left, per category
+node scripts/build-bank.js                                 # rebuild the OpenTDB bank (needs opentdb.com)
+node scripts/build-bank-tta.js                             # update The Trivia API bank (needs the-trivia-api.com)
+```
+
+## 🎉 Special editions
+
+Editions live in `js/editions.js` as plain data: dates, a URL parameter to preview them any day, a body class for their CSS, and settings for the share text and results. Adding one means an entry there, CSS for its class in `css/style.css`, and any extra elements in `index.html`.
+
+- **✦ 100-Day Edition** (July 4, 2026): 14 questions, one from each of the 14 categories Quizle had then, with a gold and amber look and a compact share grid. Preview it with `?edition100day=1` (add `&reset=1` to start over); nothing is saved in preview.
+- **⚽ World Cup skin** (July 13–20, 2026): a new background, favicon, trophies, ⚽/🧤 in the share grid and a "Hat-tricks" line for perfect categories. Preview it with `?worldcup=1`.
 
 ## 🗄️ Supabase
 
-Scores, players and streaks live in Supabase (free tier). The app talks to it with the public anon key.
+Scores, players and streaks live in Supabase.
 
-- **Tables** (created in the Supabase dashboard, not in git): `users` (`id`, `username`, `username_normalized`, `pin_hash`, `created_at`, `streak`, `streak_last`, plus `pin_failures` and `pin_locked_until` from the PIN migration) and `scores` (`id`, `user_id`, `score`, `played_at`).
-- **PINs** are checked in the database by `check_pin(username_normalized, pin_hash)` (`supabase/migrations/20261223000000_protect_pins.sql`). The anon key cannot read or change `pin_hash`; after 5 wrong PINs in a row a player's sign-in is locked for 15 minutes. Of `users` the anon key can read only `id`, `username`, `username_normalized`, `created_at`, `streak` and `streak_last`, insert new players and update streaks; it can read and insert scores but not change or delete them. Players are trusted otherwise: scores and streaks are still written by the browser.
-- **Leaderboards** are computed in the database by the functions in `supabase/migrations/20261222000000_leaderboard_functions.sql`: `daily_leaderboard(day)`, `weekly_leaderboard(monday)`, `past_week_winners(current_monday)` and `active_users(days, today)`. They return ranked rows (`rank()`: ties share a rank), so the app never downloads the whole `scores` table and never hits PostgREST's 1000-row limit.
+- **Tables** (made in the Supabase dashboard): `users` (`id`, `username`, `username_normalized`, `pin_hash`, `created_at`, `streak`, `streak_last`, `pin_failures`, `pin_locked_until`) and `scores` (`id`, `user_id`, `score`, `played_at`).
+- **PINs** are checked in the database by `check_pin()`. The public key can't read or change `pin_hash`, and 5 wrong PINs in a row lock that player's sign-in for 15 minutes. Through the public key, `users` shows only the public columns and accepts new players and streak updates; `scores` can be read and added to, never changed or deleted. Beyond that, players are trusted: scores are worked out in the browser.
+- **Leaderboards** are computed in SQL (`daily_leaderboard`, `weekly_leaderboard`, `past_week_winners`, `active_users`), so the app gets ranked rows and never downloads the whole `scores` table.
 
-### Running a migration
-Migrations are plain SQL files in `supabase/migrations/`, applied by hand in the SQL editor, oldest first. Each one is safe to run again.
+### Migrations
+They're plain SQL files in `supabase/migrations/`, run by hand, oldest first, and each one is safe to run twice:
+1. Supabase dashboard → **SQL Editor** → **New query**.
+2. Paste the whole file and press **Run**.
+3. Then deploy the app version that needs it.
 
-1. Open the project in the [Supabase dashboard](https://supabase.com/dashboard) → **SQL Editor** → **New query**.
-2. Paste the whole migration file and press **Run**. Messages such as `Added unique (user_id, played_at) to scores.` are expected. A `WARNING` about player-days with more than one score means duplicates were found: the migration still works, but tell a maintainer.
-3. Open another new query, paste `supabase/checks/leaderboard_checks.sql` and press **Run**. Every row should show `ok = true` and `mismatches = 0`. The `scores rows` line shows the table size: above 1000, the old app was already missing data in its past leaderboards.
-4. Only then deploy (merge) the app version that uses the new functions.
-
-The PIN migration (`20261223000000_protect_pins.sql`) goes the same way: run it, then merge the app version that calls `check_pin` right away (until then, players who are not signed in can't sign in; signed-in players are not affected). To check it worked, these should both fail with `permission denied` (the anon key is in `js/config.js`):
+After `20261222000000_leaderboard_functions.sql`, run `supabase/checks/leaderboard_checks.sql` the same way: every row should say `ok = true`. After `20261223000000_protect_pins.sql`, both of these should answer `permission denied` (the public key is in `js/config.js`):
 ```bash
 curl "https://<project>.supabase.co/rest/v1/users?select=pin_hash" -H "apikey: <anon key>"
 ```
@@ -98,79 +176,18 @@ curl "https://<project>.supabase.co/rest/v1/users?select=pin_hash" -H "apikey: <
 curl -X PATCH "https://<project>.supabase.co/rest/v1/users?username_normalized=eq.<name>" -H "apikey: <anon key>" -H "Content-Type: application/json" -d '{"pin_hash":"x"}'
 ```
 
-### Testing migrations locally
-`bash supabase/tests/run.sh` builds a stand-in schema (`supabase/tests/schema.sql`) twice, with uuid/date and bigint/text columns, seeds more than 1000 scores, runs every migration twice and checks the results with `supabase/tests/assertions.sql`, `supabase/tests/pin_assertions.sql` (privileges and PIN lockout) and the checks file. It needs `psql` and a PostgreSQL server reachable through the usual `PG*` variables; CI uses a `postgres:15` service.
+`bash supabase/tests/run.sh` tries every migration on a local PostgreSQL against a stand-in schema (two column-type variants, more than 1000 seeded scores, each migration run twice) and checks the results, privileges and PIN lock included. It needs `psql` and the usual `PG*` variables; CI uses a `postgres:15` service.
 
-## 🗂️ Code layout
+## 🙏 Credits
 
-| File | What it does |
-|---|---|
-| `js/main.js` | Entry point: event wiring, theme and icon pack toggles, version check |
-| `js/quiz.js` | Loads the day's questions, picks the right screen, runs the quiz |
-| `js/config.js` | Constants (timings, Supabase settings) |
-| `js/dates.js` | Date helpers, shared with the Node scripts |
-| `js/state.js` | In-memory game state and score helpers |
-| `js/storage.js` | Everything kept in `localStorage` |
-| `js/progress.js`, `js/streak.js` | Saving progress; streak rules and Supabase sync |
-| `js/supabase.js` | Lazy Supabase client |
-| `js/editions.js` | Special editions and skins as data |
-| `js/share.js` | Share text and the share/copy action |
-| `js/stats.js`, `js/stats-screen.js` | Statistics: the calculations (pure functions) and the screen |
-| `js/leaderboard.js` | Daily, weekly and past leaderboards (computed by SQL functions) |
-| `js/save-flow.js` | Sign-in / register and saving the score |
-| `js/render/*.js` | Header, intro, game and results screens, static icons |
-| `js/icons.js` | Icon packs (`assets/packs/*.svg` and emoji) |
-| `js/ui.js` | DOM helpers: screens, toasts, escaping |
-
-## 🧠 Generating Questions
-
-Questions are persisted as daily files under `questions/YYYY-MM-DD.json` and sourced from the [Open Trivia Database](https://opentdb.com) (CC BY-SA 4.0) and [The Trivia API](https://the-trivia-api.com) (CC BY-NC 4.0). Each question in a daily file records its `source` (`opentdb` or `tta`). Generation works in two steps:
-
-1. **Question banks.** `scripts/build-bank.js` downloads every multiple-choice question of every OpenTDB category and difficulty into `bank/opentdb.json`. `scripts/build-bank-tta.js` collects The Trivia API's English multiple-choice questions into `bank/the-trivia-api.json`: without a key the API only serves random questions (50 a request, 20 requests every 5 seconds), so it works one category × difficulty at a time, asks how many there are, and draws until it has them all. It keeps the API's count for every finished bucket and skips unchanged buckets next time, so weekly runs only fetch what is new. Both banks store one question per line, each with a stable id (a hash of its normalized text). Both scripts need network access, so they run in the GitHub Action.
-2. **Daily files.** `scripts/generate-questions.js` reads only the banks (no network) and writes new days. 28 days take well under a second.
-
-Quizle categories and the source categories they draw from are set in `scripts/lib/categories.js`: OpenTDB category ids per Quizle category (e.g. Art & Culture = Art + Books + Musicals & Theatres + Mythology), and ordered rules (`TTA_RULES`) that sort The Trivia API's questions by their category and tags (e.g. `film_and_tv` with the `topic:film` tag → Movies, any `animal:` tag → Science). The Trivia API's Food & Drink questions are not used yet. Easy and medium questions are preferred; `hard` is allowed only for the categories that list it. A category can be retired there with `retired: true`.
-
-### Rules for a new question
-- **No repeats:** every question already in `questions/*.json` counts as used. Questions are compared after normalization (case, punctuation, accents and spacing are ignored).
-- **No near duplicates:** a question whose words overlap 80% or more (Jaccard similarity) with a used question is skipped.
-- **No repeated answers:** the same correct answer is not used again within 60 days (small numbers such as "3" are exempt; years still count).
-- **Category variety:** yesterday's categories are avoided; the rest are weighted by how long ago they were last used. A category with nothing usable left is skipped, never filled with a repeat.
-- **Repairs:** `--repair-from` rewrites only files on or after the given date. A question that breaks a rule is replaced from the same category when possible, otherwise the whole category is swapped. Past days (already played) are never changed.
-
-### Automatic (GitHub Action)
-The workflow in `.github/workflows/generate-questions.yml` runs every **Monday at 06:00 UTC**, on `main` only. Each run:
-1. updates both question banks and commits them if they changed (if a source is down, its existing bank is used and the run is marked failed at the end),
-2. repairs upcoming days (from tomorrow, `Europe/Athens`),
-3. appends 7 new daily files,
-4. validates every file with `scripts/validate-questions.js` and commits only if validation passes,
-5. writes the inventory (`scripts/inventory.js`) to the job summary,
-6. fails the run (so GitHub sends a notification) if anything above reported a problem, fewer than 7 upcoming days are ready, or an active category has less than 4 weeks of questions left.
-
-It can also be triggered manually from the **Actions** tab via `workflow_dispatch`, on any branch, with the number of days (`0` for none), the repair start date (`none` to skip) and whether to update the banks as inputs.
-
-### Manual (local)
-No API key needed. Node.js 22.12+ required.
-```bash
-node scripts/generate-questions.js                         # appends 7 days (default)
-node scripts/generate-questions.js --days 28               # appends 28 days
-node scripts/generate-questions.js --repair-from tomorrow  # fixes upcoming days only
-node scripts/validate-questions.js                         # structure, repeat, near-duplicate and answer checks
-node scripts/inventory.js --all                            # unused questions and weeks left per category
-node scripts/build-bank.js                                 # rebuilds the OpenTDB bank (needs access to opentdb.com)
-node scripts/build-bank-tta.js                             # updates The Trivia API bank (needs access to the-trivia-api.com)
-```
-
-### Legacy scripts
-`scripts/legacy/` keeps scripts that are no longer used, for reference: the original Gemini generator (`generate-gemini.js`, needs a paid API key and targets the old single-file format) and the one-off 100-day edition generator (`generate-edition-100day.js`).
-
-## 🤖 About this Project
-
-This project was built from top to bottom with **Antigravity**, an agentic coding assistant, primarily using the **Claude** and **Gemini** models to design, develop, and iterate on its codebase.
+- Questions from the [Open Trivia Database](https://opentdb.com) and [The Trivia API](https://the-trivia-api.com). Thank you both for keeping them free.
+- Most icons are based on [Phosphor Icons](https://phosphoricons.com).
+- I built Quizle with AI coding assistants: first Antigravity (with Claude and Gemini), and later Claude Code.
 
 ## 🤝 Contributing
 
-This project is a daily learning and practice sandbox, but forks and PRs are welcome if you want to add new game modes, tighten the core loop, or refine the UI!
+Quizle is my learning and practice sandbox, but forks and pull requests are welcome: new game modes, a tighter game loop, a nicer UI. Please keep it free and non-commercial.
 
-### License
-MIT
+## 📄 License
+
+The code is [MIT](LICENSE). The questions keep their sources' licences (CC BY-SA 4.0 and CC BY-NC 4.0), and the icons based on Phosphor keep its MIT notice; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
