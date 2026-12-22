@@ -23,7 +23,7 @@ Work on a new branch <branch> from the latest main. Read docs/PLAN.md (Conventio
 | 1 | Fix repeated questions | `fix/question-duplicates` | Opus 5.6 | ✅ Done |
 | 2 | Quick fixes | `fix/quick-wins` | Sonnet 5.6 | ✅ Done |
 | 3 | Local question bank | `feat/question-bank` | Opus 5.6 | ✅ Done |
-| 4 | Split `app.js`, tests, lint | `refactor/app-modules` | Opus 5.6 | Medium |
+| 4 | Split `app.js`, tests, lint | `refactor/app-modules` | Opus 5.6 | ✅ Done |
 | 5 | Leaderboard in SQL | `perf/leaderboard-sql` | Sonnet 5.6 | Medium |
 | 6 | Secure sign-in | `security/server-side-auth` | Opus 5.6 (or Fable 5.2) | High, after 4–5 |
 | 7 | Accessibility and assets | `feat/accessibility-polish` | Sonnet 5.6 | Low |
@@ -41,18 +41,11 @@ Done. `scripts/build-bank.js` keeps all of OpenTDB in `bank/opentdb.json` (4,501
 
 **Result:** about 1,900 usable questions were left. A dry run built 151 more days (to the end of May 2027) before too few categories were left, and small categories (Famous People, Technology, Geography, Movies) drop below 4 weeks first, from about February 2027. When the Action fails for a category, retire or merge it in `categories.js`. Phase 9 (second source) is needed before the bank runs out.
 
-## Phase 4 — Modules, tests, lint
+## Phase 4 — Modules, tests, lint ✅
 
-**First** write a Playwright smoke test of today's behaviour (intro → quiz → results → share text). No behaviour changes.
+Done. `js/app.js` is split into native ES modules (entry point `js/main.js`; layout in the README). Leaderboard rows and weekly totals have one implementation each, special editions are data in `js/editions.js`, and `js/dates.js` is shared with the scripts (Node 22.12+ requires it as an ES module). `version.json` is the only app version. `scratch/`, `icon-preview.html`, unused assets and the retired category icons are gone. `package.json` adds ESLint, `node:test` unit tests and Playwright smoke tests; `.github/workflows/ci.yml` runs them on every push and pull request. The smoke tests pass on the old and the new code.
 
-1. Split `js/app.js` into native ES modules, no bundler: `config`, `dates`, `state`, `storage`, `supabase`, `render/*`, `leaderboard`, `save-flow`, `editions`, `share`, `main`.
-2. Remove duplication: leaderboard row rendering (×2), weekly totals (×3), date helpers shared with scripts.
-3. Special editions (100-day, World Cup) as config, e.g. `editions.js`.
-4. Single source for the app version (today `?v=` and `version.json` are edited by hand).
-5. Clean-up: `scratch/`, `icon-preview.html`, unused assets, old categories in `icons.js` unless old files need them.
-6. `package.json` with ESLint, `node:test` tests (dates, streak, `buildAnswersFromScore`, emoji share, questions-store), Playwright smoke test, and a GitHub Action running them on push/PR.
-
-**Done when:** behaviour is unchanged (Playwright before/after) and CI is green.
+**Notes for later phases:** Supabase queries are in `js/leaderboard.js` (Phase 5) and `js/save-flow.js`, `js/progress.js`, `js/supabase.js` (Phase 6). The smoke tests block all network except the local server, so add Supabase mocks if a phase needs to test signed-in flows.
 
 ## Phase 5 — Leaderboard in SQL
 

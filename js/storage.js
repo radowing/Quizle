@@ -1,0 +1,64 @@
+// Everything the app keeps in localStorage.
+
+const PREFIX = 'quizle_';
+const KEYS = {
+  answers:     day => `${PREFIX}answers_${day}`,
+  finished:    day => `${PREFIX}finished_${day}`,
+  saved:       day => `${PREFIX}saved_${day}`,       // score saved to Supabase
+  crossDevice: day => `${PREFIX}crossdevice_${day}`, // score saved from another device
+  streak:      'quizle_streak',
+  streakLast:  'quizle_streak_last',
+  user:        'quizle_user',
+  dark:        'quizle_dark',
+  version:     'quizle_version',
+  iconPack:    'activeIconPack',
+};
+
+// ── Day progress ──────────────────────────────────────────
+export function loadAnswers(day) {
+  const raw = localStorage.getItem(KEYS.answers(day));
+  if (!raw) return null;
+  try { return JSON.parse(raw); } catch { return null; }
+}
+
+export const storeAnswers = (day, answers) => localStorage.setItem(KEYS.answers(day), JSON.stringify(answers));
+
+export const isFinished      = day => !!localStorage.getItem(KEYS.finished(day));
+export const markFinished    = day => localStorage.setItem(KEYS.finished(day), '1');
+export const isSaved         = day => !!localStorage.getItem(KEYS.saved(day));
+export const markSaved       = day => localStorage.setItem(KEYS.saved(day), '1');
+export const isCrossDevice   = day => !!localStorage.getItem(KEYS.crossDevice(day));
+export const markCrossDevice = day => localStorage.setItem(KEYS.crossDevice(day), '1');
+
+// ── Streak ────────────────────────────────────────────────
+export function loadStreak() {
+  return {
+    streak:      parseInt(localStorage.getItem(KEYS.streak) || '0', 10),
+    streak_last: localStorage.getItem(KEYS.streakLast),
+  };
+}
+
+export function storeStreak(streak, streakLast) {
+  localStorage.setItem(KEYS.streak, String(streak));
+  if (streakLast) localStorage.setItem(KEYS.streakLast, streakLast);
+}
+
+// ── Signed-in user ────────────────────────────────────────
+export function getSavedUser() {
+  try {
+    const raw = localStorage.getItem(KEYS.user);
+    return raw ? JSON.parse(raw) : null;
+  } catch { return null; }
+}
+
+export const saveUser  = user => localStorage.setItem(KEYS.user, JSON.stringify({ id: user.id, username: user.username }));
+export const clearUser = () => localStorage.removeItem(KEYS.user);
+
+// ── Preferences and app version ──────────────────────────
+export const isDarkTheme    = () => localStorage.getItem(KEYS.dark) === '1';
+export const storeDarkTheme = dark => localStorage.setItem(KEYS.dark, dark ? '1' : '0');
+export const loadIconPack   = () => localStorage.getItem(KEYS.iconPack);
+export const storeIconPack  = pack => localStorage.setItem(KEYS.iconPack, pack);
+export const loadVersion    = () => localStorage.getItem(KEYS.version);
+export const storeVersion   = v => localStorage.setItem(KEYS.version, v);
+export const clearAll       = () => localStorage.clear();

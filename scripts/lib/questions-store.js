@@ -3,30 +3,17 @@
 const fs   = require('fs');
 const path = require('path');
 
-const DATE_FILE_RE = /^\d{4}-\d{2}-\d{2}\.json$/;
-const APP_TIMEZONE = 'Europe/Athens';
+// Date helpers are shared with the app (js/dates.js is an ES module; Node
+// 20.19+ / 22.12+ can require it).
+const { APP_TIMEZONE, addDaysToDateStr, getTodayKey } = require('../../js/dates.js');
 
-/**
- * Adds a signed integer number of days to a "YYYY-MM-DD" string in UTC.
- */
-function addDaysToDateStr(dateStr, days) {
-  const [y, m, d] = dateStr.split('-').map(Number);
-  const dt = new Date(Date.UTC(y, m - 1, d));
-  dt.setUTCDate(dt.getUTCDate() + days);
-  return dt.toISOString().slice(0, 10);
-}
+const DATE_FILE_RE = /^\d{4}-\d{2}-\d{2}\.json$/;
 
 /**
  * Returns today's "YYYY-MM-DD" in the app's timezone (Europe/Athens),
  * the same "today" the frontend uses.
  */
-function getTodayInAppTimezone(now = new Date()) {
-  const parts = new Intl.DateTimeFormat('en-CA', {
-    timeZone: APP_TIMEZONE, year: 'numeric', month: '2-digit', day: '2-digit',
-  }).formatToParts(now);
-  const get = type => parts.find(p => p.type === type).value;
-  return `${get('year')}-${get('month')}-${get('day')}`;
-}
+const getTodayInAppTimezone = (now = new Date()) => getTodayKey(now);
 
 /**
  * Canonical form of a question used for duplicate detection.

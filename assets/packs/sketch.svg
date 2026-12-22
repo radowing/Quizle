@@ -183,19 +183,7 @@
     </g>
   </symbol>
 
-  <symbol id="icon-cat_nature" viewBox="0 0 24 24">
-    <path d="M20.5 3.5 C20.5 14 13.5 20.5 4.5 19.5 C3.5 10.5 10 3.5 20.5 3.5 Z" fill="#ecfccb" stroke="#65a30d" stroke-width="1.8" stroke-linejoin="round" />
-    <path d="M4.5 19.5 L2 22" stroke="#65a30d" stroke-width="1.8" stroke-linecap="round" />
-    <path d="M4.5 19.5 C8 16 13 11 18.5 5.5" stroke="#65a30d" stroke-width="1.8" stroke-linecap="round" />
-  </symbol>
 
-  <symbol id="icon-cat_food" viewBox="0 0 24 24">
-    <path d="M17 11.5 H18.5 C20.5 11.5 20.5 16 18.5 16 H17" stroke="#e11d48" stroke-width="1.8" stroke-linecap="round" />
-    <path d="M5 9 V15 A4 4 0 0 0 9 19 H13 A4 4 0 0 0 17 15 V9 Z" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.8" stroke-linejoin="round" />
-    <line x1="3" y1="21.5" x2="19" y2="21.5" stroke="#e11d48" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="9" y1="3" x2="9" y2="6.5" stroke="#e11d48" stroke-width="1.8" stroke-linecap="round" />
-    <line x1="13" y1="4.5" x2="13" y2="8" stroke="#e11d48" stroke-width="1.8" stroke-linecap="round" />
-  </symbol>
 
   <symbol id="icon-cat_art" viewBox="0 0 24 24">
     <mask id="palette-hole">

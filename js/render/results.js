@@ -1,0 +1,61 @@
+// Results screen.
+
+import { $, escapeHtml } from '../ui.js';
+import { state } from '../state.js';
+import { isCrossDevice } from '../storage.js';
+import { getCategoryIcon } from '../icons.js';
+import { EDITIONS, trophyFor } from '../editions.js';
+
+const categoryRow = (cat, dotsHtml, scoreText) => {
+  const row = document.createElement('div');
+  row.className = 'result-category-row';
+  row.innerHTML = `
+        <span class="result-cat-emoji icon-slot">${getCategoryIcon(cat.name)}</span>
+        <span class="result-cat-name">${escapeHtml(cat.name)}</span>
+        <div class="result-cat-dots">${dotsHtml}</div>
+        <span class="result-cat-score">${scoreText}</span>`;
+  return row;
+};
+
+export function renderResults() {
+  const { answers, todayData, edition } = state;
+  const { hit, miss, trophies } = edition.settings;
+  const crossDevice = isCrossDevice(state.todayKey);
+  let totalCorrect  = 0;
+  const catResults  = todayData.categories.map((cat, ci) => {
+    const catAnswers = answers[ci] || [];
+    const cc         = catAnswers.filter(Boolean).length;
+    totalCorrect += cc;
+    return { cat, catAnswers, cc };
+  });
+
+  // Edition banners on the results screen
+  for (const e of EDITIONS) {
+    if (e.resultsBannerId) $(e.resultsBannerId)?.classList.toggle('hidden', !edition.isActive(e.id));
+  }
+
+  $('resultsTrophy').textContent = trophyFor(totalCorrect / state.totalQ, trophies);
+  $('resultsScore').textContent  = `${totalCorrect} / ${state.totalQ}`;
+
+  const catEl = $('resultsCategories');
+  catEl.innerHTML = '';
+
+  if (crossDevice) {
+    todayData.categories.forEach(cat => catEl.appendChild(categoryRow(cat, '', '—')));
+    const note = document.createElement('p');
+    note.className   = 'cross-device-note';
+    note.textContent = 'Detailed breakdown unavailable (saved from another device).';
+    catEl.appendChild(note);
+  } else {
+    catResults.forEach(({ cat, catAnswers, cc }) => {
+      const dotsHtml = catAnswers.map(a => `<div class="result-dot">${a ? hit : miss}</div>`).join('');
+      catEl.appendChild(categoryRow(cat, dotsHtml, `${cc}/${state.qPerCat}`));
+    });
+  }
+
+  // Hide the share button when score came from another device (no per-question data)
+  $('btnCopyShare').classList.toggle('hidden', crossDevice);
+
+  // Reveal the leaderboard button now that the quiz is complete
+  $('leaderboardBtn').classList.remove('hidden');
+}

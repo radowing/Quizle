@@ -17,3 +17,7 @@ npm-debug.log*
 # Build output
 dist/
 build/
+
+# Playwright
+test-results/
+playwright-report/
