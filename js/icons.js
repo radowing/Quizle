@@ -1,38 +1,45 @@
 /* =========================================================
    QUIZLE – js/icons.js
-   Centralized SVG icon registry.
-
-   All UI icons live here. Share text (buildEmojiText) is
-   intentionally left as emoji and is NOT affected.
-
-   Design language: Supports multiple icon packs including
-   emoji, sketch, 2-tone-color, 2-tone, and filled.
+   Icon packs: four SVG sprite sets in assets/packs/*.svg and
+   native emoji. Share text is always emoji and is not affected.
 
    Usage:
-     getIcon('streak')                    → SVG string
+     initIconPack()                       → once, before any icon is drawn
+     getIcon('streak')                    → SVG string (or emoji)
      getIcon('trophy', { size: 40 })      → sized SVG
-     getCategoryIcon('Geography')         → category SVG
-     getCategoryIcon('Food & Drinks', { size: 24 })
+     getCategoryIcon('Geography')         → category icon
+     cycleIconPack()                      → next pack, remembered
    ========================================================= */
 
-'use strict';
+import { loadIconPack, storeIconPack } from './storage.js';
 
-// ── GLOBAL ICON PACK STATE ───────────────────────────────────────────
-window.AVAILABLE_PACKS = ['emoji', 'sketch', '2-tone-color', '2-tone', 'filled'];
-window.ACTIVE_PACK = localStorage.getItem('activeIconPack') || '2-tone-color';
+export const AVAILABLE_PACKS = ['emoji', 'sketch', '2-tone-color', '2-tone', 'filled'];
+const DEFAULT_PACK = '2-tone-color';
 
-if (window.ACTIVE_PACK === 'default') {
-  window.ACTIVE_PACK = '2-tone-color';
-  localStorage.setItem('activeIconPack', '2-tone-color');
+let activePack = DEFAULT_PACK;
+
+/** Reads the remembered pack, migrating old settings. */
+export function initIconPack() {
+  activePack = loadIconPack() || DEFAULT_PACK;
+  if (activePack === 'default') {
+    activePack = DEFAULT_PACK;
+    storeIconPack(DEFAULT_PACK);
+  }
+  // Migrate the old useEmojis setting if present
+  if (localStorage.getItem('useEmojis') === 'true') {
+    activePack = 'emoji';
+    localStorage.removeItem('useEmojis');
+  } else if (localStorage.getItem('useEmojis') === 'false') {
+    activePack = DEFAULT_PACK;
+    localStorage.removeItem('useEmojis');
+  }
 }
 
-// Migrate old useEmojis setting if present
-if (localStorage.getItem('useEmojis') === 'true') {
-  window.ACTIVE_PACK = 'emoji';
-  localStorage.removeItem('useEmojis');
-} else if (localStorage.getItem('useEmojis') === 'false') {
-  window.ACTIVE_PACK = '2-tone-color';
-  localStorage.removeItem('useEmojis');
+/** Switches to the next pack and remembers it. */
+export function cycleIconPack() {
+  activePack = AVAILABLE_PACKS[(AVAILABLE_PACKS.indexOf(activePack) + 1) % AVAILABLE_PACKS.length];
+  storeIconPack(activePack);
+  return activePack;
 }
 
 const EMOJI_MAP = {
@@ -59,8 +66,6 @@ const EMOJI_MAP = {
   cat_music: '🎵',
   cat_technology: '💻',
   cat_sports: '⚽',
-  cat_nature: '🍃',
-  cat_food: '🍔',
   cat_art: '🎨',
   cat_tv: '📺',
   cat_mythology: '⚡',
@@ -70,12 +75,9 @@ const EMOJI_MAP = {
   cat_games: '🎮',
 };
 
-// ── ICON REGISTRY ─────────────────────────────────────────
-// UI icons are now located in assets/packs/*.svg as SVG sprites.
-
 // ── CATEGORY → ICON KEY MAP ──────────────────────────────
 // Normalized category names (lowercase, non-alphanumeric → _)
-// mapped to their corresponding key in ICONS.
+// mapped to their corresponding key in the packs.
 const CATEGORY_KEY_MAP = {
   geography:         'cat_geography',
   science:           'cat_science',
@@ -84,8 +86,6 @@ const CATEGORY_KEY_MAP = {
   music:             'cat_music',
   technology:        'cat_technology',
   sports:            'cat_sports',
-  nature_animals:    'cat_nature',
-  food_drinks:       'cat_food',
   art_culture:       'cat_art',
   tv_series:         'cat_tv',
   mythology:         'cat_mythology',
@@ -95,48 +95,35 @@ const CATEGORY_KEY_MAP = {
   video_games:       'cat_games',
 };
 
-// ── HELPERS ───────────────────────────────────────────────
-
 /**
  * Returns an <svg> HTML string for a given UI icon key, or the native
- * emoji if window.ACTIVE_PACK is 'emoji'.
- * Width, height, and class are injected so the caller controls sizing.
- * Returns an empty string if the key is not found.
+ * emoji when the emoji pack is active.
  *
  * @param {string} key              - Key in the pack (e.g. 'streak', 'trophy')
  * @param {object} [opts]
  * @param {number} [opts.size=20]   - Pixel size applied as width and height
  * @param {string} [opts.className='icon'] - CSS class(es) on the <svg> element
  */
-function getIcon(key, opts = {}) {
-  if (window.ACTIVE_PACK === 'emoji' && EMOJI_MAP[key]) return EMOJI_MAP[key];
-  
+export function getIcon(key, opts = {}) {
+  if (activePack === 'emoji' && EMOJI_MAP[key]) return EMOJI_MAP[key];
   const { size = 20, className = 'icon' } = opts;
-  const pack = window.ACTIVE_PACK === 'emoji' ? 'sketch' : window.ACTIVE_PACK;
-  
+  const pack = activePack === 'emoji' ? 'sketch' : activePack;
   return `<svg width="${size}" height="${size}" class="${className}" aria-hidden="true" fill="none"><use href="assets/packs/${pack}.svg#icon-${key}"></use></svg>`;
 }
 
 /**
- * Returns an <svg> HTML string for a quiz category by name.
- * Normalizes the name, performs a direct map lookup, then falls back
- * to a partial-match scan, and finally to the general-knowledge icon.
- *
- * @param {string} name     - Category name as it appears in questions.json
- * @param {object} [opts]   - Same as getIcon
+ * Returns the icon for a quiz category by name: direct match on the
+ * normalized name, then a partial match, then the general-knowledge icon.
  */
-function getCategoryIcon(name, opts = {}) {
+export function getCategoryIcon(name, opts = {}) {
   const normalized = (name || '')
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '_')
     .replace(/^_|_$/g, '');
-
-  // Direct match first; partial match as fallback
   const partialKey = Object.keys(CATEGORY_KEY_MAP).find(
     k => normalized.includes(k) || k.includes(normalized)
   );
   const iconKey = CATEGORY_KEY_MAP[normalized] ||
     (partialKey ? CATEGORY_KEY_MAP[partialKey] : 'cat_knowledge');
-
   return getIcon(iconKey, opts);
 }

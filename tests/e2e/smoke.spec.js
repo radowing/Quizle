@@ -39,8 +39,17 @@ const EDITION_DAY = {
 // Which questions the full-day test answers correctly (6 of 9).
 const PATTERN = [[true, false, true], [true, true, true], [false, false, true]];
 
+const pageErrors = [];
+
+// No uncaught errors in any page of any test.
+test.afterEach(() => {
+  const errors = pageErrors.splice(0);
+  expect(errors).toEqual([]);
+});
+
 /** Fixed clock, no network beyond the local server, captured share text. */
 async function setUp(page, { questions = { [TODAY]: DAY, [EDITION_100DAY_DATE]: EDITION_DAY }, storage = {} } = {}) {
+  page.on('pageerror', err => pageErrors.push(err.message));
   await page.clock.setFixedTime(NOW);
   await page.route('**/*', route => {
     const url = new URL(route.request().url());
