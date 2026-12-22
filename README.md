@@ -13,6 +13,7 @@ Players are given **9 questions** spread across **3 different categories** each 
 - **Daily Challenges:** A fresh set of 9 trivia questions (3 categories) available every day, anchored to `Europe/Athens` time so all players stay in sync.
 - **Progress Persistence:** Answers and streaks are saved in your browser's `localStorage`, so you can leave the page and come back without losing your progress. For signed-in players, scores and streaks are also stored in Supabase.
 - **Leaderboards:** Sign in with a username and 4-digit PIN to save your score and see daily, weekly and past-week leaderboards. The quiz stays playable when Supabase or its library can't be reached.
+- **Statistics:** A Wordle-style stats screen (📊 in the header, next to the leaderboard): games played, average score, the 0–9 score distribution with today's score highlighted, current and best streak, and your best and worst category. It uses this device's games; for signed-in players, scores saved from other devices count too (categories come from this device only, as Supabase keeps only each day's total). Special-edition days count as played but stay out of the average and distribution.
 - **Emoji Sharing:** Built-in sharing feature generates a Wordle-style spoiler-free emoji grid, utilizing Native Web Share API with a clipboard fallback.
 - **Accessible:** Playable by keyboard only (Tab/Enter, or keys `1`–`4` / `A`–`D` to answer). Right and wrong answers show ✓/✗, not only colour; answers, questions and screen changes are announced to screen readers; colours meet WCAG AA contrast in light and dark modes; animations are turned off with `prefers-reduced-motion`. Lighthouse accessibility score: 100.
 - **Themes & Icon Packs:** Choose from sleek light and dark modes, and cycle through five icon packs: four SVG sets (`2-tone`, `2-tone-color`, `filled`, `sketch`) and native `emoji`.
@@ -64,8 +65,8 @@ http://localhost:4173/?reset=1
 ### Tests and lint
 ```bash
 npm run lint         # ESLint
-npm test             # unit tests (node:test): dates, streak, scores, share text, editions, questions store
-npm run test:e2e     # Playwright: intro → quiz → results → share text, editions, failure states, leaderboards and sign-in (mocked Supabase), accessibility (axe-core on every screen, light and dark) and a keyboard-only game
+npm test             # unit tests (node:test): dates, streak, scores, share text, editions, questions store, statistics
+npm run test:e2e     # Playwright: intro → quiz → results → share text, editions, failure states, leaderboards and sign-in (mocked Supabase), accessibility (axe-core on every screen, light and dark), a keyboard-only game and the statistics screen
 npm run check        # all of the above
 ```
 The first `test:e2e` run may need `npx playwright install chromium`. `bash supabase/tests/run.sh` tests the SQL migrations on a local PostgreSQL (see below). The GitHub Action in `.github/workflows/ci.yml` runs all of these and the question validator on every push and pull request.
@@ -114,6 +115,7 @@ curl -X PATCH "https://<project>.supabase.co/rest/v1/users?username_normalized=e
 | `js/supabase.js` | Lazy Supabase client |
 | `js/editions.js` | Special editions and skins as data |
 | `js/share.js` | Share text and the share/copy action |
+| `js/stats.js`, `js/stats-screen.js` | Statistics: the calculations (pure functions) and the screen |
 | `js/leaderboard.js` | Daily, weekly and past leaderboards (computed by SQL functions) |
 | `js/save-flow.js` | Sign-in / register and saving the score |
 | `js/render/*.js` | Header, intro, game and results screens, static icons |

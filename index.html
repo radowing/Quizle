@@ -47,6 +47,7 @@
         <button class="theme-toggle" id="styleToggleBtn" title="Change icon pack" aria-label="Change icon pack">
           <span id="styleIcon" class="icon-slot"></span>
         </button>
+        <button class="lb-btn icon-slot" id="statsBtn" title="Statistics" aria-label="View statistics"></button>
         <button class="lb-btn hidden icon-slot" id="leaderboardBtn" title="Leaderboard" aria-label="View Leaderboard"></button>
       </div>
     </div>
@@ -185,6 +186,18 @@
         </div>
       </div>
 
+    </div>
+
+    <!-- ── STATISTICS SCREEN ───────────────────────────────────────────── -->
+    <div id="screenStats" class="screen">
+      <div class="card lb-card">
+        <div class="lb-header lb-header--centered">
+          <button class="lb-back-btn" id="statsBackBtn"><span class="icon-slot" id="iconBackStats"></span> Back</button>
+          <h1 class="lb-title" tabindex="-1"><span class="icon-slot" id="uiStats1" aria-hidden="true"></span> Statistics</h1>
+          <div></div>
+        </div>
+        <div class="stats-body" id="statsBody" aria-live="polite"></div>
+      </div>
     </div>
 
     <!-- ── SAVE SCORE SCREEN ───────────────────────────────────────────── -->

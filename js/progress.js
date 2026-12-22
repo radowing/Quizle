@@ -14,6 +14,7 @@ export function saveProgress() {
   storage.storeAnswers(state.todayKey, state.answers);
   if (state.isFinished) {
     storage.markFinished(state.todayKey);
+    storage.rememberDayCategories(state.todayKey, state.todayData.categories.map(c => c.name));
     updateStreak();
   }
 }

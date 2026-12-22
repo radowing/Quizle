@@ -10,6 +10,12 @@
     <path d="M6 4 H18 V8 C18 12 15 15 12 15 C9 15 6 12 6 8 V4 Z" fill="#fef08a" stroke="#eab308" stroke-width="1.8" stroke-linejoin="round" />
     <path d="M12 15 V20 M8 20 H16" stroke="#eab308" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
   </symbol>
+  <symbol id="icon-stats" viewBox="0 0 24 24">
+    <rect x="4" y="12.5" width="4.2" height="7.5" rx="1" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.8" stroke-linejoin="round" />
+    <rect x="9.9" y="8" width="4.2" height="12" rx="1" fill="#c7d2fe" stroke="#6366f1" stroke-width="1.8" stroke-linejoin="round" />
+    <rect x="15.8" y="3.5" width="4.2" height="16.5" rx="1" fill="#a5b4fc" stroke="#6366f1" stroke-width="1.8" stroke-linejoin="round" />
+    <path d="M2.5 20.5 H21.5" stroke="#6366f1" stroke-width="1.8" stroke-linecap="round" />
+  </symbol>
 
   <symbol id="icon-medal_gold" viewBox="0 0 24 24">
     <path d="M6 2 L12 11 L18 2 H13.5 L12 5 L10.5 2 Z" fill="#fef08a" stroke="#eab308" stroke-width="1.8" stroke-linejoin="round" />
