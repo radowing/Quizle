@@ -24,7 +24,7 @@ Work on a new branch <branch> from the latest main. Read docs/PLAN.md (Conventio
 | 2 | Quick fixes | `fix/quick-wins` | Sonnet 5.6 | ✅ Done |
 | 3 | Local question bank | `feat/question-bank` | Opus 5.6 | ✅ Done |
 | 4 | Split `app.js`, tests, lint | `refactor/app-modules` | Opus 5.6 | ✅ Done |
-| 5 | Leaderboard in SQL | `perf/leaderboard-sql` | Sonnet 5.6 | Medium |
+| 5 | Leaderboard in SQL | `perf/leaderboard-sql` | Sonnet 5.6 | ✅ Done (owner runs the migration) |
 | 6 | Secure sign-in | `security/server-side-auth` | Opus 5.6 (or Fable 5.2) | High, after 4–5 |
 | 7 | Accessibility and assets | `feat/accessibility-polish` | Sonnet 5.6 | Low |
 | 8 | Player stats (optional) | `feat/player-stats` | Sonnet 5.6 | Low |
@@ -47,15 +47,11 @@ Done. `js/app.js` is split into native ES modules (entry point `js/main.js`; lay
 
 **Notes for later phases:** Supabase queries are in `js/leaderboard.js` (Phase 5) and `js/save-flow.js`, `js/progress.js`, `js/supabase.js` (Phase 6). The smoke tests block all network except the local server, so add Supabase mocks if a phase needs to test signed-in flows.
 
-## Phase 5 — Leaderboard in SQL
+## Phase 5 — Leaderboard in SQL ✅
 
-**Why:** the frontend downloads all `scores` and sums them; PostgREST caps at 1000 rows, so results will be silently wrong.
+Done. `supabase/migrations/20261222000000_leaderboard_functions.sql` adds `daily_leaderboard(day)`, `weekly_leaderboard(monday)`, `past_week_winners(current_monday)` and `active_users(days, today)` (ranked with `rank()`, `SECURITY INVOKER`), an index on `scores(played_at)`, and a unique `(user_id, played_at)` when the data allows it (otherwise a plain index and a warning). The app calls only these functions for leaderboards and the player list. `supabase/checks/leaderboard_checks.sql` compares them with an independent calculation on real data; `supabase/tests/run.sh` tests the migration in CI on a stand-in schema with both uuid/date and bigint/text columns. README → Supabase has the SQL editor steps.
 
-1. Migration with views/RPCs `daily_leaderboard(day)`, `weekly_leaderboard(monday)`, `past_week_winners()`, `active_users(days)`, ranked with `rank()`. Indexes on `scores(played_at)` and `scores(user_id, played_at)`, unique `(user_id, played_at)` if missing.
-2. Frontend uses them.
-3. README: how to run migrations. Give the owner exact SQL editor steps and how to compare numbers.
-
-**Done when:** results match today's on real data and no query downloads the whole table.
+**Notes for Phase 6:** the functions run with the caller's rights, so they need anon `select` on `scores` and on `users.id, users.username`. When Phase 6 removes anon access to `users`, either keep a public view or column grant for `id, username`, or make these functions `SECURITY DEFINER` with a fixed `search_path`. The Playwright helper `tests/e2e/helpers.js` can already mock Supabase (real supabase-js, mocked REST), for testing sign-in.
 
 ## Phase 6 — Secure sign-in
 
