@@ -17,8 +17,8 @@ Players are given **9 questions** spread across **3 different categories** each 
 - **Emoji Sharing:** Built-in sharing feature generates a Wordle-style spoiler-free emoji grid, utilizing Native Web Share API with a clipboard fallback.
 - **Accessible:** Playable by keyboard only (Tab/Enter, or keys `1`–`4` / `A`–`D` to answer). Right and wrong answers show ✓/✗, not only colour; answers, questions and screen changes are announced to screen readers; colours meet WCAG AA contrast in light and dark modes; animations are turned off with `prefers-reduced-motion`. Lighthouse accessibility score: 100.
 - **Themes & Icon Packs:** Choose from sleek light and dark modes, and cycle through five icon packs: four SVG sets (`2-tone`, `2-tone-color`, `filled`, `sketch`) and native `emoji`.
-- **Question Generation:** The whole **Open Trivia Database** (free, no API key required) is kept as a local question bank (`bank/opentdb.json`). `scripts/generate-questions.js` picks unused questions from it, avoiding repeats, near duplicates and recently used answers, and writes daily JSON files under `questions/YYYY-MM-DD.json`.
-- **Automated Workflows:** A scheduled GitHub Action runs every Monday on `main`: it rebuilds the bank, generates 7 new daily files and reports how many weeks of questions each category has left. Can also be triggered manually from any branch via `workflow_dispatch`.
+- **Question Generation:** Questions come from two free sources that need no API key, kept as local question banks: the whole **Open Trivia Database** (`bank/opentdb.json`) and **The Trivia API**'s multiple-choice questions (`bank/the-trivia-api.json`). `scripts/generate-questions.js` picks unused questions from both, avoiding repeats, near duplicates and recently used answers across sources, and writes daily JSON files under `questions/YYYY-MM-DD.json`.
+- **Automated Workflows:** A scheduled GitHub Action runs every Monday on `main`: it updates both banks, generates 7 new daily files and reports how many weeks of questions each category has left. Can also be triggered manually from any branch via `workflow_dispatch`.
 - **Vercel Analytics:** Built-in integration for simple, privacy-friendly site analytics.
 
 ## 🎉 Special Editions
@@ -40,7 +40,7 @@ A visual skin (background, favicon, share emoji and result icons) that ran from 
 - **Frontend:** Vanilla HTML5, CSS3 and JavaScript as native ES modules (no bundler, no build step), mobile-first design. `js/main.js` is the entry point; see [Code layout](#-code-layout).
 - **Database:** Supabase (free tier). `supabase-js` is loaded on demand from jsDelivr, pinned to an exact version with Subresource Integrity.
 - **Backend/CI:** Node.js, GitHub Actions (for automated content pipelines).
-- **Question Source:** [Open Trivia Database](https://opentdb.com) (free, CC BY-SA 4.0).
+- **Question Sources:** [Open Trivia Database](https://opentdb.com) (free, CC BY-SA 4.0) and [The Trivia API](https://the-trivia-api.com) (free for non-commercial use, CC BY-NC 4.0). Because of the second licence, **Quizle must stay non-commercial** (no ads, no paid features). Both are credited on the Statistics screen.
 - **Hosting:** Vercel.
 
 ## 🚀 Running Locally
@@ -124,12 +124,12 @@ curl -X PATCH "https://<project>.supabase.co/rest/v1/users?username_normalized=e
 
 ## 🧠 Generating Questions
 
-Questions are persisted as daily files under `questions/YYYY-MM-DD.json` and sourced from the [Open Trivia Database](https://opentdb.com) (CC BY-SA 4.0). Generation works in two steps:
+Questions are persisted as daily files under `questions/YYYY-MM-DD.json` and sourced from the [Open Trivia Database](https://opentdb.com) (CC BY-SA 4.0) and [The Trivia API](https://the-trivia-api.com) (CC BY-NC 4.0). Each question in a daily file records its `source` (`opentdb` or `tta`). Generation works in two steps:
 
-1. **Question bank.** `scripts/build-bank.js` downloads every multiple-choice question of every OpenTDB category and difficulty into `bank/opentdb.json`, one question per line, each with a stable id (a hash of its normalized text). This needs `opentdb.com`, so it runs in the GitHub Action.
-2. **Daily files.** `scripts/generate-questions.js` reads only the bank (no network) and writes new days. 28 days take well under a second.
+1. **Question banks.** `scripts/build-bank.js` downloads every multiple-choice question of every OpenTDB category and difficulty into `bank/opentdb.json`. `scripts/build-bank-tta.js` collects The Trivia API's English multiple-choice questions into `bank/the-trivia-api.json`: without a key the API only serves random questions (50 a request, 20 requests every 5 seconds), so it works one category × difficulty at a time, asks how many there are, and draws until it has them all. It keeps the API's count for every finished bucket and skips unchanged buckets next time, so weekly runs only fetch what is new. Both banks store one question per line, each with a stable id (a hash of its normalized text). Both scripts need network access, so they run in the GitHub Action.
+2. **Daily files.** `scripts/generate-questions.js` reads only the banks (no network) and writes new days. 28 days take well under a second.
 
-Quizle categories and the OpenTDB categories they draw from are set in `scripts/lib/categories.js` (e.g. Art & Culture = Art + Books + Musicals & Theatres). Easy and medium questions are preferred; `hard` is allowed only for the categories that list it. A category can be retired there with `retired: true`.
+Quizle categories and the source categories they draw from are set in `scripts/lib/categories.js`: OpenTDB category ids per Quizle category (e.g. Art & Culture = Art + Books + Musicals & Theatres + Mythology), and ordered rules (`TTA_RULES`) that sort The Trivia API's questions by their category and tags (e.g. `film_and_tv` with the `topic:film` tag → Movies, any `animal:` tag → Science). The Trivia API's Food & Drink questions are not used yet. Easy and medium questions are preferred; `hard` is allowed only for the categories that list it. A category can be retired there with `retired: true`.
 
 ### Rules for a new question
 - **No repeats:** every question already in `questions/*.json` counts as used. Questions are compared after normalization (case, punctuation, accents and spacing are ignored).
@@ -140,14 +140,14 @@ Quizle categories and the OpenTDB categories they draw from are set in `scripts/
 
 ### Automatic (GitHub Action)
 The workflow in `.github/workflows/generate-questions.yml` runs every **Monday at 06:00 UTC**, on `main` only. Each run:
-1. rebuilds the question bank and commits it if it changed (if OpenTDB is down, the existing bank is used and the run is marked failed at the end),
+1. updates both question banks and commits them if they changed (if a source is down, its existing bank is used and the run is marked failed at the end),
 2. repairs upcoming days (from tomorrow, `Europe/Athens`),
 3. appends 7 new daily files,
 4. validates every file with `scripts/validate-questions.js` and commits only if validation passes,
 5. writes the inventory (`scripts/inventory.js`) to the job summary,
 6. fails the run (so GitHub sends a notification) if anything above reported a problem, fewer than 7 upcoming days are ready, or an active category has less than 4 weeks of questions left.
 
-It can also be triggered manually from the **Actions** tab via `workflow_dispatch`, on any branch, with the number of days (`0` for none), the repair start date (`none` to skip) and whether to rebuild the bank as inputs.
+It can also be triggered manually from the **Actions** tab via `workflow_dispatch`, on any branch, with the number of days (`0` for none), the repair start date (`none` to skip) and whether to update the banks as inputs.
 
 ### Manual (local)
 No API key needed. Node.js 22.12+ required.
@@ -157,7 +157,8 @@ node scripts/generate-questions.js --days 28               # appends 28 days
 node scripts/generate-questions.js --repair-from tomorrow  # fixes upcoming days only
 node scripts/validate-questions.js                         # structure, repeat, near-duplicate and answer checks
 node scripts/inventory.js --all                            # unused questions and weeks left per category
-node scripts/build-bank.js                                 # rebuilds the bank (needs access to opentdb.com)
+node scripts/build-bank.js                                 # rebuilds the OpenTDB bank (needs access to opentdb.com)
+node scripts/build-bank-tta.js                             # updates The Trivia API bank (needs access to the-trivia-api.com)
 ```
 
 ### Legacy scripts

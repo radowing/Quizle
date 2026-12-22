@@ -6,10 +6,11 @@
 //   node scripts/inventory.js                    # print the inventory
 //   node scripts/inventory.js --summary FILE     # also append it as Markdown (job summary)
 //   node scripts/inventory.js --check            # exit 1 if stock is too low (see below)
-//   node scripts/inventory.js --all              # also list OpenTDB categories not in use
+//   node scripts/inventory.js --all              # also list source categories not in use
 //
-// For every active Quizle category: unused questions in the bank (not used
-// before and not a near duplicate of a used question), split by difficulty,
+// For every active Quizle category: unused questions in the banks, from
+// every source (not used before and not a near duplicate of a used
+// question), split by difficulty, with how many come from The Trivia API,
 // and the weeks they last if categories are picked evenly
 // (7 days × 3 categories × 3 questions = 63 questions a week, shared by all
 // active categories).
@@ -28,13 +29,15 @@ const {
   getTodayInAppTimezone,
   loadDailyQuizFiles,
 } = require('./lib/questions-store');
-const { loadBank, DIFFICULTIES } = require('./lib/bank');
+const { loadBanks, DIFFICULTIES } = require('./lib/bank');
 const { UsageIndex } = require('./lib/usage');
 const {
   CATEGORIES,
   ACTIVE_CATEGORIES,
   CATEGORIES_PER_DAY,
   QUESTIONS_PER_CAT,
+  TTA_RULES,
+  categoryOf,
 } = require('./lib/categories');
 
 const MIN_READY_DAYS = 7;
@@ -53,16 +56,31 @@ function parseArgs(argv) {
   return args;
 }
 
-// Counts unused questions per OpenTDB category and difficulty.
-function unusedByCategory(bank, index) {
-  const counts = {}; // category id → { easy, medium, hard }
-  for (const q of bank.questions) {
+const zero = () => ({ easy: 0, medium: 0, hard: 0 });
+
+// Counts unused questions: per Quizle category (and how many of them come
+// from The Trivia API), per OpenTDB id, and per TTA category for the TTA
+// questions no Quizle category takes.
+function countUnused(questions, index) {
+  const byCategory = {};  // Quizle name → { easy, medium, hard }
+  const ttaByCategory = {}; // Quizle name → { easy, medium, hard } from TTA
+  const byOpentdbId = {}; // OpenTDB id → { easy, medium, hard }
+  const ttaUnmapped = {}; // TTA category → { easy, medium, hard }
+  for (const q of questions) {
     if (index.hasExact(q.q) || index.nearDuplicateOf(q.q)) continue;
-    const c = counts[q.category] || (counts[q.category] = { easy: 0, medium: 0, hard: 0 });
-    c[q.difficulty]++;
+    const name = categoryOf(q);
+    if (q.source === 'opentdb') (byOpentdbId[q.category] ||= zero())[q.difficulty]++;
+    if (name) {
+      (byCategory[name] ||= zero())[q.difficulty]++;
+      if (q.source === 'tta') (ttaByCategory[name] ||= zero())[q.difficulty]++;
+    } else if (q.source === 'tta') {
+      (ttaUnmapped[q.category] ||= zero())[q.difficulty]++;
+    }
   }
-  return counts;
+  return { byCategory, ttaByCategory, byOpentdbId, ttaUnmapped };
 }
+
+const usableIn = (cat, counts) => cat.difficulties.reduce((n, d) => n + ((counts || {})[d] || 0), 0);
 
 // Upcoming days ready in a row from `from`.
 function readyDays(days, from) {
@@ -87,10 +105,11 @@ function table(headers, rows, align) {
 function main() {
   const args = parseArgs(process.argv.slice(2));
   const questionsDir = path.resolve(args.questionsDir || path.join(__dirname, '..', 'questions'));
-  const bank = loadBank();
+  const { questions, banks } = loadBanks();
   const days = loadDailyQuizFiles(questionsDir);
   const index = UsageIndex.fromDays(days);
-  const unused = unusedByCategory(bank, index);
+  const unused = countUnused(questions, index);
+  const ttaTargets = new Set(TTA_RULES.map(r => r.to).filter(Boolean));
 
   const tomorrow = addDaysToDateStr(getTodayInAppTimezone(), 1);
   const ready = readyDays(days, tomorrow);
@@ -103,10 +122,14 @@ function main() {
   const rows = [];
   let totalLeft = 0;
   for (const cat of CATEGORIES) {
-    const sum = { easy: 0, medium: 0, hard: 0 };
-    for (const id of cat.sources) for (const d of DIFFICULTIES) sum[d] += (unused[id] || {})[d] || 0;
-    const left = cat.difficulties.reduce((n, d) => n + sum[d], 0);
+    // Retired categories: what their OpenTDB ids still hold, for reference
+    const sum = zero();
+    if (cat.retired) for (const id of cat.sources) for (const d of DIFFICULTIES) sum[d] += (unused.byOpentdbId[id] || {})[d] || 0;
+    else Object.assign(sum, unused.byCategory[cat.name] || {});
+    const left = usableIn(cat, sum);
+    const fromTta = cat.retired ? 0 : usableIn(cat, unused.ttaByCategory[cat.name]);
     const cell = d => (cat.difficulties.includes(d) ? String(sum[d]) : `(${sum[d]})`);
+    const sources = [cat.sources.join(', '), !cat.retired && ttaTargets.has(cat.name) ? 'TTA' : ''].filter(Boolean).join(' + ');
     let weeks = '—';
     let status = 'retired';
     if (!cat.retired) {
@@ -116,28 +139,30 @@ function main() {
       status = w < MIN_WEEKS_LEFT ? '⚠️ low' : 'ok';
       if (w < MIN_WEEKS_LEFT) problems.push(`${cat.name} has ${weeks} week(s) left (need ${MIN_WEEKS_LEFT})`);
     }
-    rows.push([`${cat.emoji} ${cat.name}`, cat.sources.join(', '), cell('easy'), cell('medium'), cell('hard'), left, weeks, status]);
+    rows.push([`${cat.emoji} ${cat.name}`, sources, cell('easy'), cell('medium'), cell('hard'), left, fromTta, weeks, status]);
   }
   const main = table(
-    ['Category', 'OpenTDB ids', 'Easy', 'Medium', 'Hard', 'Usable', 'Weeks left', 'Status'],
-    rows, ['l', 'l', 'r', 'r', 'r', 'r', 'r', 'l'],
+    ['Category', 'Sources', 'Easy', 'Medium', 'Hard', 'Usable', 'From TTA', 'Weeks left', 'Status'],
+    rows, ['l', 'l', 'r', 'r', 'r', 'r', 'r', 'r', 'l'],
   );
 
   let extra = null;
   if (args.all) {
     const mapped = new Set(CATEGORIES.flatMap(c => c.sources));
-    const extraRows = Object.entries(bank.categories)
-      .filter(([id]) => !mapped.has(Number(id)))
-      .map(([id, name]) => {
-        const c = unused[id] || { easy: 0, medium: 0, hard: 0 };
-        return [id, name, c.easy, c.medium, c.hard, c.easy + c.medium + c.hard];
-      });
-    extra = table(['Id', 'OpenTDB category (not in use)', 'Easy', 'Medium', 'Hard', 'Total'],
-                  extraRows, ['r', 'l', 'r', 'r', 'r', 'r']);
+    const row = (id, name, c = zero()) => [id, name, c.easy, c.medium, c.hard, c.easy + c.medium + c.hard];
+    const extraRows = [
+      ...Object.entries(banks.opentdb.categories)
+        .filter(([id]) => !mapped.has(Number(id)))
+        .map(([id, name]) => row(id, `OpenTDB: ${name}`, unused.byOpentdbId[id])),
+      ...Object.entries(unused.ttaUnmapped).map(([id, c]) => row(id, `The Trivia API: ${(banks.tta?.categories || {})[id] || id}`, c)),
+    ];
+    extra = table(['Id', 'Source category (not in use)', 'Easy', 'Medium', 'Hard', 'Total'],
+                  extraRows, ['l', 'l', 'r', 'r', 'r', 'r']);
   }
 
   const facts = [
-    `Bank: ${bank.questions.length} questions (updated ${bank.updatedAt}); ${index.texts.size} distinct questions already used.`,
+    'Banks: ' + Object.entries(banks).map(([id, b]) => (b ? `${id} ${b.questions.length} questions (updated ${b.updatedAt})` : `${id} not built yet`)).join(', ') +
+      `; ${index.texts.size} distinct questions already used.`,
     `Days ready from ${tomorrow}: ${ready} (last file ${lastDay}).`,
     `Usable questions left in active categories: ${totalLeft}, about ${Math.floor(totalLeft / (CATEGORIES_PER_DAY * QUESTIONS_PER_CAT))} days.`,
     `Weeks left assume ${ACTIVE_CATEGORIES.length} active categories picked evenly (${perWeek.toFixed(1)} questions per category per week). ` +

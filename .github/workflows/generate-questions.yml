@@ -1,15 +1,17 @@
 # Weekly question pipeline
-# Source: Open Trivia Database (opentdb.com), no API key required
+# Sources: Open Trivia Database (opentdb.com) and The Trivia API
+# (the-trivia-api.com), both free and without an API key
 #
 # Each run:
-#   1. rebuilds the local question bank (bank/opentdb.json) from OpenTDB and
-#      commits it if it changed; if OpenTDB is down, the existing bank is used,
+#   1. rebuilds the local question banks (bank/opentdb.json from OpenTDB,
+#      bank/the-trivia-api.json from The Trivia API) and commits them if they
+#      changed; if a source is down, its existing bank is used,
 #   2. repairs repeated questions in upcoming days (tomorrow onwards, Europe/Athens),
 #   3. appends new days, picked from the bank only,
 #   4. validates every file (no commit if validation fails),
 #   5. commits whatever was generated and writes the inventory to the job summary,
 #   6. fails the run (so GitHub emails a notification) if the generator or the
-#      bank rebuild reported a problem, fewer than 7 upcoming days are ready,
+#      bank updates reported a problem, fewer than 7 upcoming days are ready,
 #      or a category has less than 4 weeks of questions left.
 name: Generate Weekly Questions
 
@@ -29,7 +31,7 @@ on:
         default: 'tomorrow'
         required: false
       rebuild_bank:
-        description: 'Rebuild the question bank from OpenTDB first'
+        description: 'Update the question banks (OpenTDB, The Trivia API) first'
         type: boolean
         default: true
 
@@ -72,14 +74,20 @@ jobs:
         continue-on-error: true
         run: node scripts/build-bank.js
 
-      - name: Commit question bank if changed
+      - name: Update The Trivia API bank
+        id: tta
+        if: env.REBUILD_BANK == 'true'
+        continue-on-error: true
+        run: node scripts/build-bank-tta.js
+
+      - name: Commit question banks if changed
         if: env.REBUILD_BANK == 'true'
         run: |
           if [ -d bank ]; then git add bank/; fi
           if git diff --staged --quiet; then
-            echo "Question bank unchanged."
+            echo "Question banks unchanged."
           else
-            git commit -m "chore: rebuild OpenTDB question bank"
+            git commit -m "chore: update question banks"
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
@@ -117,12 +125,17 @@ jobs:
         if: always()
         env:
           BANK: ${{ steps.bank.outcome }}
+          TTA: ${{ steps.tta.outcome }}
           GENERATE: ${{ steps.generate.outcome }}
           INVENTORY: ${{ steps.inventory.outcome }}
         run: |
           status=0
           if [ "$BANK" = "failure" ]; then
-            echo "::error::The question bank could not be rebuilt; the previous bank was used. See the 'Rebuild question bank' step."
+            echo "::error::The OpenTDB bank could not be rebuilt; the previous bank was used. See the 'Rebuild question bank' step."
+            status=1
+          fi
+          if [ "$TTA" = "failure" ]; then
+            echo "::error::The Trivia API bank could not be updated; the previous bank was used. See the 'Update The Trivia API bank' step."
             status=1
           fi
           if [ "$GENERATE" = "failure" ]; then
