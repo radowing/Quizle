@@ -25,7 +25,7 @@ on:
         default: '7'
         required: false
       repair_from:
-        description: 'Repair repeats in days from this date (YYYY-MM-DD, "tomorrow", or empty for no repair)'
+        description: 'Repair upcoming days from this date (YYYY-MM-DD, "tomorrow", or "none")'
         default: 'tomorrow'
         required: false
       rebuild_bank:
@@ -75,7 +75,7 @@ jobs:
       - name: Commit question bank if changed
         if: env.REBUILD_BANK == 'true'
         run: |
-          git add bank/
+          if [ -d bank ]; then git add bank/; fi
           if git diff --staged --quiet; then
             echo "Question bank unchanged."
           else
@@ -86,11 +86,11 @@ jobs:
 
       - name: Generate questions
         id: generate
-        if: env.DAYS != '0' || env.REPAIR_FROM != ''
+        if: env.DAYS != '0' || env.REPAIR_FROM != 'none'
         continue-on-error: true
         run: |
           args=(--days "${DAYS:-0}")
-          if [ -n "$REPAIR_FROM" ]; then args+=(--repair-from "$REPAIR_FROM"); fi
+          if [ "$REPAIR_FROM" != "none" ]; then args+=(--repair-from "$REPAIR_FROM"); fi
           node scripts/generate-questions.js "${args[@]}"
 
       - name: Validate questions

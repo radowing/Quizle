@@ -32,6 +32,7 @@ const RATE_LIMIT_MS  = Number(process.env.OPENTDB_RATE_LIMIT_MS) || 5500; // one
 const BATCH_SIZE     = 50;   // the API maximum
 const MAX_SHRINK     = 0.05; // refuse to drop more than 5% of the bank without --force
 const MAX_RETRIES    = 5;
+const TIMEOUT_MS     = 30_000;
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const decodeB64 = str => Buffer.from(str, 'base64').toString('utf-8');
@@ -50,7 +51,7 @@ function httpsGet(url) {
         catch (e) { reject(new Error(`JSON parse error: ${e.message}\nRaw: ${data.slice(0, 300)}`)); }
       });
     });
-    req.setTimeout(30_000, () => req.destroy(new Error('Request timed out')));
+    req.setTimeout(TIMEOUT_MS, () => req.destroy(new Error('Request timed out')));
     req.on('error', reject);
   });
 }
@@ -79,10 +80,26 @@ async function request(url) {
   throw lastErr || new Error('Rate limited by OpenTDB too many times');
 }
 
+// OpenTDB's categories (api_category.php), used if that endpoint fails.
+const KNOWN_CATEGORIES = {
+  9: 'General Knowledge', 10: 'Entertainment: Books', 11: 'Entertainment: Film',
+  12: 'Entertainment: Music', 13: 'Entertainment: Musicals & Theatres', 14: 'Entertainment: Television',
+  15: 'Entertainment: Video Games', 16: 'Entertainment: Board Games', 17: 'Science & Nature',
+  18: 'Science: Computers', 19: 'Science: Mathematics', 20: 'Mythology', 21: 'Sports', 22: 'Geography',
+  23: 'History', 24: 'Politics', 25: 'Art', 26: 'Celebrities', 27: 'Animals', 28: 'Vehicles',
+  29: 'Entertainment: Comics', 30: 'Science: Gadgets', 31: 'Entertainment: Japanese Anime & Manga',
+  32: 'Entertainment: Cartoon & Animations',
+};
+
 async function fetchCategoryNames() {
-  const res = await request(`${BASE_URL}/api_category.php`);
-  if (!res || !Array.isArray(res.trivia_categories)) throw new Error('Unexpected api_category.php response');
-  return new Map(res.trivia_categories.map(c => [c.name, c.id]));
+  try {
+    const res = await request(`${BASE_URL}/api_category.php`);
+    if (!res || !Array.isArray(res.trivia_categories)) throw new Error('unexpected response');
+    return new Map(res.trivia_categories.map(c => [c.name, c.id]));
+  } catch (err) {
+    console.warn(`  ⚠️  Could not read the category list (${err.message}); using the built-in one.`);
+    return new Map(Object.entries(KNOWN_CATEGORIES).map(([id, name]) => [name, Number(id)]));
+  }
 }
 
 async function requestToken() {
