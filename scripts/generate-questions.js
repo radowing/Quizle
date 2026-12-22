@@ -1,8 +1,10 @@
 #!/usr/bin/env node
 // ─────────────────────────────────────────────────────────────────
 // scripts/generate-questions.js  –  Quizle question generator
-// Source: the local question bank (bank/opentdb.json, built from the Open
-// Trivia Database by scripts/build-bank.js). No network access needed.
+// Source: the local question banks (bank/opentdb.json from the Open Trivia
+// Database, scripts/build-bank.js; bank/the-trivia-api.json from The Trivia
+// API, scripts/build-bank-tta.js). No network access needed. The rules below
+// hold across both sources.
 //
 // Usage:
 //   node scripts/generate-questions.js                        # append 7 new days (default)
@@ -10,6 +12,7 @@
 //   node scripts/generate-questions.js --repair-from tomorrow # fix problems in upcoming days
 //   node scripts/generate-questions.js --repair-from 2026-12-23 --days 7
 //   node scripts/generate-questions.js --questions-dir /tmp/q # work on another folder
+//   node scripts/generate-questions.js --bank F --tta-bank G  # other bank files
 //
 // A question is only ever written if (see lib/usage.js):
 //   • it was never used before (normalized text, ignoring case/punctuation),
@@ -37,13 +40,14 @@ const {
   loadDailyQuizFiles,
   writeDailyQuizFile,
 } = require('./lib/questions-store');
-const { loadBank, BANK_PATH } = require('./lib/bank');
+const { loadBanks } = require('./lib/bank');
 const { UsageIndex, correctAnswerOf } = require('./lib/usage');
 const {
   CATEGORIES,
   ACTIVE_CATEGORIES,
   CATEGORIES_PER_DAY,
   QUESTIONS_PER_CAT,
+  categoryOf,
 } = require('./lib/categories');
 
 const HISTORY_DAYS       = 7; // how far back category usage affects the pick
@@ -54,7 +58,7 @@ const PREFERRED          = new Set(['easy', 'medium']);
 class UsageError extends Error {}
 
 function parseArgs(argv) {
-  const args = { days: null, repairFrom: null, questionsDir: null, bank: null };
+  const args = { days: null, repairFrom: null, questionsDir: null, bank: null, ttaBank: null };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     const [flag, inline] = a.includes('=') ? a.split(/=(.*)/s) : [a, undefined];
@@ -63,6 +67,7 @@ function parseArgs(argv) {
     else if (flag === '--repair-from') args.repairFrom = value();
     else if (flag === '--questions-dir') args.questionsDir = value();
     else if (flag === '--bank') args.bank = value();
+    else if (flag === '--tta-bank') args.ttaBank = value();
     else throw new UsageError(`Unknown argument: ${a}`);
   }
 
@@ -94,22 +99,25 @@ function shuffle(array) {
 
 const categoryNames = day => (day.categories || []).map(c => c.name);
 
-// Bank question → day-file question with shuffled options.
+// Bank question → day-file question with shuffled options. `source` says
+// where it came from (attribution; the app ignores it).
 function toDayQuestion(bq) {
   const options = shuffle([bq.correct, ...bq.incorrect]);
-  return { q: bq.q, options, answer: options.indexOf(bq.correct) };
+  return { q: bq.q, options, answer: options.indexOf(bq.correct), source: bq.source };
 }
 
 // ── Pools ─────────────────────────────────────────────────────────
-// One pool per active category: its bank questions in random order, easy and
-// medium first, hard (where allowed) after them. Questions already used, or
-// near duplicates of used ones, are dropped as they are met.
-function buildPools(bank) {
+// One pool per active category: its bank questions (from every source) in
+// random order, easy and medium first, hard (where allowed) after them.
+// Questions already used, or near duplicates of used ones (also across
+// sources), are dropped as they are met.
+function buildPools(questions) {
+  const byCategory = new Map(ACTIVE_CATEGORIES.map(c => [c.name, []]));
+  for (const q of questions) byCategory.get(categoryOf(q))?.push(q);
   const pools = new Map();
   for (const cat of ACTIVE_CATEGORIES) {
-    const sources = new Set(cat.sources);
     const allowed = new Set(cat.difficulties);
-    const all = bank.questions.filter(q => sources.has(q.category) && allowed.has(q.difficulty));
+    const all = byCategory.get(cat.name).filter(q => allowed.has(q.difficulty));
     pools.set(cat.name, [
       ...shuffle(all.filter(q => PREFERRED.has(q.difficulty))),
       ...shuffle(all.filter(q => !PREFERRED.has(q.difficulty))),
@@ -315,21 +323,26 @@ function main() {
   const started = Date.now();
   const args = parseArgs(process.argv.slice(2));
   const questionsDir = path.resolve(args.questionsDir || path.join(__dirname, '..', 'questions'));
-  const bank = loadBank(args.bank ? { file: path.resolve(args.bank) } : {});
+  const { questions, banks } = loadBanks({
+    ...(args.bank ? { opentdb: path.resolve(args.bank) } : {}),
+    ...(args.ttaBank ? { tta: path.resolve(args.ttaBank) } : {}),
+  });
 
-  console.log('🧩  Quizle Question Generator (local bank)');
-  console.log(`🏦  ${bank.questions.length} questions in ${path.relative(process.cwd(), args.bank || BANK_PATH)} (updated ${bank.updatedAt})`);
+  console.log('🧩  Quizle Question Generator (local banks)');
+  for (const [id, bank] of Object.entries(banks)) {
+    console.log(bank ? `🏦  ${id}: ${bank.questions.length} questions (updated ${bank.updatedAt})` : `🏦  ${id}: no bank yet`);
+  }
   if (args.repairFrom) console.log(`🛠️   Repairing days from ${args.repairFrom}`);
   if (args.days) console.log(`📅  Generating ${args.days} new day(s)`);
   console.log('');
 
-  const unknown = CATEGORIES.flatMap(c => c.sources).filter(id => !bank.categories[id]);
+  const unknown = CATEGORIES.flatMap(c => c.sources).filter(id => !banks.opentdb.categories[id]);
   if (unknown.length) throw new Error(`lib/categories.js uses OpenTDB ids missing from the bank: ${unknown.join(', ')}`);
 
   // Every question in every file counts as used, for both modes.
   const ctx = {
     index: UsageIndex.fromDays(loadDailyQuizFiles(questionsDir)),
-    pools: buildPools(bank),
+    pools: buildPools(questions),
     unavailable: new Set(), // categories that can't supply questions in this run
   };
   let ok = true;

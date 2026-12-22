@@ -1,12 +1,15 @@
 'use strict';
 
-// Quizle categories and the OpenTDB categories they draw from.
+// Quizle categories and the source categories they draw from.
 //
 //   name, emoji   what players see (the name also picks the icon in js/icons.js)
 //   sources       OpenTDB category ids (see bank/opentdb.json → "categories")
-//   difficulties  which OpenTDB difficulties may be used; easy and medium are
-//                 always preferred, "hard" is listed only where a category
-//                 would otherwise run out
+//   difficulties  which difficulties may be used, from every source; easy and
+//                 medium are always preferred, "hard" is listed only where a
+//                 category would otherwise run out
+//
+// Questions from The Trivia API are sorted into these categories by
+// TTA_RULES below (its own categories and tags).
 //
 // To retire a category, add `retired: true`: the generator stops picking it
 // and the inventory stops checking it, but old days keep showing it.
@@ -39,12 +42,64 @@ const CATEGORIES = [
 
 const ACTIVE_CATEGORIES = CATEGORIES.filter(c => !c.retired);
 
+// The Trivia API → Quizle category. The first rule that matches wins, so
+// every question lands in one category at most. A rule matches on the
+// question's TTA category (`from`), on any of its tags (`tags`), or on a tag
+// prefix (`tagPrefix`); `to: null` leaves the question out.
+// Mythology and Animals stay retired: their questions go to Art & Culture
+// and Science, as the OpenTDB ones do.
+const TTA_RULES = [
+  { from: 'food_and_drink', to: null },  // no Quizle category (yet)
+  { tags: ['topic:mythology', 'topic:greek-mythology', 'topic:norse-mythology', 'topic:egyptian-mythology'], to: 'Art & Culture' },
+  { tagPrefix: 'animal:', to: 'Science' },
+  { tags: ['science:technology', 'science:computing', 'science:the-internet'], to: 'Technology' },
+  { tags: ['topic:video-games', 'org:video-game-companies'], to: 'Video Games' },
+  { from: 'film_and_tv', tags: ['topic:film'], to: 'Movies' },
+  { from: 'film_and_tv', to: 'TV & Series' },
+  { from: 'general_knowledge', to: 'General Knowledge' },
+  { from: 'history', to: 'History' },
+  { from: 'science', to: 'Science' },
+  { from: 'geography', to: 'Geography' },
+  { from: 'sport_and_leisure', to: 'Sports' },
+  { from: 'arts_and_literature', to: 'Art & Culture' },
+  { from: 'society_and_culture', to: 'Art & Culture' },
+  { from: 'music', to: 'Music' },
+];
+
+const ruleMatches = (rule, q) =>
+  (!rule.from || rule.from === q.category) &&
+  (!rule.tags || (q.tags || []).some(t => rule.tags.includes(t))) &&
+  (!rule.tagPrefix || (q.tags || []).some(t => t.startsWith(rule.tagPrefix)));
+
+/** The Quizle category name for a question from The Trivia API, or null. */
+function ttaCategoryOf(q) {
+  const rule = TTA_RULES.find(r => ruleMatches(r, q));
+  return rule ? rule.to : null;
+}
+
+/**
+ * The active Quizle category name a bank question belongs to, or null.
+ * OpenTDB questions go to the active category that lists their id;
+ * The Trivia API's go through TTA_RULES.
+ */
+function categoryOf(q) {
+  if (q.source === 'tta') {
+    const name = ttaCategoryOf(q);
+    return name && ACTIVE_CATEGORIES.some(c => c.name === name) ? name : null;
+  }
+  const cat = ACTIVE_CATEGORIES.find(c => c.sources.includes(q.category));
+  return cat ? cat.name : null;
+}
+
 const CATEGORIES_PER_DAY = 3;
 const QUESTIONS_PER_CAT  = 3;
 
 module.exports = {
   CATEGORIES,
   ACTIVE_CATEGORIES,
+  TTA_RULES,
+  ttaCategoryOf,
+  categoryOf,
   CATEGORIES_PER_DAY,
   QUESTIONS_PER_CAT,
 };
