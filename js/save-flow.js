@@ -44,6 +44,13 @@ function showSavePanel(name) {
     $(`savePanel${p}`).classList.add('hidden')
   );
   $(`savePanel${name}`).classList.remove('hidden');
+  // Keyboard and screen reader users continue from the panel's main control
+  const focusTarget = {
+    Identity: () => $('saveConfirmBtn'),
+    Users:    () => $('saveUserList').querySelector('button') || $('saveCreateBtn'),
+    Done:     () => $('saveDoneMsg'),
+  }[name]?.();
+  focusTarget?.focus({ preventScroll: true });
 }
 
 export async function openSaveFlow() {

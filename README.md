@@ -14,6 +14,7 @@ Players are given **9 questions** spread across **3 different categories** each 
 - **Progress Persistence:** Answers and streaks are saved in your browser's `localStorage`, so you can leave the page and come back without losing your progress. For signed-in players, scores and streaks are also stored in Supabase.
 - **Leaderboards:** Sign in with a username and 4-digit PIN to save your score and see daily, weekly and past-week leaderboards. The quiz stays playable when Supabase or its library can't be reached.
 - **Emoji Sharing:** Built-in sharing feature generates a Wordle-style spoiler-free emoji grid, utilizing Native Web Share API with a clipboard fallback.
+- **Accessible:** Playable by keyboard only (Tab/Enter, or keys `1`–`4` / `A`–`D` to answer). Right and wrong answers show ✓/✗, not only colour; answers, questions and screen changes are announced to screen readers; colours meet WCAG AA contrast in light and dark modes; animations are turned off with `prefers-reduced-motion`. Lighthouse accessibility score: 100.
 - **Themes & Icon Packs:** Choose from sleek light and dark modes, and cycle through five icon packs: four SVG sets (`2-tone`, `2-tone-color`, `filled`, `sketch`) and native `emoji`.
 - **Question Generation:** The whole **Open Trivia Database** (free, no API key required) is kept as a local question bank (`bank/opentdb.json`). `scripts/generate-questions.js` picks unused questions from it, avoiding repeats, near duplicates and recently used answers, and writes daily JSON files under `questions/YYYY-MM-DD.json`.
 - **Automated Workflows:** A scheduled GitHub Action runs every Monday on `main`: it rebuilds the bank, generates 7 new daily files and reports how many weeks of questions each category has left. Can also be triggered manually from any branch via `workflow_dispatch`.
@@ -64,7 +65,7 @@ http://localhost:4173/?reset=1
 ```bash
 npm run lint         # ESLint
 npm test             # unit tests (node:test): dates, streak, scores, share text, editions, questions store
-npm run test:e2e     # Playwright: intro → quiz → results → share text, editions, failure states, leaderboards and sign-in (mocked Supabase)
+npm run test:e2e     # Playwright: intro → quiz → results → share text, editions, failure states, leaderboards and sign-in (mocked Supabase), accessibility (axe-core on every screen, light and dark) and a keyboard-only game
 npm run check        # all of the above
 ```
 The first `test:e2e` run may need `npx playwright install chromium`. `bash supabase/tests/run.sh` tests the SQL migrations on a local PostgreSQL (see below). The GitHub Action in `.github/workflows/ci.yml` runs all of these and the question validator on every push and pull request.
