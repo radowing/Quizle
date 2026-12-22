@@ -15,8 +15,8 @@ Players are given **9 questions** spread across **3 different categories** each 
 - **Leaderboards:** Sign in with a username and 4-digit PIN to save your score and see daily, weekly and past-week leaderboards. The quiz stays playable when Supabase or its library can't be reached.
 - **Emoji Sharing:** Built-in sharing feature generates a Wordle-style spoiler-free emoji grid, utilizing Native Web Share API with a clipboard fallback.
 - **Themes & Icon Packs:** Choose from sleek light and dark modes, and cycle through five icon packs: four SVG sets (`2-tone`, `2-tone-color`, `filled`, `sketch`) and native `emoji`.
-- **Question Generation:** A custom Node.js script (`scripts/generate-opentdb.js`) fetches trivia from the **Open Trivia Database** (free, no API key required), shuffles answer options, deduplicates against all existing days, and writes daily JSON files under `questions/YYYY-MM-DD.json`.
-- **Automated Workflows:** A scheduled GitHub Action runs every Monday to generate 7 new daily files under `questions/`. Can also be triggered manually from any branch via `workflow_dispatch`.
+- **Question Generation:** The whole **Open Trivia Database** (free, no API key required) is kept as a local question bank (`bank/opentdb.json`). `scripts/generate-questions.js` picks unused questions from it, avoiding repeats, near duplicates and recently used answers, and writes daily JSON files under `questions/YYYY-MM-DD.json`.
+- **Automated Workflows:** A scheduled GitHub Action runs every Monday on `main`: it rebuilds the bank, generates 7 new daily files and reports how many weeks of questions each category has left. Can also be triggered manually from any branch via `workflow_dispatch`.
 - **Vercel Analytics:** Built-in integration for simple, privacy-friendly site analytics.
 
 ## 🎉 Special Editions
@@ -66,37 +66,44 @@ http://localhost:3000/?reset=1
 
 ## 🧠 Generating Questions
 
-Questions are persisted as daily files under `questions/YYYY-MM-DD.json` and sourced from the [Open Trivia Database](https://opentdb.com).
+Questions are persisted as daily files under `questions/YYYY-MM-DD.json` and sourced from the [Open Trivia Database](https://opentdb.com) (CC BY-SA 4.0). Generation works in two steps:
+
+1. **Question bank.** `scripts/build-bank.js` downloads every multiple-choice question of every OpenTDB category and difficulty into `bank/opentdb.json`, one question per line, each with a stable id (a hash of its normalized text). This needs `opentdb.com`, so it runs in the GitHub Action.
+2. **Daily files.** `scripts/generate-questions.js` reads only the bank (no network) and writes new days. 28 days take well under a second.
+
+Quizle categories and the OpenTDB categories they draw from are set in `scripts/lib/categories.js` (e.g. Art & Culture = Art + Books + Musicals & Theatres). Easy and medium questions are preferred; `hard` is allowed only for the categories that list it. A category can be retired there with `retired: true`.
+
+### Rules for a new question
+- **No repeats:** every question already in `questions/*.json` counts as used. Questions are compared after normalization (case, punctuation, accents and spacing are ignored).
+- **No near duplicates:** a question whose words overlap 80% or more (Jaccard similarity) with a used question is skipped.
+- **No repeated answers:** the same correct answer is not used again within 60 days (small numbers such as "3" are exempt; years still count).
+- **Category variety:** yesterday's categories are avoided; the rest are weighted by how long ago they were last used. A category with nothing usable left is skipped, never filled with a repeat.
+- **Repairs:** `--repair-from` rewrites only files on or after the given date. A question that breaks a rule is replaced from the same category when possible, otherwise the whole category is swapped. Past days (already played) are never changed.
 
 ### Automatic (GitHub Action)
-The workflow in `.github/workflows/generate-questions.yml` runs every **Monday at 06:00 UTC**. Each run:
-1. repairs repeated questions in upcoming days (from tomorrow, `Europe/Athens`),
-2. appends 7 new daily files under `questions/`,
-3. validates every file with `scripts/validate-questions.js` and commits only if validation passes,
-4. fails the run (so GitHub sends a notification) if the generator could not finish, e.g. when too few categories have unused questions left.
+The workflow in `.github/workflows/generate-questions.yml` runs every **Monday at 06:00 UTC**, on `main` only. Each run:
+1. rebuilds the question bank and commits it if it changed (if OpenTDB is down, the existing bank is used and the run is marked failed at the end),
+2. repairs upcoming days (from tomorrow, `Europe/Athens`),
+3. appends 7 new daily files,
+4. validates every file with `scripts/validate-questions.js` and commits only if validation passes,
+5. writes the inventory (`scripts/inventory.js`) to the job summary,
+6. fails the run (so GitHub sends a notification) if anything above reported a problem, fewer than 7 upcoming days are ready, or an active category has less than 4 weeks of questions left.
 
-It can also be triggered manually from the **Actions** tab via `workflow_dispatch`, with the number of days and the repair start date as inputs.
+It can also be triggered manually from the **Actions** tab via `workflow_dispatch`, on any branch, with the number of days (`0` for none), the repair start date (`none` to skip) and whether to rebuild the bank as inputs.
 
 ### Manual (local)
 No API key needed. Node.js 18+ required.
 ```bash
-node scripts/generate-opentdb.js                         # appends 7 days (default)
-node scripts/generate-opentdb.js --days 14               # appends 14 days
-node scripts/generate-opentdb.js --repair-from tomorrow  # fixes repeats in upcoming days only
-node scripts/validate-questions.js                       # structure + repeat checks
+node scripts/generate-questions.js                         # appends 7 days (default)
+node scripts/generate-questions.js --days 28               # appends 28 days
+node scripts/generate-questions.js --repair-from tomorrow  # fixes upcoming days only
+node scripts/validate-questions.js                         # structure, repeat, near-duplicate and answer checks
+node scripts/inventory.js --all                            # unused questions and weeks left per category
+node scripts/build-bank.js                                 # rebuilds the bank (needs access to opentdb.com)
 ```
-How repeats are prevented:
-- Every question already in `questions/*.json` counts as used. Questions are compared after normalization (case, punctuation, accents and spacing are ignored).
-- A single OpenTDB session token is kept for the whole run and never reset. When OpenTDB says a category has nothing left for the token, that category is skipped for the rest of the run and another one is picked. A repeated question is never used as a fallback.
-- Categories from the previous day are avoided; the rest are weighted by how long ago they were last used.
-- `--repair-from` only rewrites files on or after the given date. It replaces repeated questions from the same category when possible, otherwise swaps the whole category. Past days (already played) are never changed.
 
-### Legacy: Gemini AI generator
-The original AI-powered script (`scripts/generate-gemini.legacy.js`) is kept for reference (note: it targets the legacy single-file format):
-```bash
-export GEMINI_API_KEY="your_api_key_here"
-node scripts/generate-gemini.legacy.js --days 7
-```
+### Legacy scripts
+`scripts/legacy/` keeps scripts that are no longer used, for reference: the original Gemini generator (`generate-gemini.js`, needs a paid API key and targets the old single-file format) and the one-off 100-day edition generator (`generate-edition-100day.js`).
 
 ## 🤖 About this Project
 
