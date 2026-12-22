@@ -78,6 +78,7 @@ export function renderQuestion(onAnswer) {
     btn.className = 'option-btn';
     btn.id        = `opt_${i}`;
     btn.dataset.text = opt;
+    btn.setAttribute('aria-keyshortcuts', `${i + 1} ${LETTERS[i]}`); // see the keydown handler in main.js
     btn.innerHTML = `<span class="option-letter" aria-hidden="true">${LETTERS[i]}</span>`
                   + `<span class="sr-only">${LETTERS[i]}: </span>`
                   + `<span class="option-text">${escapeHtml(opt)}</span>`;

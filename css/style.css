@@ -1907,17 +1907,6 @@ body.edition-100day.dark .edition-100day-results-banner {
 .result-dot--marked.result-dot--hit::after  { content: '✓'; }
 .result-dot--marked.result-dot--miss::after { content: '✗'; }
 
-.keyboard-hint {
-  margin-top: 12px;
-  font-size: 0.72rem;
-  color: var(--clr-text-muted);
-  text-align: center;
-}
-
-/* The hint is for keyboards; hide it on touch-only devices */
-@media (hover: none) and (pointer: coarse) {
-  .keyboard-hint { display: none; }
-}
 
 /* Less motion for people who ask for it */
 @media (prefers-reduced-motion: reduce) {
