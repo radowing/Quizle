@@ -4,74 +4,12 @@
 // the behaviour the module split must keep unchanged.
 
 const { test, expect } = require('@playwright/test');
-
-const TODAY = '2026-03-10';                     // a Tuesday
-const NOW   = new Date('2026-03-10T10:00:00Z'); // 12:00 in Europe/Athens
-const EDITION_100DAY_DATE = '2026-07-04';
-
-// 3 categories × 3 questions. The correct option is at index (qi + ci) % 4.
-const DAY = {
-  date: TODAY,
-  categories: [
-    { name: 'Geography', emoji: '🌍' },
-    { name: 'Music', emoji: '🎵' },
-    { name: 'Science', emoji: '🔬' },
-  ].map((cat, ci) => ({
-    ...cat,
-    questions: [0, 1, 2].map(qi => ({
-      q: `${cat.name} question ${qi + 1} <b>?</b>`,
-      options: ['Alpha', 'Bravo', 'Charlie', 'Delta'].map(o => `${o} ${ci}${qi}`),
-      answer: (qi + ci) % 4,
-    })),
-  })),
-};
-
-// 14 categories × 1 question, like the 100-day edition file.
-const EDITION_DAY = {
-  date: EDITION_100DAY_DATE,
-  categories: Array.from({ length: 14 }, (_, ci) => ({
-    name: `Category ${ci + 1}`,
-    emoji: ['🧠', '📜', '🔬', '🌍', '⚽', '⚡', '🎨', '🎬', '🎵', '📺', '💻', '🦁', '🎮', '🌟'][ci],
-    questions: [{ q: `Edition question ${ci + 1}`, options: ['A', 'B', 'C', 'D'], answer: 0 }],
-  })),
-};
-
-// Which questions the full-day test answers correctly (6 of 9).
-const PATTERN = [[true, false, true], [true, true, true], [false, false, true]];
-
-const pageErrors = [];
+const { TODAY, EDITION_100DAY_DATE, DAY, EDITION_DAY, PATTERN, pageErrors, setUp } = require('./helpers');
 
 // No uncaught errors in any page of any test.
 test.afterEach(() => {
-  const errors = pageErrors.splice(0);
-  expect(errors).toEqual([]);
+  expect(pageErrors.splice(0)).toEqual([]);
 });
-
-/** Fixed clock, no network beyond the local server, captured share text. */
-async function setUp(page, { questions = { [TODAY]: DAY, [EDITION_100DAY_DATE]: EDITION_DAY }, storage = {} } = {}) {
-  page.on('pageerror', err => pageErrors.push(err.message));
-  await page.clock.setFixedTime(NOW);
-  await page.route('**/*', route => {
-    const url = new URL(route.request().url());
-    return url.hostname === 'localhost' ? route.fallback() : route.abort();
-  });
-  await page.route('**/questions/*.json*', route => {
-    const date = new URL(route.request().url()).pathname.match(/(\d{4}-\d{2}-\d{2})\.json$/)?.[1];
-    const data = date && questions[date];
-    return data ? route.fulfill({ json: data }) : route.fulfill({ status: 404, body: 'Not found' });
-  });
-  await page.addInitScript(seed => {
-    if (!sessionStorage.getItem('seeded')) {
-      sessionStorage.setItem('seeded', '1');
-      for (const [k, v] of Object.entries(seed)) localStorage.setItem(k, v);
-    }
-    Object.defineProperty(navigator, 'share', { value: undefined, configurable: true });
-    Object.defineProperty(navigator, 'clipboard', {
-      value: { writeText: async text => { window.__shared = text; } },
-      configurable: true,
-    });
-  }, storage);
-}
 
 async function answer(page, ci, qi, correct) {
   const q = DAY.categories[ci].questions[qi];

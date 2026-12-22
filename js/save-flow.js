@@ -4,8 +4,8 @@
 import { $, showScreen, showToast, escapeHtml } from './ui.js';
 import { ACTIVE_USER_DAYS } from './config.js';
 import { state, countCorrect, buildAnswersFromScore } from './state.js';
-import { getTodayKey, addDaysToDateStr } from './dates.js';
-import { getSupabase, supabaseErrorMessage } from './supabase.js';
+import { getTodayKey } from './dates.js';
+import { getSupabase, rpc, supabaseErrorMessage } from './supabase.js';
 import * as storage from './storage.js';
 import { hasSavedToday, updateStreakInSupabase } from './progress.js';
 import { renderLbUserChip } from './leaderboard.js';
@@ -78,16 +78,10 @@ async function loadSaveUserList() {
 }
 
 async function fetchActiveUsers() {
-  const { data, error } = await (await getSupabase())
-    .from('scores')
-    .select('user_id, played_at, users(id, username)')
-    .gte('played_at', addDaysToDateStr(getTodayKey(), -ACTIVE_USER_DAYS));
-  if (error) throw error;
-  const users = new Map();
-  for (const row of data || []) {
-    if (row.users && !users.has(row.user_id)) users.set(row.user_id, { id: row.users.id, username: row.users.username });
-  }
-  return [...users.values()].sort((a, b) => a.username.localeCompare(b.username, undefined, { sensitivity: 'base' }));
+  const rows = await rpc('active_users', { days: ACTIVE_USER_DAYS, today: getTodayKey() });
+  return rows
+    .map(r => ({ id: r.user_id, username: r.username }))
+    .sort((a, b) => a.username.localeCompare(b.username, undefined, { sensitivity: 'base' }));
 }
 
 function renderUserList(users) {

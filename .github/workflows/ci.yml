@@ -1,4 +1,4 @@
-# Lint, unit tests and the Playwright smoke tests on every push and pull request.
+# Lint, unit tests, Playwright tests and the SQL migration tests on every push and pull request.
 name: CI
 
 on:
@@ -43,3 +43,35 @@ jobs:
 
       - name: Smoke tests
         run: npm run test:e2e
+
+  # The Supabase migrations on a throwaway PostgreSQL, against a stand-in
+  # schema and seeded data (supabase/tests/).
+  sql:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    services:
+      postgres:
+        image: postgres:15
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      PGHOST: localhost
+      PGUSER: postgres
+      PGPASSWORD: postgres
+      PGDATABASE: postgres
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Test migrations
+        run: bash supabase/tests/run.sh

@@ -63,14 +63,32 @@ http://localhost:4173/?reset=1
 ### Tests and lint
 ```bash
 npm run lint         # ESLint
-npm test             # unit tests (node:test): dates, streak, scores, share text, editions, leaderboard, questions store
-npm run test:e2e     # Playwright smoke tests: intro → quiz → results → share text, editions, failure states
+npm test             # unit tests (node:test): dates, streak, scores, share text, editions, questions store
+npm run test:e2e     # Playwright: intro → quiz → results → share text, editions, failure states, leaderboards (mocked Supabase)
 npm run check        # all of the above
 ```
-The first `test:e2e` run may need `npx playwright install chromium`. The GitHub Action in `.github/workflows/ci.yml` runs lint, unit tests, the question validator and the smoke tests on every push and pull request.
+The first `test:e2e` run may need `npx playwright install chromium`. `bash supabase/tests/run.sh` tests the SQL migrations on a local PostgreSQL (see below). The GitHub Action in `.github/workflows/ci.yml` runs all of these and the question validator on every push and pull request.
 
 ### App version
 `version.json` is the only place the app version lives. Bump it when a release must reach players who have the app installed: on the next visit the page sees the new version and reloads once. JavaScript and CSS are served with `must-revalidate` (see `vercel.json`), so no `?v=` query strings are needed.
+
+## 🗄️ Supabase
+
+Scores, players and streaks live in Supabase (free tier). The app talks to it with the public anon key.
+
+- **Tables** (created in the Supabase dashboard, not in git): `users` (`id`, `username`, `username_normalized`, `pin_hash`, `created_at`, `streak`, `streak_last`) and `scores` (`id`, `user_id`, `score`, `played_at`).
+- **Leaderboards** are computed in the database by the functions in `supabase/migrations/20261222000000_leaderboard_functions.sql`: `daily_leaderboard(day)`, `weekly_leaderboard(monday)`, `past_week_winners(current_monday)` and `active_users(days, today)`. They return ranked rows (`rank()`: ties share a rank), so the app never downloads the whole `scores` table and never hits PostgREST's 1000-row limit.
+
+### Running a migration
+Migrations are plain SQL files in `supabase/migrations/`, applied by hand in the SQL editor, oldest first. Each one is safe to run again.
+
+1. Open the project in the [Supabase dashboard](https://supabase.com/dashboard) → **SQL Editor** → **New query**.
+2. Paste the whole migration file and press **Run**. Messages such as `Added unique (user_id, played_at) to scores.` are expected. A `WARNING` about player-days with more than one score means duplicates were found: the migration still works, but tell a maintainer.
+3. Open another new query, paste `supabase/checks/leaderboard_checks.sql` and press **Run**. Every row should show `ok = true` and `mismatches = 0`. The `scores rows` line shows the table size: above 1000, the old app was already missing data in its past leaderboards.
+4. Only then deploy (merge) the app version that uses the new functions.
+
+### Testing migrations locally
+`bash supabase/tests/run.sh` builds a stand-in schema (`supabase/tests/schema.sql`) twice, with uuid/date and bigint/text columns, seeds more than 1000 scores, runs the migration twice and checks the results with `supabase/tests/assertions.sql` and the checks file. It needs `psql` and a PostgreSQL server reachable through the usual `PG*` variables; CI uses a `postgres:15` service.
 
 ## 🗂️ Code layout
 
@@ -86,7 +104,7 @@ The first `test:e2e` run may need `npx playwright install chromium`. The GitHub 
 | `js/supabase.js` | Lazy Supabase client |
 | `js/editions.js` | Special editions and skins as data |
 | `js/share.js` | Share text and the share/copy action |
-| `js/leaderboard.js` | Daily, weekly and past leaderboards |
+| `js/leaderboard.js` | Daily, weekly and past leaderboards (computed by SQL functions) |
 | `js/save-flow.js` | Sign-in / register and saving the score |
 | `js/render/*.js` | Header, intro, game and results screens, static icons |
 | `js/icons.js` | Icon packs (`assets/packs/*.svg` and emoji) |
