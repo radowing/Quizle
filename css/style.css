@@ -1691,25 +1691,11 @@ body.edition-100day.dark .edition-100day-results-banner {
   margin-bottom: 2px;
 }
 
-.btn-icon.icon-slot {
-  margin-right: 6px;
-}
-
 .result-cat-emoji.icon-slot {
   margin-right: 8px;
 }
 
 
-/* Soft drop shadow for button icons to separate them from the background */
-.btn--primary .icon-slot svg,
-.btn--gold .icon-slot svg {
-  filter: none;
-  background-color: rgba(0, 0, 0, 0.25);
-  border-radius: 50%;
-  padding: 6px;
-  box-sizing: content-box;
-  margin-left: -4px;
-}
 
 /* ── STATISTICS ────────────────────────────────────────── */
 .stats-body {
