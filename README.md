@@ -21,7 +21,7 @@ Players are given **9 questions** spread across **3 different categories** each 
 
 ## 🎉 Special Editions
 
-Quizle supports custom theme-decorated editions for milestone celebrations and special events.
+Quizle supports custom theme-decorated editions for milestone celebrations and special events. Editions are data in `js/editions.js` (dates, preview parameter, body class, share and result settings); to add one, add an entry there plus CSS scoped to its body class.
 
 ### ✦ 100-Day Celebration Edition
 To celebrate the milestone of 100 days of daily trivia, a special edition ran on **July 4, 2026**:
@@ -35,7 +35,7 @@ A visual skin (background, favicon, share emoji and result icons) that ran from 
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** Vanilla HTML5, CSS3, JavaScript (ES6+), mobile-first design.
+- **Frontend:** Vanilla HTML5, CSS3 and JavaScript as native ES modules (no bundler, no build step), mobile-first design. `js/main.js` is the entry point; see [Code layout](#-code-layout).
 - **Database:** Supabase (free tier). `supabase-js` is loaded on demand from jsDelivr, pinned to an exact version with Subresource Integrity.
 - **Backend/CI:** Node.js, GitHub Actions (for automated content pipelines).
 - **Question Source:** [Open Trivia Database](https://opentdb.com) (free, CC BY-SA 4.0).
@@ -43,26 +43,54 @@ A visual skin (background, favicon, share emoji and result icons) that ran from 
 
 ## 🚀 Running Locally
 
-To test the application or run it locally on your computer:
+Node.js 22.12+ is needed for the scripts and tests; the app itself is static files.
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/radowing/Quizle.git
-   cd Quizle
-   ```
+```bash
+git clone https://github.com/radowing/Quizle.git
+cd Quizle
+npm install          # dev tools only: ESLint and Playwright
+npm run serve        # http://localhost:4173
+```
 
-2. Serve the directory with any local development server. Using `npx` and `serve`:
-   ```bash
-   npx serve .
-   ```
-
-3. Open the `localhost` URL provided in your terminal in a web browser.
+Any static file server works too (the app uses ES modules, so open it over HTTP, not `file://`).
 
 ### Resetting Progress
-To clear your local progress and reset the daily quiz during testing, simply append `?reset=1` to the URL:
+To clear your local progress and reset the daily quiz during testing, append `?reset=1` to the URL:
 ```
-http://localhost:3000/?reset=1
+http://localhost:4173/?reset=1
 ```
+
+### Tests and lint
+```bash
+npm run lint         # ESLint
+npm test             # unit tests (node:test): dates, streak, scores, share text, editions, leaderboard, questions store
+npm run test:e2e     # Playwright smoke tests: intro → quiz → results → share text, editions, failure states
+npm run check        # all of the above
+```
+The first `test:e2e` run may need `npx playwright install chromium`. The GitHub Action in `.github/workflows/ci.yml` runs lint, unit tests, the question validator and the smoke tests on every push and pull request.
+
+### App version
+`version.json` is the only place the app version lives. Bump it when a release must reach players who have the app installed: on the next visit the page sees the new version and reloads once. JavaScript and CSS are served with `must-revalidate` (see `vercel.json`), so no `?v=` query strings are needed.
+
+## 🗂️ Code layout
+
+| File | What it does |
+|---|---|
+| `js/main.js` | Entry point: event wiring, theme and icon pack toggles, version check |
+| `js/quiz.js` | Loads the day's questions, picks the right screen, runs the quiz |
+| `js/config.js` | Constants (timings, Supabase settings) |
+| `js/dates.js` | Date helpers, shared with the Node scripts |
+| `js/state.js` | In-memory game state and score helpers |
+| `js/storage.js` | Everything kept in `localStorage` |
+| `js/progress.js`, `js/streak.js` | Saving progress; streak rules and Supabase sync |
+| `js/supabase.js` | Lazy Supabase client |
+| `js/editions.js` | Special editions and skins as data |
+| `js/share.js` | Share text and the share/copy action |
+| `js/leaderboard.js` | Daily, weekly and past leaderboards |
+| `js/save-flow.js` | Sign-in / register and saving the score |
+| `js/render/*.js` | Header, intro, game and results screens, static icons |
+| `js/icons.js` | Icon packs (`assets/packs/*.svg` and emoji) |
+| `js/ui.js` | DOM helpers: screens, toasts, escaping |
 
 ## 🧠 Generating Questions
 
@@ -92,7 +120,7 @@ The workflow in `.github/workflows/generate-questions.yml` runs every **Monday a
 It can also be triggered manually from the **Actions** tab via `workflow_dispatch`, on any branch, with the number of days (`0` for none), the repair start date (`none` to skip) and whether to rebuild the bank as inputs.
 
 ### Manual (local)
-No API key needed. Node.js 18+ required.
+No API key needed. Node.js 22.12+ required.
 ```bash
 node scripts/generate-questions.js                         # appends 7 days (default)
 node scripts/generate-questions.js --days 28               # appends 28 days
