@@ -766,6 +766,12 @@ body.dark .category-tab.tab--active {
   width: 100%;
 }
 
+/* Stacked actions share one width */
+.results-actions .btn {
+  width: 100%;
+  max-width: 320px;
+}
+
 /* ── SAVE FLOW ──────────────────────────────────────────── */
 .save-panel {
   padding: 20px 16px 16px;
@@ -934,6 +940,10 @@ body.dark .category-tab.tab--active {
 }
 
 .save-switch-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
   font-size: 0.78rem;
   font-weight: 600;
   color: var(--clr-text-muted);
@@ -1098,25 +1108,21 @@ hr {
 
 .lb-header {
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  /* Equal side columns keep the title centred on the card */
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 10px;
   padding: 14px 16px;
   border-bottom: 1px solid var(--clr-border);
 }
 
-.lb-header--centered {
-  position: relative;
-}
-
-.lb-header--centered .lb-title {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  white-space: nowrap;
-}
+.lb-header > :first-child { justify-self: start; }
+.lb-header > :last-child  { justify-self: end; }
 
 .lb-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   font-size: 0.8rem;
   font-weight: 700;
   color: var(--clr-accent);
@@ -1132,10 +1138,15 @@ hr {
 }
 
 .lb-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
   font-size: 1rem;
   font-weight: 800;
   letter-spacing: -0.02em;
   text-align: center;
+  white-space: nowrap;
 }
 
 .lb-user-chip-wrap {
@@ -1246,10 +1257,19 @@ body.dark .lb-row--me {
 }
 
 .lb-rank {
+  /* Same height with or without a medal, so every row is the same size */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.5rem;
+  line-height: 1;
   font-size: 0.75rem;
   font-weight: 800;
   color: var(--clr-text-muted);
-  text-align: center;
+}
+
+.lb-rank .icon-slot {
+  vertical-align: 0;
 }
 
 .lb-rank--top {
@@ -1646,6 +1666,12 @@ body.edition-100day.dark .edition-100day-results-banner {
   line-height: 1;
 }
 
+.lb-back-btn .icon-slot,
+.save-switch-link .icon-slot,
+.lb-title .icon-slot {
+  vertical-align: 0;
+}
+
 .icon-slot svg {
   width: 1.25em;
   height: 1.25em;
@@ -1686,19 +1712,8 @@ body.edition-100day.dark .edition-100day-results-banner {
 }
 
 /* ── STATISTICS ────────────────────────────────────────── */
-.btn--ghost {
-  background: transparent;
-  color: var(--clr-text);
-  border: 1.5px solid var(--clr-border-hv);
-}
-
-.btn--ghost:hover {
-  border-color: var(--clr-accent);
-  color: var(--clr-accent);
-}
-
 .stats-body {
-  padding: 16px 18px 18px;
+  padding: 16px;
 }
 
 .stats-grid {

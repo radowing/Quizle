@@ -40,7 +40,7 @@ test('stats from this device: totals, distribution, streaks and categories', asy
   await setUp(page, { questions: QUESTIONS, storage: PLAYED });
   await page.goto('/');
   await expect(page.locator('#screenResults')).toBeVisible();
-  await page.locator('#btnStats').click();
+  await page.locator('#statsBtn').click();
 
   await expect(page.locator('#screenStats h1')).toBeFocused();
   await expect(statNums(page)).toHaveText(['3', '5.0/9', '3', '3']);

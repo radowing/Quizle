@@ -110,7 +110,6 @@ function bindEvents() {
 
   $('leaderboardBtn').addEventListener('click', openLeaderboard);
   $('statsBtn').addEventListener('click', openStats);
-  $('btnStats').addEventListener('click', openStats);
   $('statsBackBtn').addEventListener('click', closeStats);
   $('lbBackBtn').addEventListener('click', showResults);
   $('lbTabDay').addEventListener('click', () => switchLbTab('day'));

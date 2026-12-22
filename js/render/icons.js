@@ -9,7 +9,6 @@ const SLOTS = {
   leaderboardBtn:   'trophy',
   statsBtn:         'stats',
   uiStats1:         'stats',
-  uiStats2:         'stats',
   iconBackStats:    'back',
   uiCelebration1:   'celebration',
   uiCelebration2:   'celebration',
