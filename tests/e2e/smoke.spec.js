@@ -244,22 +244,88 @@ test('leaderboard says it is unavailable when Supabase cannot load', async ({ pa
   await expect(page.locator('#screenResults')).toHaveClass(/screen--active/);
 });
 
-test('theme and icon pack toggles are remembered', async ({ page }) => {
+test('theme and icon pack from the settings menu are remembered', async ({ page }) => {
   await setUp(page);
   await page.goto('/');
   await expect(page.locator('#screenIntro')).toHaveClass(/screen--active/);
   await expect(page.locator('body')).not.toHaveClass(/dark/);
-  await page.locator('#themeToggle').click();
+  await page.locator('#settingsBtn').click();
+  await expect(page.locator('#themeLight')).toBeChecked();
+  await page.locator('#themeDark').check();
   await expect(page.locator('body')).toHaveClass(/dark/);
 
+  const pack = name => page.locator(`#packOptions input[value="${name}"]`);
+  await expect(pack('2-tone-color')).toBeChecked();
   await expect(page.locator('#introCategoryPreview use').first()).toHaveAttribute('href', 'assets/packs/2-tone-color.svg#icon-cat_geography');
-  await page.locator('#styleToggleBtn').click(); // 2-tone-color → 2-tone
-  await expect(page.locator('#introCategoryPreview use').first()).toHaveAttribute('href', 'assets/packs/2-tone.svg#icon-cat_geography');
-  await page.locator('#styleToggleBtn').click(); // → filled
-  await page.locator('#styleToggleBtn').click(); // → emoji
+  await pack('filled').check();
+  await expect(page.locator('#introCategoryPreview use').first()).toHaveAttribute('href', 'assets/packs/filled.svg#icon-cat_geography');
+  await pack('emoji').check();
   await expect(page.locator('#introCategoryPreview .icon-slot').first()).toHaveText('🌍');
 
   await page.reload();
   await expect(page.locator('body')).toHaveClass(/dark/);
   await expect(page.locator('#introCategoryPreview .icon-slot').first()).toHaveText('🌍');
+  await page.locator('#settingsBtn').click();
+  await expect(page.locator('#themeDark')).toBeChecked();
+  await expect(pack('emoji')).toBeChecked();
 });
+
+test('the settings menu opens, names the player and closes', async ({ page }) => {
+  await setUp(page, { storage: { quizle_user: JSON.stringify({ id: 'u2', username: 'bob' }) } });
+  await page.goto('/');
+  await expect(page.locator('#screenIntro')).toHaveClass(/screen--active/);
+  const button = page.locator('#settingsBtn');
+  const menu   = page.locator('#settingsMenu');
+  await expect(menu).toBeHidden();
+  await expect(button).toHaveAttribute('aria-expanded', 'false');
+
+  // The button toggles it
+  await button.click();
+  await expect(menu).toBeVisible();
+  await expect(button).toHaveAttribute('aria-expanded', 'true');
+  await expect(page.locator('#settingsPlayer')).toHaveText('Playing as bob');
+  for (const choice of await page.locator('.settings-choice').all()) {
+    const size = await choice.boundingBox();
+    expect(Math.min(size?.width ?? 0, size?.height ?? 0)).toBeGreaterThanOrEqual(44);
+  }
+  await button.click();
+  await expect(menu).toBeHidden();
+
+  // Escape closes it and gives the focus back
+  await button.click();
+  await page.locator('#themeDark').check();
+  await page.keyboard.press('Escape');
+  await expect(menu).toBeHidden();
+  await expect(button).toBeFocused();
+
+  // So does a click elsewhere, which still does its job
+  await button.click();
+  await page.locator('#statsBtn').click();
+  await expect(menu).toBeHidden();
+  await expect(page.locator('#screenStats')).toHaveClass(/screen--active/);
+
+  // Signed out: no player line
+  await page.evaluate(() => localStorage.removeItem('quizle_user'));
+  await button.click();
+  await expect(menu).toBeVisible();
+  await expect(page.locator('#settingsPlayer')).toBeHidden();
+});
+
+for (const width of [320, 360, 390]) {
+  test(`the header fits and the streak stays centred at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 700 });
+    await setUp(page, { storage: { [`quizle_finished_${TODAY}`]: '1', [`quizle_answers_${TODAY}`]: JSON.stringify(PATTERN) } });
+    await page.goto('/');
+    await expect(page.locator('#leaderboardBtn')).toBeVisible();
+    const box = async sel => {
+      const b = await page.locator(sel).boundingBox();
+      if (!b) throw new Error(`${sel} is not visible`);
+      return { left: b.x, right: b.x + b.width };
+    };
+    const [streak, logo, stats] = [await box('#streakBadge'), await box('.logo-text'), await box('#statsBtn')];
+    expect(Math.abs((streak.left + streak.right) / 2 - width / 2)).toBeLessThan(1);
+    expect(streak.left - logo.right).toBeGreaterThanOrEqual(8);
+    expect(stats.left - streak.right).toBeGreaterThanOrEqual(8);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBe(0);
+  });
+}

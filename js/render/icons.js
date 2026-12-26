@@ -5,9 +5,9 @@ import { getIcon } from '../icons.js';
 
 const SLOTS = {
   uiStreakIcon:     'streak',
-  styleIcon:        'sparkles',
   leaderboardBtn:   'trophy',
   statsBtn:         'stats',
+  settingsBtn:      'settings',
   uiStats1:         'stats',
   iconBackStats:    'back',
   uiCelebration1:   'celebration',
@@ -18,7 +18,7 @@ const SLOTS = {
   uiTrophy3:        'trophy',
   uiPlayIcon:       'play',
   uiShareIcon:      'share',
-  iconSparkle:      'sparkle',
+  iconSparkle:      'sparkles',
   iconBackLb:       'back',
   iconBackLbPast:   'back',
   iconBackSave:     'back',
@@ -28,11 +28,7 @@ const SLOTS = {
 };
 
 export function injectUIIcons() {
-  const icons = {
-    ...SLOTS,
-    themeIcon: document.body.classList.contains('dark') ? 'theme_dark' : 'theme_light',
-  };
-  for (const [id, key] of Object.entries(icons)) {
+  for (const [id, key] of Object.entries(SLOTS)) {
     const el = document.getElementById(id);
     if (el) el.innerHTML = getIcon(key);
   }

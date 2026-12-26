@@ -8,7 +8,6 @@ import { getTodayKey } from './dates.js';
 import { getSupabase, rpc, supabaseErrorMessage } from './supabase.js';
 import * as storage from './storage.js';
 import { hasSavedToday, updateStreakInSupabase } from './progress.js';
-import { renderLbUserChip } from './leaderboard.js';
 import { getIcon } from './icons.js';
 
 const PREVIEW_NO_SAVE_MSG = 'Preview mode: scores are not saved.';
@@ -228,7 +227,6 @@ function showSaveDone(success, user, score) {
   $('saveDoneMsg').innerHTML = success
     ? `Score saved! <strong>${escapeHtml(user.username)}</strong> scored <strong>${score}/${state.totalQ}</strong> today.`
     : `You've already saved a score today${nameHtml}.`;
-  renderLbUserChip();
   showSavePanel('Done');
 }
 

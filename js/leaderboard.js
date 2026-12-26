@@ -37,16 +37,8 @@ const thisMonday = () => getMondayOfDateStr(getTodayKey());
 let currentLbTab = 'day';
 
 export function openLeaderboard() {
-  renderLbUserChip();
   switchLbTab('day');
   showScreen('leaderboard');
-}
-
-export function renderLbUserChip() {
-  const user = getSavedUser();
-  $('lbUserChip').innerHTML = user
-    ? `<span class="lb-chip"><span class="icon-slot">${getIcon('user')}</span> <strong>${escapeHtml(user.username)}</strong></span>`
-    : '';
 }
 
 function showLbState(st, msg = '') {

@@ -10,6 +10,12 @@
     <path d="M6 4 H18 V8 C18 12 15 15 12 15 C9 15 6 12 6 8 V4 Z" fill="#fef08a" stroke="#eab308" stroke-width="1.8" stroke-linejoin="round" />
     <path d="M12 15 V20 M8 20 H16" stroke="#eab308" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
   </symbol>
+  <symbol id="icon-settings" viewBox="0 0 24 24">
+    <path d="M3 7.5 H21 M3 16.5 H21" stroke="#64748b" stroke-width="1.8" stroke-linecap="round" />
+    <circle cx="9" cy="7.5" r="2.8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8" />
+    <circle cx="15" cy="16.5" r="2.8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8" />
+  </symbol>
+
   <symbol id="icon-stats" viewBox="0 0 24 24">
     <rect x="4" y="12.5" width="4.2" height="7.5" rx="1" fill="#e0e7ff" stroke="#6366f1" stroke-width="1.8" stroke-linejoin="round" />
     <rect x="9.9" y="8" width="4.2" height="12" rx="1" fill="#c7d2fe" stroke="#6366f1" stroke-width="1.8" stroke-linejoin="round" />
@@ -57,15 +63,6 @@
     <line x1="9" y1="15" x2="13" y2="15" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" />
   </symbol>
 
-  <symbol id="icon-theme_light" viewBox="0 0 24 24">
-    <circle cx="12" cy="12" r="4.5" fill="currentColor"/>
-    <path d="M12 2.5V5M12 19v2.5M2.5 12H5M19 12h2.5M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-  </symbol>
-
-  <symbol id="icon-theme_dark" viewBox="0 0 24 24">
-    <path d="M21 12.8A9.5 9.5 0 1111.2 3 7.5 7.5 0 0021 12.8z" fill="currentColor"/>
-  </symbol>
-
   <symbol id="icon-play" viewBox="0 0 24 24">
     <path d="M6 4 L21 12 L6 20 Z" fill="#dcfce7" stroke="#22c55e" stroke-width="1.8" stroke-linejoin="round" />
   </symbol>
@@ -85,13 +82,13 @@
     <path d="M10.5 19.5 L3 12 M3 12 L10.5 4.5 M3 12 H21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </symbol>
 
+
+  <!-- Category Icons -->
   <symbol id="icon-sparkles" viewBox="0 0 24 24">
     <path d="M10 2 Q10 10 2 10 Q10 10 10 18 Q10 10 18 10 Q10 10 10 2 Z" fill="#fef08a" stroke="#eab308" stroke-width="1.5" stroke-linejoin="round" />
     <path d="M20 1 Q20 5 16 5 Q20 5 20 9 Q20 5 24 5 Q20 5 20 1 Z" fill="#fde68a" stroke="#eab308" stroke-width="1.2" stroke-linejoin="round" />
     <path d="M18 14 Q18 18 14 18 Q18 18 18 22 Q18 18 22 18 Q18 18 18 14 Z" fill="#fde68a" stroke="#eab308" stroke-width="1.2" stroke-linejoin="round" />
   </symbol>
-
-  <!-- Category Icons -->
   <symbol id="icon-cat_geography" viewBox="0 0 24 24">
     <clipPath id="globe-clip">
       <circle cx="12" cy="12" r="9.5" />

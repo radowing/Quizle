@@ -41,14 +41,31 @@
         <span class="streak-count" id="streakCount" aria-hidden="true">0</span>
       </div>
       <div class="header-right">
-        <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
-          <span id="themeIcon" class="icon-slot"></span>
-        </button>
-        <button class="theme-toggle" id="styleToggleBtn" title="Change icon pack" aria-label="Change icon pack">
-          <span id="styleIcon" class="icon-slot"></span>
-        </button>
         <button class="lb-btn icon-slot" id="statsBtn" title="Statistics" aria-label="View statistics"></button>
         <button class="lb-btn hidden icon-slot" id="leaderboardBtn" title="Leaderboard" aria-label="View Leaderboard"></button>
+        <div id="settings">
+          <button class="lb-btn icon-slot" id="settingsBtn" title="Settings" aria-label="Settings" aria-expanded="false" aria-controls="settingsMenu"></button>
+          <div class="settings-menu hidden" id="settingsMenu" role="group" aria-label="Settings">
+            <fieldset class="settings-group">
+              <legend class="settings-title">Theme</legend>
+              <div class="settings-theme" id="themeOptions">
+                <label class="settings-option">
+                  <input type="radio" name="theme" value="light" id="themeLight">
+                  <span class="settings-choice">Light</span>
+                </label>
+                <label class="settings-option">
+                  <input type="radio" name="theme" value="dark" id="themeDark">
+                  <span class="settings-choice">Dark</span>
+                </label>
+              </div>
+            </fieldset>
+            <fieldset class="settings-group">
+              <legend class="settings-title">Icons</legend>
+              <div class="settings-packs" id="packOptions"></div>
+            </fieldset>
+            <p class="settings-player hidden" id="settingsPlayer">Playing as <strong id="settingsPlayerName"></strong></p>
+          </div>
+        </div>
       </div>
     </div>
   </header>
@@ -153,7 +170,7 @@
           <div class="lb-header">
             <button class="lb-back-btn" id="lbBackBtn"><span class="icon-slot" id="iconBackLb"></span> Results</button>
             <h1 class="lb-title" tabindex="-1"><span class="icon-slot" id="uiTrophy2" aria-hidden="true"></span> Leaderboard</h1>
-            <div id="lbUserChip" class="lb-user-chip-wrap"></div>
+            <div></div>
           </div>
           <div class="lb-tabs" role="tablist">
             <button class="lb-tab lb-tab--active" id="lbTabDay" role="tab" aria-selected="true" aria-controls="lbBody">Today</button>

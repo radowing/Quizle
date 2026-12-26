@@ -8,7 +8,7 @@
      getIcon('streak')                    → SVG string (or emoji)
      getIcon('trophy', { size: 40 })      → sized SVG
      getCategoryIcon('Geography')         → category icon
-     cycleIconPack()                      → next pack, remembered
+     setIconPack('filled')                → switch pack, remembered
    ========================================================= */
 
 import { loadIconPack, storeIconPack } from './storage.js';
@@ -35,11 +35,12 @@ export function initIconPack() {
   }
 }
 
-/** Switches to the next pack and remembers it. */
-export function cycleIconPack() {
-  activePack = AVAILABLE_PACKS[(AVAILABLE_PACKS.indexOf(activePack) + 1) % AVAILABLE_PACKS.length];
-  storeIconPack(activePack);
-  return activePack;
+export const getActivePack = () => activePack;
+
+/** Switches to `pack` and remembers it. */
+export function setIconPack(pack) {
+  activePack = pack;
+  storeIconPack(pack);
 }
 
 const EMOJI_MAP = {
@@ -51,13 +52,12 @@ const EMOJI_MAP = {
   user: '👤',
   celebration: '🎉',
   clipboard: '📋',
-  theme_light: '○',
-  theme_dark: '◑',
   play: '▶',
   share: '↑',
   back: '←',
   back_hook: '↩',
   sparkles: '✨',
+  settings: '⚙️',
   stats: '📊',
   
   cat_geography: '🌍',
@@ -104,13 +104,14 @@ const CATEGORY_KEY_MAP = {
  * @param {object} [opts]
  * @param {number} [opts.size=20]   - Pixel size applied as width and height
  * @param {string} [opts.className='icon'] - CSS class(es) on the <svg> element
+ * @param {string} [opts.pack]      - Pack to draw from instead of the active one
  */
 export function getIcon(key, opts = {}) {
   // Icons are decorative: screen readers skip them
-  if (activePack === 'emoji' && EMOJI_MAP[key]) return `<span aria-hidden="true">${EMOJI_MAP[key]}</span>`;
-  const { size = 20, className = 'icon' } = opts;
-  const pack = activePack === 'emoji' ? 'sketch' : activePack;
-  return `<svg width="${size}" height="${size}" class="${className}" aria-hidden="true" fill="none"><use href="assets/packs/${pack}.svg#icon-${key}"></use></svg>`;
+  const { size = 20, className = 'icon', pack = activePack } = opts;
+  if (pack === 'emoji' && EMOJI_MAP[key]) return `<span aria-hidden="true">${EMOJI_MAP[key]}</span>`;
+  const sprite = pack === 'emoji' ? 'sketch' : pack;
+  return `<svg width="${size}" height="${size}" class="${className}" aria-hidden="true" fill="none"><use href="assets/packs/${sprite}.svg#icon-${key}"></use></svg>`;
 }
 
 /**

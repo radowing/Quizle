@@ -46,6 +46,10 @@ for (const dark of [false, true]) {
     await expect(page.locator('#screenIntro')).toBeVisible();
     expect.soft(await violations(page)).toEqual([]);
 
+    await page.locator('#settingsBtn').click();
+    await expect(page.locator('#settingsMenu')).toBeVisible();
+    expect.soft(await violations(page)).toEqual([]);
+
     await page.locator('#btnStartQuiz').click();
     await expect(page.locator('#questionText')).toBeVisible();
     expect.soft(await violations(page)).toEqual([]);
