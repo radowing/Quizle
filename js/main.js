@@ -6,7 +6,8 @@
 import { $, isScreenActive } from './ui.js';
 import { state } from './state.js';
 import * as storage from './storage.js';
-import { initIconPack, cycleIconPack, getIcon } from './icons.js';
+import { initIconPack } from './icons.js';
+import { initSettings } from './settings.js';
 import { fetchUserStreak } from './progress.js';
 import { buildShareText, shareResults } from './share.js';
 import { formatDateLabel } from './dates.js';
@@ -16,44 +17,25 @@ import { renderIntroScreen } from './render/intro.js';
 import { renderCategoryTabs, renderCategoryBanner, pickOption } from './render/game.js';
 import { renderResults } from './render/results.js';
 import {
-  openLeaderboard, switchLbTab, openPastLeaderboards, onPastBackBtn, renderLbUserChip, refreshLeaderboard,
+  openLeaderboard, switchLbTab, openPastLeaderboards, onPastBackBtn, refreshLeaderboard,
 } from './leaderboard.js';
 import { initSaveFlow, refreshSaveDoneIcon } from './save-flow.js';
+import { initNextQuiz } from './next-quiz.js';
 import { openStats, closeStats, refreshStats } from './stats-screen.js';
 
-// ── Theme ─────────────────────────────────────────────────
-function updateThemeButton(isDark) {
-  $('themeIcon').innerHTML = getIcon(isDark ? 'theme_dark' : 'theme_light');
-}
-
-function initTheme() {
-  const isDark = storage.isDarkTheme();
-  if (isDark) document.body.classList.add('dark');
-  updateThemeButton(isDark);
-  $('themeToggle').addEventListener('click', () => {
-    const nowDark = document.body.classList.toggle('dark');
-    storage.storeDarkTheme(nowDark);
-    updateThemeButton(nowDark);
-  });
-}
-
-// ── Icon pack toggle ─────────────────────────────────────
-// Switches between the emoji and SVG packs across the app without a reload.
-function initStyleToggle() {
-  $('styleToggleBtn')?.addEventListener('click', () => {
-    cycleIconPack();
-    injectUIIcons();
-    renderLbUserChip();
-    if (isScreenActive('intro')) renderIntroScreen();
-    if (isScreenActive('game')) {
-      renderCategoryTabs();
-      renderCategoryBanner();
-    }
-    if (isScreenActive('results')) renderResults();
-    if (isScreenActive('leaderboard')) refreshLeaderboard();
-    refreshStats();
-    refreshSaveDoneIcon();
-  });
+// ── Icon pack change ─────────────────────────────────────
+// Redraws every icon on show, without a reload.
+function redrawIcons() {
+  injectUIIcons();
+  if (isScreenActive('intro')) renderIntroScreen();
+  if (isScreenActive('game')) {
+    renderCategoryTabs();
+    renderCategoryBanner();
+  }
+  if (isScreenActive('results')) renderResults();
+  if (isScreenActive('leaderboard')) refreshLeaderboard();
+  refreshStats();
+  refreshSaveDoneIcon();
 }
 
 // ── App version ──────────────────────────────────────────
@@ -117,13 +99,14 @@ function bindEvents() {
   $('lbPastBtn').addEventListener('click', openPastLeaderboards);
   $('lbPastBackBtn').addEventListener('click', onPastBackBtn);
 
+  initNextQuiz();
   initSaveFlow({ onShowResults: showResults, onOpenLeaderboard: openLeaderboard });
 }
 
 async function init() {
   initIconPack();
   bindEvents();
-  initStyleToggle();
+  initSettings({ onPackChange: redrawIcons });
   injectUIIcons();
   if (await reloadIfNewVersion()) return;
 
@@ -135,8 +118,6 @@ async function init() {
     window.location.href = url.toString();
     return;
   }
-
-  initTheme();
 
   // Non-blocking: fetch the Supabase streak for signed-in players
   const savedUser = storage.getSavedUser();

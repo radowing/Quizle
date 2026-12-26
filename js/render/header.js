@@ -1,4 +1,4 @@
-// Header: date badge and streak counter.
+// Header streak counter, and the date on the start screen.
 
 import { $ } from '../ui.js';
 import { state } from '../state.js';
@@ -12,6 +12,6 @@ export function renderStreak() {
 }
 
 export function renderHeader() {
-  $('dateBadge').textContent = formatDateLabel(state.todayKey);
+  $('introDate').textContent = formatDateLabel(state.todayKey);
   renderStreak();
 }

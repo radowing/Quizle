@@ -67,7 +67,6 @@ test('daily, weekly and past leaderboards come from the database functions', asy
 
   // Today
   await expect(rows(page)).toHaveCount(4);
-  await expect(page.locator('#lbUserChip')).toHaveText('bob');
   await expect(page.locator('#lbList .lb-username')).toHaveText(['Ann', 'bob you', '<Cleo>', 'dan']);
   await expect(page.locator('#lbList .lb-score')).toHaveText(['9/9', '9/9', '7/9', '5/9']);
   await expect(page.locator('#lbList .lb-rank--top')).toHaveCount(3);

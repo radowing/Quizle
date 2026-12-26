@@ -11,12 +11,13 @@ The files in `questions/` and `bank/` are not covered by the MIT licence.
 
 ## Icons
 
-The `2-tone`, `2-tone-color` and `filled` packs in `assets/packs/` are based on [Phosphor Icons](https://phosphoricons.com) (duotone and fill weights; recoloured in `2-tone-color`), used under the MIT licence:
+The `crayon`, `tiles` and `mono` packs in `assets/packs/` are based on [Phosphor Icons](https://phosphoricons.com) (recoloured, and redrawn by hand-drawing code in `crayon`). `fluent` is based on Microsoft's [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) (flat style, some colours lightened), with Phosphor's play, share and back icons; `arcade` is a pixel-art version of the same emoji, with play, share and back icons of Quizle's own. Both sets are used under the MIT licence:
 
 ```
 MIT License
 
 Copyright (c) 2023 Phosphor Icons
+Copyright (c) Microsoft Corporation
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -37,7 +38,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-The `stats` icon in those packs and the `sketch` pack are Quizle's own.
+The `stats` icon in `mono` is Quizle's own.
 
 ## Loaded at runtime, not included
 

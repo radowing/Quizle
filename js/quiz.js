@@ -55,6 +55,7 @@ function applyEditions(edition) {
 export async function loadQuiz() {
   showLoadingState(false);
   state.todayKey = getTodayKey();
+  state.loadedOn = state.todayKey;
   state.edition  = resolveEditions(state.todayKey, window.location.search);
   renderHeader();
   const savedUser = storage.getSavedUser();

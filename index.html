@@ -41,14 +41,31 @@
         <span class="streak-count" id="streakCount" aria-hidden="true">0</span>
       </div>
       <div class="header-right">
-        <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">
-          <span id="themeIcon" class="icon-slot"></span>
-        </button>
-        <button class="theme-toggle" id="styleToggleBtn" title="Change icon pack" aria-label="Change icon pack">
-          <span id="styleIcon" class="icon-slot"></span>
-        </button>
         <button class="lb-btn icon-slot" id="statsBtn" title="Statistics" aria-label="View statistics"></button>
         <button class="lb-btn hidden icon-slot" id="leaderboardBtn" title="Leaderboard" aria-label="View Leaderboard"></button>
+        <div id="settings">
+          <button class="lb-btn icon-slot" id="settingsBtn" title="Settings" aria-label="Settings" aria-expanded="false" aria-controls="settingsMenu"></button>
+          <div class="settings-menu hidden" id="settingsMenu" role="group" aria-label="Settings">
+            <fieldset class="settings-group">
+              <legend class="settings-title">Theme</legend>
+              <div class="settings-theme" id="themeOptions">
+                <label class="settings-option">
+                  <input type="radio" name="theme" value="light" id="themeLight">
+                  <span class="settings-choice">Light</span>
+                </label>
+                <label class="settings-option">
+                  <input type="radio" name="theme" value="dark" id="themeDark">
+                  <span class="settings-choice">Dark</span>
+                </label>
+              </div>
+            </fieldset>
+            <fieldset class="settings-group">
+              <legend class="settings-title">Icons</legend>
+              <div class="settings-packs" id="packOptions"></div>
+            </fieldset>
+            <p class="settings-player hidden" id="settingsPlayer">Playing as <strong id="settingsPlayerName"></strong></p>
+          </div>
+        </div>
       </div>
     </div>
   </header>
@@ -74,12 +91,12 @@
         </div>
 
         <h1 class="intro-title" tabindex="-1">Quizle</h1>
+        <p class="intro-date" id="introDate"></p>
         <p class="intro-sub" id="introSubLabel">9 questions · 3 categories · 1 chance per day</p>
         <div class="intro-categories" id="introCategoryPreview"></div>
         <button class="btn btn--primary btn--large" id="btnStartQuiz">
           <span class="btn-icon icon-slot" id="uiPlayIcon"></span> Start Today's Quiz
         </button>
-        <p class="intro-hint">Answer one category at a time. No going back!</p>
       </div>
     </div>
 
@@ -110,7 +127,6 @@
 
       <!-- Question card -->
       <div class="card question-card" id="questionCard">
-        <div class="question-number" id="questionNumber"></div>
         <h2 class="question-text" id="questionText" tabindex="-1"></h2>
         <div class="options-grid" id="optionsGrid" role="group" aria-labelledby="questionText"></div>
       </div>
@@ -140,7 +156,10 @@
           </button>
         </div>
 
-        <p class="results-comeback">Come back tomorrow for a new challenge!</p>
+        <div class="results-next">
+          <p id="nextQuiz"></p>
+          <button class="btn btn--primary hidden" id="btnNextQuiz">Play Today's Quiz</button>
+        </div>
       </div>
     </div>
 
@@ -151,9 +170,9 @@
       <div id="lbMainView">
         <div class="card lb-card">
           <div class="lb-header">
-            <button class="lb-back-btn" id="lbBackBtn"><span class="icon-slot" id="iconBackLb"></span> Results</button>
+            <button class="lb-btn back-btn icon-slot" id="lbBackBtn" title="Back to results" aria-label="Back to results"></button>
             <h1 class="lb-title" tabindex="-1"><span class="icon-slot" id="uiTrophy2" aria-hidden="true"></span> Leaderboard</h1>
-            <div id="lbUserChip" class="lb-user-chip-wrap"></div>
+            <div></div>
           </div>
           <div class="lb-tabs" role="tablist">
             <button class="lb-tab lb-tab--active" id="lbTabDay" role="tab" aria-selected="true" aria-controls="lbBody">Today</button>
@@ -177,7 +196,7 @@
       <div id="lbPastPanel" class="hidden">
         <div class="card lb-card">
           <div class="lb-header lb-header--centered">
-            <button class="lb-back-btn" id="lbPastBackBtn"><span class="icon-slot" id="iconBackLbPast"></span> Back</button>
+            <button class="lb-btn back-btn icon-slot" id="lbPastBackBtn" title="Back" aria-label="Back"></button>
             <h1 class="lb-title" id="lbPastTitle" tabindex="-1">Past Leaderboards</h1>
             <div></div>
           </div>
@@ -191,14 +210,15 @@
     <div id="screenStats" class="screen">
       <div class="card lb-card">
         <div class="lb-header lb-header--centered">
-          <button class="lb-back-btn" id="statsBackBtn"><span class="icon-slot" id="iconBackStats"></span> Back</button>
+          <button class="lb-btn back-btn icon-slot" id="statsBackBtn" title="Back" aria-label="Back"></button>
           <h1 class="lb-title" tabindex="-1"><span class="icon-slot" id="uiStats1" aria-hidden="true"></span> Statistics</h1>
           <div></div>
         </div>
         <div class="stats-body" id="statsBody" aria-live="polite"></div>
-        <p class="stats-credit">
-          Questions from <a href="https://opentdb.com" target="_blank" rel="noopener">Open Trivia DB</a> (CC BY-SA 4.0)
-          and <a href="https://the-trivia-api.com" target="_blank" rel="noopener">The Trivia API</a> (CC BY-NC 4.0).
+        <p class="stats-note">
+          <span id="statsNote"></span>
+          Questions: <a href="https://opentdb.com" target="_blank" rel="noopener">Open Trivia DB</a> (CC BY-SA 4.0),
+          <a href="https://the-trivia-api.com" target="_blank" rel="noopener">The Trivia API</a> (CC BY-NC 4.0).
         </p>
       </div>
     </div>
@@ -207,7 +227,7 @@
     <div id="screenSaveScore" class="screen">
       <div class="card lb-card" id="saveFlowCard">
         <div class="lb-header lb-header--centered">
-          <button class="lb-back-btn" id="saveBackBtn"><span class="icon-slot" id="iconBackSave"></span> Results</button>
+          <button class="lb-btn back-btn icon-slot" id="saveBackBtn" title="Back to results" aria-label="Back to results"></button>
           <h1 class="lb-title" tabindex="-1">Save Score</h1>
           <div></div>
         </div>
@@ -228,7 +248,7 @@
             <strong class="save-identity-name" id="saveIdentityName"></strong>
           </div>
           <button class="btn btn--primary save-submit-btn" id="saveConfirmBtn">Save Score</button>
-          <button class="save-switch-link" id="saveSwitchBtn">Not you? Switch user</button>
+          <button class="save-switch-link" id="saveSwitchBtn">Not you? Switch player</button>
         </div>
 
         <!-- User list -->
@@ -236,7 +256,7 @@
           <p class="save-sub">Who's playing?</p>
           <div class="save-user-list" id="saveUserList"></div>
           <div class="save-or-divider"><span>or</span></div>
-          <button class="save-create-btn" id="saveCreateBtn">+ Create new username</button>
+          <button class="save-create-btn" id="saveCreateBtn">+ New player</button>
         </div>
 
         <!-- PIN entry -->
@@ -250,14 +270,14 @@
           </div>
           <p class="save-error hidden" id="pinError" role="alert"></p>
           <button class="btn btn--primary save-submit-btn" id="pinSubmitBtn">Confirm</button>
-          <button class="save-switch-link" id="pinBackBtn"><span class="icon-slot" id="iconBackPin"></span> Choose different user</button>
+          <button class="save-switch-link" id="pinBackBtn">Switch player</button>
         </div>
 
         <!-- Register -->
         <div class="save-panel hidden" id="savePanelRegister">
-          <p class="save-sub">Create your account</p>
+          <p class="save-sub">New player</p>
           <div class="save-field">
-            <label class="save-label" for="regUsername">Username</label>
+            <label class="save-label" for="regUsername">Name</label>
             <input type="text" id="regUsername" class="save-input" maxlength="30" autocomplete="off" spellcheck="false" placeholder="e.g. QuizMaster">
           </div>
           <div class="save-field">
@@ -280,7 +300,7 @@
           </div>
           <p class="save-error hidden" id="regError" role="alert"></p>
           <button class="btn btn--primary save-submit-btn" id="regSubmitBtn">Create &amp; Save Score</button>
-          <button class="save-switch-link" id="regBackBtn"><span class="icon-slot" id="iconBackReg"></span> Choose existing user</button>
+          <button class="save-switch-link" id="regBackBtn">Choose existing player</button>
         </div>
 
         <!-- Done -->
@@ -290,15 +310,12 @@
             <p class="save-done-msg" id="saveDoneMsg" tabindex="-1"></p>
           </div>
           <button class="btn btn--primary save-submit-btn" id="saveDoneLbBtn"><span class="btn-icon icon-slot" id="uiTrophy3"></span> View Leaderboard</button>
-          <button class="save-switch-link" id="saveDoneResultsBtn"><span class="icon-slot" id="iconBackSaveDone"></span> Back to Results</button>
         </div>
       </div>
     </div>
 
   </main>
 
-  <!-- ─── DATE FOOTER ─────────────────────────────────────────────────── -->
-  <footer class="date-footer" id="dateBadge"></footer>
 
   <!-- ─── TOAST NOTIFICATION ────────────────────────────────────────────── -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>

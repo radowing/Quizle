@@ -30,14 +30,14 @@ const CATEGORIES = [
   { name: 'Geography',         emoji: '🌍', sources: [22] },
   { name: 'Sports',            emoji: '⚽', sources: [21, 28], difficulties: ['easy', 'medium', 'hard'] },
   { name: 'Mythology',         emoji: '⚡', sources: [20], retired: true },
-  { name: 'Art & Culture',     emoji: '🎨', sources: [25, 10, 13, 20], difficulties: ['easy', 'medium', 'hard'] },
+  { name: 'Art & Culture',     emoji: '🎭', sources: [25, 10, 13, 20], difficulties: ['easy', 'medium', 'hard'] },
   { name: 'Movies',            emoji: '🎬', sources: [11] },
   { name: 'Music',             emoji: '🎵', sources: [12] },
   { name: 'TV & Series',       emoji: '📺', sources: [14, 32] },
   { name: 'Technology',        emoji: '💻', sources: [18, 30], difficulties: ['easy', 'medium', 'hard'] },
   { name: 'Animals',           emoji: '🦁', sources: [27], retired: true },
   { name: 'Video Games',       emoji: '🎮', sources: [15] },
-  { name: 'Famous People',     emoji: '🌟', sources: [26, 24], difficulties: ['easy', 'medium', 'hard'] },
+  { name: 'Famous People',     emoji: '👑', sources: [26, 24], difficulties: ['easy', 'medium', 'hard'] },
 ].map(c => ({ difficulties: DEFAULT_DIFFICULTIES, retired: false, ...c }));
 
 const ACTIVE_CATEGORIES = CATEGORIES.filter(c => !c.retired);

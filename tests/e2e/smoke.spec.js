@@ -32,7 +32,7 @@ test('plays a full day: intro → quiz → results → share text', async ({ pag
 
   // Intro
   await expect(page.locator('#screenIntro')).toHaveClass(/screen--active/);
-  await expect(page.locator('#dateBadge')).toHaveText('Mar 10, 2026');
+  await expect(page.locator('#introDate')).toHaveText('Mar 10, 2026');
   await expect(page.locator('#streakCount')).toHaveText('0');
   await expect(page.locator('#introCategoryPreview .intro-cat-pill')).toHaveText(['Geography', 'Music', 'Science']);
   await expect(page.locator('#leaderboardBtn')).toBeHidden();
@@ -50,7 +50,6 @@ test('plays a full day: intro → quiz → results → share text', async ({ pag
     for (let qi = 0; qi < 3; qi++) {
       await expect(page.locator('#catName')).toHaveText(DAY.categories[ci].name);
       await expect(page.locator('#catQCount')).toHaveText(`Question ${qi + 1} of 3`);
-      await expect(page.locator('#questionNumber')).toHaveText(`Category ${ci + 1} · Question ${qi + 1}`);
       await answer(page, ci, qi, PATTERN[ci][qi]);
       done++;
       await expect(page.locator('#progressLabel')).toHaveText(`${done} / 9`);
@@ -144,16 +143,16 @@ test('100-day edition preview: layout and share text', async ({ page }) => {
   await expect(page.locator('#screenResults')).toHaveClass(/screen--active/);
   await expect(page.locator('#edition100dayResultsBanner')).toBeVisible();
   await expect(page.locator('#resultsScore')).toHaveText('10 / 14');
-  await expect(page.locator('#dateBadge')).toHaveText('Mar 10, 2026');
+  await expect(page.locator('#introDate')).toHaveText('Mar 10, 2026');
 
   expect(await sharedText(page)).toBe([
     '🎉 Quizle · 100 Day Edition – Jul 4, 2026',
     '',
     '🧠🟩  📜🟩  🔬🟥',
     '🌍🟩  ⚽🟩  ⚡🟥',
-    '🎨🟩  🎬🟩  🎵🟥',
+    '🎭🟩  🎬🟩  🎵🟥',
     '📺🟩  💻🟩  🦁🟥',
-    '🎮🟩  🌟🟩',
+    '🎮🟩  👑🟩',
     '',
     'Score: 10/14',
     'Play at quizle.me',
@@ -244,22 +243,119 @@ test('leaderboard says it is unavailable when Supabase cannot load', async ({ pa
   await expect(page.locator('#screenResults')).toHaveClass(/screen--active/);
 });
 
-test('theme and icon pack toggles are remembered', async ({ page }) => {
+test('theme and icon pack from the settings menu are remembered', async ({ page }) => {
   await setUp(page);
   await page.goto('/');
   await expect(page.locator('#screenIntro')).toHaveClass(/screen--active/);
   await expect(page.locator('body')).not.toHaveClass(/dark/);
-  await page.locator('#themeToggle').click();
+  await page.locator('#settingsBtn').click();
+  await expect(page.locator('#themeLight')).toBeChecked();
+  await page.locator('#themeDark').check();
   await expect(page.locator('body')).toHaveClass(/dark/);
 
-  await expect(page.locator('#introCategoryPreview use').first()).toHaveAttribute('href', 'assets/packs/2-tone-color.svg#icon-cat_geography');
-  await page.locator('#styleToggleBtn').click(); // 2-tone-color → 2-tone
-  await expect(page.locator('#introCategoryPreview use').first()).toHaveAttribute('href', 'assets/packs/2-tone.svg#icon-cat_geography');
-  await page.locator('#styleToggleBtn').click(); // → filled
-  await page.locator('#styleToggleBtn').click(); // → emoji
+  const pack = name => page.locator(`#packOptions input[value="${name}"]`);
+  await expect(pack('fluent')).toBeChecked();
+  await expect(page.locator('#introCategoryPreview use').first()).toHaveAttribute('href', 'assets/packs/fluent.svg#icon-cat_geography');
+  await pack('crayon').check();
+  await expect(page.locator('#introCategoryPreview use').first()).toHaveAttribute('href', 'assets/packs/crayon.svg#icon-cat_geography');
+  await pack('emoji').check();
   await expect(page.locator('#introCategoryPreview .icon-slot').first()).toHaveText('🌍');
 
   await page.reload();
   await expect(page.locator('body')).toHaveClass(/dark/);
   await expect(page.locator('#introCategoryPreview .icon-slot').first()).toHaveText('🌍');
+  await page.locator('#settingsBtn').click();
+  await expect(page.locator('#themeDark')).toBeChecked();
+  await expect(pack('emoji')).toBeChecked();
 });
+
+test('retired icon packs move to the closest new one', async ({ page }) => {
+  await setUp(page, { storage: { activeIconPack: '2-tone' } });
+  await page.goto('/');
+  await expect(page.locator('#introCategoryPreview use').first()).toHaveAttribute('href', 'assets/packs/mono.svg#icon-cat_geography');
+  expect(await page.evaluate(() => localStorage.getItem('activeIconPack'))).toBe('mono');
+});
+
+test('only the active icon pack is downloaded', async ({ page }) => {
+  const packs = new Set();
+  page.on('request', r => { const m = r.url().match(/packs\/(\w+)\.svg/); if (m) packs.add(m[1]); });
+  await setUp(page);
+  await page.goto('/');
+  await page.locator('#settingsBtn').click();
+  await expect(page.locator('#packOptions label')).toHaveText(['Fluent', 'Arcade', 'Crayon', 'Tiles', 'Mono', /Emoji/]);
+  await expect.poll(() => [...packs].sort()).toEqual(['fluent', 'previews']);
+});
+
+test('the settings menu opens, names the player and closes', async ({ page }) => {
+  await setUp(page, { storage: { quizle_user: JSON.stringify({ id: 'u2', username: 'bob' }) } });
+  await page.goto('/');
+  await expect(page.locator('#screenIntro')).toHaveClass(/screen--active/);
+  const button = page.locator('#settingsBtn');
+  const menu   = page.locator('#settingsMenu');
+  await expect(menu).toBeHidden();
+  await expect(button).toHaveAttribute('aria-expanded', 'false');
+
+  // The button toggles it
+  await button.click();
+  await expect(menu).toBeVisible();
+  await expect(button).toHaveAttribute('aria-expanded', 'true');
+  await expect(page.locator('#settingsPlayer')).toHaveText('Playing as bob');
+  for (const choice of await page.locator('.settings-choice').all()) {
+    const size = await choice.boundingBox();
+    expect(Math.min(size?.width ?? 0, size?.height ?? 0)).toBeGreaterThanOrEqual(44);
+  }
+  await button.click();
+  await expect(menu).toBeHidden();
+
+  // Escape closes it and gives the focus back
+  await button.click();
+  await page.locator('#themeDark').check();
+  await page.keyboard.press('Escape');
+  await expect(menu).toBeHidden();
+  await expect(button).toBeFocused();
+
+  // So does a click elsewhere, which still does its job
+  await button.click();
+  await page.locator('#statsBtn').click();
+  await expect(menu).toBeHidden();
+  await expect(page.locator('#screenStats')).toHaveClass(/screen--active/);
+
+  // Signed out: no player line
+  await page.evaluate(() => localStorage.removeItem('quizle_user'));
+  await button.click();
+  await expect(menu).toBeVisible();
+  await expect(page.locator('#settingsPlayer')).toBeHidden();
+});
+
+test('the results count down to the next quiz, then offer it', async ({ page }) => {
+  await setUp(page, { storage: { [`quizle_finished_${TODAY}`]: '1', [`quizle_answers_${TODAY}`]: JSON.stringify(PATTERN) } });
+  await page.clock.install({ time: new Date('2026-03-10T21:58:30Z') }); // 23:58:30 in Athens
+  await page.goto('/');
+  await expect(page.locator('#nextQuiz')).toHaveText('Next quiz in 2m');
+  await expect(page.locator('#btnNextQuiz')).toBeHidden();
+
+  await page.clock.fastForward('01:00');
+  await expect(page.locator('#nextQuiz')).toHaveText('Next quiz in 1m');
+  await page.clock.fastForward('00:45');
+  await expect(page.locator('#nextQuiz')).toHaveText('A new quiz is ready!');
+  await expect(page.locator('#btnNextQuiz')).toBeVisible();
+});
+
+for (const width of [320, 360, 390]) {
+  test(`the header fits and the streak stays centred at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 700 });
+    await setUp(page, { storage: { [`quizle_finished_${TODAY}`]: '1', [`quizle_answers_${TODAY}`]: JSON.stringify(PATTERN) } });
+    await page.goto('/');
+    await expect(page.locator('#leaderboardBtn')).toBeVisible();
+    const box = async sel => {
+      const b = await page.locator(sel).boundingBox();
+      if (!b) throw new Error(`${sel} is not visible`);
+      return { left: b.x, right: b.x + b.width };
+    };
+    const [streak, logo, stats] = [await box('#streakBadge'), await box('.logo-text'), await box('#statsBtn')];
+    expect(Math.abs((streak.left + streak.right) / 2 - width / 2)).toBeLessThan(1);
+    expect(streak.left - logo.right).toBeGreaterThanOrEqual(8);
+    expect(stats.left - streak.right).toBeGreaterThanOrEqual(8);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBe(0);
+  });
+}

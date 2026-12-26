@@ -1,6 +1,6 @@
 /* =========================================================
    QUIZLE – js/icons.js
-   Icon packs: four SVG sprite sets in assets/packs/*.svg and
+   Icon packs: five SVG sprite sets in assets/packs/*.svg and
    native emoji. Share text is always emoji and is not affected.
 
    Usage:
@@ -8,23 +8,31 @@
      getIcon('streak')                    → SVG string (or emoji)
      getIcon('trophy', { size: 40 })      → sized SVG
      getCategoryIcon('Geography')         → category icon
-     cycleIconPack()                      → next pack, remembered
+     setIconPack('mono')                  → switch pack, remembered
+     getPackPreview('mono')               → sample icon for the settings menu
    ========================================================= */
 
 import { loadIconPack, storeIconPack } from './storage.js';
 
-export const AVAILABLE_PACKS = ['emoji', 'sketch', '2-tone-color', '2-tone', 'filled'];
-const DEFAULT_PACK = '2-tone-color';
+export const AVAILABLE_PACKS = ['fluent', 'arcade', 'crayon', 'tiles', 'mono', 'emoji'];
+const DEFAULT_PACK = 'fluent';
+
+// Packs that no longer exist → the closest one that does
+const RETIRED_PACKS = {
+  'default':      'fluent',
+  '2-tone-color': 'fluent',
+  'sketch':       'fluent',
+  '2-tone':       'mono',
+  'filled':       'mono',
+};
 
 let activePack = DEFAULT_PACK;
 
 /** Reads the remembered pack, migrating old settings. */
 export function initIconPack() {
-  activePack = loadIconPack() || DEFAULT_PACK;
-  if (activePack === 'default') {
-    activePack = DEFAULT_PACK;
-    storeIconPack(DEFAULT_PACK);
-  }
+  const stored = loadIconPack();
+  activePack = AVAILABLE_PACKS.includes(stored) ? stored : RETIRED_PACKS[stored] ?? DEFAULT_PACK;
+  if (stored && stored !== activePack) storeIconPack(activePack);
   // Migrate the old useEmojis setting if present
   if (localStorage.getItem('useEmojis') === 'true') {
     activePack = 'emoji';
@@ -35,14 +43,15 @@ export function initIconPack() {
   }
 }
 
-/** Switches to the next pack and remembers it. */
-export function cycleIconPack() {
-  activePack = AVAILABLE_PACKS[(AVAILABLE_PACKS.indexOf(activePack) + 1) % AVAILABLE_PACKS.length];
-  storeIconPack(activePack);
-  return activePack;
+export const getActivePack = () => activePack;
+
+/** Switches to `pack` and remembers it. */
+export function setIconPack(pack) {
+  activePack = pack;
+  storeIconPack(pack);
 }
 
-const EMOJI_MAP = {
+export const EMOJI_MAP = {
   streak: '🔥',
   trophy: '🏆',
   medal_gold: '🥇',
@@ -51,13 +60,10 @@ const EMOJI_MAP = {
   user: '👤',
   celebration: '🎉',
   clipboard: '📋',
-  theme_light: '○',
-  theme_dark: '◑',
   play: '▶',
   share: '↑',
-  back: '←',
-  back_hook: '↩',
   sparkles: '✨',
+  settings: '⚙️',
   stats: '📊',
   
   cat_geography: '🌍',
@@ -67,10 +73,10 @@ const EMOJI_MAP = {
   cat_music: '🎵',
   cat_technology: '💻',
   cat_sports: '⚽',
-  cat_art: '🎨',
+  cat_art: '🎭',
   cat_tv: '📺',
   cat_mythology: '⚡',
-  cat_famous: '🌟',
+  cat_famous: '👑',
   cat_knowledge: '🧠',
   cat_animals: '🦁',
   cat_games: '🎮',
@@ -96,6 +102,10 @@ const CATEGORY_KEY_MAP = {
   video_games:       'cat_games',
 };
 
+const emojiHtml = emoji => `<span aria-hidden="true">${emoji}</span>`;
+const svgHtml   = (ref, size, className) =>
+  `<svg width="${size}" height="${size}" class="${className}" aria-hidden="true" fill="none"><use href="assets/packs/${ref}"></use></svg>`;
+
 /**
  * Returns an <svg> HTML string for a given UI icon key, or the native
  * emoji when the emoji pack is active.
@@ -107,10 +117,18 @@ const CATEGORY_KEY_MAP = {
  */
 export function getIcon(key, opts = {}) {
   // Icons are decorative: screen readers skip them
-  if (activePack === 'emoji' && EMOJI_MAP[key]) return `<span aria-hidden="true">${EMOJI_MAP[key]}</span>`;
+  if (activePack === 'emoji' && EMOJI_MAP[key]) return emojiHtml(EMOJI_MAP[key]);
   const { size = 20, className = 'icon' } = opts;
-  const pack = activePack === 'emoji' ? 'sketch' : activePack;
-  return `<svg width="${size}" height="${size}" class="${className}" aria-hidden="true" fill="none"><use href="assets/packs/${pack}.svg#icon-${key}"></use></svg>`;
+  const sprite = activePack === 'emoji' ? DEFAULT_PACK : activePack; // for keys with no emoji, like 'back'
+  return svgHtml(`${sprite}.svg#icon-${key}`, size, className);
+}
+
+/**
+ * Sample icon of a pack, active or not. Drawn from one small file, so that
+ * showing the choices doesn't download every pack.
+ */
+export function getPackPreview(pack) {
+  return pack === 'emoji' ? emojiHtml(EMOJI_MAP.cat_geography) : svgHtml(`previews.svg#pack-${pack}`, 20, 'icon');
 }
 
 /**

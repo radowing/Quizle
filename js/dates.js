@@ -18,6 +18,22 @@ export function getTodayKey(now = new Date(), timeZone = APP_TIMEZONE) {
   return `${get('year')}-${get('month')}-${get('day')}`;
 }
 
+/** Whole minutes, rounded up, until the day changes in Europe/Athens. */
+export function minutesToNextDay(now = new Date()) {
+  const tomorrow = addDaysToDateStr(getTodayKey(now), 1);
+  // Midnight there is 21:00 or 22:00 UTC, depending on summer time
+  const midnight = [3, 2]
+    .map(offset => toUTC(tomorrow).getTime() - offset * 3_600_000)
+    .find(t => getTodayKey(new Date(t)) === tomorrow);
+  return Math.ceil((midnight - now.getTime()) / 60_000);
+}
+
+/** "5h 12m", or "12m" under an hour. */
+export function formatMinutes(minutes) {
+  const h = Math.floor(minutes / 60);
+  return h ? `${h}h ${minutes % 60}m` : `${minutes}m`;
+}
+
 /** Adds a signed number of days. */
 export function addDaysToDateStr(dateStr, days) {
   const date = toUTC(dateStr);

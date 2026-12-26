@@ -52,7 +52,7 @@ test('stats from this device: totals, distribution, streaks and categories', asy
   await expect(page.locator('.cat-card--best .cat-card-name')).toHaveText('Geography');
   await expect(page.locator('.cat-card--best .cat-card-pct')).toHaveText('67% · 6 of 9 right');
   await expect(page.locator('.cat-card--worst .cat-card-name')).toHaveText('History');
-  await expect(page.locator('.stats-note')).toHaveText('Categories count games played on this device.');
+  await expect(page.locator('#statsNote')).toHaveText('Games on this device only.');
 
   // Category names of older days are remembered after the first visit
   const cached = await page.evaluate(() => JSON.parse(localStorage.getItem('quizle_day_categories') || '{}'));
@@ -81,7 +81,7 @@ test('signed in: scores saved on other devices count too', async ({ page }) => {
 
   // 03-05 from Supabase only; 03-09 uses the saved 7 instead of this device's 4
   await expect(statNums(page)).toHaveText(['4', '6.8/9', '3', '3']);
-  await expect(page.locator('.stats-note')).toContainText('signed in as bob');
+  await expect(page.locator('#statsNote')).toHaveText('Scores from all your devices, categories from this one only.');
   const scoresCall = supabase.calls.find(c => c.rest === 'GET scores');
   expect(scoresCall?.url).toContain('user_id=eq.u2');
 });
@@ -95,7 +95,7 @@ test('signed in but Supabase fails: this device only, with a note', async ({ pag
   await page.goto('/');
   await page.locator('#statsBtn').click();
   await expect(statNums(page)).toHaveText(['3', '5.0/9', '3', '3']);
-  await expect(page.locator('.stats-note')).toHaveText("Couldn't load scores saved on other devices. Showing this device only.");
+  await expect(page.locator('#statsNote')).toHaveText("Couldn't load scores from your other devices.");
 });
 
 test('before the first game the screen says so, and back returns to the intro', async ({ page }) => {
