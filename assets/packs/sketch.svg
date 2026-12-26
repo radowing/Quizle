@@ -75,7 +75,7 @@
   </symbol>
 
   <symbol id="icon-back" viewBox="0 0 24 24">
-    <path d="M10.5 19.5 L3 12 M3 12 L10.5 4.5 M3 12 H21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M10.5 18.5 L4 12 L10.5 5.5 M4 12 H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   </symbol>
 
   <symbol id="icon-back_hook" viewBox="0 0 24 24">

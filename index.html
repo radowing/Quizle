@@ -168,7 +168,7 @@
       <div id="lbMainView">
         <div class="card lb-card">
           <div class="lb-header">
-            <button class="lb-back-btn" id="lbBackBtn"><span class="icon-slot" id="iconBackLb"></span> Results</button>
+            <button class="lb-btn back-btn icon-slot" id="lbBackBtn" title="Back to results" aria-label="Back to results"></button>
             <h1 class="lb-title" tabindex="-1"><span class="icon-slot" id="uiTrophy2" aria-hidden="true"></span> Leaderboard</h1>
             <div></div>
           </div>
@@ -194,7 +194,7 @@
       <div id="lbPastPanel" class="hidden">
         <div class="card lb-card">
           <div class="lb-header lb-header--centered">
-            <button class="lb-back-btn" id="lbPastBackBtn"><span class="icon-slot" id="iconBackLbPast"></span> Back</button>
+            <button class="lb-btn back-btn icon-slot" id="lbPastBackBtn" title="Back" aria-label="Back"></button>
             <h1 class="lb-title" id="lbPastTitle" tabindex="-1">Past Leaderboards</h1>
             <div></div>
           </div>
@@ -208,7 +208,7 @@
     <div id="screenStats" class="screen">
       <div class="card lb-card">
         <div class="lb-header lb-header--centered">
-          <button class="lb-back-btn" id="statsBackBtn"><span class="icon-slot" id="iconBackStats"></span> Back</button>
+          <button class="lb-btn back-btn icon-slot" id="statsBackBtn" title="Back" aria-label="Back"></button>
           <h1 class="lb-title" tabindex="-1"><span class="icon-slot" id="uiStats1" aria-hidden="true"></span> Statistics</h1>
           <div></div>
         </div>
@@ -224,7 +224,7 @@
     <div id="screenSaveScore" class="screen">
       <div class="card lb-card" id="saveFlowCard">
         <div class="lb-header lb-header--centered">
-          <button class="lb-back-btn" id="saveBackBtn"><span class="icon-slot" id="iconBackSave"></span> Results</button>
+          <button class="lb-btn back-btn icon-slot" id="saveBackBtn" title="Back to results" aria-label="Back to results"></button>
           <h1 class="lb-title" tabindex="-1">Save Score</h1>
           <div></div>
         </div>
@@ -267,7 +267,7 @@
           </div>
           <p class="save-error hidden" id="pinError" role="alert"></p>
           <button class="btn btn--primary save-submit-btn" id="pinSubmitBtn">Confirm</button>
-          <button class="save-switch-link" id="pinBackBtn"><span class="icon-slot" id="iconBackPin"></span> Choose different user</button>
+          <button class="save-switch-link" id="pinBackBtn">Choose different user</button>
         </div>
 
         <!-- Register -->
@@ -297,7 +297,7 @@
           </div>
           <p class="save-error hidden" id="regError" role="alert"></p>
           <button class="btn btn--primary save-submit-btn" id="regSubmitBtn">Create &amp; Save Score</button>
-          <button class="save-switch-link" id="regBackBtn"><span class="icon-slot" id="iconBackReg"></span> Choose existing user</button>
+          <button class="save-switch-link" id="regBackBtn">Choose existing user</button>
         </div>
 
         <!-- Done -->
@@ -307,7 +307,7 @@
             <p class="save-done-msg" id="saveDoneMsg" tabindex="-1"></p>
           </div>
           <button class="btn btn--primary save-submit-btn" id="saveDoneLbBtn"><span class="btn-icon icon-slot" id="uiTrophy3"></span> View Leaderboard</button>
-          <button class="save-switch-link" id="saveDoneResultsBtn"><span class="icon-slot" id="iconBackSaveDone"></span> Back to Results</button>
+          <button class="save-switch-link" id="saveDoneResultsBtn">Back to Results</button>
         </div>
       </div>
     </div>

@@ -54,7 +54,6 @@ const EMOJI_MAP = {
   clipboard: '📋',
   play: '▶',
   share: '↑',
-  back: '←',
   back_hook: '↩',
   sparkles: '✨',
   settings: '⚙️',

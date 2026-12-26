@@ -9,7 +9,7 @@ const SLOTS = {
   statsBtn:         'stats',
   settingsBtn:      'settings',
   uiStats1:         'stats',
-  iconBackStats:    'back',
+  statsBackBtn:     'back',
   uiCelebration1:   'celebration',
   uiCelebration2:   'celebration',
   uiTrophy1:        'trophy',
@@ -19,12 +19,9 @@ const SLOTS = {
   uiPlayIcon:       'play',
   uiShareIcon:      'share',
   iconSparkle:      'sparkles',
-  iconBackLb:       'back',
-  iconBackLbPast:   'back',
-  iconBackSave:     'back',
-  iconBackPin:      'back',
-  iconBackReg:      'back',
-  iconBackSaveDone: 'back',
+  lbBackBtn:        'back',
+  lbPastBackBtn:    'back',
+  saveBackBtn:      'back',
 };
 
 export function injectUIIcons() {

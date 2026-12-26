@@ -930,7 +930,6 @@ body.dark .category-tab.tab--active {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
   font-size: 0.78rem;
   font-weight: 600;
   color: var(--clr-text-muted);
@@ -1231,31 +1230,16 @@ hr {
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 10px;
-  padding: 8px 16px;
+  padding: 12px 16px;
   border-bottom: 1px solid var(--clr-border);
 }
 
 .lb-header > :first-child { justify-self: start; }
 .lb-header > :last-child  { justify-self: end; }
 
-.lb-back-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  font-size: 0.8rem;
-  font-weight: 700;
-  color: var(--clr-accent);
-  min-height: 44px;
-  margin-left: -12px;          /* lines the arrow up with the rows below */
-  padding: 0 12px;
-  border-radius: var(--radius-md);
-  border: 1px solid transparent;
-  transition: var(--transition);
-}
-
-.lb-back-btn:hover {
-  background: var(--clr-accent-lt);
-  border-color: #c4b5fd;
+.back-btn {
+  color: var(--clr-text);
+  font-size: 0.95rem;
 }
 
 .lb-title {
@@ -1827,8 +1811,6 @@ body.edition-100day.dark .edition-100day-results-banner {
   line-height: 1;
 }
 
-.lb-back-btn .icon-slot,
-.save-switch-link .icon-slot,
 .lb-title .icon-slot {
   vertical-align: 0;
 }
