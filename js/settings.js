@@ -2,14 +2,15 @@
 
 import { $ } from './ui.js';
 import * as storage from './storage.js';
-import { AVAILABLE_PACKS, getActivePack, setIconPack, getIcon } from './icons.js';
+import { AVAILABLE_PACKS, getActivePack, setIconPack, getPackPreview } from './icons.js';
 
 const PACK_LABELS = {
-  'emoji':        'Emoji',
-  'sketch':       'Sketch',
-  '2-tone-color': 'Two-tone color',
-  '2-tone':       'Two-tone',
-  'filled':       'Filled',
+  fluent: 'Fluent',
+  arcade: 'Arcade',
+  crayon: 'Crayon',
+  tiles:  'Tiles',
+  mono:   'Mono',
+  emoji:  'Emoji',
 };
 
 // ── Open and close ────────────────────────────────────────
@@ -55,8 +56,10 @@ function initTheme() {
 function initPacks(onPackChange) {
   $('packOptions').innerHTML = AVAILABLE_PACKS.map(pack => `
     <label class="settings-option">
-      <input type="radio" name="iconPack" value="${pack}" aria-label="${PACK_LABELS[pack]}"${pack === getActivePack() ? ' checked' : ''}>
-      <span class="settings-choice settings-choice--pack icon-slot">${getIcon('trophy', { pack })}</span>
+      <input type="radio" name="iconPack" value="${pack}"${pack === getActivePack() ? ' checked' : ''}>
+      <span class="settings-choice settings-choice--pack">
+        <span class="settings-pack-icon icon-slot">${getPackPreview(pack)}</span>${PACK_LABELS[pack]}
+      </span>
     </label>`).join('');
   $('packOptions').addEventListener('change', e => {
     setIconPack(e.target.value);

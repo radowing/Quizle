@@ -1144,7 +1144,7 @@ hr {
 
 .settings-packs {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 8px;
 }
 
@@ -1176,10 +1176,17 @@ hr {
   transition: var(--transition);
 }
 
-.settings-choice--pack.icon-slot {
-  display: flex;             /* fills its cell, unlike other icon slots */
+.settings-choice--pack {
+  flex-direction: column;
+  gap: 6px;
+  height: 68px;
   border-color: var(--clr-border);
-  font-size: 1.15rem;
+  font-size: 0.75rem;
+}
+
+.settings-pack-icon {
+  height: 28px;             /* same for SVG and emoji, so the names line up */
+  font-size: 1.35rem;
   color: var(--clr-text);
 }
 

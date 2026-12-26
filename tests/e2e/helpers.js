@@ -32,7 +32,7 @@ const EDITION_DAY = {
   date: EDITION_100DAY_DATE,
   categories: Array.from({ length: 14 }, (_, ci) => ({
     name: `Category ${ci + 1}`,
-    emoji: ['🧠', '📜', '🔬', '🌍', '⚽', '⚡', '🎨', '🎬', '🎵', '📺', '💻', '🦁', '🎮', '🌟'][ci],
+    emoji: ['🧠', '📜', '🔬', '🌍', '⚽', '⚡', '🎭', '🎬', '🎵', '📺', '💻', '🦁', '🎮', '👑'][ci],
     questions: [{ q: `Edition question ${ci + 1}`, options: ['A', 'B', 'C', 'D'], answer: 0 }],
   })),
 };

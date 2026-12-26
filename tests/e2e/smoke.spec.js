@@ -151,9 +151,9 @@ test('100-day edition preview: layout and share text', async ({ page }) => {
     '',
     '🧠🟩  📜🟩  🔬🟥',
     '🌍🟩  ⚽🟩  ⚡🟥',
-    '🎨🟩  🎬🟩  🎵🟥',
+    '🎭🟩  🎬🟩  🎵🟥',
     '📺🟩  💻🟩  🦁🟥',
-    '🎮🟩  🌟🟩',
+    '🎮🟩  👑🟩',
     '',
     'Score: 10/14',
     'Play at quizle.me',
@@ -255,10 +255,10 @@ test('theme and icon pack from the settings menu are remembered', async ({ page 
   await expect(page.locator('body')).toHaveClass(/dark/);
 
   const pack = name => page.locator(`#packOptions input[value="${name}"]`);
-  await expect(pack('2-tone-color')).toBeChecked();
-  await expect(page.locator('#introCategoryPreview use').first()).toHaveAttribute('href', 'assets/packs/2-tone-color.svg#icon-cat_geography');
-  await pack('filled').check();
-  await expect(page.locator('#introCategoryPreview use').first()).toHaveAttribute('href', 'assets/packs/filled.svg#icon-cat_geography');
+  await expect(pack('fluent')).toBeChecked();
+  await expect(page.locator('#introCategoryPreview use').first()).toHaveAttribute('href', 'assets/packs/fluent.svg#icon-cat_geography');
+  await pack('crayon').check();
+  await expect(page.locator('#introCategoryPreview use').first()).toHaveAttribute('href', 'assets/packs/crayon.svg#icon-cat_geography');
   await pack('emoji').check();
   await expect(page.locator('#introCategoryPreview .icon-slot').first()).toHaveText('🌍');
 
@@ -268,6 +268,23 @@ test('theme and icon pack from the settings menu are remembered', async ({ page 
   await page.locator('#settingsBtn').click();
   await expect(page.locator('#themeDark')).toBeChecked();
   await expect(pack('emoji')).toBeChecked();
+});
+
+test('retired icon packs move to the closest new one', async ({ page }) => {
+  await setUp(page, { storage: { activeIconPack: '2-tone' } });
+  await page.goto('/');
+  await expect(page.locator('#introCategoryPreview use').first()).toHaveAttribute('href', 'assets/packs/mono.svg#icon-cat_geography');
+  expect(await page.evaluate(() => localStorage.getItem('activeIconPack'))).toBe('mono');
+});
+
+test('only the active icon pack is downloaded', async ({ page }) => {
+  const packs = new Set();
+  page.on('request', r => { const m = r.url().match(/packs\/(\w+)\.svg/); if (m) packs.add(m[1]); });
+  await setUp(page);
+  await page.goto('/');
+  await page.locator('#settingsBtn').click();
+  await expect(page.locator('#packOptions label')).toHaveText(['Fluent', 'Arcade', 'Crayon', 'Tiles', 'Mono', /Emoji/]);
+  await expect.poll(() => [...packs].sort()).toEqual(['fluent', 'previews']);
 });
 
 test('the settings menu opens, names the player and closes', async ({ page }) => {

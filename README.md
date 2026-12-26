@@ -35,7 +35,7 @@ It's a hobby project I've been working on for a long time now, purely out of ent
 - **Leaderboards.** Pick a username and a 4-digit PIN to save your score and show up on the daily, weekly and past-week leaderboards. The quiz never depends on them: it keeps working when the database can't be reached.
 - **Statistics.** 📊 in the header opens your stats: games played, average score, how your scores are spread from 0 to 9, current and best streak, and your best and worst category. It counts the games on your device; if you're signed in, scores you saved on other devices count too (categories come from this device only, since the database keeps just each day's total).
 - **Accessible.** You can play with the keyboard alone (Tab and Enter, or `1`–`4` / `A`–`D` to answer). Right and wrong answers show ✓/✗, not just colours; screen readers hear the questions, answers and screen changes; colours meet WCAG AA contrast in both themes; animations stop if your device asks for reduced motion. Lighthouse gives it 100 for accessibility.
-- **Your look.** Light or dark mode, and five icon packs, picked from the settings menu: `2-tone-color` (the default), `2-tone`, `filled`, `sketch` and plain `emoji`.
+- **Your look.** Light or dark mode, and six icon packs, picked from the settings menu: Fluent (the default), Arcade (pixel art), Crayon, Tiles, Mono and plain emoji.
 - **Installable.** Add it to your phone's home screen like an app.
 - **Special editions.** Now and then a themed day, like the [100-Day Edition](#-special-editions).
 
