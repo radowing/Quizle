@@ -78,7 +78,7 @@ async function loadSaveUserList() {
     renderUserList(await fetchActiveUsers());
     showSavePanel('Users');
   } catch (e) {
-    showToast(supabaseErrorMessage(e, 'Failed to load users. Try again.'), true);
+    showToast(supabaseErrorMessage(e, "Couldn't load the players. Try again."), true);
     showScreen('results');
   }
 }
@@ -160,7 +160,7 @@ async function onRegisterSubmit() {
   const errEl       = $('regError');
   errEl.classList.add('hidden');
   const fail = msg => { errEl.textContent = msg; errEl.classList.remove('hidden'); };
-  if (!usernameRaw)         return fail('Please enter a username.');
+  if (!usernameRaw)         return fail('Enter a name.');
   if (!/^\d{4}$/.test(pin)) return fail('PIN must be exactly 4 digits.');
   if (pin !== pinConfirm)   return fail("PINs don't match.");
   const usernameNormalized = usernameRaw.toLowerCase();
@@ -169,7 +169,7 @@ async function onRegisterSubmit() {
   try {
     const { data: existing } = await (await getSupabase())
       .from('users').select('id').eq('username_normalized', usernameNormalized).maybeSingle();
-    if (existing) return fail('Username already taken.');
+    if (existing) return fail('That name is taken.');
     const pin_hash = await hashPIN(pin);
     const { data: newUser, error } = await (await getSupabase())
       .from('users')
@@ -179,7 +179,7 @@ async function onRegisterSubmit() {
     storage.saveUser(newUser);
     await trySaveScore(newUser);
   } catch (e) {
-    if (errEl.classList.contains('hidden')) showToast(supabaseErrorMessage(e, 'Registration failed. Try again.'), true);
+    if (errEl.classList.contains('hidden')) showToast(supabaseErrorMessage(e, "Couldn't create the player. Try again."), true);
   } finally {
     btn.disabled = false; btn.textContent = 'Create & Save Score';
   }
@@ -242,7 +242,7 @@ export function refreshSaveDoneIcon() {
 /** Wires the save-flow buttons and PIN inputs. */
 export function initSaveFlow({ onShowResults, onOpenLeaderboard }) {
   $('btnSaveScore').addEventListener('click', openSaveFlow);
-  $('saveBackBtn').addEventListener('click', () => showScreen('results'));
+  $('saveBackBtn').addEventListener('click', onShowResults);
   $('saveConfirmBtn').addEventListener('click', () => trySaveScore(storage.getSavedUser()));
   $('saveSwitchBtn').addEventListener('click', async () => { storage.clearUser(); await loadSaveUserList(); });
   $('saveCreateBtn').addEventListener('click', () => {
@@ -258,7 +258,6 @@ export function initSaveFlow({ onShowResults, onOpenLeaderboard }) {
   $('regSubmitBtn').addEventListener('click', onRegisterSubmit);
   $('regBackBtn').addEventListener('click', () => showSavePanel('Users'));
   $('saveDoneLbBtn').addEventListener('click', onOpenLeaderboard);
-  $('saveDoneResultsBtn').addEventListener('click', onShowResults);
 
   setupPinInputs(PIN_IDS);
   setupPinInputs(REG_PIN_IDS);

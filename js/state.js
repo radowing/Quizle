@@ -5,6 +5,7 @@ import { resolveEditions } from './editions.js';
 export const state = {
   todayData:  null,   // { date, categories: [...] } loaded from questions/YYYY-MM-DD.json
   todayKey:   '',     // 'YYYY-MM-DD' the answers belong to
+  loadedOn:   '',     // 'YYYY-MM-DD' the quiz was loaded on
   catIndex:   0,      // current category index (0-based)
   qIndex:     0,      // current question index within the category
   answers:    [],     // [[true, false, true], …] — one array per category

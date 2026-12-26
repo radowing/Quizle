@@ -32,7 +32,7 @@ test('plays a full day: intro → quiz → results → share text', async ({ pag
 
   // Intro
   await expect(page.locator('#screenIntro')).toHaveClass(/screen--active/);
-  await expect(page.locator('#dateBadge')).toHaveText('Mar 10, 2026');
+  await expect(page.locator('#introDate')).toHaveText('Mar 10, 2026');
   await expect(page.locator('#streakCount')).toHaveText('0');
   await expect(page.locator('#introCategoryPreview .intro-cat-pill')).toHaveText(['Geography', 'Music', 'Science']);
   await expect(page.locator('#leaderboardBtn')).toBeHidden();
@@ -50,7 +50,6 @@ test('plays a full day: intro → quiz → results → share text', async ({ pag
     for (let qi = 0; qi < 3; qi++) {
       await expect(page.locator('#catName')).toHaveText(DAY.categories[ci].name);
       await expect(page.locator('#catQCount')).toHaveText(`Question ${qi + 1} of 3`);
-      await expect(page.locator('#questionNumber')).toHaveText(`Category ${ci + 1} · Question ${qi + 1}`);
       await answer(page, ci, qi, PATTERN[ci][qi]);
       done++;
       await expect(page.locator('#progressLabel')).toHaveText(`${done} / 9`);
@@ -144,7 +143,7 @@ test('100-day edition preview: layout and share text', async ({ page }) => {
   await expect(page.locator('#screenResults')).toHaveClass(/screen--active/);
   await expect(page.locator('#edition100dayResultsBanner')).toBeVisible();
   await expect(page.locator('#resultsScore')).toHaveText('10 / 14');
-  await expect(page.locator('#dateBadge')).toHaveText('Mar 10, 2026');
+  await expect(page.locator('#introDate')).toHaveText('Mar 10, 2026');
 
   expect(await sharedText(page)).toBe([
     '🎉 Quizle · 100 Day Edition – Jul 4, 2026',
@@ -326,6 +325,20 @@ test('the settings menu opens, names the player and closes', async ({ page }) =>
   await button.click();
   await expect(menu).toBeVisible();
   await expect(page.locator('#settingsPlayer')).toBeHidden();
+});
+
+test('the results count down to the next quiz, then offer it', async ({ page }) => {
+  await setUp(page, { storage: { [`quizle_finished_${TODAY}`]: '1', [`quizle_answers_${TODAY}`]: JSON.stringify(PATTERN) } });
+  await page.clock.install({ time: new Date('2026-03-10T21:58:30Z') }); // 23:58:30 in Athens
+  await page.goto('/');
+  await expect(page.locator('#nextQuiz')).toHaveText('Next quiz in 2m');
+  await expect(page.locator('#btnNextQuiz')).toBeHidden();
+
+  await page.clock.fastForward('01:00');
+  await expect(page.locator('#nextQuiz')).toHaveText('Next quiz in 1m');
+  await page.clock.fastForward('00:45');
+  await expect(page.locator('#nextQuiz')).toHaveText('A new quiz is ready!');
+  await expect(page.locator('#btnNextQuiz')).toBeVisible();
 });
 
 for (const width of [320, 360, 390]) {

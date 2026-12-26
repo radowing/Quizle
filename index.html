@@ -91,12 +91,12 @@
         </div>
 
         <h1 class="intro-title" tabindex="-1">Quizle</h1>
+        <p class="intro-date" id="introDate"></p>
         <p class="intro-sub" id="introSubLabel">9 questions · 3 categories · 1 chance per day</p>
         <div class="intro-categories" id="introCategoryPreview"></div>
         <button class="btn btn--primary btn--large" id="btnStartQuiz">
           <span class="btn-icon icon-slot" id="uiPlayIcon"></span> Start Today's Quiz
         </button>
-        <p class="intro-hint">Answer one category at a time. No going back!</p>
       </div>
     </div>
 
@@ -127,7 +127,6 @@
 
       <!-- Question card -->
       <div class="card question-card" id="questionCard">
-        <div class="question-number" id="questionNumber"></div>
         <h2 class="question-text" id="questionText" tabindex="-1"></h2>
         <div class="options-grid" id="optionsGrid" role="group" aria-labelledby="questionText"></div>
       </div>
@@ -157,7 +156,10 @@
           </button>
         </div>
 
-        <p class="results-comeback">Come back tomorrow for a new challenge!</p>
+        <div class="results-next">
+          <p id="nextQuiz"></p>
+          <button class="btn btn--primary hidden" id="btnNextQuiz">Play Today's Quiz</button>
+        </div>
       </div>
     </div>
 
@@ -213,9 +215,10 @@
           <div></div>
         </div>
         <div class="stats-body" id="statsBody" aria-live="polite"></div>
-        <p class="stats-credit">
-          Questions from <a href="https://opentdb.com" target="_blank" rel="noopener">Open Trivia DB</a> (CC BY-SA 4.0)
-          and <a href="https://the-trivia-api.com" target="_blank" rel="noopener">The Trivia API</a> (CC BY-NC 4.0).
+        <p class="stats-note">
+          <span id="statsNote"></span>
+          Questions: <a href="https://opentdb.com" target="_blank" rel="noopener">Open Trivia DB</a> (CC BY-SA 4.0),
+          <a href="https://the-trivia-api.com" target="_blank" rel="noopener">The Trivia API</a> (CC BY-NC 4.0).
         </p>
       </div>
     </div>
@@ -245,7 +248,7 @@
             <strong class="save-identity-name" id="saveIdentityName"></strong>
           </div>
           <button class="btn btn--primary save-submit-btn" id="saveConfirmBtn">Save Score</button>
-          <button class="save-switch-link" id="saveSwitchBtn">Not you? Switch user</button>
+          <button class="save-switch-link" id="saveSwitchBtn">Not you? Switch player</button>
         </div>
 
         <!-- User list -->
@@ -253,7 +256,7 @@
           <p class="save-sub">Who's playing?</p>
           <div class="save-user-list" id="saveUserList"></div>
           <div class="save-or-divider"><span>or</span></div>
-          <button class="save-create-btn" id="saveCreateBtn">+ Create new username</button>
+          <button class="save-create-btn" id="saveCreateBtn">+ New player</button>
         </div>
 
         <!-- PIN entry -->
@@ -267,14 +270,14 @@
           </div>
           <p class="save-error hidden" id="pinError" role="alert"></p>
           <button class="btn btn--primary save-submit-btn" id="pinSubmitBtn">Confirm</button>
-          <button class="save-switch-link" id="pinBackBtn">Choose different user</button>
+          <button class="save-switch-link" id="pinBackBtn">Switch player</button>
         </div>
 
         <!-- Register -->
         <div class="save-panel hidden" id="savePanelRegister">
-          <p class="save-sub">Create your account</p>
+          <p class="save-sub">New player</p>
           <div class="save-field">
-            <label class="save-label" for="regUsername">Username</label>
+            <label class="save-label" for="regUsername">Name</label>
             <input type="text" id="regUsername" class="save-input" maxlength="30" autocomplete="off" spellcheck="false" placeholder="e.g. QuizMaster">
           </div>
           <div class="save-field">
@@ -297,7 +300,7 @@
           </div>
           <p class="save-error hidden" id="regError" role="alert"></p>
           <button class="btn btn--primary save-submit-btn" id="regSubmitBtn">Create &amp; Save Score</button>
-          <button class="save-switch-link" id="regBackBtn">Choose existing user</button>
+          <button class="save-switch-link" id="regBackBtn">Choose existing player</button>
         </div>
 
         <!-- Done -->
@@ -307,15 +310,12 @@
             <p class="save-done-msg" id="saveDoneMsg" tabindex="-1"></p>
           </div>
           <button class="btn btn--primary save-submit-btn" id="saveDoneLbBtn"><span class="btn-icon icon-slot" id="uiTrophy3"></span> View Leaderboard</button>
-          <button class="save-switch-link" id="saveDoneResultsBtn">Back to Results</button>
         </div>
       </div>
     </div>
 
   </main>
 
-  <!-- ─── DATE FOOTER ─────────────────────────────────────────────────── -->
-  <footer class="date-footer" id="dateBadge"></footer>
 
   <!-- ─── TOAST NOTIFICATION ────────────────────────────────────────────── -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>

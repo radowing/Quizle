@@ -5,6 +5,7 @@ import { state } from '../state.js';
 import { isCrossDevice } from '../storage.js';
 import { getCategoryIcon } from '../icons.js';
 import { EDITIONS, trophyFor } from '../editions.js';
+import { renderNextQuiz } from '../next-quiz.js';
 
 const categoryRow = (cat, dotsHtml, scoreText) => {
   const row = document.createElement('div');
@@ -59,6 +60,8 @@ export function renderResults() {
 
   // Hide the share button when score came from another device (no per-question data)
   $('btnCopyShare').classList.toggle('hidden', crossDevice);
+
+  renderNextQuiz();
 
   // Reveal the leaderboard button now that the quiz is complete
   $('leaderboardBtn').classList.remove('hidden');

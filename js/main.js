@@ -20,6 +20,7 @@ import {
   openLeaderboard, switchLbTab, openPastLeaderboards, onPastBackBtn, refreshLeaderboard,
 } from './leaderboard.js';
 import { initSaveFlow, refreshSaveDoneIcon } from './save-flow.js';
+import { initNextQuiz } from './next-quiz.js';
 import { openStats, closeStats, refreshStats } from './stats-screen.js';
 
 // ── Icon pack change ─────────────────────────────────────
@@ -98,6 +99,7 @@ function bindEvents() {
   $('lbPastBtn').addEventListener('click', openPastLeaderboards);
   $('lbPastBackBtn').addEventListener('click', onPastBackBtn);
 
+  initNextQuiz();
   initSaveFlow({ onShowResults: showResults, onOpenLeaderboard: openLeaderboard });
 }
 

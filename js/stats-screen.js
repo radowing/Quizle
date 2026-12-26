@@ -54,6 +54,7 @@ async function categoriesFor(days) {
 export async function openStats() {
   if (!isScreenActive('stats')) returnTo = activeScreen() || 'intro';
   showScreen('stats');
+  $('statsNote').textContent = '';
   $('statsBody').innerHTML =
     '<div class="lb-state"><div class="loading-spinner" aria-hidden="true"></div><p class="loading-text">Loading statistics…</p></div>';
 
@@ -121,9 +122,10 @@ function renderStats({ stats, user, remoteFailed }) {
     ? `<div class="cats">${categoryCard('best', stats.best)}${stats.worst ? categoryCard('worst', stats.worst) : ''}</div>`
     : '<p class="stats-empty">Play a few more days to see your best and worst categories.</p>';
 
-  let note = 'Categories count games played on this device.';
-  if (user && remoteFailed) note = "Couldn't load scores saved on other devices. Showing this device only.";
-  else if (user) note = `Games, average and distribution include scores saved on other devices (signed in as <strong>${escapeHtml(user.username)}</strong>). ${note}`;
+  $('statsNote').textContent =
+    !user        ? 'Games on this device only.' :
+    remoteFailed ? "Couldn't load scores from your other devices." :
+                   'Scores from all your devices, categories from this one only.';
 
   body.innerHTML = `
     <div class="stats-grid">
@@ -135,6 +137,5 @@ function renderStats({ stats, user, remoteFailed }) {
     <h2 class="stats-h">Score distribution</h2>
     <ol class="dist" start="0">${bars}</ol>
     <h2 class="stats-h">Categories</h2>
-    ${cats}
-    <p class="stats-note">${note}</p>`;
+    ${cats}`;
 }

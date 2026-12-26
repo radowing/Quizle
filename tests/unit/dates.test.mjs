@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   getTodayKey, addDaysToDateStr, daysBetween, getMondayOfDateStr, formatDateLabel, formatWeekRange,
+  minutesToNextDay, formatMinutes,
 } from '../../js/dates.js';
 
 test('getTodayKey uses Europe/Athens, not UTC', () => {
@@ -35,4 +36,19 @@ test('getMondayOfDateStr', () => {
 test('date labels', () => {
   assert.equal(formatDateLabel('2026-03-10'), 'Mar 10, 2026');
   assert.equal(formatWeekRange('2026-03-09', '2026-03-15'), 'Mar 9 – Mar 15');
+});
+
+test('minutesToNextDay counts to midnight in Athens', () => {
+  assert.equal(minutesToNextDay(new Date('2026-03-10T10:00:00Z')), 12 * 60);      // 12:00
+  assert.equal(minutesToNextDay(new Date('2026-07-01T10:00:00Z')), 11 * 60);      // 13:00, summer time
+  assert.equal(minutesToNextDay(new Date('2026-03-10T21:59:30Z')), 1);            // rounded up
+  assert.equal(minutesToNextDay(new Date('2026-03-10T22:00:00Z')), 24 * 60);      // midnight itself
+  assert.equal(minutesToNextDay(new Date('2026-03-28T22:00:00Z')), 23 * 60);      // clocks go forward
+  assert.equal(minutesToNextDay(new Date('2026-10-24T21:00:00Z')), 25 * 60);      // clocks go back
+});
+
+test('formatMinutes', () => {
+  assert.equal(formatMinutes(312), '5h 12m');
+  assert.equal(formatMinutes(60), '1h 0m');
+  assert.equal(formatMinutes(12), '12m');
 });

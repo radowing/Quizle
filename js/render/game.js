@@ -67,9 +67,8 @@ export function renderProgress() {
 export function renderQuestion(onAnswer) {
   const q = state.todayData.categories[state.catIndex].questions[state.qIndex];
 
-  $('questionNumber').textContent = `Category ${state.catIndex + 1} · Question ${state.qIndex + 1}`;
-  $('questionText').textContent   = q.q;
-  $('catQCount').textContent      = `Question ${state.qIndex + 1} of ${state.qPerCat}`;
+  $('questionText').textContent = q.q;
+  $('catQCount').textContent    = `Question ${state.qIndex + 1} of ${state.qPerCat}`;
 
   const grid = $('optionsGrid');
   grid.innerHTML = '';
