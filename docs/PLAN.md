@@ -42,12 +42,17 @@ The abstract ◆ ◈ ◇ ○ goes and no message takes its place. Instead, the l
 - **Keep the ring as an alternative** the owner may switch to later: green or red pieces in the order they were answered. Build both and choose with one constant in `js/config.js`; no setting for players. The ring needs answers, so a score from another device fills it in proportion.
 - **Keep it small:** the results must fit without scrolling wherever they do today. In the mock-up a 104px shape with an 18px gap in the card (instead of 24px) just fits 390×664 and 360×640. Without a signed-in player and with one, light and dark.
 - The 100-day edition has 14 pieces. Give the shape one text for screen readers.
+- **The mock-up the owner approved**, in the units of the splash logo (centre 256, 254): arcs of radius 98.
+  - Q: `viewBox="138 136 242 250"`, stroke 34, a gap of 0.07 rad between pieces and 0.62 rad for the tail, centred at 45° (bottom right). Filled `--clr-accent`, the rest `--clr-border-hv`. Tail `M312 291L377 354L347 384L283 321z` in the accent colour at every score, with a 9-unit outline in `--clr-surface`.
+  - Ring: `viewBox="144 142 224 224"`, stroke 24, a gap of 0.09 rad, starting at the top. `--clr-correct` and `--clr-wrong`.
+  - Score at 1.45rem in `--clr-text`, centred on the circle. The title goes under the shape.
 
 ## Phase 17 — Readable small text
 
 - Nothing under 12px; tab names, "Question 1 of 3" and the statistics labels grow by 1–2px.
 - **Carefully** (owner's words): no text may wrap onto a new line that doesn't today. Compare 320, 360 and 390px, with the longest names ("General Knowledge", "Famous People", "Art & Culture").
-- Progress dots 8px, with a grey for the ones to come that shows on the active tab in both themes. A wrong answer stays a ring, so it doesn't differ by colour alone.
+- The sizes in the mock-up the owner approved: tab names, letters, statistics labels and the note under them 0.78rem; "Question 1 of 3", "2 / 9" and the numbers beside the bars 0.82–0.84rem; category name and answers 0.95rem.
+- Progress dots 8px, 5px apart, with `--clr-text-muted` at 50% for the ones to come, which shows on the active tab in both themes. A wrong answer stays a ring, so it doesn't differ by colour alone.
 
 ---
 
