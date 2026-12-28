@@ -31,5 +31,5 @@ test('the service worker shows the reminder for an empty push', async ({ page, c
   await expect.poll(() => page.evaluate(async () => {
     const registration = await navigator.serviceWorker.ready;
     return (await registration.getNotifications()).map(n => [n.title, n.body, n.tag]);
-  })).toEqual([["Today's quiz is waiting", '9 questions. Keep your streak going!', 'daily-reminder']]);
+  })).toEqual([['Daily quiz', 'Keep your streak going 🔥', 'daily-reminder']]);
 });

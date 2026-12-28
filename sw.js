@@ -1,9 +1,13 @@
 // Service worker: shows the daily reminder and opens the quiz from it.
 // It caches nothing. The push has no content, so the text lives here.
 
+// A new version takes over at once, so a changed text shows from the next reminder
+self.addEventListener('install', () => self.skipWaiting());
+
 self.addEventListener('push', event => {
-  event.waitUntil(self.registration.showNotification("Today's quiz is waiting", {
-    body: '9 questions. Keep your streak going!',
+  // iPhones add "from Quizle" after the title: keep it short and readable with that
+  event.waitUntil(self.registration.showNotification('Daily quiz', {
+    body: 'Keep your streak going 🔥',
     icon: '/assets/icon-192.png',
     tag:  'daily-reminder',
   }));
