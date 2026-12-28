@@ -255,9 +255,9 @@
         <div class="save-panel hidden" id="savePanelUsers">
           <p class="save-sub">Who's playing?</p>
           <div class="save-user-list" id="saveUserList"></div>
-          <button class="save-switch-link" id="saveFindBtn">Not on the list?</button>
           <div class="save-or-divider"><span>or</span></div>
           <button class="save-create-btn" id="saveCreateBtn">+ New player</button>
+          <button class="save-switch-link" id="saveFindBtn">Not on the list? Sign in by name</button>
         </div>
 
         <!-- PIN entry -->
@@ -276,10 +276,10 @@
 
         <!-- Sign in by name: players the list hides after ACTIVE_USER_DAYS without a score -->
         <div class="save-panel hidden" id="savePanelFind">
-          <p class="save-sub">Haven't played in a while? Sign in with your name and PIN.</p>
+          <p class="save-sub">Returning player</p>
           <div class="save-field">
             <label class="save-label" for="findUsername">Name</label>
-            <input type="text" id="findUsername" class="save-input" maxlength="30" autocomplete="off" spellcheck="false">
+            <input type="text" id="findUsername" class="save-input" maxlength="30" autocomplete="off" spellcheck="false" placeholder="e.g. QuizMaster">
           </div>
           <div class="save-field">
             <span class="save-label" id="findPinLabel">4-digit PIN</span>
@@ -292,7 +292,7 @@
           </div>
           <p class="save-error hidden" id="findError" role="alert"></p>
           <button class="btn btn--primary save-submit-btn" id="findSubmitBtn">Confirm</button>
-          <button class="save-switch-link" id="findBackBtn">Back to the list</button>
+          <button class="save-switch-link" id="findBackBtn">Choose from the list</button>
         </div>
 
         <!-- Register -->
