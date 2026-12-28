@@ -2,7 +2,7 @@
 -- reads and writes (the real tables live in Supabase and are not in git).
 -- psql variables pick the column types, so the migration is tested with
 -- both likely shapes: :id_type (uuid | bigint, with :id_column its full
--- column definition) and :date_type (date | text).
+-- column definition, for both tables) and :date_type (date | text).
 
 drop schema if exists public cascade;
 create schema public;
@@ -31,7 +31,7 @@ create table public.users (
 );
 
 create table public.scores (
-  id        bigint generated always as identity primary key,
+  id        :id_column,
   user_id   :id_type not null references public.users (id),
   score     integer not null,
   played_at :date_type not null
