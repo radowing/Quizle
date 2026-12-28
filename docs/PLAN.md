@@ -20,7 +20,7 @@ Work on a new branch <branch> from the latest main. Read docs/PLAN.md (Conventio
 
 ## Summary
 
-Phases 1–15 and the README refresh are done (short notes below). Phases 10–17 come from a full review on 2026-12-28.
+Phases 1–16 and the README refresh are done (short notes below). Phases 10–17 come from a full review on 2026-12-28.
 
 | # | Phase | Branch | Model | Status |
 |---|---|---|---|---|
@@ -30,22 +30,10 @@ Phases 1–15 and the README refresh are done (short notes below). Phases 10–1
 | 13 | Account in the settings, automatic save | `feat/account-and-auto-save` | Opus 5.6 | ✅ Done |
 | 14 | Phone back button | `feat/back-button` | Opus 5.6 | ✅ Done |
 | 15 | World Cup skin out, Inter self-hosted | `chore/lighter-page` | Sonnet 5.6 | ✅ Done |
-| 16 | The Q as the score on the results | `feat/results-q` | Sonnet 5.6 | Next |
-| 17 | Readable small text | `style/readable-text` | Sonnet 5.6 | Ready |
+| 16 | The Q as the score on the results | `feat/results-q` | Sonnet 5.6 | ✅ Done |
+| 17 | Readable small text | `style/readable-text` | Sonnet 5.6 | Next |
 
 ---
-
-## Phase 16 — The Q as the score on the results
-
-The abstract ◆ ◈ ◇ ○ goes and no message takes its place. Instead, the logo's **Q** (owner's decision), made of one piece per question: as many in the accent colour as there were right answers, clockwise from the tail, the rest grey, and the score in the middle (it replaces the big score too).
-
-- **Keep the ring as an alternative** the owner may switch to later: green or red pieces in the order they were answered. Build both and choose with one constant in `js/config.js`; no setting for players. The ring needs answers, so a score from another device fills it in proportion.
-- **Keep it small:** the results must fit without scrolling wherever they do today. In the mock-up a 104px shape with an 18px gap in the card (instead of 24px) just fits 390×664 and 360×640. Without a signed-in player and with one, light and dark.
-- The 100-day edition has 14 pieces. Give the shape one text for screen readers.
-- **The mock-up the owner approved**, in the units of the splash logo (centre 256, 254): arcs of radius 98.
-  - Q: `viewBox="138 136 242 250"`, stroke 34, a gap of 0.07 rad between pieces and 0.62 rad for the tail, centred at 45° (bottom right). Filled `--clr-accent`, the rest `--clr-border-hv`. Tail `M312 291L377 354L347 384L283 321z` in the accent colour at every score, with a 9-unit outline in `--clr-surface`.
-  - Ring: `viewBox="144 142 224 224"`, stroke 24, a gap of 0.09 rad, starting at the top. `--clr-correct` and `--clr-wrong`.
-  - Score at 1.45rem in `--clr-text`, centred on the circle. The title goes under the shape.
 
 ## Phase 17 — Readable small text
 
@@ -53,6 +41,8 @@ The abstract ◆ ◈ ◇ ○ goes and no message takes its place. Instead, the l
 - **Carefully** (owner's words): no text may wrap onto a new line that doesn't today. Compare 320, 360 and 390px, with the longest names ("General Knowledge", "Famous People", "Art & Culture").
 - The sizes in the mock-up the owner approved: tab names, letters, statistics labels and the note under them 0.78rem; "Question 1 of 3", "2 / 9" and the numbers beside the bars 0.82–0.84rem; category name and answers 0.95rem.
 - Progress dots 8px, 5px apart, with `--clr-text-muted` at 50% for the ones to come, which shows on the active tab in both themes. A wrong answer stays a ring, so it doesn't differ by colour alone.
+
+**Then the plan is complete, so clean up (owner's request, 2026-12-28):** cut this file (and `CLAUDE.md`, if there is one by then) down to what future work still needs, so it stops filling the context: the conventions, the out-of-scope list and the few notes that the code or README don't already tell. Do the same for Claude's memory notes on this repository: list for the owner what would go.
 
 ---
 
@@ -73,6 +63,7 @@ The abstract ◆ ◈ ◇ ○ goes and no message takes its place. Instead, the l
 - **13 — account, automatic save:** `js/score.js` saves a signed-in player's score when the quiz ends. A score that can't be saved waits in `quizle_pending_saves` with its player's id, and later visits save it. The settings have Switch, Change PIN and Sign out (`js/save-flow.js`), and `change_pin()` needs `20261228020000_change_pin.sql`. A saved score never moves to another player: whoever borrows the phone switches before the end.
 - **14 — back button:** every screen above home is an entry in the browser's history (`js/nav.js`). Open one with `openView()` and leave it with `goBack()` or `goToHome()`; calling `showScreen()` alone leaves the back button behind. A new screen needs a view in `initNav()` in `js/main.js`. The settings menu isn't an entry: `CloseWatcher` closes it on Android.
 - **15 — lighter page:** the World Cup skin and the settings only it used are gone; the 100-Day Edition is the template. Inter comes from `assets/fonts/` (the same files as Google Fonts). They are cached for a year, so a new version needs a new file name.
+- **16 — the Q as the score:** `js/render/score-shape.js` draws it, one piece per question. `SCORE_SHAPE` in `js/config.js` switches to the ring of green and red pieces (`'ring'`). A test keeps the results from scrolling at 390×664 and 360×640; only 6px are left at 360×640.
 - **After phases 1–9 (2026-12-28):**
   - **Sign in by name** for players the save list hides after 30 days without a score.
   - **Daily reminder:** `js/reminder.js`, `sw.js`, the `daily-reminder` Edge Function and `push_subscriptions`; setup and how to test on real phones in the README. Tried on an iPhone and an Android phone. The function runs with "Verify JWT" off on purpose: `claim_due_reminders()` decides who gets a reminder. Android can show it some minutes late when the phone is idle; `Urgency: high` in the function is the next thing to try if that bothers anyone.

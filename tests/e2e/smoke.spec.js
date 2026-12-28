@@ -61,7 +61,9 @@ test('plays a full day: intro → quiz → results → share text', async ({ pag
   // Results
   await expect(page.locator('#screenResults')).toHaveClass(/screen--active/, { timeout: 5000 });
   await expect(page.locator('#resultsScore')).toHaveText('6 / 9');
-  await expect(page.locator('#resultsTrophy')).toHaveText('◇');
+  await expect(page.getByRole('img', { name: 'Score: 6 out of 9' })).toBeVisible();
+  await expect(page.locator('.score-piece--on')).toHaveCount(6);
+  await expect(page.locator('.score-piece--off')).toHaveCount(3);
   await expect(page.locator('.result-cat-score')).toHaveText(['2/3', '3/3', '1/3']);
   await expect(page.locator('.result-category-row').first().locator('.result-dot')).toHaveText(['🟩', '🟥', '🟩']);
   await expect(page.locator('#leaderboardBtn')).toBeVisible();
@@ -129,6 +131,21 @@ test('shows a retry button when the questions fail to load', async ({ page }) =>
   await expect(page.locator('#screenIntro')).toHaveClass(/screen--active/);
 });
 
+test('the results fit on a small phone without scrolling', async ({ page }) => {
+  await setUp(page, {
+    storage: {
+      [`quizle_answers_${TODAY}`]: JSON.stringify(PATTERN),
+      [`quizle_finished_${TODAY}`]: '1',
+    },
+  });
+  for (const size of [{ width: 390, height: 664 }, { width: 360, height: 640 }]) {
+    await page.setViewportSize(size);
+    await page.goto('/');
+    await expect(page.locator('#screenResults')).toHaveClass(/screen--active/);
+    expect(await page.evaluate(() => document.documentElement.scrollHeight)).toBeLessThanOrEqual(size.height);
+  }
+});
+
 test('100-day edition preview: layout and share text', async ({ page }) => {
   const answers = EDITION_DAY.categories.map((_, ci) => [ci % 3 !== 2]);
   await setUp(page, {
@@ -143,6 +160,8 @@ test('100-day edition preview: layout and share text', async ({ page }) => {
   await expect(page.locator('#screenResults')).toHaveClass(/screen--active/);
   await expect(page.locator('#edition100dayResultsBanner')).toBeVisible();
   await expect(page.locator('#resultsScore')).toHaveText('10 / 14');
+  await expect(page.locator('.score-piece--on')).toHaveCount(10);
+  await expect(page.locator('.score-piece--off')).toHaveCount(4);
   await expect(page.locator('#introDate')).toHaveText('Mar 10, 2026');
 
   expect(await sharedText(page)).toBe([

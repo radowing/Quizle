@@ -17,7 +17,7 @@ Quizle is a small daily trivia game I've been building for fun, inspired by Word
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/results-dark.png">
-  <img src="docs/screenshots/results-light.png" alt="The results screen with the score per category" width="200">
+  <img src="docs/screenshots/results-light.png" alt="The results screen: the logo's Q filled as far as the score, and the score per category" width="200">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/stats-dark.png">
@@ -70,7 +70,7 @@ One of the question sources, The Trivia API, is free for **non-commercial use on
 | `js/settings.js` | The settings menu: theme, icon pack, daily reminder, and who is playing |
 | `js/reminder.js`, `sw.js` | The daily reminder: this device's push subscription, and the service worker that shows the notification |
 | `js/splash.js` | The logo that covers the page while the app opens |
-| `js/render/`, `js/ui.js` | The screens, and small DOM helpers (focus, toasts, screen-reader announcements) |
+| `js/render/`, `js/ui.js` | The screens, the Q that shows the score, and small DOM helpers (focus, toasts, screen-reader announcements) |
 | `questions/` | One file per day, `YYYY-MM-DD.json` |
 | `bank/` | The local question banks |
 | `scripts/` | The question pipeline (see [Questions](#-questions)) |
@@ -156,7 +156,7 @@ node scripts/build-bank-tta.js                             # update The Trivia A
 
 ## 🎉 Special editions
 
-Editions live in `js/editions.js` as plain data: dates, a URL parameter to preview them any day, a body class for their CSS, and settings for the share text and results. Adding one means an entry there, CSS for its class in `css/style.css`, and any extra elements in `index.html`.
+Editions live in `js/editions.js` as plain data: dates, a URL parameter to preview them any day, a body class for their CSS, and settings for the share text and answer marks. Adding one means an entry there, CSS for its class in `css/style.css`, and any extra elements in `index.html`.
 
 - **✦ 100-Day Edition** (July 4, 2026): 14 questions, one from each of the 14 categories Quizle had then, with a gold and amber look and a compact share grid. Preview it with `?edition100day=1` (add `&reset=1` to start over); nothing is saved in preview.
 
