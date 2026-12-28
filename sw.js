@@ -5,11 +5,12 @@
 self.addEventListener('install', () => self.skipWaiting());
 
 self.addEventListener('push', event => {
-  // iPhones add "from Quizle" after the title: keep it short and readable with that
-  event.waitUntil(self.registration.showNotification('Daily quiz', {
-    body: 'Keep your streak going 🔥',
-    icon: '/assets/icon-192.png',
-    tag:  'daily-reminder',
+  // One sentence on both: iPhones add "from Quizle" after the title, Android doesn't
+  event.waitUntil(self.registration.showNotification('A new quiz', {
+    body:  'is waiting for you 🔥',
+    icon:  '/assets/icon-192.png',
+    badge: '/assets/badge-96.png', // Android's small icon: only its shape counts
+    tag:   'daily-reminder',
   }));
 });
 

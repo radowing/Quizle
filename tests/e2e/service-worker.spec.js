@@ -27,9 +27,15 @@ test('the service worker shows the reminder for an empty push', async ({ page, c
     await navigator.serviceWorker.ready;
   });
   const registrationId = await registered;
-  await cdp.send('ServiceWorker.deliverPushMessage', { origin: new URL(page.url()).origin, registrationId, data: '' });
-  await expect.poll(() => page.evaluate(async () => {
-    const registration = await navigator.serviceWorker.ready;
-    return (await registration.getNotifications()).map(n => [n.title, n.body, n.tag]);
-  })).toEqual([['Daily quiz', 'Keep your streak going 🔥', 'daily-reminder']]);
+  // Asking for the notifications while Chromium is still showing one can lose it:
+  // give it a moment, and push again if it's missing
+  await expect(async () => {
+    await cdp.send('ServiceWorker.deliverPushMessage', { origin: new URL(page.url()).origin, registrationId, data: '' });
+    await page.waitForTimeout(500);
+    const shown = await page.evaluate(async () => {
+      const registration = await navigator.serviceWorker.ready;
+      return (await registration.getNotifications()).map(n => [n.title, n.body, n.tag, new URL(n.badge).pathname]);
+    });
+    expect(shown).toEqual([['A new quiz', 'is waiting for you 🔥', 'daily-reminder', '/assets/badge-96.png']]);
+  }).toPass({ timeout: 10_000 });
 });
