@@ -40,7 +40,7 @@ test('The Trivia API questions are sorted into Quizle categories by category and
   assert.equal(categoryOf(tta('history', ['topic:greek-mythology'])), 'Art & Culture');
   assert.equal(categoryOf(tta('geography', ['animal:big-cats'])), 'Science');
   assert.equal(categoryOf(tta('society_and_culture')), 'Art & Culture');
-  assert.equal(categoryOf(tta('food_and_drink', ['animal:fish'])), null); // no Food & Drink category
+  assert.equal(categoryOf(tta('food_and_drink', ['animal:fish'])), 'Food & Drink'); // not Science
   // OpenTDB ids go to the active category that lists them
   assert.equal(categoryOf({ source: 'opentdb', category: 20 }), 'Art & Culture');
   assert.equal(categoryOf({ source: 'opentdb', category: 27 }), 'Science');

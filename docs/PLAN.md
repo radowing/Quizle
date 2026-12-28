@@ -20,27 +20,20 @@ Work on a new branch <branch> from the latest main. Read docs/PLAN.md (Conventio
 
 ## Summary
 
-Phases 1–10 and the README refresh are done (short notes below). Phases 10–17 come from a full review on 2026-12-28.
+Phases 1–11 and the README refresh are done (short notes below). Phases 10–17 come from a full review on 2026-12-28.
 
 | # | Phase | Branch | Model | Status |
 |---|---|---|---|---|
 | 10 | Streak, progress and midnight bugs | `fix/streaks-and-lost-answers` | Opus 5.6 | ✅ Done |
-| 11 | Four weeks of questions, Food & Drink | `feat/question-stock` | Opus 5.6 | Next |
-| 12 | Database backup | `chore/database-backup` | Opus 5.6 | Ready |
+| 11 | Four weeks of questions, Food & Drink | `feat/question-stock` | Opus 5.6 | ✅ Done |
+| 12 | Database backup | `chore/database-backup` | Opus 5.6 | Next |
 | 13 | Account in the settings, automatic save | `feat/account-and-auto-save` | Opus 5.6 | Ready |
 | 14 | Phone back button | `feat/back-button` | Opus 5.6 | Ready |
 | 15 | World Cup skin out, Inter self-hosted | `chore/lighter-page` | Sonnet 5.6 | Ready |
-| 16 | A shape for the score on the results | `feat/results-shape` | Sonnet 5.6 | Waiting: ring or Q |
+| 16 | The Q as the score on the results | `feat/results-q` | Sonnet 5.6 | Ready |
 | 17 | Readable small text | `style/readable-text` | Sonnet 5.6 | Ready |
 
 ---
-
-## Phase 11 — Four weeks of questions, Food & Drink
-
-- Keep **28 days** ready instead of adding 7: a run after a missed week catches up by itself. Generator option (for example `--ready 28`), workflow, inventory threshold (warn under 21), README.
-- **Add Food & Drink 🍕** (owner's decision): `food_and_drink` in `TTA_RULES` has 584 questions, 360 of them easy or medium. Needs an icon in all five packs and in `EMOJI_MAP`. Do it before the first 28-day fill, or it first shows up a month later.
-- **Famous People** has 58 questions left. Recommended: feed it The Trivia API's questions tagged with world leaders, US presidents, monarchs, explorers, inventors and scientists (about 295, mostly from History, which can spare them). Otherwise retire it. **Ask the owner.**
-- Simulated on 2026-12-28 with that day's banks and Food & Drink added, the categories run out in this order: Famous People April 2027, TV & Series September 2027, Technology October 2027, Food & Drink April 2028, Movies July 2028, the rest September–October 2028.
 
 ## Phase 12 — Database backup
 
@@ -68,13 +61,12 @@ Use the History API, so that back goes to the previous screen (past week → pas
 - Remove the World Cup edition: `js/editions.js`, its CSS, `assets/favicon-worldcup.png`, the favicon and manifest swap in `applyEditions()`, and the settings only it used (`leaderboardIcon`, `hatTricks`, `favicon`, `dotMarks`), with their tests and README lines. The 100-Day Edition stays as the template.
 - Serve Inter from `assets/fonts/` (variable `woff2`; Latin, Latin Extended and Greek, for player names) with its OFL licence in `THIRD_PARTY_NOTICES.md`. Compare screenshots before and after: nothing may look different. Drop the Google Fonts links.
 
-## Phase 16 — A shape for the score on the results
+## Phase 16 — The Q as the score on the results
 
-The abstract ◆ ◈ ◇ ○ goes and no message takes its place. Instead, a shape of one piece per question with the score in the middle (it replaces the big score too). **Ask the owner which:** they first picked the ring, then asked to see the Q with more scores.
+The abstract ◆ ◈ ◇ ○ goes and no message takes its place. Instead, the logo's **Q** (owner's decision), made of one piece per question: as many in the accent colour as there were right answers, clockwise from the tail, the rest grey, and the score in the middle (it replaces the big score too).
 
-- **Ring:** green or red pieces in the order they were answered. Right and wrong differ only by colour here; the rows below keep their ✓ and ✗. A score from another device has no answers to show: fill it in proportion.
-- **Q:** the logo's Q, with as many pieces in the accent colour as there were right answers, clockwise from its tail.
-- **Keep it small:** the whole results card, down to the countdown, must fit without scrolling wherever it does today. Check 390×664 (an iPhone with Safari's bars) and 360×640.
+- **Keep the ring as an alternative** the owner may switch to later: green or red pieces in the order they were answered. Build both and choose with one constant in `js/config.js`; no setting for players. The ring needs answers, so a score from another device fills it in proportion.
+- **Keep it small:** the results must fit without scrolling wherever they do today. In the mock-up a 104px shape with an 18px gap in the card (instead of 24px) just fits 390×664 and 360×640. Without a signed-in player and with one, light and dark.
 - The 100-day edition has 14 pieces. Give the shape one text for screen readers.
 
 ## Phase 17 — Readable small text
@@ -93,10 +85,11 @@ The abstract ◆ ◈ ◇ ○ goes and no message takes its place. Instead, a sha
 - **5 — leaderboard in SQL:** `daily_leaderboard`, `weekly_leaderboard`, `past_week_winners`, `active_users` (`SECURITY INVOKER`, need anon read of `scores` and `users.id, users.username`). Migrations are tested in CI by `supabase/tests/run.sh`.
 - **6 — protect PINs (light, owner's choice for 3 players):** `check_pin()` checks the PIN in the database with a 15-minute lock after 5 wrong tries; column grants hide `pin_hash` and stop anon updates of anything but streaks and any change to scores. No sessions or bcrypt: players stay trusted and nobody re-enters their PIN. Signed-in Supabase data for Phase 8: `users.streak, streak_last` and `scores` stay readable.
 - **7 — accessibility and assets:** Lighthouse accessibility 94 → 100; `tests/e2e/accessibility.spec.js` runs axe-core on every screen (light and dark) and plays a keyboard-only game, so keep it green when changing the UI (new text colours: use `--clr-text-muted`, not `--clr-text-dim`). Icons: `assets/favicon-32.png`, `apple-touch-icon-180.png`, `icon-192/512.png`, `icon-maskable-192/512.png`.
-- **8 — player stats:** `js/stats.js` (pure, unit-tested) and `js/stats-screen.js`; category names per day are cached in `quizle_day_categories` (saved at finish, older days read once from `questions/`). A new UI icon needs a symbol in all five icon packs (`assets/packs/`) plus `EMOJI_MAP`; `tests/unit/icons.test.mjs` checks it.
-- **9 — second source:** The Trivia API (free, no key, CC BY-NC 4.0: **Quizle must stay non-commercial**) in `bank/the-trivia-api.json`, collected by `scripts/build-bank-tta.js` (random draws per category × difficulty; unchanged buckets are skipped) in the weekly Action; `TTA_RULES` in `categories.js` sorts it by category and tags; credits on the Statistics screen. A dry run on 2026-12-22 filled days to **mid-August 2028**; Famous People runs out first (~April 2027), then Technology and TV & Series (~September 2027). Unused: The Trivia API's Food & Drink (~580 questions), a possible new category.
+- **8 — player stats:** `js/stats.js` (pure, unit-tested) and `js/stats-screen.js`; category names per day are cached in `quizle_day_categories` (saved at finish, older days read once from `questions/`). A new UI icon needs a symbol in all five SVG icon packs (`assets/packs/`) plus `EMOJI_MAP`; `tests/unit/icons.test.mjs` checks it.
+- **9 — second source:** The Trivia API (free, no key, CC BY-NC 4.0: **Quizle must stay non-commercial**) in `bank/the-trivia-api.json`, collected by `scripts/build-bank-tta.js` (random draws per category × difficulty; unchanged buckets are skipped) in the weekly Action; `TTA_RULES` in `categories.js` sorts it by category and tags; credits on the Statistics screen.
 - **Final — README and public release:** README rewritten in the first person and checked against the code, with screenshots (`docs/screenshots/`, light and dark). Added `LICENSE` (MIT) and `THIRD_PARTY_NOTICES.md` (question licences, Phosphor Icons' MIT notice for the SVG packs); removed `scripts/legacy/`; no secrets in the files or the history (the Supabase key in `js/config.js` is public by design). Keep the README in step when something changes.
 - **10 — streaks, lost answers, midnight:** the device's streak now remembers whose it is (`quizle_streak_user`; `''` for nobody), and `syncStreak()` in `js/progress.js` is the only place that reconciles it with the database. An answer moves the game on in the state at once; only the screen waits (`js/quiz.js`). A page left open past midnight opens the new quiz when that loses nothing (`canLeave()` in `js/next-quiz.js`), and always when the reminder is tapped. `theme-color` follows the theme.
+- **11 — question stock:** the weekly run keeps 28 days ready (`--ready`), and the inventory complains under 21, so a new category first shows up about a month after it's added. Food & Drink 🍕 added. Famous People gets no questions from the other categories (owner's decision): it's marked `lastRun` in `categories.js` and runs out around April 2027. **Then retire it.** TV & Series follows around September 2027 and Technology in October 2027.
 - **After phases 1–9 (2026-12-28):**
   - **Sign in by name** for players the save list hides after 30 days without a score.
   - **Daily reminder:** `js/reminder.js`, `sw.js`, the `daily-reminder` Edge Function and `push_subscriptions`; setup and how to test on real phones in the README. Tried on an iPhone and an Android phone. The function runs with "Verify JWT" off on purpose: `claim_due_reminders()` decides who gets a reminder. Android can show it some minutes late when the phone is idle; `Urgency: high` in the function is the next thing to try if that bothers anyone.

@@ -11,6 +11,9 @@
 // Questions from The Trivia API are sorted into these categories by
 // TTA_RULES below (its own categories and tags).
 //
+// `lastRun: true` lets a category run out: it is used while it has questions,
+// and the inventory's check doesn't ask for more. Retire it once it's empty.
+//
 // To retire a category, add `retired: true`: the generator stops picking it
 // and the inventory stops checking it, but old days keep showing it.
 //
@@ -37,8 +40,9 @@ const CATEGORIES = [
   { name: 'Technology',        emoji: '💻', sources: [18, 30], difficulties: ['easy', 'medium', 'hard'] },
   { name: 'Animals',           emoji: '🦁', sources: [27], retired: true },
   { name: 'Video Games',       emoji: '🎮', sources: [15] },
-  { name: 'Famous People',     emoji: '👑', sources: [26, 24], difficulties: ['easy', 'medium', 'hard'] },
-].map(c => ({ difficulties: DEFAULT_DIFFICULTIES, retired: false, ...c }));
+  { name: 'Food & Drink',      emoji: '🍕', sources: [] },
+  { name: 'Famous People',     emoji: '👑', sources: [26, 24], difficulties: ['easy', 'medium', 'hard'], lastRun: true },
+].map(c => ({ difficulties: DEFAULT_DIFFICULTIES, retired: false, lastRun: false, ...c }));
 
 const ACTIVE_CATEGORIES = CATEGORIES.filter(c => !c.retired);
 
@@ -49,7 +53,7 @@ const ACTIVE_CATEGORIES = CATEGORIES.filter(c => !c.retired);
 // Mythology and Animals stay retired: their questions go to Art & Culture
 // and Science, as the OpenTDB ones do.
 const TTA_RULES = [
-  { from: 'food_and_drink', to: null },  // no Quizle category (yet)
+  { from: 'food_and_drink', to: 'Food & Drink' },
   { tags: ['topic:mythology', 'topic:greek-mythology', 'topic:norse-mythology', 'topic:egyptian-mythology'], to: 'Art & Culture' },
   { tagPrefix: 'animal:', to: 'Science' },
   { tags: ['science:technology', 'science:computing', 'science:the-internet'], to: 'Technology' },

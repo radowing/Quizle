@@ -136,15 +136,15 @@ Two free sources, each kept as a local "bank" so that making a new day needs no 
 Categories rotate for variety: yesterday's are avoided and the rest are weighted by how long ago they last came up. A category that runs dry is skipped, never filled with a repeat. `--repair-from DATE` fixes upcoming days that break a rule, without touching days already played.
 
 ### Categories
-`scripts/lib/categories.js` maps the sources onto Quizle's categories: OpenTDB categories by id (Art & Culture, for example, is Art + Books + Musicals & Theatres + Mythology), and The Trivia API's by its categories and tags (`film_and_tv` with the `topic:film` tag goes to Movies, the rest to TV & Series, anything tagged `animal:` to Science, and so on). Easy and medium questions come first; a few categories also use hard ones. Mythology and Animals are retired as categories and feed Art & Culture and Science instead. The Trivia API's Food & Drink questions aren't used yet.
+`scripts/lib/categories.js` maps the sources onto Quizle's categories: OpenTDB categories by id (Art & Culture, for example, is Art + Books + Musicals & Theatres + Mythology), and The Trivia API's by its categories and tags (`film_and_tv` with the `topic:film` tag goes to Movies, the rest to TV & Series, anything tagged `animal:` to Science, and so on). Easy and medium questions come first; a few categories also use hard ones. Mythology and Animals are retired as categories and feed Art & Culture and Science instead. Food & Drink comes from The Trivia API alone. Famous People has few questions left and will retire when they run out.
 
 ### Every Monday
-A GitHub Action (`.github/workflows/generate-questions.yml`) runs every Monday at 06:00 UTC. It updates both banks, fixes upcoming days if needed, adds 7 new days, validates every file, commits, and writes a stock report to the job summary. It fails, so GitHub lets me know, if a source was down, anything didn't validate, fewer than 7 days are ready, or a category has less than 4 weeks of questions left (that's my cue to retire or merge it). It can also be started by hand from the Actions tab.
+A GitHub Action (`.github/workflows/generate-questions.yml`) runs every Monday at 06:00 UTC. It updates both banks, fixes upcoming days if needed, adds new days until the next 28 are ready, validates every file, commits, and writes a stock report to the job summary. It fails, so GitHub lets me know, if a source was down, anything didn't validate, fewer than 21 days are ready, or a category has less than 4 weeks of questions left (that's my cue to retire or merge it). With four weeks ready, a failed run or two never stops the game. It can also be started by hand from the Actions tab.
 
 ### By hand
 ```bash
-node scripts/generate-questions.js                         # add 7 days
-node scripts/generate-questions.js --days 28               # add 28 days
+node scripts/generate-questions.js                         # have the next 28 days ready
+node scripts/generate-questions.js --days 7                # add 7 days
 node scripts/generate-questions.js --repair-from tomorrow  # fix upcoming days only
 node scripts/validate-questions.js                         # check every file
 node scripts/inventory.js --all                            # what's left, per category

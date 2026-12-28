@@ -5,7 +5,7 @@ const path = require('path');
 
 // Date helpers are shared with the app (js/dates.js is an ES module; Node
 // 20.19+ / 22.12+ can require it).
-const { APP_TIMEZONE, addDaysToDateStr, getTodayKey } = require('../../js/dates.js');
+const { APP_TIMEZONE, addDaysToDateStr, daysBetween, getTodayKey } = require('../../js/dates.js');
 
 const DATE_FILE_RE = /^\d{4}-\d{2}-\d{2}\.json$/;
 
@@ -57,6 +57,7 @@ function writeDailyQuizFile(questionsDir, dayObj) {
 module.exports = {
   APP_TIMEZONE,
   addDaysToDateStr,
+  daysBetween,
   getTodayInAppTimezone,
   normalizeQuestionText,
   loadDailyQuizFiles,

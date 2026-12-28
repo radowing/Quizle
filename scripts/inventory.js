@@ -17,7 +17,8 @@
 //
 // --check fails when fewer than MIN_READY_DAYS upcoming days (from tomorrow,
 // Europe/Athens) are ready, or an active category has less than
-// MIN_WEEKS_LEFT weeks left.
+// MIN_WEEKS_LEFT weeks left (unless it is meant to run out: `lastRun` in
+// lib/categories.js).
 // ─────────────────────────────────────────────────────────────────
 
 'use strict';
@@ -40,7 +41,7 @@ const {
   categoryOf,
 } = require('./lib/categories');
 
-const MIN_READY_DAYS = 7;
+const MIN_READY_DAYS = 21; // the weekly run keeps 28 ready
 const MIN_WEEKS_LEFT = 4;
 
 function parseArgs(argv) {
@@ -136,8 +137,9 @@ function main() {
       totalLeft += left;
       const w = left / perWeek;
       weeks = w.toFixed(1);
-      status = w < MIN_WEEKS_LEFT ? '⚠️ low' : 'ok';
-      if (w < MIN_WEEKS_LEFT) problems.push(`${cat.name} has ${weeks} week(s) left (need ${MIN_WEEKS_LEFT})`);
+      const low = w < MIN_WEEKS_LEFT && !cat.lastRun;
+      status = cat.lastRun ? 'running out' : low ? '⚠️ low' : 'ok';
+      if (low) problems.push(`${cat.name} has ${weeks} week(s) left (need ${MIN_WEEKS_LEFT})`);
     }
     rows.push([`${cat.emoji} ${cat.name}`, sources, cell('easy'), cell('medium'), cell('hard'), left, fromTta, weeks, status]);
   }
