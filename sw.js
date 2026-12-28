@@ -10,7 +10,8 @@ self.addEventListener('push', event => {
     body:  'is waiting for you 🔥',
     icon:  '/assets/icon-192.png',
     badge: '/assets/badge-96.png', // Android's small icon: only its shape counts
-    tag:   'daily-reminder',
+    tag:   'daily-reminder', // replaces yesterday's if it's still there…
+    renotify: true,          // …and alerts again, which Android wouldn't otherwise
   }));
 });
 

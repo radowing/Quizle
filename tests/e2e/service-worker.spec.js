@@ -34,8 +34,8 @@ test('the service worker shows the reminder for an empty push', async ({ page, c
     await page.waitForTimeout(500);
     const shown = await page.evaluate(async () => {
       const registration = await navigator.serviceWorker.ready;
-      return (await registration.getNotifications()).map(n => [n.title, n.body, n.tag, new URL(n.badge).pathname]);
+      return (await registration.getNotifications()).map(n => [n.title, n.body, n.tag, new URL(n.badge).pathname, n.renotify]);
     });
-    expect(shown).toEqual([['A new quiz', 'is waiting for you 🔥', 'daily-reminder', '/assets/badge-96.png']]);
+    expect(shown).toEqual([['A new quiz', 'is waiting for you 🔥', 'daily-reminder', '/assets/badge-96.png', true]]);
   }).toPass({ timeout: 10_000 });
 });
