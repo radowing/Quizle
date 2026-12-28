@@ -1,7 +1,7 @@
 // Lazy Supabase client. The quiz itself never depends on it.
 
 import {
-  SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_JS_URL, SUPABASE_JS_SRI,
+  SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, SUPABASE_JS_URL, SUPABASE_JS_SRI,
   SUPABASE_LOAD_TIMEOUT_MS, SUPABASE_UNAVAILABLE_MSG,
 } from './config.js';
 
@@ -35,7 +35,7 @@ function loadSupabase() {
     script.onload = () => {
       clearTimeout(timer);
       try {
-        resolve(window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY));
+        resolve(window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY));
       } catch (e) {
         fail(e.message);
       }

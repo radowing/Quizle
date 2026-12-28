@@ -49,7 +49,7 @@ One of the question sources, The Trivia API, is free for **non-commercial use on
 ## 🛠️ How it's built
 
 - **Frontend:** plain HTML, CSS and JavaScript (native ES modules). No framework, no bundler, no build step. `js/main.js` is where it starts.
-- **Database:** Supabase, used from the browser with its public anon key. `supabase-js` is loaded from jsDelivr only when needed, pinned to an exact version and checked with Subresource Integrity.
+- **Database:** Supabase, used from the browser with its publishable key. `supabase-js` is loaded from jsDelivr only when needed, pinned to an exact version and checked with Subresource Integrity.
 - **Questions:** Node.js scripts that build each day's file from local question banks, run every week by a GitHub Action.
 - **Hosting:** Vercel, with Vercel Web Analytics and Speed Insights.
 
@@ -74,7 +74,7 @@ One of the question sources, The Trivia API, is free for **non-commercial use on
 | `supabase/` | SQL migrations, data checks and their tests, and the Edge Function that sends the reminder |
 | `tests/` | Unit tests and Playwright tests |
 | `assets/` | App icons and the SVG icon packs |
-| `docs/` | Which button style to use when (`DESIGN.md`), the improvement plan I worked through (`PLAN.md`) and the README screenshots |
+| `docs/` | Which button style to use when (`DESIGN.md`), the improvement plan I worked through and what came after it (`PLAN.md`) and the README screenshots |
 
 ## 🚀 Running it locally
 
@@ -164,7 +164,7 @@ Scores, players and streaks live in Supabase.
 
 - **Tables** (made in the Supabase dashboard): `users` (`id`, `username`, `username_normalized`, `pin_hash`, `created_at`, `streak`, `streak_last`, `pin_failures`, `pin_locked_until`) and `scores` (`id`, `user_id`, `score`, `played_at`).
 - **PINs** are checked in the database by `check_pin()`. The public key can't read or change `pin_hash`, and 5 wrong PINs in a row lock that player's sign-in for 15 minutes. Through the public key, `users` shows only the public columns and accepts new players and streak updates; `scores` can be read and added to, never changed or deleted. Beyond that, players are trusted: scores are worked out in the browser.
-- **Leaderboards** are computed in SQL (`daily_leaderboard`, `weekly_leaderboard`, `past_week_winners`, `active_users`), so the app gets ranked rows and never downloads the whole `scores` table.
+- **Leaderboards** are computed in SQL (`daily_leaderboard`, `weekly_leaderboard`, `past_week_winners`, `active_users`), so the app gets ranked rows and never downloads the whole `scores` table. Today's and this week's are loaded as soon as the results show; a leaderboard that was loaded before appears at once and refreshes in the background.
 
 ### Migrations
 They're plain SQL files in `supabase/migrations/`, run by hand, oldest first, and each one is safe to run twice:
@@ -174,26 +174,26 @@ They're plain SQL files in `supabase/migrations/`, run by hand, oldest first, an
 
 After `20261222000000_leaderboard_functions.sql`, run `supabase/checks/leaderboard_checks.sql` the same way: every row should say `ok = true`. After `20261223000000_protect_pins.sql`, both of these should answer `permission denied` (the public key is in `js/config.js`):
 ```bash
-curl "https://<project>.supabase.co/rest/v1/users?select=pin_hash" -H "apikey: <anon key>"
+curl "https://<project>.supabase.co/rest/v1/users?select=pin_hash" -H "apikey: <publishable key>"
 ```
 ```bash
-curl -X PATCH "https://<project>.supabase.co/rest/v1/users?username_normalized=eq.<name>" -H "apikey: <anon key>" -H "Content-Type: application/json" -d '{"pin_hash":"x"}'
+curl -X PATCH "https://<project>.supabase.co/rest/v1/users?username_normalized=eq.<name>" -H "apikey: <publishable key>" -H "Content-Type: application/json" -d '{"pin_hash":"x"}'
 ```
 
 `bash supabase/tests/run.sh` tries every migration on a local PostgreSQL against a stand-in schema (two column-type variants, more than 1000 seeded scores, each migration run twice) and checks the results, privileges and PIN lock included. It needs `psql` and the usual `PG*` variables; CI uses a `postgres:15` service.
 
 ### Daily reminder
 `push_subscriptions` holds the devices with the reminder on; the public key can't read it. A `pg_cron` job calls the `daily-reminder` Edge Function at 20:00, and `claim_due_reminders()` hands it the devices that haven't played yet, each one once a day. To set it up:
-1. **SQL Editor:** run `supabase/migrations/20261228000000_daily_reminder.sql`. It also schedules the job.
-2. **Edge Functions → Secrets:** add `VAPID_PRIVATE_KEY`. `node scripts/generate-vapid-keys.js` makes a pair; the public half goes in `js/config.js`.
-3. **Edge Functions → Deploy a new function → Via Editor:** name it `daily-reminder` and paste `supabase/functions/daily-reminder/index.ts`.
+1. **Edge Functions → Secrets:** add `VAPID_PRIVATE_KEY`. `node scripts/generate-vapid-keys.js` makes a pair; the public half goes in `js/config.js`.
+2. **Edge Functions → Deploy a new function → Via Editor:** name it `daily-reminder`, paste `supabase/functions/daily-reminder/index.ts` and turn off **Verify JWT** in its details. It needs no key: a call outside 20:00 sends nothing.
+3. **SQL Editor:** run `supabase/migrations/20261228000000_daily_reminder.sql` and then `20261228010000_reminder_without_key.sql`, which schedules the job.
 
 To try it on real devices at any time, open a one-hour test window in the SQL Editor, then call the function:
 ```sql
 update public.push_subscriptions set test_until = now() + interval '1 hour';
 ```
 ```bash
-curl -X POST "https://<project>.supabase.co/functions/v1/daily-reminder" -H "Authorization: Bearer <anon key>"
+curl -X POST "https://<project>.supabase.co/functions/v1/daily-reminder"
 ```
 
 ## 🙏 Credits

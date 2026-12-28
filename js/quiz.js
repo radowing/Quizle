@@ -12,6 +12,7 @@ import { renderHeader } from './render/header.js';
 import { renderIntroScreen } from './render/intro.js';
 import { renderCategoryTabs, renderCategoryBanner, renderProgress, renderQuestion, revealAnswer } from './render/game.js';
 import { renderResults } from './render/results.js';
+import { preloadLeaderboards } from './leaderboard.js';
 
 function showLoadingState(failed) {
   $('loadingSpinner').classList.toggle('hidden', failed);
@@ -128,6 +129,7 @@ export async function loadQuiz() {
 export function showResults() {
   renderResults();
   showScreen('results');
+  preloadLeaderboards(); // so the leaderboard opens without a wait
 }
 
 /** Logo click: back to the intro or the results. */

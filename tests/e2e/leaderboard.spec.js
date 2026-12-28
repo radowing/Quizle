@@ -101,11 +101,13 @@ test('daily, weekly and past leaderboards come from the database functions', asy
   await page.locator('#lbPastBackBtn').click();
   await expect(page.locator('#lbMainView')).toBeVisible();
 
-  expect(supabase.calls).toEqual([
-    { rpc: 'daily_leaderboard', args: { day: '2026-03-10' } },
-    { rpc: 'weekly_leaderboard', args: { monday: '2026-03-09' } },
-    { rpc: 'past_week_winners', args: { current_monday: '2026-03-09' } },
-    { rpc: 'weekly_leaderboard', args: { monday: '2026-02-23' } },
+  // Each screen asks again in the background, so some calls repeat
+  const calls = [...new Set(supabase.calls.map(c => `${c.rpc} ${JSON.stringify(c.args)}`))].sort();
+  expect(calls).toEqual([
+    'daily_leaderboard {"day":"2026-03-10"}',
+    'past_week_winners {"current_monday":"2026-03-09"}',
+    'weekly_leaderboard {"monday":"2026-02-23"}',
+    'weekly_leaderboard {"monday":"2026-03-09"}',
   ]);
 });
 
@@ -134,6 +136,71 @@ test('a database error shows the retry message', async ({ page }) => {
   await expect(page.locator('#lbEmpty')).toHaveText('Failed to load leaderboard. Try again.');
 });
 
+test('both tabs are loaded ahead, show at once and refresh in the background', async ({ page }) => {
+  let daily = DAILY;
+  let gate  = Promise.resolve(); // holds every answer back while it's pending
+  const supabase = supabaseMock({
+    daily_leaderboard:  async () => { await gate; return daily; },
+    weekly_leaderboard: async () => { await gate; return WEEKLY['2026-03-09']; },
+  });
+  await setUp(page, { storage: FINISHED, supabase });
+  await page.goto('/');
+  await expect.poll(() => supabase.calls.map(c => c.rpc).sort()).toEqual(['daily_leaderboard', 'weekly_leaderboard']);
+  await page.waitForLoadState('networkidle');
+
+  // From here on the database doesn't answer, and both tabs still show
+  let open = () => {};
+  gate  = new Promise(resolve => { open = () => resolve(undefined); });
+  daily = [{ user_id: 'u9', username: 'zoe', score: 9, rank: 1 }];
+  await page.locator('#leaderboardBtn').click();
+  await expect(rows(page)).toHaveCount(4);
+  await page.locator('#lbTabWeek').click();
+  await expect(page.locator('#lbList .lb-score')).toHaveText(['16 pts', '12 pts']);
+  await expect(page.locator('#lbLoading')).toBeHidden();
+
+  // Today's late answer doesn't replace the week, and is there on the way back
+  const answered = page.waitForResponse(/daily_leaderboard/);
+  open();
+  await answered;
+  await expect(page.locator('#lbList .lb-score')).toHaveText(['16 pts', '12 pts']);
+  await page.locator('#lbTabDay').click();
+  await expect(page.locator('#lbList .lb-username')).toHaveText(['zoe']);
+});
+
+test('after a refresh fails, the last leaderboard stays on show', async ({ page }) => {
+  const supabase = supabaseMock();
+  await setUp(page, { storage: FINISHED, supabase });
+  await page.goto('/');
+  await page.waitForLoadState('networkidle');
+  delete supabase.rpc.daily_leaderboard; // the mock answers 404
+  const failed = page.waitForResponse(/daily_leaderboard/);
+  await page.locator('#leaderboardBtn').click();
+  await failed;
+  await expect(rows(page)).toHaveCount(4);
+  await expect(page.locator('#lbEmpty')).toBeHidden();
+});
+
+test('a saved score is on the leaderboard as soon as it opens', async ({ page }) => {
+  let daily = DAILY.slice(0, 1);
+  const supabase = {
+    ...supabaseMock({ daily_leaderboard: () => daily }),
+    rest: {
+      'GET scores':  () => [],
+      'POST scores': () => { daily = DAILY; return []; },
+      'GET users':   () => [{ streak: 1, streak_last: TODAY }],
+    },
+  };
+  await setUp(page, { storage: { ...FINISHED, ...SIGNED_IN_AS_BOB }, supabase });
+  await page.goto('/');
+  await page.waitForLoadState('networkidle');
+  await page.locator('#btnSaveScore').click();
+  await page.locator('#saveConfirmBtn').click();
+  await expect(page.locator('#saveDoneMsg')).toContainText('Score saved!');
+  await page.locator('#saveDoneLbBtn').click();
+  await expect(rows(page).first()).toBeVisible();
+  expect(await rows(page).count()).toBe(4); // not the list from before the save
+});
+
 test('the save flow lists active players from active_users', async ({ page }) => {
   const supabase = supabaseMock();
   await setUp(page, { storage: FINISHED, supabase });
@@ -143,5 +210,5 @@ test('the save flow lists active players from active_users', async ({ page }) =>
   await expect(players).toHaveText(['Ann', 'bob', 'cleo']);
   await players.nth(1).click();
   await expect(page.locator('#pinUsername')).toHaveText('bob');
-  expect(supabase.calls).toEqual([{ rpc: 'active_users', args: { days: 30, today: '2026-03-10' } }]);
+  expect(supabase.calls.filter(c => c.rpc === 'active_users')).toEqual([{ rpc: 'active_users', args: { days: 30, today: '2026-03-10' } }]);
 });
