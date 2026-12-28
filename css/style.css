@@ -132,8 +132,8 @@ body.world-cup.dark .btn--primary {
 }
 
 body.world-cup.dark .btn--primary:hover {
-  background:   var(--clr-accent);
-  border-color: var(--clr-accent);
+  background:   #1d4ed8;          /* blue-700 — the dark accent is too light for white text */
+  border-color: #1d4ed8;
 }
 
 /* ── RESET ─────────────────────────────────────────────── */
@@ -904,7 +904,7 @@ body.dark .category-tab.tab--active {
   justify-content: center;
   font-size: 0.78rem;
   font-weight: 600;
-  color: var(--clr-text-muted);
+  color: var(--clr-accent);
   text-align: center;
   min-height: 44px;
   margin-top: -12px;           /* the tall tap area already adds space */
@@ -913,7 +913,7 @@ body.dark .category-tab.tab--active {
   transition: var(--transition);
 }
 
-.save-switch-link:hover { color: var(--clr-accent); }
+.save-switch-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 .save-submit-btn { width: 100%; }
 
@@ -948,6 +948,7 @@ body.dark .category-tab.tab--active {
 }
 
 /* ── BUTTONS ───────────────────────────────────────────── */
+/* Which style to use when: docs/DESIGN.md */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -969,8 +970,8 @@ body.dark .category-tab.tab--active {
 }
 
 .btn--primary:hover {
-  background: var(--clr-accent);
-  border-color: var(--clr-accent);
+  background: #4f46e5;            /* in both themes: the dark accent is too light for white text */
+  border-color: #4f46e5;
 }
 
 

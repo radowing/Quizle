@@ -71,3 +71,45 @@ test('the right PIN signs in and saves the score', async ({ page }) => {
   const streak = supabase.calls.find(c => c.rest === 'PATCH users');
   expect(streak?.body).toEqual({ streak: 3, streak_last: TODAY });
 });
+
+async function signInByName(page, name, pin) {
+  await page.goto('/');
+  await page.locator('#btnSaveScore').click();
+  await page.locator('#saveFindBtn').click();
+  await expect(page.locator('#findUsername')).toBeFocused();
+  await page.locator('#findUsername').fill(name);
+  for (const [i, digit] of [...pin].entries()) await page.locator(`#findPinD${i + 1}`).fill(digit);
+  await page.locator('#findSubmitBtn').click();
+}
+
+test('a player missing from the list signs in by name and saves the score', async ({ page }) => {
+  const supabase = supabaseMock(() => ({ ok: true, id: 'u3', username: 'Cleo' }));
+  await setUp(page, { storage: FINISHED, supabase });
+  await signInByName(page, '  CLEO ', '1234');
+  await expect(page.locator('#saveDoneMsg')).toHaveText('Score saved! Cleo scored 6/9 today.');
+  expect(supabase.calls.filter(c => c.rpc === 'check_pin')).toEqual([
+    { rpc: 'check_pin', args: { p_username_normalized: 'cleo', p_pin_hash: SHA256_1234 } },
+  ]);
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem('quizle_user') || 'null')))
+    .toEqual({ id: 'u3', username: 'Cleo' });
+  const insert = supabase.calls.find(c => c.rest === 'POST scores');
+  expect(insert?.body).toEqual({ user_id: 'u3', score: 6, played_at: TODAY });
+});
+
+test('signing in by name needs a name and the right PIN', async ({ page }) => {
+  const supabase = supabaseMock(() => ({ ok: false }));
+  await setUp(page, { storage: FINISHED, supabase });
+  await signInByName(page, ' ', '1234');
+  await expect(page.locator('#findError')).toHaveText('Enter your name.');
+  expect(supabase.calls.filter(c => c.rpc === 'check_pin')).toEqual([]);
+
+  await page.locator('#findUsername').fill('Cleo');
+  await page.locator('#findSubmitBtn').click();
+  await expect(page.locator('#findError')).toHaveText('Wrong name or PIN.');
+  await expect(page.locator('#findPinD1')).toHaveValue('');
+  await expect(page.locator('#findUsername')).toHaveValue('Cleo');
+  expect(supabase.calls.filter(c => c.rest)).toEqual([]);
+
+  await page.locator('#findBackBtn').click();
+  await expect(page.locator('#saveUserList .save-user-item')).toHaveCount(2);
+});
