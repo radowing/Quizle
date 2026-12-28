@@ -1,8 +1,9 @@
-// Settings menu in the header: theme, icon pack and who is playing.
+// Settings menu in the header: theme, icon pack, daily reminder and who is playing.
 
 import { $ } from './ui.js';
 import * as storage from './storage.js';
 import { AVAILABLE_PACKS, getActivePack, setIconPack, getPackPreview } from './icons.js';
+import { initReminder, renderReminder } from './reminder.js';
 
 const PACK_LABELS = {
   fluent: 'Fluent',
@@ -17,7 +18,10 @@ const PACK_LABELS = {
 const isOpen = () => !$('settingsMenu').classList.contains('hidden');
 
 function toggleMenu(open) {
-  if (open) renderPlayer();
+  if (open) {
+    renderPlayer();
+    renderReminder();
+  }
   $('settingsMenu').classList.toggle('hidden', !open);
   $('settingsBtn').setAttribute('aria-expanded', String(open));
 }
@@ -71,6 +75,7 @@ function initPacks(onPackChange) {
 export function initSettings({ onPackChange }) {
   initTheme();
   initPacks(onPackChange);
+  initReminder();
   $('settingsBtn').addEventListener('click', () => toggleMenu(!isOpen()));
   document.addEventListener('click', closeFromOutside);
   document.addEventListener('focusin', closeFromOutside);

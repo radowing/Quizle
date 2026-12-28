@@ -9,6 +9,9 @@ Which style a new action gets. Reuse these classes before writing new CSS.
 | Dashed | `.save-create-btn` | Adding something that isn't in the list above it | + New player |
 | Round icon | `.lb-btn`, `.back-btn` | Navigation, always in the same place | Back, statistics, leaderboard, settings |
 | Text link | `.save-switch-link` | A way out for the few people the screen doesn't fit | Not you? Switch player |
+| Switch | `.settings-switch` | Turning one thing on or off, in the settings | Daily reminder |
+
+To pick between equal options (Light or Dark), use the settings' segmented control (`.settings-theme`), not a switch.
 
 ## Choosing
 

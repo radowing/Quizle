@@ -9,6 +9,7 @@ import { getSupabase, rpc, supabaseErrorMessage } from './supabase.js';
 import * as storage from './storage.js';
 import { hasSavedToday, updateStreakInSupabase } from './progress.js';
 import { getIcon } from './icons.js';
+import { syncReminder } from './reminder.js';
 
 const PREVIEW_NO_SAVE_MSG = 'Preview mode: scores are not saved.';
 const PIN_IDS      = ['pinD1', 'pinD2', 'pinD3', 'pinD4'];
@@ -244,6 +245,7 @@ async function trySaveScore(user) {
 }
 
 function showSaveDone(success, user, score) {
+  syncReminder(); // the player on this device may have changed
   $('saveDoneIcon').innerHTML = success ? getIcon('celebration') : getIcon('clipboard');
   $('saveDoneIcon').classList.add('icon-slot');
   const nameHtml = user.username ? `, <strong>${escapeHtml(user.username)}</strong>` : '';

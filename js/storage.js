@@ -13,6 +13,7 @@ const KEYS = {
   dark:        'quizle_dark',
   version:     'quizle_version',
   iconPack:    'activeIconPack',
+  reminder:    'quizle_reminder',                   // daily reminder on for this device
 };
 
 // ── Day progress ──────────────────────────────────────────
@@ -85,6 +86,8 @@ export const isDarkTheme    = () => localStorage.getItem(KEYS.dark) === '1';
 export const storeDarkTheme = dark => localStorage.setItem(KEYS.dark, dark ? '1' : '0');
 export const loadIconPack   = () => localStorage.getItem(KEYS.iconPack);
 export const storeIconPack  = pack => localStorage.setItem(KEYS.iconPack, pack);
+export const isReminderOn   = () => localStorage.getItem(KEYS.reminder) === '1';
+export const storeReminder  = on => localStorage.setItem(KEYS.reminder, on ? '1' : '0');
 export const loadVersion    = () => localStorage.getItem(KEYS.version);
 export const storeVersion   = v => localStorage.setItem(KEYS.version, v);
 export const clearAll       = () => localStorage.clear();

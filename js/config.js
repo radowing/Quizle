@@ -5,6 +5,9 @@ export const AUTO_ADVANCE_MS   = 1500;            // delay before auto-advancing
 export const TOAST_DURATION_MS = 2500;            // how long a toast notification stays visible
 export const ACTIVE_USER_DAYS  = 30;              // look-back window for "active users" in the Save flow
 
+// Public half of the key that signs push notifications (scripts/generate-vapid-keys.js)
+export const VAPID_PUBLIC_KEY  = 'BP8K0W-DowG7WkRSGdAmUUxpq242BhLKOerv8w5wikiZXKVd9V7CuVYW63x8IMPLtyi0fOvHES-B93L5cN4U8wI';
+
 // ── Supabase ──────────────────────────────────────────────
 export const SUPABASE_URL      = 'https://hdoikttjsbdtnbsinyxb.supabase.co';
 export const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imhkb2lrdHRqc2JkdG5ic2lueXhiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ0NDM0ODAsImV4cCI6MjA5MDAxOTQ4MH0.gyaxk7C9KwhB1VO2dXvp83d7w0ai2vs5q0dde6HD160';
