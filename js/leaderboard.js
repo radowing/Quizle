@@ -33,10 +33,61 @@ function renderRankedList(listEl, rows, formatScore, currentUserId) {
 
 const thisMonday = () => getMondayOfDateStr(getTodayKey());
 
+// ── Data ──────────────────────────────────────────────────
+// Every answer is kept until the page closes. A screen that was loaded before
+// shows it at once, asks again in the background and redraws if it changed.
+const answers  = new Map(); // key → rows
+const requests = new Map(); // key → the latest unfinished request
+
+const keyOf = (name, args) => `${name} ${JSON.stringify(args)}`;
+
+/** Asks the database; `fresh` doesn't settle for a request that is already on its way. */
+function fetchRows(name, args, { fresh = false } = {}) {
+  const key = keyOf(name, args);
+  if (!fresh && requests.has(key)) return requests.get(key);
+  const isLatest = () => requests.get(key) === request;
+  const request = rpc(name, args)
+    .then(rows => {
+      if (isLatest()) answers.set(key, rows);
+      return rows;
+    })
+    .finally(() => { if (isLatest()) requests.delete(key); });
+  requests.set(key, request);
+  return request;
+}
+
+/**
+ * Shows the kept rows, or `showLoading()` without any, and then the fresh ones.
+ * `isCurrent()` says whether the screen still shows what was asked for.
+ */
+async function showRows(name, args, { showLoading, render, showError, isCurrent }) {
+  const kept = answers.get(keyOf(name, args));
+  if (kept) render(kept); else showLoading();
+  try {
+    const rows = await fetchRows(name, args);
+    if (isCurrent() && JSON.stringify(rows) !== JSON.stringify(kept)) render(rows);
+  } catch (e) {
+    if (isCurrent() && !kept) showError(e);
+  }
+}
+
+const dailyQuery  = () => ['daily_leaderboard', { day: getTodayKey() }];
+const weeklyQuery = () => ['weekly_leaderboard', { monday: thisMonday() }];
+
+/** Loads both tabs ahead of time; `fresh` replaces what is kept, after a new score. */
+export function preloadLeaderboards({ fresh = false } = {}) {
+  for (const [name, args] of [dailyQuery(), weeklyQuery()]) {
+    if (!fresh && answers.has(keyOf(name, args))) continue;
+    if (fresh) answers.delete(keyOf(name, args));
+    fetchRows(name, args, { fresh }).catch(() => {}); // opening the leaderboard asks again
+  }
+}
+
 // ── Current leaderboards ──────────────────────────────────
 let currentLbTab = 'day';
 
 export function openLeaderboard() {
+  preloadLeaderboards();
   switchLbTab('day');
   showScreen('leaderboard');
 }
@@ -63,63 +114,63 @@ export function refreshLeaderboard() {
   else loadLeaderboardData(currentLbTab);
 }
 
-async function loadLeaderboardData(tab) {
-  showLbState('loading');
-  const currentUserId = getSavedUser()?.id;
-  try {
-    const rows = tab === 'day'
-      ? await rpc('daily_leaderboard', { day: getTodayKey() })
-      : await rpc('weekly_leaderboard', { monday: thisMonday() });
-    if (!rows.length) {
-      showLbState('empty', tab === 'day' ? 'No scores yet today.' : 'No scores this week yet.');
-      return;
-    }
-    const format = tab === 'day' ? row => `${row.score}/${state.totalQ}` : row => `${row.total} pts`;
-    renderRankedList($('lbList'), rows, format, currentUserId);
-    showLbState('list');
-  } catch (e) {
-    showLbState('empty', supabaseErrorMessage(e, 'Failed to load leaderboard. Try again.'));
-  }
+function loadLeaderboardData(tab) {
+  const isDay = tab === 'day';
+  return showRows(...(isDay ? dailyQuery() : weeklyQuery()), {
+    isCurrent:   () => currentLbTab === tab,
+    showLoading: () => showLbState('loading'),
+    showError:   e => showLbState('empty', supabaseErrorMessage(e, 'Failed to load leaderboard. Try again.')),
+    render: rows => {
+      if (!rows.length) {
+        showLbState('empty', isDay ? 'No scores yet today.' : 'No scores this week yet.');
+        return;
+      }
+      const format = isDay ? row => `${row.score}/${state.totalQ}` : row => `${row.total} pts`;
+      renderRankedList($('lbList'), rows, format, getSavedUser()?.id);
+      showLbState('list');
+    },
+  });
 }
 
 // ── Past leaderboards ─────────────────────────────────────
-let pastPanelView = 'list'; // 'list' | 'week'
-let pastWeeks = []; // [{ week_num, monday, sunday, winners }], oldest first
+let pastPanelView = 'list'; // 'list', or the Monday of the week on show
 
 const loadingHtml = text => `<div class="lb-state"><div class="loading-spinner"></div><p class="loading-text">${text}</p></div>`;
 const messageHtml = text => `<p class="lb-empty-msg">${text}</p>`;
 
-export async function openPastLeaderboards() {
-  pastPanelView = 'list';
-  $('lbMainView').classList.add('hidden');
-  $('lbPastPanel').classList.remove('hidden');
-  $('lbPastTitle').textContent = 'Past Leaderboards';
+function setPastTitle(title) {
+  $('lbPastTitle').textContent = title;
   $('lbPastTitle').focus({ preventScroll: true });
-
-  const body = $('lbPastBody');
-  body.innerHTML = loadingHtml('Loading weeks…');
-
-  try {
-    pastWeeks = await rpc('past_week_winners', { current_monday: thisMonday() });
-    if (!pastWeeks.length) {
-      body.innerHTML = messageHtml('No past weeks yet.');
-      return;
-    }
-    renderPastWeekList();
-  } catch (e) {
-    body.innerHTML = messageHtml(supabaseErrorMessage(e, 'Failed to load. Try again.'));
-  }
 }
 
-function renderPastWeekList() {
+function showPastWeeks() {
   pastPanelView = 'list';
-  $('lbPastTitle').textContent = 'Past Leaderboards';
-  $('lbPastTitle').focus({ preventScroll: true });
+  setPastTitle('Past Leaderboards');
+  const body = $('lbPastBody');
+  return showRows('past_week_winners', { current_monday: thisMonday() }, {
+    isCurrent:   () => pastPanelView === 'list',
+    showLoading: () => { body.innerHTML = loadingHtml('Loading weeks…'); },
+    showError:   e => { body.innerHTML = messageHtml(supabaseErrorMessage(e, 'Failed to load. Try again.')); },
+    render:      renderPastWeekList,
+  });
+}
 
+export function openPastLeaderboards() {
+  $('lbMainView').classList.add('hidden');
+  $('lbPastPanel').classList.remove('hidden');
+  return showPastWeeks();
+}
+
+function renderPastWeekList(pastWeeks) {
+  const body = $('lbPastBody');
+  if (!pastWeeks.length) {
+    body.innerHTML = messageHtml('No past weeks yet.');
+    return;
+  }
   const container = document.createElement('div');
   container.className = 'lb-week-list';
 
-  // Most recent week first
+  // [{ week_num, monday, sunday, winners }] comes oldest first: show the most recent on top
   [...pastWeeks].reverse().forEach(week => {
     const btn   = document.createElement('button');
     btn.className = 'lb-week-item';
@@ -136,38 +187,35 @@ function renderPastWeekList() {
     container.appendChild(btn);
   });
 
-  const body = $('lbPastBody');
   body.innerHTML = '';
   body.appendChild(container);
 }
 
-async function openPastWeekScores(week) {
-  pastPanelView = 'week';
-  $('lbPastTitle').textContent = `Week ${week.week_num}`;
-  $('lbPastTitle').focus({ preventScroll: true });
-
+function openPastWeekScores(week) {
+  pastPanelView = week.monday;
+  setPastTitle(`Week ${week.week_num}`);
   const body = $('lbPastBody');
-  body.innerHTML = loadingHtml('Loading…');
-
-  try {
-    const rows = await rpc('weekly_leaderboard', { monday: week.monday });
-    if (!rows.length) {
-      body.innerHTML = messageHtml('No scores for this week.');
-      return;
-    }
-    const ol = document.createElement('ol');
-    ol.className = 'lb-list';
-    renderRankedList(ol, rows, row => `${row.total} pts`, getSavedUser()?.id);
-    body.innerHTML = '';
-    body.appendChild(ol);
-  } catch (e) {
-    body.innerHTML = messageHtml(supabaseErrorMessage(e, 'Failed to load. Try again.'));
-  }
+  return showRows('weekly_leaderboard', { monday: week.monday }, {
+    isCurrent:   () => pastPanelView === week.monday,
+    showLoading: () => { body.innerHTML = loadingHtml('Loading…'); },
+    showError:   e => { body.innerHTML = messageHtml(supabaseErrorMessage(e, 'Failed to load. Try again.')); },
+    render: rows => {
+      if (!rows.length) {
+        body.innerHTML = messageHtml('No scores for this week.');
+        return;
+      }
+      const ol = document.createElement('ol');
+      ol.className = 'lb-list';
+      renderRankedList(ol, rows, row => `${row.total} pts`, getSavedUser()?.id);
+      body.innerHTML = '';
+      body.appendChild(ol);
+    },
+  });
 }
 
 export function onPastBackBtn() {
-  if (pastPanelView === 'week') {
-    renderPastWeekList();
+  if (pastPanelView !== 'list') {
+    showPastWeeks();
   } else {
     $('lbPastPanel').classList.add('hidden');
     $('lbMainView').classList.remove('hidden');

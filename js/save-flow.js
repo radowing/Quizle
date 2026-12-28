@@ -10,6 +10,7 @@ import * as storage from './storage.js';
 import { hasSavedToday, updateStreakInSupabase } from './progress.js';
 import { getIcon } from './icons.js';
 import { syncReminder } from './reminder.js';
+import { preloadLeaderboards } from './leaderboard.js';
 
 const PREVIEW_NO_SAVE_MSG = 'Preview mode: scores are not saved.';
 const PIN_IDS      = ['pinD1', 'pinD2', 'pinD3', 'pinD4'];
@@ -236,6 +237,7 @@ async function trySaveScore(user) {
       .from('scores').insert({ user_id: user.id, score: totalCorrect, played_at: today });
     if (error) throw error;
     storage.markSaved(today);
+    preloadLeaderboards({ fresh: true }); // with the new score, for "View Leaderboard"
     await updateStreakInSupabase(user); // sync streak now that the user is confirmed logged in
     showSaveDone(true, user, totalCorrect);
   } catch (e) {

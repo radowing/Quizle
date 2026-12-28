@@ -164,7 +164,7 @@ Scores, players and streaks live in Supabase.
 
 - **Tables** (made in the Supabase dashboard): `users` (`id`, `username`, `username_normalized`, `pin_hash`, `created_at`, `streak`, `streak_last`, `pin_failures`, `pin_locked_until`) and `scores` (`id`, `user_id`, `score`, `played_at`).
 - **PINs** are checked in the database by `check_pin()`. The public key can't read or change `pin_hash`, and 5 wrong PINs in a row lock that player's sign-in for 15 minutes. Through the public key, `users` shows only the public columns and accepts new players and streak updates; `scores` can be read and added to, never changed or deleted. Beyond that, players are trusted: scores are worked out in the browser.
-- **Leaderboards** are computed in SQL (`daily_leaderboard`, `weekly_leaderboard`, `past_week_winners`, `active_users`), so the app gets ranked rows and never downloads the whole `scores` table.
+- **Leaderboards** are computed in SQL (`daily_leaderboard`, `weekly_leaderboard`, `past_week_winners`, `active_users`), so the app gets ranked rows and never downloads the whole `scores` table. Today's and this week's are loaded as soon as the results show; a leaderboard that was loaded before appears at once and refreshes in the background.
 
 ### Migrations
 They're plain SQL files in `supabase/migrations/`, run by hand, oldest first, and each one is safe to run twice:
