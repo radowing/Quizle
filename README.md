@@ -72,7 +72,7 @@ One of the question sources, The Trivia API, is free for **non-commercial use on
 | `questions/` | One file per day, `YYYY-MM-DD.json` |
 | `bank/` | The local question banks |
 | `scripts/` | The question pipeline (see [Questions](#-questions)) |
-| `supabase/` | SQL migrations, data checks and their tests, and the Edge Function that sends the reminder |
+| `supabase/` | The tables, SQL migrations, data checks and their tests, and the Edge Function that sends the reminder |
 | `tests/` | Unit tests and Playwright tests |
 | `assets/` | App icons and the SVG icon packs |
 | `docs/` | Which button style to use when (`DESIGN.md`), the improvement plan I worked through and what came after it (`PLAN.md`) and the README screenshots |
@@ -163,7 +163,7 @@ Editions live in `js/editions.js` as plain data: dates, a URL parameter to previ
 
 Scores, players and streaks live in Supabase.
 
-- **Tables** (made in the Supabase dashboard): `users` (`id`, `username`, `username_normalized`, `pin_hash`, `created_at`, `streak`, `streak_last`, `pin_failures`, `pin_locked_until`) and `scores` (`id`, `user_id`, `score`, `played_at`).
+- **Tables** (`supabase/schema.sql`, plus what the migrations add): `users` (`id`, `username`, `username_normalized`, `pin_hash`, `created_at`, `streak`, `streak_last`, `pin_failures`, `pin_locked_until`) and `scores` (`id`, `user_id`, `score`, `played_at`).
 - **PINs** are checked in the database by `check_pin()`. The public key can't read or change `pin_hash`, and 5 wrong PINs in a row lock that player's sign-in for 15 minutes. Through the public key, `users` shows only the public columns and accepts new players and streak updates; `scores` can be read and added to, never changed or deleted. Beyond that, players are trusted: scores are worked out in the browser.
 - **Leaderboards** are computed in SQL (`daily_leaderboard`, `weekly_leaderboard`, `past_week_winners`, `active_users`), so the app gets ranked rows and never downloads the whole `scores` table. Today's and this week's are loaded as soon as the results show; a leaderboard that was loaded before appears at once and refreshes in the background.
 
@@ -181,7 +181,7 @@ curl "https://<project>.supabase.co/rest/v1/users?select=pin_hash" -H "apikey: <
 curl -X PATCH "https://<project>.supabase.co/rest/v1/users?username_normalized=eq.<name>" -H "apikey: <publishable key>" -H "Content-Type: application/json" -d '{"pin_hash":"x"}'
 ```
 
-`bash supabase/tests/run.sh` tries every migration on a local PostgreSQL against a stand-in schema (two column-type variants, more than 1000 seeded scores, each migration run twice) and checks the results, privileges and PIN lock included. It needs `psql` and the usual `PG*` variables; CI uses a `postgres:15` service.
+`bash supabase/tests/run.sh` builds the database from scratch on a local PostgreSQL (`schema.sql`, more than 1000 made-up scores, each migration run twice) and checks the results, privileges, PIN lock and restoring a backup included. It needs `node`, `psql` and the usual `PG*` variables; CI uses a `postgres:15` service.
 
 ### Backups
 Supabase's free plan keeps no backups, so a GitHub Action (`.github/workflows/backup-database.yml`) saves the players, streaks and scores every Monday. The file is on the run's page (**Actions → Back Up Database →** a run **→ Artifacts**) for 90 days. It holds only what the publishable key can read anyway, so it needs no secret, and **never the PINs**. The devices with a daily reminder aren't in it either: people turn it on again.
@@ -191,6 +191,8 @@ To put a backup back:
 node scripts/restore-database.js quizle-backup-2026-12-28.json 4821 > restore.sql
 ```
 Paste `restore.sql` into the **SQL Editor** and press **Run**. It adds what's missing and changes nothing that's there. `4821` becomes the PIN of every player it brings back; people who are already signed in on their phone stay signed in.
+
+In a brand new Supabase project, first run `supabase/schema.sql` and then every migration, oldest first. The new project's address and publishable key go in `js/config.js`, and its address in the migrations that schedule the reminder.
 
 ### Daily reminder
 `push_subscriptions` holds the devices with the reminder on; the public key can't read it. A `pg_cron` job calls the `daily-reminder` Edge Function at 20:00, and `claim_due_reminders()` hands it the devices that haven't played yet, each one once a day. To set it up:

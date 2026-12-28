@@ -44,8 +44,8 @@ jobs:
       - name: Smoke tests
         run: npm run test:e2e
 
-  # The Supabase migrations on a throwaway PostgreSQL, against a stand-in
-  # schema and seeded data (supabase/tests/).
+  # The database on a throwaway PostgreSQL: the tables, the migrations and a
+  # restored backup, with made-up data (supabase/tests/).
   sql:
     runs-on: ubuntu-latest
     timeout-minutes: 10
