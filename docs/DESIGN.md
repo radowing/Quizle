@@ -17,7 +17,7 @@ Take the first one that fits:
 1. **Is it why the screen exists?** Filled. Aim for one per screen. When two really are equal (Share and Save on the results), give them different colours.
 2. **Does it go back to the previous screen?** The round back button, top left.
 3. **Does it add an item to a list?** Dashed, below the list.
-4. **Is it an alternative that few people need?** A text link, last in the panel, under the main button. Word it as a question and an action when it needs explaining: "Not on the list? Sign in by name".
+4. **Is it an alternative that few people need?** A text link, last in the panel, under the main button. Word it as a question and an action when it needs explaining: "Not on the list? Sign in by name". The whole line is in the accent colour, because all of it can be tapped, and is underlined on hover.
 5. **Anything else that is useful but secondary?** Outlined.
 
 ## Always

@@ -904,7 +904,7 @@ body.dark .category-tab.tab--active {
   justify-content: center;
   font-size: 0.78rem;
   font-weight: 600;
-  color: var(--clr-text-muted);
+  color: var(--clr-accent);
   text-align: center;
   min-height: 44px;
   margin-top: -12px;           /* the tall tap area already adds space */
@@ -913,7 +913,7 @@ body.dark .category-tab.tab--active {
   transition: var(--transition);
 }
 
-.save-switch-link:hover { color: var(--clr-accent); }
+.save-switch-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 .save-submit-btn { width: 100%; }
 
