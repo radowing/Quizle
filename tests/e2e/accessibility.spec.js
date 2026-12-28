@@ -80,10 +80,12 @@ for (const dark of [false, true]) {
     await expect(page.locator('#pinD1')).toBeVisible();
     expect.soft(await violations(page)).toEqual([]);
 
+    await page.locator('#pinSubmitBtn').hover();
+    expect.soft(await violations(page)).toEqual([]);
+
     await page.locator('#pinBackBtn').click();
     await page.locator('#saveFindBtn').click();
     await expect(page.locator('#findUsername')).toBeVisible();
-    await page.mouse.move(0, 0); // the click leaves the pointer over Confirm: check it without hover
     expect.soft(await violations(page)).toEqual([]);
 
     await page.locator('#findBackBtn').click();

@@ -132,8 +132,8 @@ body.world-cup.dark .btn--primary {
 }
 
 body.world-cup.dark .btn--primary:hover {
-  background:   var(--clr-accent);
-  border-color: var(--clr-accent);
+  background:   #1d4ed8;          /* blue-700 — the dark accent is too light for white text */
+  border-color: #1d4ed8;
 }
 
 /* ── RESET ─────────────────────────────────────────────── */
@@ -969,8 +969,8 @@ body.dark .category-tab.tab--active {
 }
 
 .btn--primary:hover {
-  background: var(--clr-accent);
-  border-color: var(--clr-accent);
+  background: #4f46e5;            /* in both themes: the dark accent is too light for white text */
+  border-color: #4f46e5;
 }
 
 
