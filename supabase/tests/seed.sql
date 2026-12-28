@@ -9,7 +9,7 @@ from unnest(array['Ann', 'bob', 'Cleo', 'dan', 'Eve', 'finn', 'Gus', 'Idle']) as
 insert into public.scores (user_id, score, played_at)
 select u.id,
        (abs(hashtext(u.username || d::text)) % 10),
-       (d::date)::text::DATE_TYPE_PLACEHOLDER
+       d::date
 from public.users u,
      generate_series((now() at time zone 'Europe/Athens')::date - 240,
                      (now() at time zone 'Europe/Athens')::date, interval '1 day') d
@@ -23,7 +23,7 @@ where played_at::date between (date_trunc('week', (now() at time zone 'Europe/At
                           and (date_trunc('week', (now() at time zone 'Europe/Athens')::date) - interval '8 days')::date
   and user_id in (select id from public.users where username in ('Ann', 'bob'));
 insert into public.scores (user_id, score, played_at)
-select u.id, 9, (d::date)::text::DATE_TYPE_PLACEHOLDER
+select u.id, 9, d::date
 from public.users u,
      generate_series(date_trunc('week', (now() at time zone 'Europe/Athens')::date) - interval '14 days',
                      date_trunc('week', (now() at time zone 'Europe/Athens')::date) - interval '8 days', interval '1 day') d

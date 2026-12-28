@@ -20,26 +20,20 @@ Work on a new branch <branch> from the latest main. Read docs/PLAN.md (Conventio
 
 ## Summary
 
-Phases 1–11 and the README refresh are done (short notes below). Phases 10–17 come from a full review on 2026-12-28.
+Phases 1–12 and the README refresh are done (short notes below). Phases 10–17 come from a full review on 2026-12-28.
 
 | # | Phase | Branch | Model | Status |
 |---|---|---|---|---|
 | 10 | Streak, progress and midnight bugs | `fix/streaks-and-lost-answers` | Opus 5.6 | ✅ Done |
 | 11 | Four weeks of questions, Food & Drink | `feat/question-stock` | Opus 5.6 | ✅ Done |
-| 12 | Database backup | `chore/database-backup` | Opus 5.6 | Next |
-| 13 | Account in the settings, automatic save | `feat/account-and-auto-save` | Opus 5.6 | Ready |
+| 12 | Database backup | `chore/database-backup` | Opus 5.6 | ✅ Done |
+| 13 | Account in the settings, automatic save | `feat/account-and-auto-save` | Opus 5.6 | Next |
 | 14 | Phone back button | `feat/back-button` | Opus 5.6 | Ready |
 | 15 | World Cup skin out, Inter self-hosted | `chore/lighter-page` | Sonnet 5.6 | Ready |
 | 16 | The Q as the score on the results | `feat/results-q` | Sonnet 5.6 | Ready |
 | 17 | Readable small text | `style/readable-text` | Sonnet 5.6 | Ready |
 
 ---
-
-## Phase 12 — Database backup
-
-- The definitions of `users` and `scores` exist only in the dashboard. Give the owner a query to run there and commit the result as a baseline schema (`supabase/schema.sql`), used by `supabase/tests/run.sh` instead of its stand-in if it fits.
-- A weekly GitHub Action saves players, streaks and scores as a workflow artifact (90 days), and a script puts them back. It reads only what the publishable key can already read, so it needs no secrets.
-- **Never the PINs** (owner's decision): the repository is public, and a `pin_hash` is as good as the PIN. After a disaster every player chooses a new one.
 
 ## Phase 13 — Account in the settings, automatic save
 
@@ -90,6 +84,7 @@ The abstract ◆ ◈ ◇ ○ goes and no message takes its place. Instead, the l
 - **Final — README and public release:** README rewritten in the first person and checked against the code, with screenshots (`docs/screenshots/`, light and dark). Added `LICENSE` (MIT) and `THIRD_PARTY_NOTICES.md` (question licences, Phosphor Icons' MIT notice for the SVG packs); removed `scripts/legacy/`; no secrets in the files or the history (the Supabase key in `js/config.js` is public by design). Keep the README in step when something changes.
 - **10 — streaks, lost answers, midnight:** the device's streak now remembers whose it is (`quizle_streak_user`; `''` for nobody), and `syncStreak()` in `js/progress.js` is the only place that reconciles it with the database. An answer moves the game on in the state at once; only the screen waits (`js/quiz.js`). A page left open past midnight opens the new quiz when that loses nothing (`canLeave()` in `js/next-quiz.js`), and always when the reminder is tapped. `theme-color` follows the theme.
 - **11 — question stock:** the weekly run keeps 28 days ready (`--ready`), and the inventory complains under 21, so a new category first shows up about a month after it's added. Food & Drink 🍕 added. Famous People gets no questions from the other categories (owner's decision): it's marked `lastRun` in `categories.js` and runs out around April 2027. **Then retire it.** TV & Series follows around September 2027 and Technology in October 2027.
+- **12 — database backup:** `backup-database.yml` saves players, streaks and scores every Monday as an artifact (90 days), never the PINs (the repository is public, and a `pin_hash` is as good as the PIN). `scripts/restore-database.js` turns one into SQL. `supabase/schema.sql` has the two tables made in the dashboard; with the migrations it matches production exactly (`checks/describe_tables.sql` shows either). A new column players would miss goes in `TABLES` in `scripts/lib/backup.js`. Both ids are `uuid`, `scores.played_at` is a `date`, `users.streak_last` is text.
 - **After phases 1–9 (2026-12-28):**
   - **Sign in by name** for players the save list hides after 30 days without a score.
   - **Daily reminder:** `js/reminder.js`, `sw.js`, the `daily-reminder` Edge Function and `push_subscriptions`; setup and how to test on real phones in the README. Tried on an iPhone and an Android phone. The function runs with "Verify JWT" off on purpose: `claim_due_reminders()` decides who gets a reminder. Android can show it some minutes late when the phone is idle; `Urgency: high` in the function is the next thing to try if that bothers anyone.

@@ -24,3 +24,7 @@ playwright-report/
 
 # Vercel CLI
 .vercel/
+
+# Database backups and the SQL that restores them
+quizle-backup-*.json
+restore.sql
