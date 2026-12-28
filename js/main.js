@@ -7,26 +7,27 @@ import { $, isScreenActive } from './ui.js';
 import { state } from './state.js';
 import * as storage from './storage.js';
 import { initIconPack } from './icons.js';
-import { initSettings } from './settings.js';
+import { initSettings, closeSettings } from './settings.js';
+import { initNav, openView, goBack, goToHome } from './nav.js';
 import { syncStreak } from './progress.js';
 import { syncReminder } from './reminder.js';
 import { buildShareText, shareResults } from './share.js';
 import { formatDateLabel } from './dates.js';
-import { loadQuiz, goHome, startQuiz, continueQuiz, showResults, saveAutomatically } from './quiz.js';
+import { loadQuiz, showHome, showGame, startQuiz, saveAutomatically } from './quiz.js';
 import { injectUIIcons } from './render/icons.js';
 import { renderIntroScreen } from './render/intro.js';
 import { renderCategoryTabs, renderCategoryBanner, pickOption } from './render/game.js';
 import { renderResults } from './render/results.js';
 import {
-  openLeaderboard, switchLbTab, openPastLeaderboards, onPastBackBtn, refreshLeaderboard,
+  openLeaderboard, showLeaderboard, switchLbTab, showPastWeeks, showPastWeek, refreshLeaderboard,
 } from './leaderboard.js';
 import {
-  initSaveFlow, refreshSaveDoneIcon, openSaveFlow, openSwitchPlayer, openChangePin, signOut,
+  initSaveFlow, showAccount, refreshSaveDoneIcon, openSaveFlow, openSwitchPlayer, openChangePin, signOut,
 } from './save-flow.js';
 import { scoreAction } from './score.js';
 import { initNextQuiz } from './next-quiz.js';
 import { limitSplash, hideSplash } from './splash.js';
-import { openStats, closeStats, refreshStats } from './stats-screen.js';
+import { showStats, refreshStats } from './stats-screen.js';
 
 // ── Icon pack change ─────────────────────────────────────
 // Redraws every icon on show, without a reload.
@@ -95,6 +96,12 @@ function onScoreButton() {
   else openSaveFlow();
 }
 
+/** Someone else plays now: the day as it is for them. */
+async function onPlayerChange() {
+  await loadQuiz();
+  goToHome();
+}
+
 /** The automatic save failed and they tapped the button. */
 async function saveAgain() {
   const btn = $('btnSaveScore');
@@ -105,30 +112,35 @@ async function saveAgain() {
 
 function bindEvents() {
   document.addEventListener('keydown', onKeydown);
-  document.querySelector('.logo-text').addEventListener('click', goHome);
+  document.querySelector('.logo-text').addEventListener('click', goToHome);
   $('btnStartQuiz').addEventListener('click', startQuiz);
   $('loadingRetryBtn').addEventListener('click', loadQuiz);
   $('btnSaveScore').addEventListener('click', onScoreButton);
   $('btnCopyShare').addEventListener('click', () => shareResults(shareText()));
 
   $('leaderboardBtn').addEventListener('click', openLeaderboard);
-  $('statsBtn').addEventListener('click', openStats);
-  $('statsBackBtn').addEventListener('click', () => closeStats({ onGame: continueQuiz }));
-  $('lbBackBtn').addEventListener('click', showResults);
+  $('statsBtn').addEventListener('click', () => openView('stats'));
+  $('statsBackBtn').addEventListener('click', goBack);
+  $('lbBackBtn').addEventListener('click', goBack);
   $('lbTabDay').addEventListener('click', () => switchLbTab('day'));
   $('lbTabWeek').addEventListener('click', () => switchLbTab('week'));
-  $('lbPastBtn').addEventListener('click', openPastLeaderboards);
-  $('lbPastBackBtn').addEventListener('click', onPastBackBtn);
+  $('lbPastBtn').addEventListener('click', () => openView('pastWeeks'));
+  $('lbPastBackBtn').addEventListener('click', goBack);
 
   initNextQuiz();
-  initSaveFlow({
-    onShowResults: showResults, onGame: continueQuiz, onOpenLeaderboard: openLeaderboard, onPlayerChange: loadQuiz,
-  });
+  initSaveFlow({ onOpenLeaderboard: openLeaderboard, onPlayerChange });
 }
 
 async function init() {
   limitSplash();
   initIconPack();
+  initNav({
+    views: {
+      home: showHome, game: showGame, stats: showStats, account: showAccount,
+      leaderboard: showLeaderboard, pastWeeks: showPastWeeks, pastWeek: showPastWeek,
+    },
+    onBack: closeSettings,
+  });
   bindEvents();
   initSettings({
     onPackChange: redrawIcons, onSwitchPlayer: openSwitchPlayer, onChangePin: openChangePin, onSignOut: signOut,

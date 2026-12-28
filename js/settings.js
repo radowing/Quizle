@@ -17,7 +17,15 @@ const PACK_LABELS = {
 // ── Open and close ────────────────────────────────────────
 const isOpen = () => !$('settingsMenu').classList.contains('hidden');
 
+let closeWatcher = null; // Android's back button closes the menu and stays on the screen
+
 function toggleMenu(open) {
+  closeWatcher?.destroy();
+  closeWatcher = null;
+  if (open && 'CloseWatcher' in window) {
+    closeWatcher = new CloseWatcher();
+    closeWatcher.onclose = () => toggleMenu(false);
+  }
   if (open) {
     renderPlayer();
     renderReminder();
@@ -25,6 +33,8 @@ function toggleMenu(open) {
   $('settingsMenu').classList.toggle('hidden', !open);
   $('settingsBtn').setAttribute('aria-expanded', String(open));
 }
+
+export const closeSettings = () => toggleMenu(false);
 
 /** Closes the menu when a click or the focus lands outside it. */
 function closeFromOutside(e) {
