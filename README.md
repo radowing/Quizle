@@ -77,7 +77,7 @@ One of the question sources, The Trivia API, is free for **non-commercial use on
 | `supabase/` | The tables, SQL migrations, data checks and their tests, and the Edge Function that sends the reminder |
 | `tests/` | Unit tests and Playwright tests |
 | `assets/` | App icons and the SVG icon packs |
-| `docs/` | Which button style to use when (`DESIGN.md`), the improvement plan I worked through and what came after it (`PLAN.md`) and the README screenshots |
+| `docs/` | Which button style to use when (`DESIGN.md`), notes for future work (`PLAN.md`) and the README screenshots |
 
 ## 🚀 Running it locally
 

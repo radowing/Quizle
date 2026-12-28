@@ -379,7 +379,7 @@ body.dark .streak-count {
 }
 
 .progress-label {
-  font-size: 0.72rem;
+  font-size: 0.82rem;
   font-weight: 700;
   color: var(--clr-text-muted);
   white-space: nowrap;
@@ -406,7 +406,7 @@ body.dark .streak-count {
   border-radius: var(--radius-md);
   background: var(--clr-surface);
   border: 1px solid var(--clr-border);
-  font-size: 0.68rem;
+  font-size: 0.78rem;
   font-weight: 600;
   color: var(--clr-text-muted);
   transition: var(--transition);
@@ -434,15 +434,20 @@ body.dark .category-tab.tab--active {
 
 .tab-dots {
   display: flex;
-  gap: 3px;
+  gap: 5px;
 }
 
 .tab-dot {
-  width: 6px;
-  height: 6px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
   background: var(--clr-border);
   transition: var(--transition);
+}
+
+.tab-dot.dot--pending {
+  background: var(--clr-text-muted);
+  opacity: 0.5;
 }
 
 .tab-dot.dot--correct {
@@ -472,13 +477,13 @@ body.dark .category-tab.tab--active {
 }
 
 .category-name {
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   font-weight: 700;
   display: block;
 }
 
 .category-qcount {
-  font-size: 0.72rem;
+  font-size: 0.82rem;
   color: var(--clr-text-muted);
   display: block;
   margin-top: 2px;
@@ -486,7 +491,7 @@ body.dark .category-tab.tab--active {
 
 /* ── QUESTION CARD ─────────────────────────────────────── */
 .question-card {
-  padding: 24px;
+  padding: 24px 20px;
 }
 
 .question-text {
@@ -506,17 +511,18 @@ body.dark .category-tab.tab--active {
 .option-btn {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   background: var(--clr-bg);
   border: 1.5px solid var(--clr-border);
   border-radius: var(--radius-md);
-  padding: 14px 16px;
+  padding: 14px 13px;
   min-height: 52px;
   color: var(--clr-text);
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   font-weight: 500;
   text-align: left;
   line-height: 1.4;
+  overflow-wrap: anywhere;
   transition: var(--transition);
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
@@ -537,7 +543,7 @@ body.dark .category-tab.tab--active {
   height: 24px;
   min-width: 24px;
   border-radius: 6px;
-  font-size: 0.68rem;
+  font-size: 0.78rem;
   font-weight: 800;
   background: var(--clr-border);
   color: var(--clr-text-muted);
@@ -1483,7 +1489,7 @@ body.dark .lb-row--me {
 
 .lb-you {
   display: inline-block;
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -1606,7 +1612,7 @@ body.dark .lb-row--me {
   border: 1px solid rgba(160, 135, 80, 0.35);
   border-radius: var(--radius-full);
   padding: 3px 9px;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   color: #7a6435;
   white-space: nowrap;
@@ -1759,6 +1765,15 @@ body.edition-100day.dark .edition-100day-results-banner {
    All breakpoint overrides consolidated here.
    ========================================================= */
 
+/* ── Tabs with names (≥ 368px) ─────────────────────────── */
+/* "General Knowledge" stays on one line and takes some room from its
+   neighbours. In em, so that larger text settings can still wrap it. */
+@media (min-width: 23em) {
+  .tab-label {
+    white-space: nowrap;
+  }
+}
+
 /* ── Tablet / small desktop (≥ 600px) ──────────────────── */
 @media (min-width: 600px) {
 
@@ -1813,6 +1828,8 @@ body.edition-100day.dark .edition-100day-results-banner {
   }
 
   .option-btn {
+    gap: 12px;
+    padding: 14px 16px;
     font-size: 0.88rem;
     min-height: 50px;
   }
@@ -1864,10 +1881,6 @@ body.edition-100day.dark .edition-100day-results-banner {
 @media (max-width: 360px) {
   .tab-label {
     display: none;
-  }
-
-  .category-tab {
-    font-size: 0.6rem;
   }
 
   .header-right {
@@ -1982,7 +1995,7 @@ body.edition-100day.dark .edition-100day-results-banner {
 }
 
 .stat-label {
-  font-size: 0.68rem;
+  font-size: 0.78rem;
   font-weight: 600;
   color: var(--clr-text-muted);
   line-height: 1.3;
@@ -1990,7 +2003,7 @@ body.edition-100day.dark .edition-100day-results-banner {
 }
 
 .stats-h {
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -2011,7 +2024,7 @@ body.edition-100day.dark .edition-100day-results-banner {
   grid-template-columns: 14px 1fr;
   gap: 8px;
   align-items: center;
-  font-size: 0.78rem;
+  font-size: 0.82rem;
   font-weight: 700;
   color: var(--clr-text-muted);
 }
@@ -2026,7 +2039,7 @@ body.edition-100day.dark .edition-100day-results-banner {
   align-items: center;
   justify-content: flex-end;
   padding: 0 7px;
-  font-size: 0.72rem;
+  font-size: 0.82rem;
   font-weight: 800;
 }
 
@@ -2049,7 +2062,7 @@ body.edition-100day.dark .edition-100day-results-banner {
 }
 
 .cat-card-label {
-  font-size: 0.68rem;
+  font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -2077,8 +2090,8 @@ body.edition-100day.dark .edition-100day-results-banner {
 .stats-empty,
 /* What the numbers cover, and the question credits */
 .stats-note {
-  padding: 0 24px 20px;
-  font-size: 0.7rem;
+  padding: 0 8px 20px;
+  font-size: 0.78rem;
   line-height: 1.6;
   color: var(--clr-text-muted);
   text-align: center;
@@ -2140,7 +2153,7 @@ body.edition-100day.dark .edition-100day-results-banner {
   align-items: center;
   justify-content: center;
   color: #fff;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 900;
   text-shadow: 0 0 2px rgba(0, 0, 0, 0.6);
 }

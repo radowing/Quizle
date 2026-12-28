@@ -347,6 +347,20 @@ test('the results count down to the next quiz, then offer it', async ({ page }) 
 });
 
 for (const width of [320, 360, 390]) {
+  test(`the longest category names fit in the tabs at ${width}px`, async ({ page }) => {
+    const names = ['General Knowledge', 'Famous People', 'Art & Culture'];
+    const day   = { ...DAY, categories: DAY.categories.map((cat, i) => ({ ...cat, name: names[i] })) };
+    await page.setViewportSize({ width, height: 700 });
+    await setUp(page, { questions: { [TODAY]: day } });
+    await page.goto('/');
+    await page.locator('#btnStartQuiz').click();
+    await expect(page.locator('.tab-label')).toHaveText(names);
+    // Every name on one line, so the tabs are equally tall. Up to 360px there are only icons.
+    const lines = await page.locator('.tab-label').evaluateAll(els => els.map(el => el.getClientRects().length));
+    expect(lines).toEqual(width > 360 ? [1, 1, 1] : [0, 0, 0]);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBe(0);
+  });
+
   test(`the header fits and the streak stays centred at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 700 });
     await setUp(page, { storage: { [`quizle_finished_${TODAY}`]: '1', [`quizle_answers_${TODAY}`]: JSON.stringify(PATTERN) } });
