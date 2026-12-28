@@ -1300,8 +1300,8 @@ hr {
   grid-template-columns: 1fr auto;
   align-items: center;
   column-gap: 12px;
-  margin-bottom: -8px;         /* the tall tap areas already add space */
-  padding-top: 8px;
+  margin-bottom: -4px;         /* the tall tap areas already add space */
+  padding-top: 12px;
   border-top: 1px solid var(--clr-border);
 }
 
@@ -1317,7 +1317,7 @@ hr {
 
 .settings-link {
   justify-self: start;
-  min-height: 44px;
+  min-height: 36px;            /* under 44px, so the two rows read as one group */
   font-size: 0.85rem;
   font-weight: 600;
   color: var(--clr-accent);
