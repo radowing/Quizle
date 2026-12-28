@@ -48,10 +48,12 @@ test('The Trivia API questions are sorted into Quizle categories by category and
 });
 
 // A fake API: each category/difficulty has a fixed pool; /v2/questions
-// returns random picks from it, /count says how many it has (plus `hidden`
+// returns picks from it, the same "random" ones every run, /count says how many it has (plus `hidden`
 // ones that random draws never return).
 function fakeApi(pools, { hidden = 0 } = {}) {
   const calls = [];
+  let seed = 1;
+  const random = () => (seed = (seed * 48271) % 2147483647) / 2147483647;
   const fetchImpl = async url => {
     const u = new URL(url);
     calls.push(u.pathname);
@@ -59,7 +61,7 @@ function fakeApi(pools, { hidden = 0 } = {}) {
     const pool = pools[key] || [];
     const body = u.pathname.endsWith('/count')
       ? { count: pool.length + (pool.length ? hidden : 0) }
-      : Array.from({ length: Math.min(50, pool.length) }, () => pool[Math.floor(Math.random() * pool.length)]);
+      : Array.from({ length: Math.min(50, pool.length) }, () => pool[Math.floor(random() * pool.length)]);
     return { ok: true, status: 200, headers: new Headers(), json: async () => body };
   };
   return { fetchImpl, calls };
