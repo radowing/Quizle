@@ -8,11 +8,11 @@ import { state } from './state.js';
 import * as storage from './storage.js';
 import { initIconPack } from './icons.js';
 import { initSettings } from './settings.js';
-import { fetchUserStreak } from './progress.js';
+import { syncStreak } from './progress.js';
 import { syncReminder } from './reminder.js';
 import { buildShareText, shareResults } from './share.js';
 import { formatDateLabel } from './dates.js';
-import { loadQuiz, goHome, startQuiz, showResults } from './quiz.js';
+import { loadQuiz, goHome, startQuiz, continueQuiz, showResults } from './quiz.js';
 import { injectUIIcons } from './render/icons.js';
 import { renderIntroScreen } from './render/intro.js';
 import { renderCategoryTabs, renderCategoryBanner, pickOption } from './render/game.js';
@@ -94,7 +94,7 @@ function bindEvents() {
 
   $('leaderboardBtn').addEventListener('click', openLeaderboard);
   $('statsBtn').addEventListener('click', openStats);
-  $('statsBackBtn').addEventListener('click', closeStats);
+  $('statsBackBtn').addEventListener('click', () => closeStats({ onGame: continueQuiz }));
   $('lbBackBtn').addEventListener('click', showResults);
   $('lbTabDay').addEventListener('click', () => switchLbTab('day'));
   $('lbTabWeek').addEventListener('click', () => switchLbTab('week'));
@@ -122,9 +122,10 @@ async function init() {
     return;
   }
 
-  // Non-blocking: fetch the Supabase streak for signed-in players
+  // Non-blocking: bring a signed-in player's streak up to date
+  storage.claimOldStreak();
   const savedUser = storage.getSavedUser();
-  if (savedUser) fetchUserStreak(savedUser);
+  if (savedUser) syncStreak(savedUser);
 
   syncReminder(); // non-blocking too
 

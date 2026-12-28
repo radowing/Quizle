@@ -19,6 +19,8 @@ self.addEventListener('notificationclick', event => {
   event.notification.close();
   event.waitUntil((async () => {
     const [open] = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
-    return open ? open.focus() : self.clients.openWindow('/');
+    if (!open) return self.clients.openWindow('/');
+    open.postMessage('open-today'); // it may still show an earlier day (js/next-quiz.js)
+    return open.focus();
   })());
 });

@@ -2,14 +2,12 @@
 // signed-in players.
 
 import { state } from './state.js';
-import { getTodayKey, daysBetween } from './dates.js';
-import { nextStreak, visibleStreak } from './streak.js';
+import { getTodayKey } from './dates.js';
+import { nextStreak, mergeStreaks, visibleStreak } from './streak.js';
 import { getSupabase, fetchStreakRow } from './supabase.js';
 import * as storage from './storage.js';
 import { renderStreak } from './render/header.js';
 import { syncReminder } from './reminder.js';
-
-let supabaseStreak = null; // cached { streak, streak_last } for signed-in users
 
 export function saveProgress() {
   storage.storeAnswers(state.todayKey, state.answers);
@@ -33,57 +31,51 @@ function updateStreak() {
   if (state.edition.preview) return;
 
   // Kept for signed-in players too, so the badge stays right if Supabase is unreachable
-  const { streak, streak_last } = storage.loadStreak();
-  storage.storeStreak(nextStreak(streak, streak_last, state.todayKey), state.todayKey);
+  const { streak, streak_last, owner } = storage.loadStreak();
+  const me   = storage.getUserId();
+  const days = owner === me ? nextStreak(streak, streak_last, state.todayKey) : 1;
+  storage.storeStreak({ streak: days, streak_last: state.todayKey }, me);
   renderStreak();
 
   const user = storage.getSavedUser();
-  if (user) updateStreakInSupabase(user); // async, fire-and-forget
+  if (user) syncStreak(user, state.todayKey); // async, fire-and-forget
 }
 
 /** The streak to show in the header. */
 export function getStreak() {
-  const { streak, streak_last } = supabaseStreak ?? storage.loadStreak();
+  const { streak, streak_last, owner } = storage.loadStreak();
+  if (owner && owner !== storage.getUserId()) return 0; // the previous player's, until the new one's arrives
   return visibleStreak(streak, streak_last, getTodayKey());
 }
 
-export async function fetchUserStreak(user) {
+/**
+ * Brings the player's streak up to date in the database and on this device.
+ * `playedDay` is a day they have just finished. Never throws.
+ */
+export async function syncStreak(user, playedDay = null) {
   try {
-    const data = await fetchStreakRow(user.id);
-    supabaseStreak = { streak: data.streak ?? 0, streak_last: data.streak_last };
-    // Mirror the authoritative DB value locally to prevent a streak counter
-    // flicker on the next page load.
-    storage.storeStreak(supabaseStreak.streak, data.streak_last);
-    renderStreak();
-  } catch (e) {
-    console.error('Failed to fetch streak from Supabase:', e);
-  }
-}
+    const saved = await fetchStreakRow(user.id);
+    const db    = { streak: saved.streak ?? 0, streak_last: saved.streak_last };
 
-export async function updateStreakInSupabase(user) {
-  try {
-    const data = await fetchStreakRow(user.id);
-    const todayKey = state.todayKey;
-    const lastKey  = data.streak_last;
-
-    if (lastKey && daysBetween(lastKey, todayKey) === 0) {
-      // Same day — update local cache but skip the DB write
-      supabaseStreak = { streak: data.streak ?? 0, streak_last: lastKey };
-      renderStreak();
-      return;
+    // This device's streak counts if it's theirs, or if a new account is taking
+    // over the one played before signing in. Never another player's.
+    const { owner, ...local } = storage.loadStreak();
+    const isTheirs = owner === String(user.id) || (owner === '' && !db.streak_last);
+    let streak = isTheirs ? mergeStreaks(db, local) : db;
+    if (playedDay && (!streak.streak_last || streak.streak_last < playedDay)) {
+      streak = { streak: nextStreak(streak.streak, streak.streak_last, playedDay), streak_last: playedDay };
     }
-    // No previous date recorded: start at 1 rather than inflate an unknown gap
-    const streak = nextStreak(data.streak ?? 0, lastKey, todayKey);
+
+    storage.storeStreak(streak, String(user.id));
+    renderStreak();
+    if (streak.streak === db.streak && streak.streak_last === db.streak_last) return;
 
     const { error } = await (await getSupabase())
       .from('users')
-      .update({ streak, streak_last: todayKey })
+      .update(streak)
       .eq('id', user.id);
     if (error) throw error;
-
-    supabaseStreak = { streak, streak_last: todayKey };
-    renderStreak();
   } catch (e) {
-    console.error('Failed to update streak in Supabase:', e);
+    console.error('Failed to sync the streak with Supabase:', e);
   }
 }

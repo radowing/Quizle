@@ -15,6 +15,20 @@ export function nextStreak(streak, lastKey, todayKey) {
   return streak;
 }
 
+/**
+ * Brings together what the database and this device know about one player's
+ * streak: { streak, streak_last }. The later day wins. When that is the
+ * device's (it finished a quiz while the database was out of reach), the
+ * streak is whatever either of them can account for on that day.
+ */
+export function mergeStreaks(saved, local) {
+  if (!local.streak_last || (saved.streak_last && saved.streak_last >= local.streak_last)) return saved;
+  return {
+    streak:      Math.max(local.streak, nextStreak(saved.streak, saved.streak_last, local.streak_last)),
+    streak_last: local.streak_last,
+  };
+}
+
 /** The streak to show: the stored one, or 0 once a whole day has been missed. */
 export function visibleStreak(streak, lastKey, todayKey) {
   return lastKey && lastKey >= addDaysToDateStr(todayKey, -1) ? streak : 0;

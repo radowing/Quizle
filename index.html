@@ -14,7 +14,8 @@
   <meta property="og:url" content="https://quizle.me" />
   <meta property="og:type" content="website" />
   <link rel="manifest" href="manifest.json" />
-  <meta name="theme-color" content="#111110" />
+  <!-- The phone's status bar and the browser's bar: the header's colour. js/settings.js keeps it in step with the theme -->
+  <meta name="theme-color" content="#ffffff" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon-180.png" />
@@ -32,7 +33,12 @@
 
 <body>
   <!-- The saved theme (js/settings.js), before anything is drawn -->
-  <script>if (localStorage.getItem('quizle_dark') === '1') document.body.classList.add('dark');</script>
+  <script>
+    if (localStorage.getItem('quizle_dark') === '1') {
+      document.body.classList.add('dark');
+      document.querySelector('meta[name="theme-color"]').content = '#1c1c1a';
+    }
+  </script>
 
   <!-- ─── SPLASH ─────────────────────────────────────────────────────────── -->
   <!-- Covers the page until js/splash.js takes it away. Screen readers hear the loading screen's text instead. -->

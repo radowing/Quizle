@@ -8,6 +8,7 @@ const KEYS = {
   crossDevice: day => `${PREFIX}crossdevice_${day}`, // score saved from another device
   streak:      'quizle_streak',
   streakLast:  'quizle_streak_last',
+  streakOwner: 'quizle_streak_user',                // whose streak it is: a user id, or '' for nobody signed in
   user:        'quizle_user',
   dayCats:     'quizle_day_categories',             // { day: [category names] } for stats
   dark:        'quizle_dark',
@@ -62,12 +63,20 @@ export function loadStreak() {
   return {
     streak:      parseInt(localStorage.getItem(KEYS.streak) || '0', 10),
     streak_last: localStorage.getItem(KEYS.streakLast),
+    owner:       localStorage.getItem(KEYS.streakOwner) ?? '',
   };
 }
 
-export function storeStreak(streak, streakLast) {
+export function storeStreak({ streak, streak_last: streakLast }, owner) {
+  localStorage.setItem(KEYS.streakOwner, owner);
   localStorage.setItem(KEYS.streak, String(streak));
   if (streakLast) localStorage.setItem(KEYS.streakLast, streakLast);
+  else localStorage.removeItem(KEYS.streakLast);
+}
+
+/** Streaks from before v21 don't say whose they are: they belong to whoever is signed in. */
+export function claimOldStreak() {
+  if (localStorage.getItem(KEYS.streakOwner) === null) localStorage.setItem(KEYS.streakOwner, getUserId());
 }
 
 // ── Signed-in user ────────────────────────────────────────
@@ -78,8 +87,10 @@ export function getSavedUser() {
   } catch { return null; }
 }
 
-export const saveUser  = user => localStorage.setItem(KEYS.user, JSON.stringify({ id: user.id, username: user.username }));
-export const clearUser = () => localStorage.removeItem(KEYS.user);
+export const saveUser = user => localStorage.setItem(KEYS.user, JSON.stringify({ id: user.id, username: user.username }));
+
+/** The signed-in player's id as text, or '' when nobody is. */
+export const getUserId = () => String(getSavedUser()?.id ?? '');
 
 // ── Preferences and app version ──────────────────────────
 export const isDarkTheme    = () => localStorage.getItem(KEYS.dark) === '1';

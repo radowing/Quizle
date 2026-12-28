@@ -78,8 +78,10 @@ export async function openStats() {
   renderStats(last);
 }
 
-export function closeStats() {
-  showScreen(returnTo);
+/** Back to where it was opened from; `onGame` puts the game back on show. */
+export function closeStats({ onGame }) {
+  if (returnTo === 'game') onGame();
+  else showScreen(returnTo);
 }
 
 /** Redraws the screen in the current icon pack. */

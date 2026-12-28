@@ -113,3 +113,16 @@ test('signing in by name needs a name and the right PIN', async ({ page }) => {
   await page.locator('#findBackBtn').click();
   await expect(page.locator('#saveUserList .save-user-item')).toHaveCount(2);
 });
+
+test('going back from "Switch player" keeps the player signed in', async ({ page }) => {
+  const ann = JSON.stringify({ id: 'u1', username: 'Ann' });
+  await setUp(page, { storage: { ...FINISHED, quizle_user: ann }, supabase: supabaseMock(() => ({ ok: false })) });
+  await page.goto('/');
+  await page.locator('#btnSaveScore').click();
+  await page.locator('#saveSwitchBtn').click();
+  await expect(page.locator('#saveUserList .save-user-item')).toHaveCount(2);
+  await page.locator('#saveBackBtn').click();
+  expect(await page.evaluate(() => localStorage.getItem('quizle_user'))).toBe(ann);
+  await page.locator('#btnSaveScore').click();
+  await expect(page.locator('#saveIdentityName')).toHaveText('Ann');
+});

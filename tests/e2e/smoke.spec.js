@@ -252,6 +252,7 @@ test('theme and icon pack from the settings menu are remembered', async ({ page 
   await expect(page.locator('#themeLight')).toBeChecked();
   await page.locator('#themeDark').check();
   await expect(page.locator('body')).toHaveClass(/dark/);
+  await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute('content', '#1c1c1a');
 
   const pack = name => page.locator(`#packOptions input[value="${name}"]`);
   await expect(pack('fluent')).toBeChecked();
