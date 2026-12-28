@@ -5,7 +5,8 @@
 self.addEventListener('install', () => self.skipWaiting());
 
 self.addEventListener('push', event => {
-  event.waitUntil(self.registration.showNotification("Time for today's quiz 🧠", {
+  // iPhones add "from Quizle" after the title: keep it short and readable with that
+  event.waitUntil(self.registration.showNotification('Daily quiz', {
     body: 'Keep your streak going 🔥',
     icon: '/assets/icon-192.png',
     tag:  'daily-reminder',
