@@ -28,33 +28,11 @@ function showLoadingState(failed) {
     : 'Loading today\'s quiz…';
 }
 
-/** Applies the active editions' page changes: body classes, badges, favicon. */
+/** Applies the active editions' page changes: body classes and badges. */
 function applyEditions(edition) {
   for (const e of edition.active) {
     document.body.classList.add(e.bodyClass);
     for (const id of e.showIds || []) $(id)?.classList.remove('hidden');
-  }
-
-  const { favicon, leaderboardIcon } = edition.settings;
-  if (favicon) {
-    document.querySelectorAll('link[rel="icon"], link[rel="apple-touch-icon"]')
-      .forEach(el => { el.href = favicon; });
-    // Point the PWA manifest icons at it too, so installed-app icons refresh
-    const manifestLink = document.querySelector('link[rel="manifest"]');
-    if (manifestLink) {
-      fetch(manifestLink.href)
-        .then(r => r.json())
-        .then(manifest => {
-          manifest.icons = manifest.icons.map(ic => ({ ...ic, src: favicon }));
-          const blob = new Blob([JSON.stringify(manifest)], { type: 'application/json' });
-          manifestLink.href = URL.createObjectURL(blob);
-        })
-        .catch(() => {}); // non-critical
-    }
-  }
-  if (leaderboardIcon) {
-    const lbBtn = $('leaderboardBtn');
-    if (lbBtn) lbBtn.textContent = leaderboardIcon;
   }
 }
 

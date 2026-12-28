@@ -26,7 +26,7 @@ export function renderScoreButton() {
 
 export function renderResults() {
   const { answers, todayData, edition } = state;
-  const { hit, miss, trophies, dotMarks } = edition.settings;
+  const { hit, miss, trophies } = edition.settings;
   const crossDevice = isCrossDevice(state.todayKey);
   let totalCorrect  = 0;
   const catResults  = todayData.categories.map((cat, ci) => {
@@ -56,9 +56,8 @@ export function renderResults() {
     catEl.appendChild(note);
   } else {
     catResults.forEach(({ cat, catAnswers, cc }) => {
-      const marked   = dotMarks ? ' result-dot--marked' : '';
       const dotsHtml = catAnswers.map((a, qi) =>
-        `<div class="result-dot result-dot--${a ? 'hit' : 'miss'}${marked}" role="img" aria-label="Question ${qi + 1}: ${a ? 'correct' : 'wrong'}">${a ? hit : miss}</div>`,
+        `<div class="result-dot result-dot--${a ? 'hit' : 'miss'}" role="img" aria-label="Question ${qi + 1}: ${a ? 'correct' : 'wrong'}">${a ? hit : miss}</div>`,
       ).join('');
       catEl.appendChild(categoryRow(cat, dotsHtml, `${cc}/${state.qPerCat}`));
     });

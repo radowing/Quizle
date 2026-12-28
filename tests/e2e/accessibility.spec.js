@@ -159,7 +159,7 @@ test('a full game by keyboard only, with ✓/✗ marks and spoken feedback', asy
   await expect(page.locator('#screenResults')).toBeVisible({ timeout: 10000 });
   await expect(page.locator('#resultsScore')).toHaveText('6 / 9');
   await expect(page.locator('.results-title')).toBeFocused();
-  await expect(page.locator('.result-dot--marked.result-dot--miss')).toHaveCount(3);
+  await expect(page.locator('.result-dot--miss')).toHaveCount(3);
 });
 
 test('number and letter keys do nothing outside the game screen', async ({ page }) => {

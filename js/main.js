@@ -72,7 +72,6 @@ function shareText() {
     answers:     state.answers,
     dateLabel:   formatDateLabel(state.todayKey),
     totalQ:      state.totalQ,
-    qPerCat:     state.qPerCat,
     crossDevice: storage.isCrossDevice(state.todayKey),
     settings:    state.edition.settings,
   });

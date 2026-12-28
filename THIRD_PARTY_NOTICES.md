@@ -40,7 +40,10 @@ SOFTWARE.
 
 The `stats` icon in `mono` is Quizle's own.
 
+## Typeface
+
+[Inter](https://rsms.me/inter/) by The Inter Project Authors, in `assets/fonts/`, under the [SIL Open Font License 1.1](assets/fonts/LICENSE).
+
 ## Loaded at runtime, not included
 
 - [supabase-js](https://github.com/supabase/supabase-js) (MIT), loaded from jsDelivr.
-- The [Inter](https://rsms.me/inter/) typeface (SIL Open Font License 1.1), loaded from Google Fonts.
