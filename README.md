@@ -32,7 +32,7 @@ It's a hobby project I've been working on for a long time now, purely out of ent
 - **One quiz a day.** Three categories, three questions each, one category at a time and no going back. A new quiz starts at midnight Athens time (`Europe/Athens`) for everyone. If you close the page halfway, it picks up where you left off.
 - **Streaks.** The 🔥 counter grows each day you finish and drops to 0 when you miss a whole day.
 - **Sharing.** At the end you get your score per category and a Wordle-style emoji grid to share (Web Share API, or copy to clipboard).
-- **Leaderboards.** Pick a name and a 4-digit PIN to save your score and show up on the daily, weekly and past-week leaderboards. The player list shows only people who played in the last 30 days; after a longer break, **Not on the list?** signs you in with your name and PIN. The quiz never depends on them: it keeps working when the database can't be reached.
+- **Leaderboards.** Pick a name and a 4-digit PIN once, and from then on your score is saved by itself when you finish and you show up on the daily, weekly and past-week leaderboards. If the database can't be reached, it's saved on your next visit. The settings menu says who is playing and lets you switch player, change your PIN or sign out. The player list shows only people who played in the last 30 days; after a longer break, **Not on the list?** signs you in with your name and PIN. The quiz never depends on them: it keeps working when the database can't be reached.
 - **Daily reminder.** A switch in the settings turns on a push notification at 20:00 (Greek time), sent only if you haven't played yet. On iPhone it needs Quizle on the Home Screen.
 - **Statistics.** 📊 in the header opens your stats: games played, average score, how your scores are spread from 0 to 9, current and best streak, and your best and worst category. It counts the games on your device; if you're signed in, scores you saved on other devices count too (categories come from this device only, since the database keeps just each day's total).
 - **Accessible.** You can play with the keyboard alone (Tab and Enter, or `1`–`4` / `A`–`D` to answer). Right and wrong answers show ✓/✗, not just colours; screen readers hear the questions, answers and screen changes; colours meet WCAG AA contrast in both themes; animations stop if your device asks for reduced motion. Lighthouse gives it 100 for accessibility.
@@ -61,11 +61,12 @@ One of the question sources, The Trivia API, is free for **non-commercial use on
 | `js/main.js` | Entry point: wiring, icon redraws, keyboard answers, version check |
 | `js/quiz.js` | Loads the day's questions, applies editions, runs the quiz |
 | `js/state.js`, `js/storage.js`, `js/progress.js`, `js/streak.js` | Game state, what's kept in `localStorage`, progress and streaks |
-| `js/supabase.js`, `js/leaderboard.js`, `js/save-flow.js` | The database client, the leaderboards, and saving a score with a PIN |
+| `js/supabase.js`, `js/leaderboard.js` | The database client and the leaderboards |
+| `js/score.js`, `js/save-flow.js` | Saving a score, and signing in with a PIN, switching player, changing the PIN and signing out |
 | `js/stats.js`, `js/stats-screen.js` | Statistics: the calculations and the screen |
 | `js/editions.js`, `js/share.js`, `js/icons.js`, `js/dates.js`, `js/config.js` | Special editions, the share text, icon packs, dates in Athens time, settings |
 | `js/next-quiz.js` | The countdown to the next quiz on the results screen |
-| `js/settings.js` | The settings menu: theme, icon pack, daily reminder, who is playing |
+| `js/settings.js` | The settings menu: theme, icon pack, daily reminder, and who is playing |
 | `js/reminder.js`, `sw.js` | The daily reminder: this device's push subscription, and the service worker that shows the notification |
 | `js/splash.js` | The logo that covers the page while the app opens |
 | `js/render/`, `js/ui.js` | The screens, and small DOM helpers (focus, toasts, screen-reader announcements) |
@@ -164,7 +165,7 @@ Editions live in `js/editions.js` as plain data: dates, a URL parameter to previ
 Scores, players and streaks live in Supabase.
 
 - **Tables** (`supabase/schema.sql`, plus what the migrations add): `users` (`id`, `username`, `username_normalized`, `pin_hash`, `created_at`, `streak`, `streak_last`, `pin_failures`, `pin_locked_until`) and `scores` (`id`, `user_id`, `score`, `played_at`).
-- **PINs** are checked in the database by `check_pin()`. The public key can't read or change `pin_hash`, and 5 wrong PINs in a row lock that player's sign-in for 15 minutes. Through the public key, `users` shows only the public columns and accepts new players and streak updates; `scores` can be read and added to, never changed or deleted. Beyond that, players are trusted: scores are worked out in the browser.
+- **PINs** are checked in the database by `check_pin()`, and changed by `change_pin()`. The public key can't read or change `pin_hash`, and 5 wrong PINs in a row lock that player's sign-in for 15 minutes. Through the public key, `users` shows only the public columns and accepts new players and streak updates; `scores` can be read and added to, never changed or deleted. Beyond that, players are trusted: scores are worked out in the browser.
 - **Leaderboards** are computed in SQL (`daily_leaderboard`, `weekly_leaderboard`, `past_week_winners`, `active_users`), so the app gets ranked rows and never downloads the whole `scores` table. Today's and this week's are loaded as soon as the results show; a leaderboard that was loaded before appears at once and refreshes in the background.
 
 ### Migrations

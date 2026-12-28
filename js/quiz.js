@@ -1,6 +1,6 @@
 // Loading the day's quiz and playing it.
 
-import { $, showScreen, isScreenActive } from './ui.js';
+import { $, showScreen, isScreenActive, showToast } from './ui.js';
 import { QUESTIONS_DIR, AUTO_ADVANCE_MS } from './config.js';
 import { state, countAnswered, buildAnswersFromScore } from './state.js';
 import { getTodayKey } from './dates.js';
@@ -12,9 +12,11 @@ import { renderHeader } from './render/header.js';
 import { renderIntroScreen } from './render/intro.js';
 import { renderCategoryTabs, renderCategoryBanner, renderProgress, renderQuestion, revealAnswer } from './render/game.js';
 import { renderResults } from './render/results.js';
-import { preloadLeaderboards } from './leaderboard.js';
+import { preloadLeaderboards, refreshLeaderboard } from './leaderboard.js';
+import { autoSave, savePastScores } from './score.js';
 import { isNewDay, openNewDay } from './next-quiz.js';
 
+let saveNotice   = null; // how the automatic save went, until the results show it
 let advanceTimer = null; // shows the next question, or the results, after an answer
 
 function showLoadingState(failed) {
@@ -72,6 +74,7 @@ export async function loadQuiz() {
     data = await res.json();
   } catch {
     showLoadingState(true);
+    showScreen('loading');
     return;
   }
 
@@ -80,10 +83,16 @@ export async function loadQuiz() {
   if (state.edition.questionsDate) state.todayKey = state.edition.questionsDate;
   applyEditions(state.edition);
 
-  state.totalCats = data.categories.length;
-  state.qPerCat   = data.categories[0].questions.length;
-  state.totalQ    = state.totalCats * state.qPerCat;
-  state.answers   = Array.from({ length: state.totalCats }, () => []);
+  state.totalCats  = data.categories.length;
+  state.qPerCat    = data.categories[0].questions.length;
+  state.totalQ     = state.totalCats * state.qPerCat;
+  state.answers    = Array.from({ length: state.totalCats }, () => []);
+  state.catIndex   = 0;
+  state.qIndex     = 0;
+  state.isFinished = false;
+
+  storage.forgetOthersDay(state.todayKey);
+  savePastScores(); // non-blocking
 
   // Already played on this device today — jump straight to results
   if (hasPlayedToday()) {
@@ -100,7 +109,7 @@ export async function loadQuiz() {
       if (existingScore) {
         storage.markFinished(state.todayKey);
         storage.markSaved(state.todayKey);
-        storage.markCrossDevice(state.todayKey);
+        storage.markCrossDevice(state.todayKey, String(savedUser.id));
         state.answers = buildAnswersFromScore(existingScore.score, state.totalCats, state.qPerCat);
         // Persist so later loads skip this network check
         storage.storeAnswers(state.todayKey, state.answers);
@@ -135,9 +144,28 @@ export async function loadQuiz() {
   showScreen('intro');
 }
 
+/** Saves the score of a signed-in player and keeps the screen in step. */
+export async function saveAutomatically(options) {
+  const outcome = await autoSave(options);
+  if (!outcome) return;
+  saveNotice = outcome;
+  if (isScreenActive('results')) renderResults();
+  if (isScreenActive('leaderboard') && outcome.ok) refreshLeaderboard();
+  showSaveNotice();
+}
+
+/** On the results only: during the last answer it would hide how that one went. */
+function showSaveNotice() {
+  if (!saveNotice || !isScreenActive('results')) return;
+  showToast(saveNotice.message, !saveNotice.ok);
+  saveNotice = null;
+}
+
 export function showResults() {
   renderResults();
   showScreen('results');
+  showSaveNotice();
+  saveAutomatically(); // if it hasn't been saved yet
   preloadLeaderboards(); // so the leaderboard opens without a wait
 }
 
@@ -175,6 +203,7 @@ export function continueQuiz() {
 function finishQuiz() {
   state.isFinished = true;
   saveProgress();
+  saveAutomatically();
 }
 
 function onAnswer(selectedIdx, correctIdx, clickedBtn) {

@@ -192,11 +192,8 @@ test('a saved score is on the leaderboard as soon as it opens', async ({ page })
   };
   await setUp(page, { storage: { ...FINISHED, ...SIGNED_IN_AS_BOB }, supabase });
   await page.goto('/');
-  await page.waitForLoadState('networkidle');
+  await expect(page.locator('#toast')).toHaveText('Saved as bob');
   await page.locator('#btnSaveScore').click();
-  await page.locator('#saveConfirmBtn').click();
-  await expect(page.locator('#saveDoneMsg')).toContainText('Score saved!');
-  await page.locator('#saveDoneLbBtn').click();
   await expect(rows(page).first()).toBeVisible();
   expect(await rows(page).count()).toBe(4); // not the list from before the save
 });

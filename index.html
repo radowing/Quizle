@@ -90,7 +90,13 @@
               </label>
               <p class="settings-note" id="reminderNote"></p>
             </div>
-            <p class="settings-player hidden" id="settingsPlayer">Playing as <strong id="settingsPlayerName"></strong></p>
+            <div class="settings-account">
+              <p class="settings-player" id="settingsPlayer">Playing as <strong id="settingsPlayerName"></strong></p>
+              <button type="button" class="settings-link" id="switchPlayerBtn">Switch</button>
+              <button type="button" class="settings-link" id="changePinBtn">Change PIN</button>
+              <button type="button" class="settings-link" id="signOutBtn">Sign out</button>
+              <button type="button" class="settings-link" id="signInBtn">Sign in</button>
+            </div>
           </div>
         </div>
       </div>
@@ -179,7 +185,7 @@
             <span class="btn-icon icon-slot" id="uiShareIcon"></span> Share Results
           </button>
           <button class="btn btn--gold" id="btnSaveScore">
-            <span class="btn-icon icon-slot" id="uiTrophy1"></span> Save to Leaderboard
+            <span class="btn-icon icon-slot" id="uiTrophy1"></span> <span id="scoreBtnLabel">Save to Leaderboard</span>
           </button>
         </div>
 
@@ -254,8 +260,8 @@
     <div id="screenSaveScore" class="screen">
       <div class="card lb-card" id="saveFlowCard">
         <div class="lb-header lb-header--centered">
-          <button class="lb-btn back-btn icon-slot" id="saveBackBtn" title="Back to results" aria-label="Back to results"></button>
-          <h1 class="lb-title" tabindex="-1">Save Score</h1>
+          <button class="lb-btn back-btn icon-slot" id="saveBackBtn" title="Back" aria-label="Back"></button>
+          <h1 class="lb-title" id="saveTitle" tabindex="-1">Save Score</h1>
           <div></div>
         </div>
 
@@ -265,17 +271,6 @@
             <div class="loading-spinner"></div>
             <p class="loading-text">Please wait…</p>
           </div>
-        </div>
-
-        <!-- Identity: user already in localStorage -->
-        <div class="save-panel hidden" id="savePanelIdentity">
-          <div class="save-identity-wrap">
-            <div class="save-identity-icon icon-slot" id="uiUser1"></div>
-            <p class="save-sub">Saving score as</p>
-            <strong class="save-identity-name" id="saveIdentityName"></strong>
-          </div>
-          <button class="btn btn--primary save-submit-btn" id="saveConfirmBtn">Save Score</button>
-          <button class="save-switch-link" id="saveSwitchBtn">Not you? Switch player</button>
         </div>
 
         <!-- User list -->
@@ -350,6 +345,40 @@
           <p class="save-error hidden" id="regError" role="alert"></p>
           <button class="btn btn--primary save-submit-btn" id="regSubmitBtn">Create &amp; Save Score</button>
           <button class="save-switch-link" id="regBackBtn">Choose existing player</button>
+        </div>
+
+        <!-- Change PIN, from the settings -->
+        <div class="save-panel hidden" id="savePanelChangePin">
+          <p class="save-sub">New PIN for <strong id="changePinUsername"></strong></p>
+          <div class="save-field">
+            <span class="save-label" id="oldPinLabel">Current PIN</span>
+            <div class="pin-inputs" role="group" aria-labelledby="oldPinLabel">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="oldPinD1" aria-label="Current PIN digit 1 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="oldPinD2" aria-label="Current PIN digit 2 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="oldPinD3" aria-label="Current PIN digit 3 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="oldPinD4" aria-label="Current PIN digit 4 of 4">
+            </div>
+          </div>
+          <div class="save-field">
+            <span class="save-label" id="newPinLabel">New PIN</span>
+            <div class="pin-inputs" role="group" aria-labelledby="newPinLabel">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="newPinD1" aria-label="New PIN digit 1 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="newPinD2" aria-label="New PIN digit 2 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="newPinD3" aria-label="New PIN digit 3 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="newPinD4" aria-label="New PIN digit 4 of 4">
+            </div>
+          </div>
+          <div class="save-field">
+            <span class="save-label" id="newConLabel">Confirm new PIN</span>
+            <div class="pin-inputs" role="group" aria-labelledby="newConLabel">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="newConD1" aria-label="Confirm new PIN digit 1 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="newConD2" aria-label="Confirm new PIN digit 2 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="newConD3" aria-label="Confirm new PIN digit 3 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="newConD4" aria-label="Confirm new PIN digit 4 of 4">
+            </div>
+          </div>
+          <p class="save-error hidden" id="changePinError" role="alert"></p>
+          <button class="btn btn--primary save-submit-btn" id="changePinSubmitBtn">Change PIN</button>
         </div>
 
         <!-- Done -->

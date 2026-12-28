@@ -20,31 +20,20 @@ Work on a new branch <branch> from the latest main. Read docs/PLAN.md (Conventio
 
 ## Summary
 
-Phases 1–12 and the README refresh are done (short notes below). Phases 10–17 come from a full review on 2026-12-28.
+Phases 1–13 and the README refresh are done (short notes below). Phases 10–17 come from a full review on 2026-12-28.
 
 | # | Phase | Branch | Model | Status |
 |---|---|---|---|---|
 | 10 | Streak, progress and midnight bugs | `fix/streaks-and-lost-answers` | Opus 5.6 | ✅ Done |
 | 11 | Four weeks of questions, Food & Drink | `feat/question-stock` | Opus 5.6 | ✅ Done |
 | 12 | Database backup | `chore/database-backup` | Opus 5.6 | ✅ Done |
-| 13 | Account in the settings, automatic save | `feat/account-and-auto-save` | Opus 5.6 | Next |
-| 14 | Phone back button | `feat/back-button` | Opus 5.6 | Ready |
+| 13 | Account in the settings, automatic save | `feat/account-and-auto-save` | Opus 5.6 | ✅ Done (owner runs the migration) |
+| 14 | Phone back button | `feat/back-button` | Opus 5.6 | Next |
 | 15 | World Cup skin out, Inter self-hosted | `chore/lighter-page` | Sonnet 5.6 | Ready |
 | 16 | The Q as the score on the results | `feat/results-q` | Sonnet 5.6 | Ready |
 | 17 | Readable small text | `style/readable-text` | Sonnet 5.6 | Ready |
 
 ---
-
-## Phase 13 — Account in the settings, automatic save
-
-The owner's choice. The settings menu ends with "Playing as **Nikos** · Switch", then "Change PIN" and "Sign out"; without a player, "Sign in".
-
-- **A signed-in player's score is saved by itself** when the quiz ends, and the results offer **View Leaderboard** right away. Without a player the button stays "Save to Leaderboard".
-- If saving fails, the button goes back to "Save to Leaderboard", and the next visit tries again.
-- Reuse the save flow's panels for signing in and switching, without a score to save. Keep the menu small.
-- A saved score can't move to another player: the publishable key can't change or delete scores. So whoever borrows the phone switches *before* the end; switching on the results counts from the next quiz. Say who it was saved as ("Saved as Nikos").
-- Changing a PIN needs a new database function that checks the old one, with the same lock as `check_pin()`.
-- After signing out the header shows 0 and the next quiz starts a new streak: the old one stays with its player (`quizle_streak_user`, see phase 10).
 
 ## Phase 14 — Phone back button
 
@@ -85,6 +74,7 @@ The abstract ◆ ◈ ◇ ○ goes and no message takes its place. Instead, the l
 - **10 — streaks, lost answers, midnight:** the device's streak now remembers whose it is (`quizle_streak_user`; `''` for nobody), and `syncStreak()` in `js/progress.js` is the only place that reconciles it with the database. An answer moves the game on in the state at once; only the screen waits (`js/quiz.js`). A page left open past midnight opens the new quiz when that loses nothing (`canLeave()` in `js/next-quiz.js`), and always when the reminder is tapped. `theme-color` follows the theme.
 - **11 — question stock:** the weekly run keeps 28 days ready (`--ready`), and the inventory complains under 21, so a new category first shows up about a month after it's added. Food & Drink 🍕 added. Famous People gets no questions from the other categories (owner's decision): it's marked `lastRun` in `categories.js` and runs out around April 2027. **Then retire it.** TV & Series follows around September 2027 and Technology in October 2027.
 - **12 — database backup:** `backup-database.yml` saves players, streaks and scores every Monday as an artifact (90 days), never the PINs (the repository is public, and a `pin_hash` is as good as the PIN). `scripts/restore-database.js` turns one into SQL. `supabase/schema.sql` has the two tables made in the dashboard; with the migrations it matches production exactly (`checks/describe_tables.sql` shows either). A new column players would miss goes in `TABLES` in `scripts/lib/backup.js`. Both ids are `uuid`, `scores.played_at` is a `date`, `users.streak_last` is text.
+- **13 — account, automatic save:** `js/score.js` saves a signed-in player's score when the quiz ends. A score that can't be saved waits in `quizle_pending_saves` with its player's id, and later visits save it. The settings have Switch, Change PIN and Sign out (`js/save-flow.js`), and `change_pin()` needs `20261228020000_change_pin.sql`. A saved score never moves to another player: whoever borrows the phone switches before the end. Phase 14 has to cover the ways back out of this flow (`leaveFlow()`).
 - **After phases 1–9 (2026-12-28):**
   - **Sign in by name** for players the save list hides after 30 days without a score.
   - **Daily reminder:** `js/reminder.js`, `sw.js`, the `daily-reminder` Edge Function and `push_subscriptions`; setup and how to test on real phones in the README. Tried on an iPhone and an Android phone. The function runs with "Verify JWT" off on purpose: `claim_due_reminders()` decides who gets a reminder. Android can show it some minutes late when the phone is idle; `Urgency: high` in the function is the next thing to try if that bothers anyone.

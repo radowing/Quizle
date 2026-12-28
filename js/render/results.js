@@ -6,6 +6,7 @@ import { isCrossDevice } from '../storage.js';
 import { getCategoryIcon } from '../icons.js';
 import { EDITIONS, trophyFor } from '../editions.js';
 import { renderNextQuiz } from '../next-quiz.js';
+import { scoreAction } from '../score.js';
 
 const categoryRow = (cat, dotsHtml, scoreText) => {
   const row = document.createElement('div');
@@ -17,6 +18,11 @@ const categoryRow = (cat, dotsHtml, scoreText) => {
         <span class="result-cat-score">${scoreText}</span>`;
   return row;
 };
+
+/** "Save to Leaderboard" while there is a score to save, then "View Leaderboard". */
+export function renderScoreButton() {
+  $('scoreBtnLabel').textContent = scoreAction() === 'save' ? 'Save to Leaderboard' : 'View Leaderboard';
+}
 
 export function renderResults() {
   const { answers, todayData, edition } = state;
@@ -61,6 +67,7 @@ export function renderResults() {
   // Hide the share button when score came from another device (no per-question data)
   $('btnCopyShare').classList.toggle('hidden', crossDevice);
 
+  renderScoreButton();
   renderNextQuiz();
 
   // Reveal the leaderboard button now that the quiz is complete

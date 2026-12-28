@@ -326,6 +326,7 @@ test('the settings menu opens, names the player and closes', async ({ page }) =>
   await button.click();
   await expect(menu).toBeVisible();
   await expect(page.locator('#settingsPlayer')).toBeHidden();
+  await expect(page.locator('#signInBtn')).toBeVisible();
 });
 
 test('the results count down to the next quiz, then offer it', async ({ page }) => {

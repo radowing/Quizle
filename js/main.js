@@ -12,7 +12,7 @@ import { syncStreak } from './progress.js';
 import { syncReminder } from './reminder.js';
 import { buildShareText, shareResults } from './share.js';
 import { formatDateLabel } from './dates.js';
-import { loadQuiz, goHome, startQuiz, continueQuiz, showResults } from './quiz.js';
+import { loadQuiz, goHome, startQuiz, continueQuiz, showResults, saveAutomatically } from './quiz.js';
 import { injectUIIcons } from './render/icons.js';
 import { renderIntroScreen } from './render/intro.js';
 import { renderCategoryTabs, renderCategoryBanner, pickOption } from './render/game.js';
@@ -20,7 +20,10 @@ import { renderResults } from './render/results.js';
 import {
   openLeaderboard, switchLbTab, openPastLeaderboards, onPastBackBtn, refreshLeaderboard,
 } from './leaderboard.js';
-import { initSaveFlow, refreshSaveDoneIcon } from './save-flow.js';
+import {
+  initSaveFlow, refreshSaveDoneIcon, openSaveFlow, openSwitchPlayer, openChangePin, signOut,
+} from './save-flow.js';
+import { scoreAction } from './score.js';
 import { initNextQuiz } from './next-quiz.js';
 import { limitSplash, hideSplash } from './splash.js';
 import { openStats, closeStats, refreshStats } from './stats-screen.js';
@@ -85,11 +88,27 @@ function onKeydown(e) {
   if (index !== undefined && pickOption(index)) e.preventDefault();
 }
 
+// ── The results' second button ───────────────────────────
+function onScoreButton() {
+  if (scoreAction() === 'view') openLeaderboard();
+  else if (storage.getSavedUser() && !state.edition.preview) saveAgain();
+  else openSaveFlow();
+}
+
+/** The automatic save failed and they tapped the button. */
+async function saveAgain() {
+  const btn = $('btnSaveScore');
+  btn.disabled = true;
+  await saveAutomatically({ retry: true });
+  btn.disabled = false;
+}
+
 function bindEvents() {
   document.addEventListener('keydown', onKeydown);
   document.querySelector('.logo-text').addEventListener('click', goHome);
   $('btnStartQuiz').addEventListener('click', startQuiz);
   $('loadingRetryBtn').addEventListener('click', loadQuiz);
+  $('btnSaveScore').addEventListener('click', onScoreButton);
   $('btnCopyShare').addEventListener('click', () => shareResults(shareText()));
 
   $('leaderboardBtn').addEventListener('click', openLeaderboard);
@@ -102,14 +121,18 @@ function bindEvents() {
   $('lbPastBackBtn').addEventListener('click', onPastBackBtn);
 
   initNextQuiz();
-  initSaveFlow({ onShowResults: showResults, onOpenLeaderboard: openLeaderboard });
+  initSaveFlow({
+    onShowResults: showResults, onGame: continueQuiz, onOpenLeaderboard: openLeaderboard, onPlayerChange: loadQuiz,
+  });
 }
 
 async function init() {
   limitSplash();
   initIconPack();
   bindEvents();
-  initSettings({ onPackChange: redrawIcons });
+  initSettings({
+    onPackChange: redrawIcons, onSwitchPlayer: openSwitchPlayer, onChangePin: openChangePin, onSignOut: signOut,
+  });
   injectUIIcons();
   if (await reloadIfNewVersion()) return;
 

@@ -4,7 +4,7 @@
 
 import { $, isScreenActive } from './ui.js';
 import { state, countAnswered } from './state.js';
-import { isSaved } from './storage.js';
+import { isSaved, loadPendingSaves } from './storage.js';
 import { getTodayKey, minutesToNextDay, formatMinutes } from './dates.js';
 
 const UPDATE_MS = 10_000;
@@ -15,7 +15,9 @@ export const openNewDay = () => window.location.reload();
 /** Whether leaving the quiz on show loses nothing: no game under way, no score left to save. */
 function canLeave() {
   if (isScreenActive('saveScore')) return false;
-  if (countAnswered(state.answers) >= state.totalQ) return isSaved(state.todayKey);
+  if (countAnswered(state.answers) >= state.totalQ) {
+    return isSaved(state.todayKey) || state.todayKey in loadPendingSaves(); // the next visit saves it
+  }
   return isScreenActive('intro') || countAnswered(state.answers) === 0;
 }
 

@@ -25,7 +25,6 @@ export function loadProgress() {
 }
 
 export const hasPlayedToday = () => storage.isFinished(state.todayKey);
-export const hasSavedToday  = () => storage.isSaved(state.todayKey);
 
 function updateStreak() {
   if (state.edition.preview) return;
@@ -66,8 +65,10 @@ export async function syncStreak(user, playedDay = null) {
       streak = { streak: nextStreak(streak.streak, streak.streak_last, playedDay), streak_last: playedDay };
     }
 
-    storage.storeStreak(streak, String(user.id));
-    renderStreak();
+    if (storage.getUserId() === String(user.id)) { // still the one playing
+      storage.storeStreak(streak, String(user.id));
+      renderStreak();
+    }
     if (streak.streak === db.streak && streak.streak_last === db.streak_last) return;
 
     const { error } = await (await getSupabase())
