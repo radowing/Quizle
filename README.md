@@ -99,7 +99,7 @@ npm run check        # all of the above
 The first Playwright run may need `npx playwright install chromium`. The tests mock Supabase, so they need no network. `bash supabase/tests/run.sh` tests the SQL migrations on a local PostgreSQL. CI (`.github/workflows/ci.yml`) runs all of this, plus the question validator, on every push and pull request.
 
 ### Releasing a change
-`version.json` holds the app version. Bump it when a change has to reach people who installed the app: on their next visit the page notices and reloads once. JavaScript, CSS and question files are served with `must-revalidate` (`vercel.json`), so there are no `?v=` query strings to update.
+`version.json` holds the app version. Bump it when a change has to reach people who installed the app: on their next visit the page notices and reloads once. JavaScript, CSS and question files are served with `must-revalidate` (`vercel.json`), so there are no `?v=` query strings to update. (The fixed `?v=9` on the stylesheet only gets past an old copy that some phones cached for a year.)
 
 ## 🧠 Questions
 
