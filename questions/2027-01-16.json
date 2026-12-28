@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-16",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "In which part of the human throat is the epiglottis located?",
+                    "options": [
+                        "Liver",
+                        "Stomach",
+                        "Ear",
+                        "Larynx (voice box)"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which disease causes tremors, and is often treated with hand exercises to improve motor skills?",
+                    "options": [
+                        "Parkinson's",
+                        "ALS",
+                        "Multiple Sclerosis",
+                        "Alzheimer's"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "What is a male goose called?",
+                    "options": [
+                        "A Hembra",
+                        "A Gander",
+                        "A Leopardess",
+                        "A Bitch"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which of these countries borders France?",
+                    "options": [
+                        "Austria",
+                        "Germany",
+                        "San Marino",
+                        "Liechtenstein"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which imaginery line approximately follows the 180 degree meridian through the Pacific Ocean?",
+                    "options": [
+                        "International Date Line",
+                        "The Blood Meridian",
+                        "The Equator",
+                        "The Prime Meridian"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which high plateau region is nicknamed 'the Roof of the World'?",
+                    "options": [
+                        "Siberia",
+                        "Tibet",
+                        "Patagonia",
+                        "The Sahara"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎭",
+            "questions": [
+                {
+                    "q": "What do the letters 'AFAIK' mean on internet chats?",
+                    "options": [
+                        "A friend and I know",
+                        "A free and independent kingdom",
+                        "As far as I know",
+                        "All for an internet king"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "In 'Goldilocks and the Three Bears', what does Goldilocks eat from the bears' house?",
+                    "options": [
+                        "Porridge",
+                        "Soup",
+                        "Bread",
+                        "Cake"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "Who wrote the epic poem \"The Iliad\"?",
+                    "options": [
+                        "Plato",
+                        "Heraclitus",
+                        "Ovid",
+                        "Homer"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

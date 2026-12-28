@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-01",
+    "categories": [
+        {
+            "name": "Famous People",
+            "emoji": "👑",
+            "questions": [
+                {
+                    "q": "How many people are in the U.S. House of Representatives?",
+                    "options": [
+                        "435",
+                        "260",
+                        "50",
+                        "415"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Who was elected leader of the UK Labour Party in September 2015?",
+                    "options": [
+                        "Jeremy Corbyn",
+                        "Theresa May",
+                        "David Cameron",
+                        "Ed Miliband"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Before 2011, \"True Capitalist Radio\" was known by a different name. What was that name?",
+                    "options": [
+                        "United Capitalists",
+                        "Texan Capitalist Radio",
+                        "True Conservative Radio",
+                        "True Republican Radio"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Which type of race is said to take its name from cross-country races between two village churches?",
+                    "options": [
+                        "Relay",
+                        "Steeplechase",
+                        "Triathlon",
+                        "Marathon"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which of the following car models has been badge-engineered (rebadged) the most?",
+                    "options": [
+                        "Chevy Camaro",
+                        "Suzuki Swift",
+                        "Isuzu Trooper",
+                        "Holden Monaro"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What country is the Hussarya supercar, made by the car manufacturer \"Arrinera\", assembled in?",
+                    "options": [
+                        "Italy",
+                        "Sweden",
+                        "Poland",
+                        "China"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is Cryptozoology the study of?",
+                    "options": [
+                        "Dinosaur fossils",
+                        "Insects",
+                        "Animals whose existence is unproven",
+                        "Secret codes"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "What is Metrology the study of?",
+                    "options": [
+                        "wounds and injuries",
+                        "measurement",
+                        "mountains",
+                        "spiders"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "What is the climate of Germany?",
+                    "options": [
+                        "Tundra",
+                        "Polar",
+                        "Tropical",
+                        "Temperate"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

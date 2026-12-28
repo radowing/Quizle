@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-08",
+    "categories": [
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Where does the Mac part of the name Fleetwood Mac come from?",
+                    "options": [
+                        "Mac McAnally",
+                        "John McVie",
+                        "Christine McVie",
+                        "David Tennant"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which song begins with the lyrics: \"A long, long time ago / I can still remember how / That music used to make me smile...\"?",
+                    "options": [
+                        "\"All Star\" by Smash Mouth",
+                        "\"I Write Sins Not Tragedies\" by Panic! at the Disco",
+                        "\"American Pie\" by Don McLean",
+                        "\"I'll Make a Man Out of You\" by Donny Osmond"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "The song \"Caramelldansen\" is commonly mistaken as a Japanese song, what language is the song actually sung in?",
+                    "options": [
+                        "Chinese",
+                        "Hungarian",
+                        "Finnish",
+                        "Swedish"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎭",
+            "questions": [
+                {
+                    "q": "How does that Latin phrase 'Faber est suae quisque fortunae' translate into English?",
+                    "options": [
+                        "Nothing is arduous for the fortunate",
+                        "A beard doesn't make one fortuitous",
+                        "Every man is the maker of his own fortune",
+                        "One swallow does not make summer"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which author wrote 'The Importance of Being Earnest'?",
+                    "options": [
+                        "Alphonse Daudet",
+                        "G. K. Chesterton",
+                        "Oscar Wilde",
+                        "Charles Dickens"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "In which book does 'Lydia Bennet' appear?",
+                    "options": [
+                        "The Fault in Our Stars",
+                        "Pride and Prejudice",
+                        "Ship of Fools",
+                        "War and Peace"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "What is the make and model of the tour vehicles in \"Jurassic Park\" (1993)?",
+                    "options": [
+                        "1992 Toyota Land Cruiser",
+                        "1992 Ford Explorer XLT",
+                        "1992 Jeep Wrangler YJ Sahar",
+                        "Mercedes M-Class"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What is the plot of the movie Apocalypse Now?",
+                    "options": [
+                        "A Scottish warrior leads his countrymen in a rebellion to free his homeland.",
+                        "A tramp who has fallen in love with a blind flower girl saves money to help her medically.",
+                        "A freed slave sets out to rescue his wife from a brutal plantation-owner.",
+                        "An Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel."
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which film contains the character 'Charles Foster Kane'?",
+                    "options": [
+                        "Citizen Kane",
+                        "National Lampoon's Animal House",
+                        "Ghost",
+                        "It's A Wonderful Life"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

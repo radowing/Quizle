@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-14",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "In what year was the first eSports competition?",
+                    "options": [
+                        "1990",
+                        "1972",
+                        "2000",
+                        "1989"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What is the name of the currency in the \"Animal Crossing\" series?",
+                    "options": [
+                        "Leaves",
+                        "Bugs",
+                        "Sea Shells",
+                        "Bells"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What was the first game in the \"Battlefield\" series?",
+                    "options": [
+                        "Battlefield Vietnam",
+                        "Battlefield 1",
+                        "Battlefield 2",
+                        "Battlefield 1942"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "The song 'Little April Shower' features in which Disney cartoon film?",
+                    "options": [
+                        "Cinderella",
+                        "Pinocchio",
+                        "Bambi",
+                        "The Jungle Book"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "In the show \"Fat Albert and the Cosby Kids\", what is the name of the characters' fictional gang?",
+                    "options": [
+                        "The Junkyard Gang",
+                        "The Trash Troupe",
+                        "The Rotten Posse",
+                        "The Scrapyard Seven"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which of the following is not a Flintstones character?",
+                    "options": [
+                        "Rockhead Slate",
+                        "Lord Rockingham IX",
+                        "The Great Gazoo",
+                        "Barney Rubble"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "👑",
+            "questions": [
+                {
+                    "q": "Who is one of the co-princes of Andorra?",
+                    "options": [
+                        "No-one (the position is vacant)",
+                        "The monarch of the UK",
+                        "The president of France",
+                        "The Pope"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Who was the 40th President of the USA?",
+                    "options": [
+                        "Ronald Reagan",
+                        "Bill Clinton",
+                        "Richard Nixon",
+                        "Jimmy Carter"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What candidate won the 2012 US Presidential Election?",
+                    "options": [
+                        "Bob Hope",
+                        "Barack Obama",
+                        "Mitt Romney",
+                        "Ross Perot"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                }
+            ]
+        }
+    ]
+}

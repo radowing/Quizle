@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-18",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What does ECT stand for in medicine?",
+                    "options": [
+                        "Emergency cardiac treatment",
+                        "Endocrine cell therapy",
+                        "Electroconvulsive therapy",
+                        "Electrocardiac therapy"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "How many degrees Fahrenheit is 100 degrees Celsius?",
+                    "options": [
+                        "326",
+                        "212",
+                        "100",
+                        "451"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What is Virology the study of?",
+                    "options": [
+                        "The therapeutic use of plants",
+                        "Parasites",
+                        "Viruses",
+                        "Wine"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What was Colossus, the machine used at Bletchley Park during World War II?",
+                    "options": [
+                        "A supersonic bomber",
+                        "An intercontinental missile",
+                        "A nuclear-resistant tank",
+                        "A code-breaking computer"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "The term \"battery\" to describe an electrical storage device was coined by?",
+                    "options": [
+                        "Benjamin Franklin",
+                        "Nikola Tesla",
+                        "Luigi Galvani",
+                        "Alessandro Volta"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What was the name of the first artificial satellite to be launched into space?",
+                    "options": [
+                        "Terra",
+                        "Sputnik",
+                        "Endeavour",
+                        "Landsat"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎭",
+            "questions": [
+                {
+                    "q": "In which book did Roald Dahl tell the story of a boy's adventure in a giant piece of fruit?",
+                    "options": [
+                        "James and the Giant Peach",
+                        "John and the Giant Apple",
+                        "Jack and the Giant Pear",
+                        "Jonah and the Giant Pineapple"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "What has no reflection, no shadow, and can't stand the smell of garlic?",
+                    "options": [
+                        "Werewolves",
+                        "Witches",
+                        "Vampires",
+                        "Ghosts"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which novel contains the line \"'Toad Hall,' said the Toad proudly, 'is an eligible self-contained gentleman's residence'\"?",
+                    "options": [
+                        "The Cat in the Hat",
+                        "The Wind in the Willows",
+                        "Alice's Adventures in Wonderland",
+                        "Charlotte's Web"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

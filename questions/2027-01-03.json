@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-03",
+    "categories": [
+        {
+            "name": "Food & Drink",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "What type of cheese is used in a Reuben sandwich?",
+                    "options": [
+                        "Parmesan",
+                        "Feta",
+                        "Swiss",
+                        "Gouda"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "What does the name of the pasta radiatori mean in Italian?",
+                    "options": [
+                        "To cut",
+                        "Little ears",
+                        "Rings",
+                        "Radiators"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which pungent root is commonly used as a cheap substitute for real wasabi?",
+                    "options": [
+                        "Horseradish",
+                        "Mustard",
+                        "Ginger",
+                        "Daikon"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the word for an auxiliary building near the main one?",
+                    "options": [
+                        "Supplement",
+                        "Addendum",
+                        "Appendix",
+                        "Annex"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which reindeer isn't mentioned in the poem 'The Night Before Christmas'?",
+                    "options": [
+                        "Rudolph",
+                        "Donner",
+                        "Blitzen",
+                        "Dancer"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "In 2013 how much money was lost by Nigerian scams?",
+                    "options": [
+                        "$956 Million",
+                        "$12.7 Billion",
+                        "$95 Million",
+                        "$2.7 Billion"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which of these countries shares the same first letter as its capital city?",
+                    "options": [
+                        "Sweden",
+                        "Greece",
+                        "Colombia",
+                        "Peru"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "What is the capital of Colombia?",
+                    "options": [
+                        "Caracas",
+                        "Quito",
+                        "San Jose",
+                        "Bogotá"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "In which country is Glenveagh National Park?",
+                    "options": [
+                        "New Zealand",
+                        "Scotland",
+                        "Wales",
+                        "Ireland"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

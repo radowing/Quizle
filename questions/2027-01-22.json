@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-22",
+    "categories": [
+        {
+            "name": "Food & Drink",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "Which of these cheeses would you be most likely to find in a lasagne?",
+                    "options": [
+                        "Mozzarella",
+                        "Feta",
+                        "Gorgonzola",
+                        "Camembert"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which creatures are served as the French dish escargots?",
+                    "options": [
+                        "Frogs",
+                        "Oysters",
+                        "Snails",
+                        "Mussels"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which of these is a small French pastry flavored with rum and vanilla with a soft and tender custard center and a dark, thick caramelized crust?",
+                    "options": [
+                        "Kringle",
+                        "Cannoli",
+                        "Strudel",
+                        "Canelé"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "What name was historically used for the Turkish city currently known as Istanbul?",
+                    "options": [
+                        "Söğüt",
+                        "Hüdavendigar",
+                        "Adrianople",
+                        "Constantinople"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which body of water is located between Newfoundland and the Canadian mainland?",
+                    "options": [
+                        "Hudson Bay",
+                        "Gulf of Mexico",
+                        "Gulf of St. Lawrence",
+                        "Bay of Fundy"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "The country of The Gambia is on which continent?",
+                    "options": [
+                        "Europe",
+                        "Africa",
+                        "South America",
+                        "Oceania"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "👑",
+            "questions": [
+                {
+                    "q": "Which U.S. president is said to have had the longest beard?",
+                    "options": [
+                        "Rutherford B. Hayes",
+                        "Zachary Taylor",
+                        "John Quincy Adams",
+                        "James A. Garfield"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which city is the seat of government of the Netherlands?",
+                    "options": [
+                        "Utrecht",
+                        "The Hague",
+                        "Amsterdam",
+                        "Rotterdam"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What was the personal nickname of the 40th Governor of the US State Louisiana, Huey Long?",
+                    "options": [
+                        "The Champ",
+                        "The Oracle",
+                        "The Hoot Owl",
+                        "The Kingfish"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                }
+            ]
+        }
+    ]
+}

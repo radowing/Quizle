@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-07",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What is the type of lock that has no spring and typically uses a bar that either moves horizontally or vertically?",
+                    "options": [
+                        "Digital lock",
+                        "Deadbolt",
+                        "Combination lock",
+                        "Padlock"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "When was the iPhone released?",
+                    "options": [
+                        "2005",
+                        "2004",
+                        "2007",
+                        "2006"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "In computing what do the initials JPEG stand for?",
+                    "options": [
+                        "Judged Process Edging Gaps",
+                        "Joyful Pictures Editable Graphics",
+                        "Jagged Point Enabled Graphs",
+                        "Joint Photographic Experts Group"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Food & Drink",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "Foie Gras comes from the liver of which animal?",
+                    "options": [
+                        "Swan",
+                        "Sheep",
+                        "Goose",
+                        "Goat"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "What is the main ingredient of aioli sauce?",
+                    "options": [
+                        "Lemon",
+                        "Garlic",
+                        "Chickpea",
+                        "Egg"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which vegetable comes in 'globe' and 'Jerusalem' varieties?",
+                    "options": [
+                        "Onions",
+                        "Tomatoes",
+                        "Spinach",
+                        "Artichokes"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "In which year was the Battle of Trafalgar fought?",
+                    "options": [
+                        "1815",
+                        "1805",
+                        "1812",
+                        "1798"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "Who was George Washington's vice-president?",
+                    "options": [
+                        "Thomas Jefferson",
+                        "Andrew Jackson",
+                        "John Adams",
+                        "James Monroe"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which pope was elected on September 3, 1914, just weeks after the outbreak of World War I?",
+                    "options": [
+                        "Pope Pius XI",
+                        "Pope Benedict XV",
+                        "Pope Leo XIII",
+                        "Pope Gregory XV"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-06",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What chemical element is brimstone synonymous with?",
+                    "options": [
+                        "Sulfur",
+                        "Chlorine",
+                        "Hydrogen",
+                        "Gold"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "What do we call water in its solid form?",
+                    "options": [
+                        "Liquid",
+                        "Ice",
+                        "Dew",
+                        "Vapor"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which plant has bright yellow blossoms that turn into round, fluffy seed heads?",
+                    "options": [
+                        "Aster",
+                        "Common flax",
+                        "Lily",
+                        "Dandelion"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which country's flag can be described as 'Red with a green five-pointed star in the center.'?",
+                    "options": [
+                        "Iraq",
+                        "Kazakhstan",
+                        "Morocco",
+                        "Czechia"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "What does the flag of Turkey look like?",
+                    "options": [
+                        "Red with a white crescent moon and star.",
+                        "Three equal horizontal bands of red white and green.",
+                        "Red with five yellow stars in the top left.",
+                        "Red with a yellow sun having eight broadening rays extending to the edges."
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which of these cities is in Burma?",
+                    "options": [
+                        "Hanoi",
+                        "Seoul",
+                        "Yangon",
+                        "Suwon"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "👑",
+            "questions": [
+                {
+                    "q": "Who became Prime Minister of the United Kingdom in July 2016?",
+                    "options": [
+                        "David Cameron",
+                        "Boris Johnson",
+                        "Tony Blair",
+                        "Theresa May"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What is the primary purpose of the Fourth Amendment to the US Constitution?",
+                    "options": [
+                        "Protecting the right to keep and bear arms",
+                        "Protecting against imprisonment without due process of law",
+                        "Preventing unreasonable searches and seizures",
+                        "Preventing cruel and unusual punishments"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which former US president was nicknamed \"Teddy\" after he refused to shoot a defenseless black bear?",
+                    "options": [
+                        "James F. Fielder",
+                        "Andrew Jackson",
+                        "Woodrow Wilson",
+                        "Theodore Roosevelt"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                }
+            ]
+        }
+    ]
+}

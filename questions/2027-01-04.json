@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-04",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "Before it's redesign of the company logo in the year 2000, which 3D shape is NOT represented in the Electronic Arts logo?",
+                    "options": [
+                        "Pyramid",
+                        "Cube",
+                        "Sphere",
+                        "Cylinder"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What video game engine does the videogame Quake 2 run in?",
+                    "options": [
+                        "iD Tech 3",
+                        "iD Tech 2",
+                        "iD Tech 1",
+                        "Unreal Engine"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "The original mascot of the popular Nintendo game, \"Splatoon\" was going to be...",
+                    "options": [
+                        "Zelda",
+                        "Mario",
+                        "Inklings",
+                        "Octolings"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Which country had an \"Orange Revolution\" between 2004 and 2005?",
+                    "options": [
+                        "Belarus",
+                        "Ukraine",
+                        "Latvia",
+                        "Lithuania"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Introduced in 46 BC by Julius Caesar, how many months was the Julian calendar divided into?",
+                    "options": [
+                        "10",
+                        "11",
+                        "12",
+                        "13"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which of these was one of the Seven Wonders of the Ancient World?",
+                    "options": [
+                        "Lighthouse of Alexandria",
+                        "Machu Picchu",
+                        "Great Wall of China",
+                        "Taj Mahal"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎭",
+            "questions": [
+                {
+                    "q": "What did the De Beers Mining Company, established in 1880, mine?",
+                    "options": [
+                        "Iron",
+                        "Diamonds",
+                        "Coal",
+                        "Gold"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which legendary creature is thought to inhabit the forests of North America, standing up to 10 feet tall and weighing about 500 pounds?",
+                    "options": [
+                        "Yeti",
+                        "Bigfoot",
+                        "Loch Ness Monster",
+                        "Chupacabra"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which semi-nomadic people of Kenya and Tanzania are known for wearing red shúkà cloths?",
+                    "options": [
+                        "The Berbers",
+                        "The Tuareg",
+                        "The Zulu",
+                        "The Maasai"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

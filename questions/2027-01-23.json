@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-23",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Which WWF wrestler had the nickname \"The Ayatollah of Rock 'N' Rolla\"?",
+                    "options": [
+                        "Marty Jannetty",
+                        "Scott Hall",
+                        "Chris Jericho",
+                        "Shawn Michaels"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "In which year did the show 'Friends' first air?",
+                    "options": [
+                        "1984",
+                        "1989",
+                        "1999",
+                        "1994"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "At which city's film festival is the Palme d'Or awarded?",
+                    "options": [
+                        "Nice",
+                        "Cannes",
+                        "Geneva",
+                        "Venice"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "African-American performer Sammy Davis Jr. was known for losing which part of his body in a car accident?",
+                    "options": [
+                        "Right Middle Finger",
+                        "Left Eye",
+                        "Nose",
+                        "Right Ear"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "In what film was the Michael Jackson song \"Will You Be There\" featured?",
+                    "options": [
+                        "Free Willy",
+                        "Sleepless in Seattle",
+                        "Bad Boys",
+                        "Men in Black"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which band is Axl Rose the lead vocalist of?",
+                    "options": [
+                        "The Jackson 5",
+                        "Aerosmith",
+                        "The Doobie Brothers",
+                        "Guns N' Roses"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Daniel Radcliffe became a global star in the film industry due to his performance in which film franchise?",
+                    "options": [
+                        "Harry Potter",
+                        "Pirates of the Caribbean",
+                        "Spy Kids",
+                        "Ted"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which actor has starred in both Apollo 13 and X-Men: First Class?",
+                    "options": [
+                        "Kevin Bacon",
+                        "Richard Harris",
+                        "Anthony Quinn",
+                        "Hugo Weaving"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which Hollywood actor has starred in films including Interstellar and The Wolf of Wall Street?",
+                    "options": [
+                        "Ryan Reynolds",
+                        "Matthew McConaughey",
+                        "Jim Carrey",
+                        "Hugh Jackman"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-20",
+    "categories": [
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "In what type of building did Plato and Aristotle teach?",
+                    "options": [
+                        "Gymnasium",
+                        "Sauna",
+                        "Cafeteria",
+                        "Auditorium"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which former British prime minister returned to power in 1951?",
+                    "options": [
+                        "Winston Churchill",
+                        "Tony Blair",
+                        "Clement Atlee",
+                        "Neville Chamberlain"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "What was the major economic revolution that started in the 18th century?",
+                    "options": [
+                        "The Enlightenment",
+                        "The French Revolution",
+                        "The American Revolution",
+                        "The Industrial Revolution"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "Which American rock band released the song 'Heart of Glass'?",
+                    "options": [
+                        "The Go-Go's",
+                        "The Cars",
+                        "Blondie",
+                        "The Bangles"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "Who composed the ballet \"Swan Lake\"?",
+                    "options": [
+                        "Nikolai Rimsky-Korsakov",
+                        "Igor Stravinsky",
+                        "Alexander Borodin",
+                        "Pyotr Ilyich Tchaikovsky"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "From which country does the piano originate?",
+                    "options": [
+                        "Germany",
+                        "Austria",
+                        "Italy",
+                        "France"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Name the movie that matches the following plot summary: 'An angel is sent to help a man by showing him what life would have been like if he had never existed.'",
+                    "options": [
+                        "WALL·E",
+                        "Psycho",
+                        "It's a Wonderful Life",
+                        "Ratatouille"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "In the 1984 movie \"The Terminator\", what model number is the Terminator portrayed by Arnold Schwarzenegger?",
+                    "options": [
+                        "T-888",
+                        "T-1000",
+                        "I-950",
+                        "T-800"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which Italian actress won an Oscar for the 1960 film Two Women, the first for a non-English-language performance?",
+                    "options": [
+                        "Gina Lollobrigida",
+                        "Claudia Cardinale",
+                        "Sophia Loren",
+                        "Anna Magnani"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-25",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "What snowy mob was added in Minecraft 1.10?",
+                    "options": [
+                        "Walking TNT",
+                        "Eskimos",
+                        "Penguins",
+                        "Polar bears"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which German city does the map \"Clubhouse\" in \"Tom Clancy's Rainbow Six Siege\" take place in?",
+                    "options": [
+                        "Berlin",
+                        "Munich",
+                        "Hannover",
+                        "Hamburg"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Final Fantasy VI was originally released outside Japan under what name?",
+                    "options": [
+                        "Final Fantasy III",
+                        "Final Fantasy VI",
+                        "Final Fantasy II",
+                        "Final Fantasy V"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Food & Drink",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "What does the Russian word 'vodka' literally mean?",
+                    "options": [
+                        "Little water",
+                        "Clear spirit",
+                        "Water of life",
+                        "Strong water"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "With which flavour is the liqueur Crème de Cassis associated?",
+                    "options": [
+                        "Raspberry",
+                        "Blackcurrant",
+                        "Peach",
+                        "Plum"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which of these dishes is most associated with England?",
+                    "options": [
+                        "Roast Beef Dinner",
+                        "Poutine",
+                        "Stamppot",
+                        "Chicken Machboos"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎭",
+            "questions": [
+                {
+                    "q": "Which piece of written work starts with the line 'The two men appeared out of nowhere, a few yards apart in the narrow, moonlit lane.'?",
+                    "options": [
+                        "The Mysterious Island",
+                        "The Sea of Monsters",
+                        "The Battle of the Labyrinth",
+                        "Harry Potter and the Deathly Hallows"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "What is the title of the Jon Krakauer book that recounts a fateful ascent of Mount Everest?",
+                    "options": [
+                        "Into Thin Air",
+                        "Into the Wild",
+                        "The Climb",
+                        "Touching the Void"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which novel opens and closes with the letters of Robert Walton?",
+                    "options": [
+                        "Ullyses",
+                        "Great Expectation",
+                        "Frankenstein",
+                        "Of Mice and Men"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

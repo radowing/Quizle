@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-13",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "What is the name of the type of aircraft that spreads pesticides on large areas of farmland?",
+                    "options": [
+                        "A zapper",
+                        "A farm sprayer",
+                        "A bug disperser",
+                        "A crop duster"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which buzzword did Apple Inc. use to describe their removal of the headphone jack?",
+                    "options": [
+                        "Courage",
+                        "Bravery",
+                        "Revolution",
+                        "Innovation"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which of the following is not a type of computer mouse?",
+                    "options": [
+                        "Trackball mouse",
+                        "Smoothie mouse",
+                        "Drum mouse",
+                        "Optical mouse"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "What is the biological term for the voice box?",
+                    "options": [
+                        "Pharynx",
+                        "Trachea",
+                        "Larynx",
+                        "Esophagus"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "What is the SI unit of force?",
+                    "options": [
+                        "Watt",
+                        "Pascal",
+                        "Newton",
+                        "Joule"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which female scientist was awarded two Nobel Prizes in the early 20th century?",
+                    "options": [
+                        "Ada Lovelace",
+                        "Marie Curie",
+                        "Rosalind Franklin",
+                        "Grace Hopper"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "History",
+            "emoji": "📜",
+            "questions": [
+                {
+                    "q": "Atatürk was a statesman of which country?",
+                    "options": [
+                        "Poland",
+                        "Turkey",
+                        "Greece",
+                        "Portugal"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "When was Napoleon Bonaparte crowned emperor of the French?",
+                    "options": [
+                        "December 2nd 1804",
+                        "July 3rd 1802",
+                        "October 15th 1804",
+                        "March 8th 1803"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which ancient artifact was discovered in 1947 in caves in the Qumran region of the West Bank?",
+                    "options": [
+                        "The Dead Sea Scrolls",
+                        "The Gospel of Judas",
+                        "The Nag Hammadi Library",
+                        "The Rosetta Stone"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

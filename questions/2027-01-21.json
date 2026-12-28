@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-21",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Which social science focuses on studying the characteristics of human populations such as size, growth, and distribution?",
+                    "options": [
+                        "Psychology",
+                        "Demography",
+                        "Anthropology",
+                        "Sociology"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "What is the world's most expensive spice by weight?",
+                    "options": [
+                        "Vanilla",
+                        "Saffron",
+                        "Cinnamon",
+                        "Cardamom"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What is the 3-letter order which, when given by a patient, calls for no chest compressions?",
+                    "options": [
+                        "DNR (do not resuscitate)",
+                        "SOS (save our souls)",
+                        "ALS (advanced life support)",
+                        "CPR (cardiopulmonary resuscitation)"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎭",
+            "questions": [
+                {
+                    "q": "Which novel tells the story of Ishmael, who goes to work on a whaler after feeling 'a damp, drizzly November' in his soul?",
+                    "options": [
+                        "Moby Dick",
+                        "The Old Man and the Sea",
+                        "The Sea-Wolf",
+                        "20,000 Leagues Under the Sea"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which author wrote 'Macbeth'?",
+                    "options": [
+                        "Isaac Newton",
+                        "Arthur C. Clarke",
+                        "William Shakespeare",
+                        "Enid Blyton"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "What is a method of producing images or letters by painting over holes cut in a covering surface?",
+                    "options": [
+                        "Stamping",
+                        "Stenciling",
+                        "Collaging",
+                        "Embossing"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Which of these devices was historically used to perform arithmetic?",
+                    "options": [
+                        "Chakram",
+                        "Marimba",
+                        "Tribulus",
+                        "Abacus"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "What is radar primarily used for?",
+                    "options": [
+                        "Detecting objects",
+                        "Measuring temperature",
+                        "Amplifying sound",
+                        "Generating electricity"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "What number is the binary 1000000 equal to?",
+                    "options": [
+                        "64",
+                        "100",
+                        "8",
+                        "50"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

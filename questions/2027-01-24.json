@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-24",
+    "categories": [
+        {
+            "name": "Science",
+            "emoji": "🔬",
+            "questions": [
+                {
+                    "q": "Which German dog breed features short legs and a long body?",
+                    "options": [
+                        "Dachshund",
+                        "German Shepherd",
+                        "Rottweiler",
+                        "Doberman Pinscher"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "What are the smallest blood vessels in the human body?",
+                    "options": [
+                        "Veinules",
+                        "Capillaries",
+                        "Lymphatics",
+                        "Arterioles"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What is the unit of linear measurement?",
+                    "options": [
+                        "Ampere",
+                        "Decibel",
+                        "Coulomb",
+                        "Meter"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "What animal is pictured on the logo of the automobile manufacturer Porsche?",
+                    "options": [
+                        "Bull",
+                        "Cheetah",
+                        "Lion",
+                        "Horse"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "With which sport is Usain Bolt associated?",
+                    "options": [
+                        "Athletics",
+                        "Snooker",
+                        "Ice Hockey",
+                        "Motor racing"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "What is the term used when a boxer practices fighting against an imaginary opponent?",
+                    "options": [
+                        "Shadowboxing",
+                        "Doxing",
+                        "Ghostboxing",
+                        "Make-believe boxing"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "For what is Broadway in Manhattan famous?",
+                    "options": [
+                        "Theater",
+                        "Woodstock",
+                        "Trading",
+                        "Ice hockey"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "What object is divided into 20 equal-sized areas and has double and triple score rings?",
+                    "options": [
+                        "A dart board",
+                        "A checkerboard",
+                        "A target",
+                        "A chessboard"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "What color is carmine?",
+                    "options": [
+                        "Green",
+                        "Blue",
+                        "Yellow",
+                        "Red"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-15",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "Antibiotics are generally taken to combat what?",
+                    "options": [
+                        "Muscular pains",
+                        "Viruses",
+                        "Bacterial infections",
+                        "Migraines"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What engineering achievement made it much easier to sail between the Atlantic and Pacific oceans?",
+                    "options": [
+                        "The Golden Gate Bridge",
+                        "The Sacramento-San Joaquin Delta",
+                        "The Bay Bridge",
+                        "The Panama Canal"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which clothing fastener got its name from a brand of rubber boots made by B.F. Goodrich?",
+                    "options": [
+                        "Button",
+                        "Zipper",
+                        "Velcro",
+                        "Snap"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "With which sport is Kelly Slater associated?",
+                    "options": [
+                        "Figure skating",
+                        "Table tennis",
+                        "Cricket",
+                        "Surfing"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which athletics event consists of a hop, a step and a jump?",
+                    "options": [
+                        "High jump",
+                        "Long jump",
+                        "Pole vault",
+                        "Triple jump"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which car manufacturer created the \"Aventador\"?",
+                    "options": [
+                        "Bugatti",
+                        "Pagani",
+                        "Lamborghini",
+                        "Ferrari"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Food & Drink",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "Which Swedish tradition involves pausing for coffee and a pastry with friends or colleagues?",
+                    "options": [
+                        "Smörgåsbord",
+                        "Fika",
+                        "Lagom",
+                        "Midsommar"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "From which part of the world do bananas originate?",
+                    "options": [
+                        "Southeast Asia",
+                        "Europe",
+                        "Central Asia",
+                        "North America"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which Swiss cheese is famous for its holes?",
+                    "options": [
+                        "Edam",
+                        "Gouda",
+                        "Emmental",
+                        "Gruyère"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

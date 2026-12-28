@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-19",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "In \"The Simpsons\", where did Homer and Marge first meet?",
+                    "options": [
+                        "At Church",
+                        "At 742 Evergreen Terrace",
+                        "At High School",
+                        "At Summer Camp"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which of following is rude and dishonorable by Klingon standards?",
+                    "options": [
+                        "Taking his D'k tahg",
+                        "Punching him and taking his ship station position",
+                        "Reaching over and taking his meal",
+                        "Insulting and laughing at him at the dinner table"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which actor garnered an Emmy award for playing the fastidious character Felix?",
+                    "options": [
+                        "Spencer Tracy",
+                        "Walter Matthau",
+                        "Jack Lemmon",
+                        "Tony Randall"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "👑",
+            "questions": [
+                {
+                    "q": "Whose 2016 presidential campaign slogan was \"Make America Great Again\"?",
+                    "options": [
+                        "Donald Trump",
+                        "Marco Rubio",
+                        "Bernie Sanders",
+                        "Ted Cruz"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What are the first names of the first father and son pair that were both Prime Ministers of Canada?",
+                    "options": [
+                        "Brian and Justin",
+                        "Justin and Pierre",
+                        "Brian and Pierre",
+                        "John and Louis"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What year did Gerald Ford Become President?",
+                    "options": [
+                        "1969",
+                        "1977",
+                        "1974",
+                        "1973"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Food & Drink",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "Which of these drinks would you associate with Croatia?",
+                    "options": [
+                        "Sombai",
+                        "Jenever",
+                        "Rakia",
+                        "Schnapps"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which Southeast Asian dish is made with rice noodes and peanuts?",
+                    "options": [
+                        "Laksa",
+                        "Tom Yum",
+                        "Pad Thai",
+                        "Rendang"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which dessert of peaches, vanilla ice cream and raspberry sauce was created for an Australian opera singer?",
+                    "options": [
+                        "Cherries jubilee",
+                        "Crepes Suzette",
+                        "Peach Melba",
+                        "Baked Alaska"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

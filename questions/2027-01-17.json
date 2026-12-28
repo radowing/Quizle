@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-17",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "In DC comics where does the Green Arrow (Oliver Queen) live?",
+                    "options": [
+                        "Central City",
+                        "Metropolis",
+                        "Star City",
+                        "Gotham City"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What 3-letter word can precede cord, current, off, and saw?",
+                    "options": [
+                        "Dry",
+                        "Rip",
+                        "Fly",
+                        "Cut"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "Who played General Aladeen in The Dictator?",
+                    "options": [
+                        "Leonardo Dicaprio",
+                        "Sacha Baron Cohen",
+                        "James Franco",
+                        "Johnny Depp"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Name the movie that matches the following plot summary: 'A couple undergoes a medical procedure to have each other erased from their memories.'",
+                    "options": [
+                        "The Usual Suspects",
+                        "Eternal Sunshine of the Spotless Mind",
+                        "Pulp Fiction",
+                        "Beauty and the Beast"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which of these quotes is from the film 'Captain Phillips'?",
+                    "options": [
+                        "\"Look at me. I’m the captain now.\"",
+                        "\"That’s my secret, Captain: I’m always angry.\"",
+                        "\"I know who I am. I’m the dude playing a dude disguised as another dude!\"",
+                        "\"A martini. Shaken, not stirred.\""
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which actor played Meryl Streep's son in the 1996 film 'Marvin's Room' before starring in 'The Beach'?",
+                    "options": [
+                        "Leonardo DiCaprio",
+                        "Matt Damon",
+                        "Johnny Depp",
+                        "Brad Pitt"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "Complete the following analogy: Audi is to Volkswagen as Infiniti is to ?",
+                    "options": [
+                        "Subaru",
+                        "Honda",
+                        "Nissan",
+                        "Hyundai"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which tennis player is known as 'Pistol Pete'?",
+                    "options": [
+                        "Peter McNamara",
+                        "Petr Korda",
+                        "Peter Fleming",
+                        "Pete Sampras"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which chess piece is the most common?",
+                    "options": [
+                        "Bishops",
+                        "Pawns",
+                        "Rooks",
+                        "Knights"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

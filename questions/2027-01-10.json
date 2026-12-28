@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-10",
+    "categories": [
+        {
+            "name": "Food & Drink",
+            "emoji": "🍕",
+            "questions": [
+                {
+                    "q": "What is the name of a dessert which is a chocolate gateaux filled with apricot jam and topped with chocolate icing?",
+                    "options": [
+                        "Kringle",
+                        "Sachertorte",
+                        "Cannoli",
+                        "Strudel"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which of these foods is not a fruit?",
+                    "options": [
+                        "Turnip",
+                        "Cherry",
+                        "Lúcuma",
+                        "Plum"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which drink comes in Ruby and Tawny varieties?",
+                    "options": [
+                        "Vodka",
+                        "Amaretto",
+                        "Brandy",
+                        "Port"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Famous People",
+            "emoji": "👑",
+            "questions": [
+                {
+                    "q": "The 2014 movie \"The Raid 2: Berandal\" was mainly filmed in which Asian country?",
+                    "options": [
+                        "Brunei",
+                        "Indonesia",
+                        "Malaysia",
+                        "Thailand"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which of the following Argentinian presidents was elected in 2015?",
+                    "options": [
+                        "Juan Domingo Peron",
+                        "Mauricio Macri",
+                        "Nestor Kirchner",
+                        "Cristina Fernandez de Kirchner"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Between 1973 to 1990, what country was ruled by dictator Augusto Pinochet?",
+                    "options": [
+                        "Indonesia",
+                        "Chile",
+                        "Ethiopia",
+                        "Nicaragua"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Which futuristic 1999 film did Will Smith famously turn down for the lead role, later praising Keanu Reeves for his performance?",
+                    "options": [
+                        "Star Trek: First Contact",
+                        "Blade Runner",
+                        "Terminator 2: Judgment Day",
+                        "The Matrix"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "Name the movie that matches the following plot summary: 'After awakening from a coma, a former assassin wreaks vengeance on those who betrayed her.'",
+                    "options": [
+                        "Dead Poets Society",
+                        "Million Dollar Baby",
+                        "Kill Bill: Vol. 1",
+                        "Unforgiven"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "In which African country was the 2006 film 'Blood Diamond' mostly set in?",
+                    "options": [
+                        "Liberia",
+                        "Sierra Leone",
+                        "Burkina Faso",
+                        "Central African Republic"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                }
+            ]
+        }
+    ]
+}

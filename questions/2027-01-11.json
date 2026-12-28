@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-11",
+    "categories": [
+        {
+            "name": "Art & Culture",
+            "emoji": "🎭",
+            "questions": [
+                {
+                    "q": "Which of the following is NOT a famous Renaissance artist?",
+                    "options": [
+                        "Michelangelo",
+                        "Gianluigi Buffon",
+                        "Leonardo da Vinci",
+                        "Raphael"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which of these book series is by James Patterson?",
+                    "options": [
+                        "The Legend of Xanth",
+                        "Maximum Ride",
+                        "Harry Potter",
+                        "The Bartemaeus Trilogy"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Who is the protagonist of the book: \"The Catcher in the Rye\" by J.D. Salinger",
+                    "options": [
+                        "Holden David",
+                        "Jerome David",
+                        "Holden Caulfield",
+                        "Jerome Caulfield"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "On which public holiday is the Boston Marathon held each year?",
+                    "options": [
+                        "Memorial Day",
+                        "Labor Day",
+                        "Independence Day",
+                        "Patriots' Day"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which city's 1908 Olympic Games fixed the marathon at 26 miles 385 yards?",
+                    "options": [
+                        "London",
+                        "Athens",
+                        "Paris",
+                        "Stockholm"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which American athlete leapt 8.90 meters at the 1968 Mexico City Olympics, smashing the long jump world record?",
+                    "options": [
+                        "Mike Powell",
+                        "Carl Lewis",
+                        "Jesse Owens",
+                        "Bob Beamon"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Which music file-sharing service was sued by the Recording Industry Association of America in 1999?",
+                    "options": [
+                        "Grokster",
+                        "LimeWire",
+                        "Napster",
+                        "Kazaa"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "What does the acronym 'ROM' stand for in computers?",
+                    "options": [
+                        "Rare Ownership Modifications",
+                        "Read Only Memory",
+                        "Random Object Medium",
+                        "Real Orchestration Mode"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which company developed the Hololens?",
+                    "options": [
+                        "Tobii",
+                        "HTC",
+                        "Microsoft",
+                        "Oculus"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-05",
+    "categories": [
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Which particles are emitted by cathode ray tubes?",
+                    "options": [
+                        "Neutrons",
+                        "Electrons",
+                        "Ions",
+                        "Bosons"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "What was the first Infinity Coaster in the world and where is it located?",
+                    "options": [
+                        "Gold Rush, Slagharen, Netherlands",
+                        "Monster, Adventureland Altoona, USA",
+                        "Madagascar Mad Pursuit, Motiongate Dubai, UAE",
+                        "The Smiler, Alton Towers, UK"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "When was the compact disc player first released?",
+                    "options": [
+                        "1981",
+                        "1982",
+                        "1983",
+                        "1980"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Movies",
+            "emoji": "🎬",
+            "questions": [
+                {
+                    "q": "Who directed the Kill Bill movies?",
+                    "options": [
+                        "Arnold Schwarzenegger",
+                        "Stanley Kubrick",
+                        "David Lean",
+                        "Quentin Tarantino"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which actor plays the role of Michelle \"MJ\" Jones-Watson in the Marvel Cinematic Universe?",
+                    "options": [
+                        "Zendaya",
+                        "Hayley Atwell",
+                        "Elizabeth Olsen",
+                        "Karen Gillan"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which actor has starred in films including Fight Club and Suicide Squad?",
+                    "options": [
+                        "Peter Cushing",
+                        "Jared Leto",
+                        "Luke Evans",
+                        "Kenneth Branagh"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Sports",
+            "emoji": "⚽",
+            "questions": [
+                {
+                    "q": "In which athletics event did Colin Jackson set a world record in 1993?",
+                    "options": [
+                        "Long jump",
+                        "110-meter hurdles",
+                        "Pole vault",
+                        "High jump"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which Olympic sport involves throwing a spear?",
+                    "options": [
+                        "Hammer throw",
+                        "Discus",
+                        "Javelin",
+                        "Shot put"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which supercar company is from Sweden?",
+                    "options": [
+                        "Bugatti",
+                        "Lamborghini",
+                        "McLaren",
+                        "Koenigsegg"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                }
+            ]
+        }
+    ]
+}

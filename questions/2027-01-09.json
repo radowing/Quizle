@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-09",
+    "categories": [
+        {
+            "name": "Video Games",
+            "emoji": "🎮",
+            "questions": [
+                {
+                    "q": "The city of Rockport is featured in which of the following video games?",
+                    "options": [
+                        "Need for Speed: Most Wanted (2005)",
+                        "Saints Row: The Third",
+                        "Infamous 2",
+                        "Burnout Revenge"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which of these is not a Fallout protagonist?",
+                    "options": [
+                        "Vault Dweller",
+                        "Tunnel Snake",
+                        "Lone Wanderer",
+                        "Courier"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which one of these games came out first?",
+                    "options": [
+                        "Factorio",
+                        "Minecraft",
+                        "Terraria",
+                        "Starbound"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "When someone is cowardly, they are said to have what color belly?",
+                    "options": [
+                        "Yellow",
+                        "Blue",
+                        "Green",
+                        "Red"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "In past times, what would a gentleman keep in his fob pocket?",
+                    "options": [
+                        "Keys",
+                        "Watch",
+                        "Money",
+                        "Notebook"
+                    ],
+                    "answer": 1,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What alcoholic drink is mainly made from juniper berries?",
+                    "options": [
+                        "Vodka",
+                        "Rum",
+                        "Tequila",
+                        "Gin"
+                    ],
+                    "answer": 3,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Geography",
+            "emoji": "🌍",
+            "questions": [
+                {
+                    "q": "Which country's flag can be described as 'Three horizontal bands of orange, white, and green, with a blue wheel in the center.'?",
+                    "options": [
+                        "Afghanistan",
+                        "India",
+                        "Nigeria",
+                        "Australia"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "What is the most sacred river in India?",
+                    "options": [
+                        "The Indus",
+                        "The Krishna",
+                        "The Ganges",
+                        "The Brahmaputra"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "What is the capital of Wales?",
+                    "options": [
+                        "Gloucester",
+                        "Swansea",
+                        "Cardiff",
+                        "Chester"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

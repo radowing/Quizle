@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-12",
+    "categories": [
+        {
+            "name": "General Knowledge",
+            "emoji": "🧠",
+            "questions": [
+                {
+                    "q": "What is the famous Papa John's last name?",
+                    "options": [
+                        "Schnatter",
+                        "Chowder",
+                        "ANDERSON",
+                        "Williams"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Of the following months, which has the most amount of days?",
+                    "options": [
+                        "September",
+                        "April",
+                        "December",
+                        "November"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "In \"Katamari Damacy\", you control a character known as:",
+                    "options": [
+                        "The Prince",
+                        "Fujio",
+                        "Foomin",
+                        "Ichigo"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "Who is Winnie the Pooh's gloomy donkey friend?",
+                    "options": [
+                        "Kanga",
+                        "Tigger",
+                        "Eeyore",
+                        "Piglet"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "What is the name of the sitcom that introduced the holiday tradition of \"Festivus\"?",
+                    "options": [
+                        "Seinfeld",
+                        "Friends",
+                        "The Simpsons",
+                        "The Big Bang Theory"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "In My Little Pony, what is the name of Applejack's younger sister?",
+                    "options": [
+                        "Apple Fritter",
+                        "Apple Sweets",
+                        "Apple Bloom",
+                        "Red Delicious"
+                    ],
+                    "answer": 2,
+                    "source": "opentdb"
+                }
+            ]
+        },
+        {
+            "name": "Music",
+            "emoji": "🎵",
+            "questions": [
+                {
+                    "q": "'Flea' is a member of which band?",
+                    "options": [
+                        "Red Hot Chili Peppers",
+                        "The Monkees",
+                        "Journey",
+                        "Black Flag"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which song begins with the lyrics: \"As I walk through the valley of the shadow of death / I take a look at my life and realize there's not much left...\"?",
+                    "options": [
+                        "\"Rapper's Delight\" by Sugarhill Gang",
+                        "\"Gangsta's Paradise\" by Coolio feat. L.V.",
+                        "\"Welcome to the Black Parade\" by My Chemical Romance",
+                        "\"I Write Sins Not Tragedies\" by Panic! at the Disco"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which female singer dueted with Eminem on the 2000 hit 'Stan'?",
+                    "options": [
+                        "Mariah Carey",
+                        "Nelly Furtado",
+                        "Norah Jones",
+                        "Dido"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}

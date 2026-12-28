@@ -1,0 +1,122 @@
+{
+    "date": "2027-01-02",
+    "categories": [
+        {
+            "name": "TV & Series",
+            "emoji": "📺",
+            "questions": [
+                {
+                    "q": "What is the cartoon character, Andy Capp, known as in Germany?",
+                    "options": [
+                        "Willi Wakker",
+                        "Dick Tingeler",
+                        "Helmut Schmacker",
+                        "Rod Tapper"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which actor played the role of Lucius Fox in Christopher Nolan's Batman trilogy?",
+                    "options": [
+                        "Morgan Freeman",
+                        "Arnold Schwarzenegger",
+                        "Liam Neeson",
+                        "Christopher Lee"
+                    ],
+                    "answer": 0,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which long-running sitcom follows \"The Gang\" who run Paddy's Pub?",
+                    "options": [
+                        "Brooklyn Nine-Nine",
+                        "It's Always Sunny in Philadelphia",
+                        "Curb Your Enthusiasm",
+                        "Parks and Recreation"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Art & Culture",
+            "emoji": "🎭",
+            "questions": [
+                {
+                    "q": "Who was the author of the 1954 novel, \"Lord of the Flies\"?",
+                    "options": [
+                        "William Golding",
+                        "Hunter Fox",
+                        "Stephen King",
+                        "F. Scott Fitzgerald"
+                    ],
+                    "answer": 0,
+                    "source": "opentdb"
+                },
+                {
+                    "q": "Which design style prevalent during the 1920s and 1930s was characterized by a sleek use of straight lines and slender forms?",
+                    "options": [
+                        "Cubism",
+                        "Surrealism",
+                        "Art deco",
+                        "Dadaism"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which author wrote 'Anna Karenina'?",
+                    "options": [
+                        "Alphonse Daudet",
+                        "Henryk Sienkiewicz",
+                        "Leo Tolstoy",
+                        "Ivan Turgenev"
+                    ],
+                    "answer": 2,
+                    "source": "tta"
+                }
+            ]
+        },
+        {
+            "name": "Technology",
+            "emoji": "💻",
+            "questions": [
+                {
+                    "q": "Which part of a computer carries out instructions?",
+                    "options": [
+                        "Hard drive",
+                        "CPU",
+                        "Motherboard",
+                        "RAM"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                },
+                {
+                    "q": "A power station with turbines on tall towers on hills or at sea generates electricity from which energy source?",
+                    "options": [
+                        "Solar",
+                        "Tidal",
+                        "Nuclear",
+                        "Wind"
+                    ],
+                    "answer": 3,
+                    "source": "tta"
+                },
+                {
+                    "q": "Which 1993 video game is credited with popularizing the first-person shooter genre?",
+                    "options": [
+                        "Quake",
+                        "Doom",
+                        "Duke Nukem 3D",
+                        "Wolfenstein 3D"
+                    ],
+                    "answer": 1,
+                    "source": "tta"
+                }
+            ]
+        }
+    ]
+}
