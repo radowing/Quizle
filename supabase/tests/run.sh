@@ -20,6 +20,7 @@ run_variant() {
   done
   "${PSQL[@]}" -f assertions.sql
   "${PSQL[@]}" -f pin_assertions.sql
+  "${PSQL[@]}" -f reminder_assertions.sql
   local checks
   checks=$("${PSQL[@]}" -A -F '|' -t -f ../checks/leaderboard_checks.sql)
   echo "$checks" | sed 's/^/   /'

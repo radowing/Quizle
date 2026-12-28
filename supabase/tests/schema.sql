@@ -13,7 +13,10 @@ exception when duplicate_object then null; end $$;
 do $$ begin
   create role authenticated nologin;
 exception when duplicate_object then null; end $$;
-grant usage on schema public to anon, authenticated;
+do $$ begin
+  create role service_role nologin;
+exception when duplicate_object then null; end $$;
+grant usage on schema public to anon, authenticated, service_role;
 
 create extension if not exists pgcrypto;
 

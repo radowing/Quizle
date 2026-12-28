@@ -21,6 +21,10 @@ export default [
     languageOptions: { sourceType: 'module', globals: globals.browser },
   },
   {
+    files: ['sw.js'],
+    languageOptions: { sourceType: 'script', globals: globals.serviceworker },
+  },
+  {
     // Node scripts, the Playwright tests and config files (CommonJS)
     files: ['scripts/**/*.js', 'tests/e2e/**/*.js', '*.config.js'],
     languageOptions: { sourceType: 'commonjs', globals: { ...globals.node } },

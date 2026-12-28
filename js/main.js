@@ -9,6 +9,7 @@ import * as storage from './storage.js';
 import { initIconPack } from './icons.js';
 import { initSettings } from './settings.js';
 import { fetchUserStreak } from './progress.js';
+import { syncReminder } from './reminder.js';
 import { buildShareText, shareResults } from './share.js';
 import { formatDateLabel } from './dates.js';
 import { loadQuiz, goHome, startQuiz, showResults } from './quiz.js';
@@ -122,6 +123,8 @@ async function init() {
   // Non-blocking: fetch the Supabase streak for signed-in players
   const savedUser = storage.getSavedUser();
   if (savedUser) fetchUserStreak(savedUser);
+
+  syncReminder(); // non-blocking too
 
   await loadQuiz();
 }

@@ -7,6 +7,7 @@ import { nextStreak, visibleStreak } from './streak.js';
 import { getSupabase, fetchStreakRow } from './supabase.js';
 import * as storage from './storage.js';
 import { renderStreak } from './render/header.js';
+import { syncReminder } from './reminder.js';
 
 let supabaseStreak = null; // cached { streak, streak_last } for signed-in users
 
@@ -16,6 +17,7 @@ export function saveProgress() {
     storage.markFinished(state.todayKey);
     storage.rememberDayCategories(state.todayKey, state.todayData.categories.map(c => c.name));
     updateStreak();
+    syncReminder(); // no reminder today
   }
 }
 

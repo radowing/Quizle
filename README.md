@@ -33,6 +33,7 @@ It's a hobby project I've been working on for a long time now, purely out of ent
 - **Streaks.** The 🔥 counter grows each day you finish and drops to 0 when you miss a whole day.
 - **Sharing.** At the end you get your score per category and a Wordle-style emoji grid to share (Web Share API, or copy to clipboard).
 - **Leaderboards.** Pick a name and a 4-digit PIN to save your score and show up on the daily, weekly and past-week leaderboards. The player list shows only people who played in the last 30 days; after a longer break, **Not on the list?** signs you in with your name and PIN. The quiz never depends on them: it keeps working when the database can't be reached.
+- **Daily reminder.** A switch in the settings turns on a push notification at 20:00 (Greek time), sent only if you haven't played yet. On iPhone it needs Quizle on the Home Screen.
 - **Statistics.** 📊 in the header opens your stats: games played, average score, how your scores are spread from 0 to 9, current and best streak, and your best and worst category. It counts the games on your device; if you're signed in, scores you saved on other devices count too (categories come from this device only, since the database keeps just each day's total).
 - **Accessible.** You can play with the keyboard alone (Tab and Enter, or `1`–`4` / `A`–`D` to answer). Right and wrong answers show ✓/✗, not just colours; screen readers hear the questions, answers and screen changes; colours meet WCAG AA contrast in both themes; animations stop if your device asks for reduced motion. Lighthouse gives it 100 for accessibility.
 - **Your look.** Light or dark mode, and six icon packs, picked from the settings menu: Fluent (the default), Arcade (pixel art), Crayon, Tiles, Mono and plain emoji.
@@ -64,12 +65,13 @@ One of the question sources, The Trivia API, is free for **non-commercial use on
 | `js/stats.js`, `js/stats-screen.js` | Statistics: the calculations and the screen |
 | `js/editions.js`, `js/share.js`, `js/icons.js`, `js/dates.js`, `js/config.js` | Special editions, the share text, icon packs, dates in Athens time, settings |
 | `js/next-quiz.js` | The countdown to the next quiz on the results screen |
-| `js/settings.js` | The settings menu: theme, icon pack, who is playing |
+| `js/settings.js` | The settings menu: theme, icon pack, daily reminder, who is playing |
+| `js/reminder.js`, `sw.js` | The daily reminder: this device's push subscription, and the service worker that shows the notification |
 | `js/render/`, `js/ui.js` | The screens, and small DOM helpers (focus, toasts, screen-reader announcements) |
 | `questions/` | One file per day, `YYYY-MM-DD.json` |
 | `bank/` | The local question banks |
 | `scripts/` | The question pipeline (see [Questions](#-questions)) |
-| `supabase/` | SQL migrations, data checks and their tests |
+| `supabase/` | SQL migrations, data checks and their tests, and the Edge Function that sends the reminder |
 | `tests/` | Unit tests and Playwright tests |
 | `assets/` | App icons and the SVG icon packs |
 | `docs/` | Which button style to use when (`DESIGN.md`), the improvement plan I worked through (`PLAN.md`) and the README screenshots |
@@ -179,6 +181,20 @@ curl -X PATCH "https://<project>.supabase.co/rest/v1/users?username_normalized=e
 ```
 
 `bash supabase/tests/run.sh` tries every migration on a local PostgreSQL against a stand-in schema (two column-type variants, more than 1000 seeded scores, each migration run twice) and checks the results, privileges and PIN lock included. It needs `psql` and the usual `PG*` variables; CI uses a `postgres:15` service.
+
+### Daily reminder
+`push_subscriptions` holds the devices with the reminder on; the public key can't read it. A `pg_cron` job calls the `daily-reminder` Edge Function at 20:00, and `claim_due_reminders()` hands it the devices that haven't played yet, each one once a day. To set it up:
+1. **SQL Editor:** run `supabase/migrations/20261228000000_daily_reminder.sql`. It also schedules the job.
+2. **Edge Functions → Secrets:** add `VAPID_PRIVATE_KEY`. `node scripts/generate-vapid-keys.js` makes a pair; the public half goes in `js/config.js`.
+3. **Edge Functions → Deploy a new function → Via Editor:** name it `daily-reminder` and paste `supabase/functions/daily-reminder/index.ts`.
+
+To try it on real devices at any time, open a one-hour test window in the SQL Editor, then call the function:
+```sql
+update public.push_subscriptions set test_until = now() + interval '1 hour';
+```
+```bash
+curl -X POST "https://<project>.supabase.co/functions/v1/daily-reminder" -H "Authorization: Bearer <anon key>"
+```
 
 ## 🙏 Credits
 
