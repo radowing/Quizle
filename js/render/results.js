@@ -1,12 +1,14 @@
 // Results screen.
 
 import { $, escapeHtml } from '../ui.js';
+import { SCORE_SHAPE } from '../config.js';
 import { state } from '../state.js';
 import { isCrossDevice } from '../storage.js';
 import { getCategoryIcon } from '../icons.js';
-import { EDITIONS, trophyFor } from '../editions.js';
+import { EDITIONS } from '../editions.js';
 import { renderNextQuiz } from '../next-quiz.js';
 import { scoreAction } from '../score.js';
+import { scoreShape } from './score-shape.js';
 
 const categoryRow = (cat, dotsHtml, scoreText) => {
   const row = document.createElement('div');
@@ -26,7 +28,7 @@ export function renderScoreButton() {
 
 export function renderResults() {
   const { answers, todayData, edition } = state;
-  const { hit, miss, trophies } = edition.settings;
+  const { hit, miss } = edition.settings;
   const crossDevice = isCrossDevice(state.todayKey);
   let totalCorrect  = 0;
   const catResults  = todayData.categories.map((cat, ci) => {
@@ -41,8 +43,8 @@ export function renderResults() {
     if (e.resultsBannerId) $(e.resultsBannerId)?.classList.toggle('hidden', !edition.isActive(e.id));
   }
 
-  $('resultsTrophy').textContent = trophyFor(totalCorrect / state.totalQ, trophies);
-  $('resultsScore').textContent  = `${totalCorrect} / ${state.totalQ}`;
+  const longScore = state.totalQ > 9 ? ' score-text--long' : '';
+  $('resultsScore').innerHTML = `${scoreShape(answers.flat(), SCORE_SHAPE)}<span class="score-text${longScore}">${totalCorrect} / ${state.totalQ}</span>`;
   $('resultsScore').setAttribute('aria-label', `Score: ${totalCorrect} out of ${state.totalQ}`);
 
   const catEl = $('resultsCategories');

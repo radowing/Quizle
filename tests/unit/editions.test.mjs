@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { resolveEditions, trophyFor, DEFAULT_SETTINGS } from '../../js/editions.js';
+import { resolveEditions, DEFAULT_SETTINGS } from '../../js/editions.js';
 
 test('no edition on an ordinary day', () => {
   const e = resolveEditions('2026-03-10', '');
@@ -34,12 +34,4 @@ test('editions combine in order', () => {
   assert.ok(!resolveEditions('2026-03-11', '', editions).isActive('b'));
   // A skin that keeps the day's questions is never a no-save preview
   assert.equal(resolveEditions('2026-03-11', '?b=1', editions).preview, false);
-});
-
-test('trophyFor', () => {
-  const t = DEFAULT_SETTINGS.trophies;
-  assert.equal(trophyFor(1, t), '◆');
-  assert.equal(trophyFor(7 / 9, t), '◈');
-  assert.equal(trophyFor(4 / 9, t), '◇');
-  assert.equal(trophyFor(3 / 9, t), '○');
 });

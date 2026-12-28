@@ -13,7 +13,6 @@ export const DEFAULT_SETTINGS = {
   scrollTabs:  false,                    // scroll the active category tab into view
   hit:         '🟩',                     // result dots and share text
   miss:        '🟥',
-  trophies:    ['◆', '◈', '◇', '○'],     // results icon for 100%, ≥70%, ≥40%, less
   introSubLabel: null,                   // totalCats → intro sub-label text
 };
 
@@ -55,9 +54,4 @@ export function resolveEditions(todayKey, search = '', editions = EDITIONS) {
   const preview = active.some(e => e.noSaveInPreview && isForced(e, search) && !isOnDate(e, todayKey));
   const ids = new Set(active.map(e => e.id));
   return { active, settings, questionsDate, preview, isActive: id => ids.has(id) };
-}
-
-/** Picks the results icon for a share of correct answers. */
-export function trophyFor(pct, trophies) {
-  return pct === 1 ? trophies[0] : pct >= 0.7 ? trophies[1] : pct >= 0.4 ? trophies[2] : trophies[3];
 }

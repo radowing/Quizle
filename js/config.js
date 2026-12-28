@@ -6,6 +6,9 @@ export const TOAST_DURATION_MS = 2500;            // how long a toast notificati
 export const SPLASH_MAX_MS     = 3000;            // longest the splash covers a slow start
 export const ACTIVE_USER_DAYS  = 30;              // look-back window for "active users" in the Save flow
 
+// The score's shape on the results: 'q' (the logo's Q) or 'ring' (green and red, in the order answered)
+export const SCORE_SHAPE       = 'q';
+
 // Public half of the key that signs push notifications (scripts/generate-vapid-keys.js)
 export const VAPID_PUBLIC_KEY  = 'BP8K0W-DowG7WkRSGdAmUUxpq242BhLKOerv8w5wikiZXKVd9V7CuVYW63x8IMPLtyi0fOvHES-B93L5cN4U8wI';
 
