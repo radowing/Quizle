@@ -15,11 +15,11 @@ const chunk = (items, size) => {
  *   categories   today's categories ({ name, emoji })
  *   answers      one array of booleans per category
  *   dateLabel    e.g. "Mar 10, 2026"
- *   totalQ, qPerCat
+ *   totalQ       number of questions
  *   crossDevice  score was saved on another device (no per-question data)
  *   settings     edition settings (see editions.js DEFAULT_SETTINGS)
  */
-export function buildShareText({ categories, answers, dateLabel, totalQ, qPerCat, crossDevice, settings }) {
+export function buildShareText({ categories, answers, dateLabel, totalQ, crossDevice, settings }) {
   const lines = [`${settings.shareTitle} – ${dateLabel}`, ''];
   const catAnswers = ci => answers[ci] || [];
   let correct = 0;
@@ -33,13 +33,10 @@ export function buildShareText({ categories, answers, dateLabel, totalQ, qPerCat
     const items = categories.map((cat, ci) => `${cat.emoji}${catAnswers(ci)[0] ? '🟩' : '🟥'}`);
     lines.push(...chunk(items, COMPACT_ROW), '', `Score: ${correct}/${totalQ}`);
   } else {
-    let hatTricks = 0;
     categories.forEach((cat, ci) => {
       const row = catAnswers(ci);
-      if (row.filter(Boolean).length === qPerCat) hatTricks++;
       lines.push(`${cat.emoji} ${cat.name}`, row.map(a => (a ? settings.hit : settings.miss)).join(''), '');
     });
-    if (settings.hatTricks && hatTricks > 0) lines.push(`Hat-tricks: ${'🎩'.repeat(hatTricks)}`);
     lines.push(`Score: ${correct}/${totalQ}`);
   }
 

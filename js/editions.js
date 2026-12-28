@@ -13,12 +13,8 @@ export const DEFAULT_SETTINGS = {
   scrollTabs:  false,                    // scroll the active category tab into view
   hit:         '🟩',                     // result dots and share text
   miss:        '🟥',
-  dotMarks:    true,                     // draw ✓/✗ over the result dots (for hit/miss that differ only by colour)
-  hatTricks:   false,                    // add a "Hat-tricks" line for perfect categories
   trophies:    ['◆', '◈', '◇', '○'],     // results icon for 100%, ≥70%, ≥40%, less
   introSubLabel: null,                   // totalCats → intro sub-label text
-  leaderboardIcon: null,                 // text for the header leaderboard button
-  favicon:     null,                     // replaces the favicon, touch icon and manifest icons
 };
 
 export const EDITIONS = [
@@ -38,23 +34,6 @@ export const EDITIONS = [
       compact: true,
       scrollTabs: true,
       introSubLabel: totalCats => `${totalCats} categories · 1 question each · 1 special day`,
-    },
-  },
-  {
-    // World Cup skin: visual only, no gameplay changes.
-    id: 'worldcup',
-    from: '2026-07-13',
-    to: '2026-07-20',              // one day after the final
-    previewParam: 'worldcup',
-    bodyClass: 'world-cup',
-    settings: {
-      hit: '⚽',
-      miss: '🧤',
-      dotMarks: false,             // ball and glove already differ in shape
-      hatTricks: true,
-      trophies: ['🏆', '⚽', '🌍', '🥅'],
-      leaderboardIcon: '⚽',
-      favicon: 'assets/favicon-worldcup.png',
     },
   },
 ];

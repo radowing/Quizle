@@ -173,34 +173,6 @@ test('100-day edition intro in preview mode', async ({ page }) => {
   await expect(page.locator('#introCategoryPreview .intro-cat-pill')).toHaveCount(14);
 });
 
-test('World Cup skin: trophy, dots and share text', async ({ page }) => {
-  await setUp(page, {
-    storage: {
-      [`quizle_answers_${TODAY}`]: JSON.stringify(PATTERN),
-      [`quizle_finished_${TODAY}`]: '1',
-    },
-  });
-  await page.goto('/?worldcup=1');
-  await expect(page.locator('body')).toHaveClass(/world-cup/);
-  await expect(page.locator('#screenResults')).toHaveClass(/screen--active/);
-  await expect(page.locator('#resultsTrophy')).toHaveText('🌍');
-  await expect(page.locator('#leaderboardBtn')).toHaveText('⚽');
-  expect(await page.locator('link[rel="icon"], link[rel="apple-touch-icon"]').evaluateAll(links => links.map(l => l.getAttribute('href'))))
-    .toEqual(['assets/favicon-worldcup.png', 'assets/favicon-worldcup.png', 'assets/favicon-worldcup.png']);
-  await expect(page.locator('.result-category-row').first().locator('.result-dot')).toHaveText(['⚽', '🧤', '⚽']);
-
-  expect(await sharedText(page)).toBe([
-    '🧩 Quizle – Mar 10, 2026',
-    '',
-    '🌍 Geography', '⚽🧤⚽', '',
-    '🎵 Music', '⚽⚽⚽', '',
-    '🔬 Science', '🧤🧤⚽', '',
-    'Hat-tricks: 🎩',
-    'Score: 6/9',
-    'Play at quizle.me',
-  ].join('\n'));
-});
-
 test('score saved from another device: no breakdown and no share button', async ({ page }) => {
   await setUp(page, {
     storage: {
@@ -268,6 +240,18 @@ test('theme and icon pack from the settings menu are remembered', async ({ page 
   await page.locator('#settingsBtn').click();
   await expect(page.locator('#themeDark')).toBeChecked();
   await expect(pack('emoji')).toBeChecked();
+});
+
+test('the typeface comes with the site, Greek only when a page needs it', async ({ page }) => {
+  await setUp(page, { storage: { quizle_user: JSON.stringify({ id: 'u1', username: 'Νίκος' }) } });
+  const fonts = new Set();
+  page.on('request', r => { if (r.resourceType() === 'font') fonts.add(new URL(r.url()).pathname.split('/').at(-1)); });
+  await page.goto('/');
+  await expect.poll(() => page.evaluate(() => document.fonts.check('700 16px Inter'))).toBe(true);
+  await expect(page.locator('#screenIntro')).toBeVisible();
+  expect([...fonts]).toEqual(['inter-v21-latin.woff2']);
+  await page.locator('#settingsBtn').click();
+  await expect.poll(() => [...fonts]).toEqual(['inter-v21-latin.woff2', 'inter-v21-greek.woff2']);
 });
 
 test('retired icon packs move to the closest new one', async ({ page }) => {

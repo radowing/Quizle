@@ -22,21 +22,18 @@ test('100-day edition on its date, and as a preview elsewhere', () => {
   assert.equal(preview.preview, true);
 });
 
-test('World Cup skin for its whole date range, never a no-save preview', () => {
-  assert.ok(resolveEditions('2026-07-13').isActive('worldcup'));
-  assert.ok(resolveEditions('2026-07-20').isActive('worldcup'));
-  assert.ok(!resolveEditions('2026-07-21').isActive('worldcup'));
-  const forced = resolveEditions('2026-03-10', '?worldcup=1');
-  assert.ok(forced.isActive('worldcup'));
-  assert.equal(forced.preview, false);
-  assert.equal(forced.settings.hit, '⚽');
-});
-
 test('editions combine in order', () => {
-  const both = resolveEditions('2026-03-10', '?edition100day=1&worldcup=1');
+  const editions = [
+    { id: 'a', from: '2026-03-01', to: '2026-03-31', previewParam: 'a', settings: { hit: '⚽', compact: true } },
+    { id: 'b', from: '2026-03-10', to: '2026-03-10', previewParam: 'b', settings: { hit: '🎄' } },
+  ];
+  const both = resolveEditions('2026-03-10', '', editions);
   assert.equal(both.settings.compact, true);
-  assert.equal(both.settings.hit, '⚽');
-  assert.equal(both.settings.shareTitle, '🎉 Quizle · 100 Day Edition');
+  assert.equal(both.settings.hit, '🎄');
+  assert.equal(both.settings.miss, DEFAULT_SETTINGS.miss);
+  assert.ok(!resolveEditions('2026-03-11', '', editions).isActive('b'));
+  // A skin that keeps the day's questions is never a no-save preview
+  assert.equal(resolveEditions('2026-03-11', '?b=1', editions).preview, false);
 });
 
 test('trophyFor', () => {

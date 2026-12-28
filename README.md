@@ -159,7 +159,6 @@ node scripts/build-bank-tta.js                             # update The Trivia A
 Editions live in `js/editions.js` as plain data: dates, a URL parameter to preview them any day, a body class for their CSS, and settings for the share text and results. Adding one means an entry there, CSS for its class in `css/style.css`, and any extra elements in `index.html`.
 
 - **✦ 100-Day Edition** (July 4, 2026): 14 questions, one from each of the 14 categories Quizle had then, with a gold and amber look and a compact share grid. Preview it with `?edition100day=1` (add `&reset=1` to start over); nothing is saved in preview.
-- **⚽ World Cup skin** (July 13–20, 2026): a new background, favicon, trophies, ⚽/🧤 in the share grid and a "Hat-tricks" line for perfect categories. Preview it with `?worldcup=1`.
 
 ## 🗄️ Supabase
 

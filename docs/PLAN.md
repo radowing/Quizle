@@ -20,7 +20,7 @@ Work on a new branch <branch> from the latest main. Read docs/PLAN.md (Conventio
 
 ## Summary
 
-Phases 1–14 and the README refresh are done (short notes below). Phases 10–17 come from a full review on 2026-12-28.
+Phases 1–15 and the README refresh are done (short notes below). Phases 10–17 come from a full review on 2026-12-28.
 
 | # | Phase | Branch | Model | Status |
 |---|---|---|---|---|
@@ -29,16 +29,11 @@ Phases 1–14 and the README refresh are done (short notes below). Phases 10–1
 | 12 | Database backup | `chore/database-backup` | Opus 5.6 | ✅ Done |
 | 13 | Account in the settings, automatic save | `feat/account-and-auto-save` | Opus 5.6 | ✅ Done |
 | 14 | Phone back button | `feat/back-button` | Opus 5.6 | ✅ Done |
-| 15 | World Cup skin out, Inter self-hosted | `chore/lighter-page` | Sonnet 5.6 | Next |
-| 16 | The Q as the score on the results | `feat/results-q` | Sonnet 5.6 | Ready |
+| 15 | World Cup skin out, Inter self-hosted | `chore/lighter-page` | Sonnet 5.6 | ✅ Done |
+| 16 | The Q as the score on the results | `feat/results-q` | Sonnet 5.6 | Next |
 | 17 | Readable small text | `style/readable-text` | Sonnet 5.6 | Ready |
 
 ---
-
-## Phase 15 — World Cup skin out, Inter self-hosted
-
-- Remove the World Cup edition: `js/editions.js`, its CSS, `assets/favicon-worldcup.png`, the favicon and manifest swap in `applyEditions()`, and the settings only it used (`leaderboardIcon`, `hatTricks`, `favicon`, `dotMarks`), with their tests and README lines. The 100-Day Edition stays as the template.
-- Serve Inter from `assets/fonts/` (variable `woff2`; Latin, Latin Extended and Greek, for player names) with its OFL licence in `THIRD_PARTY_NOTICES.md`. Compare screenshots before and after: nothing may look different. Drop the Google Fonts links.
 
 ## Phase 16 — The Q as the score on the results
 
@@ -72,6 +67,7 @@ The abstract ◆ ◈ ◇ ○ goes and no message takes its place. Instead, the l
 - **12 — database backup:** `backup-database.yml` saves players, streaks and scores every Monday as an artifact (90 days), never the PINs (the repository is public, and a `pin_hash` is as good as the PIN). `scripts/restore-database.js` turns one into SQL. `supabase/schema.sql` has the two tables made in the dashboard; with the migrations it matches production exactly (`checks/describe_tables.sql` shows either). A new column players would miss goes in `TABLES` in `scripts/lib/backup.js`. Both ids are `uuid`, `scores.played_at` is a `date`, `users.streak_last` is text.
 - **13 — account, automatic save:** `js/score.js` saves a signed-in player's score when the quiz ends. A score that can't be saved waits in `quizle_pending_saves` with its player's id, and later visits save it. The settings have Switch, Change PIN and Sign out (`js/save-flow.js`), and `change_pin()` needs `20261228020000_change_pin.sql`. A saved score never moves to another player: whoever borrows the phone switches before the end.
 - **14 — back button:** every screen above home is an entry in the browser's history (`js/nav.js`). Open one with `openView()` and leave it with `goBack()` or `goToHome()`; calling `showScreen()` alone leaves the back button behind. A new screen needs a view in `initNav()` in `js/main.js`. The settings menu isn't an entry: `CloseWatcher` closes it on Android.
+- **15 — lighter page:** the World Cup skin and the settings only it used are gone; the 100-Day Edition is the template. Inter comes from `assets/fonts/` (the same files as Google Fonts). They are cached for a year, so a new version needs a new file name.
 - **After phases 1–9 (2026-12-28):**
   - **Sign in by name** for players the save list hides after 30 days without a score.
   - **Daily reminder:** `js/reminder.js`, `sw.js`, the `daily-reminder` Edge Function and `push_subscriptions`; setup and how to test on real phones in the README. Tried on an iPhone and an Android phone. The function runs with "Verify JWT" off on purpose: `claim_due_reminders()` decides who gets a reminder. Android can show it some minutes late when the phone is idle; `Urgency: high` in the function is the next thing to try if that bothers anyone.
