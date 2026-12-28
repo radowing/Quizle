@@ -7,10 +7,11 @@
 // hold across both sources.
 //
 // Usage:
-//   node scripts/generate-questions.js                        # append 7 new days (default)
-//   node scripts/generate-questions.js --days 28              # append 28 new days
+//   node scripts/generate-questions.js                        # top up to 28 days ahead (default)
+//   node scripts/generate-questions.js --ready 14             # top up to 14 days ahead
+//   node scripts/generate-questions.js --days 7               # append 7 new days, whatever is there
 //   node scripts/generate-questions.js --repair-from tomorrow # fix problems in upcoming days
-//   node scripts/generate-questions.js --repair-from 2026-12-23 --days 7
+//   node scripts/generate-questions.js --repair-from 2026-12-23 --ready 28
 //   node scripts/generate-questions.js --questions-dir /tmp/q # work on another folder
 //   node scripts/generate-questions.js --bank F --tta-bank G  # other bank files
 //
@@ -36,6 +37,7 @@
 const path = require('path');
 const {
   addDaysToDateStr,
+  daysBetween,
   getTodayInAppTimezone,
   loadDailyQuizFiles,
   writeDailyQuizFile,
@@ -50,6 +52,7 @@ const {
   categoryOf,
 } = require('./lib/categories');
 
+const READY_DAYS         = 28; // upcoming days to keep ready, today not counted
 const HISTORY_DAYS       = 7; // how far back category usage affects the pick
 const DEFAULT_START_DATE = '2026-03-22';
 const PREFERRED          = new Set(['easy', 'medium']);
@@ -58,12 +61,13 @@ const PREFERRED          = new Set(['easy', 'medium']);
 class UsageError extends Error {}
 
 function parseArgs(argv) {
-  const args = { days: null, repairFrom: null, questionsDir: null, bank: null, ttaBank: null };
+  const args = { days: null, ready: null, repairFrom: null, questionsDir: null, bank: null, ttaBank: null };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     const [flag, inline] = a.includes('=') ? a.split(/=(.*)/s) : [a, undefined];
     const value = () => (inline !== undefined ? inline : argv[++i]);
     if (flag === '--days') args.days = value();
+    else if (flag === '--ready') args.ready = value();
     else if (flag === '--repair-from') args.repairFrom = value();
     else if (flag === '--questions-dir') args.questionsDir = value();
     else if (flag === '--bank') args.bank = value();
@@ -71,19 +75,21 @@ function parseArgs(argv) {
     else throw new UsageError(`Unknown argument: ${a}`);
   }
 
-  if (args.days === '' || args.days === undefined) args.days = null;
-  if (args.days !== null) {
-    if (!/^\d+$/.test(String(args.days))) throw new UsageError(`--days must be a whole number, got "${args.days}"`);
-    args.days = parseInt(args.days, 10);
+  for (const name of ['days', 'ready']) {
+    if (args[name] === '' || args[name] === undefined) args[name] = null;
+    if (args[name] === null) continue;
+    if (!/^\d+$/.test(String(args[name]))) throw new UsageError(`--${name} must be a whole number, got "${args[name]}"`);
+    args[name] = parseInt(args[name], 10);
   }
+  if (args.days !== null && args.ready !== null) throw new UsageError('Use either --days or --ready, not both');
 
   if (args.repairFrom === '' || args.repairFrom === undefined) args.repairFrom = null;
   if (args.repairFrom === 'tomorrow') args.repairFrom = addDaysToDateStr(getTodayInAppTimezone(), 1);
   if (args.repairFrom !== null && !/^\d{4}-\d{2}-\d{2}$/.test(args.repairFrom))
     throw new UsageError(`--repair-from must be YYYY-MM-DD or "tomorrow", got "${args.repairFrom}"`);
 
-  // Repair-only runs don't append days unless --days is given explicitly.
-  if (args.days === null) args.days = args.repairFrom ? 0 : 7;
+  // Repair-only runs don't append days unless --days or --ready is given.
+  if (args.days === null && args.ready === null) args.ready = args.repairFrom ? 0 : READY_DAYS;
   return args;
 }
 
@@ -197,6 +203,13 @@ function fillCategorySlot(ctx, date, { exclude, avoid, history }) {
 }
 
 // ── Generate new days ─────────────────────────────────────────────
+// How many days to append so that `ready` days after today have a file.
+function daysToTopUp(questionsDir, ready) {
+  const today   = getTodayInAppTimezone();
+  const lastDay = loadDailyQuizFiles(questionsDir).at(-1)?.date ?? addDaysToDateStr(DEFAULT_START_DATE, -1);
+  return Math.max(0, daysBetween(lastDay, addDaysToDateStr(today, ready)));
+}
+
 function generateDays(ctx, questionsDir, count) {
   const days = loadDailyQuizFiles(questionsDir);
   const history = days.slice(-HISTORY_DAYS).map(categoryNames);
@@ -332,8 +345,10 @@ function main() {
   for (const [id, bank] of Object.entries(banks)) {
     console.log(bank ? `🏦  ${id}: ${bank.questions.length} questions (updated ${bank.updatedAt})` : `🏦  ${id}: no bank yet`);
   }
+  const newDays = args.days ?? (args.ready && daysToTopUp(questionsDir, args.ready));
   if (args.repairFrom) console.log(`🛠️   Repairing days from ${args.repairFrom}`);
-  if (args.days) console.log(`📅  Generating ${args.days} new day(s)`);
+  if (args.ready) console.log(`📅  Keeping ${args.ready} day(s) ready`);
+  if (newDays) console.log(`📅  Generating ${newDays} new day(s)`);
   console.log('');
 
   const unknown = CATEGORIES.flatMap(c => c.sources).filter(id => !banks.opentdb.categories[id]);
@@ -354,10 +369,10 @@ function main() {
     if (stats.unresolved) ok = false;
   }
 
-  if (args.days > 0) {
-    const written = generateDays(ctx, questionsDir, args.days);
-    console.log(`\n📅  Added ${written} of ${args.days} requested day(s).`);
-    if (written < args.days) ok = false;
+  if (newDays > 0) {
+    const written = generateDays(ctx, questionsDir, newDays);
+    console.log(`\n📅  Added ${written} of ${newDays} requested day(s).`);
+    if (written < newDays) ok = false;
   }
 
   if (ctx.unavailable.size) {

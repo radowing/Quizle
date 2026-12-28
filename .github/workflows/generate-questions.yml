@@ -7,12 +7,13 @@
 #      bank/the-trivia-api.json from The Trivia API) and commits them if they
 #      changed; if a source is down, its existing bank is used,
 #   2. repairs repeated questions in upcoming days (tomorrow onwards, Europe/Athens),
-#   3. appends new days, picked from the bank only,
+#   3. appends new days, picked from the bank only, until 28 are ready (so a run
+#      after a missed week catches up by itself),
 #   4. validates every file (no commit if validation fails),
 #   5. commits whatever was generated and writes the inventory to the job summary,
 #   6. fails the run (so GitHub emails a notification) if the generator or the
-#      bank updates reported a problem, fewer than 7 upcoming days are ready,
-#      or a category has less than 4 weeks of questions left.
+#      bank updates reported a problem, fewer than 21 upcoming days are
+#      ready, or a category has less than 4 weeks of questions left.
 name: Generate Weekly Questions
 
 on:
@@ -22,9 +23,9 @@ on:
   # Manual trigger from the Actions tab, on any branch
   workflow_dispatch:
     inputs:
-      days:
-        description: 'Number of new days to append (0 = none)'
-        default: '7'
+      ready:
+        description: 'Days to have ready after today (0 = add none)'
+        default: '28'
         required: false
       repair_from:
         description: 'Repair upcoming days from this date (YYYY-MM-DD, "tomorrow", or "none")'
@@ -50,7 +51,7 @@ jobs:
       contents: write
 
     env:
-      DAYS: ${{ github.event_name == 'schedule' && '7' || inputs.days }}
+      READY: ${{ github.event_name == 'schedule' && '28' || inputs.ready }}
       REPAIR_FROM: ${{ github.event_name == 'schedule' && 'tomorrow' || inputs.repair_from }}
       REBUILD_BANK: ${{ github.event_name == 'schedule' && 'true' || inputs.rebuild_bank }}
 
@@ -94,10 +95,10 @@ jobs:
 
       - name: Generate questions
         id: generate
-        if: env.DAYS != '0' || env.REPAIR_FROM != 'none'
+        if: env.READY != '0' || env.REPAIR_FROM != 'none'
         continue-on-error: true
         run: |
-          args=(--days "${DAYS:-0}")
+          args=(--ready "${READY:-0}")
           if [ "$REPAIR_FROM" != "none" ]; then args+=(--repair-from "$REPAIR_FROM"); fi
           node scripts/generate-questions.js "${args[@]}"
 
@@ -143,7 +144,7 @@ jobs:
             status=1
           fi
           if [ "$INVENTORY" = "failure" ]; then
-            echo "::error::Fewer than 7 upcoming days are ready or a category has less than 4 weeks left; see the job summary."
+            echo "::error::Fewer than 21 upcoming days are ready or a category has less than 4 weeks left; see the job summary."
             status=1
           fi
           exit $status
