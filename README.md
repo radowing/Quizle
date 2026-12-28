@@ -72,7 +72,7 @@ One of the question sources, The Trivia API, is free for **non-commercial use on
 | `supabase/` | SQL migrations, data checks and their tests |
 | `tests/` | Unit tests and Playwright tests |
 | `assets/` | App icons and the SVG icon packs |
-| `docs/` | The improvement plan I worked through (`PLAN.md`) and the README screenshots |
+| `docs/` | Which button style to use when (`DESIGN.md`), the improvement plan I worked through (`PLAN.md`) and the README screenshots |
 
 ## 🚀 Running it locally
 

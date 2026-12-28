@@ -948,6 +948,7 @@ body.dark .category-tab.tab--active {
 }
 
 /* ── BUTTONS ───────────────────────────────────────────── */
+/* Which style to use when: docs/DESIGN.md */
 .btn {
   display: inline-flex;
   align-items: center;
