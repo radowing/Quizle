@@ -2,12 +2,13 @@
 // Totals and ranks are computed in the database (see the SQL functions in
 // supabase/migrations/); the app only renders the rows it gets back.
 
-import { $, showScreen, escapeHtml, focusHeading } from './ui.js';
+import { $, showScreen, escapeHtml } from './ui.js';
 import { state } from './state.js';
 import { getTodayKey, getMondayOfDateStr, formatWeekRange } from './dates.js';
 import { rpc, supabaseErrorMessage } from './supabase.js';
 import { getSavedUser } from './storage.js';
 import { getIcon } from './icons.js';
+import { openView, currentEntry } from './nav.js';
 
 // ── Rendering ─────────────────────────────────────────────
 const medal = rank => `<span class="icon-slot">${getIcon(['medal_gold', 'medal_silver', 'medal_bronze'][rank - 1])}</span>`;
@@ -87,9 +88,21 @@ export function preloadLeaderboards({ fresh = false } = {}) {
 let currentLbTab = 'day';
 
 export function openLeaderboard() {
+  currentLbTab = 'day';
+  openView('leaderboard');
+}
+
+/** The leaderboard view, on the tab it was left at. */
+export function showLeaderboard() {
   preloadLeaderboards();
-  switchLbTab('day');
+  showPanel('lbMainView');
+  switchLbTab(currentLbTab);
   showScreen('leaderboard');
+}
+
+/** The screen has two parts: today and this week, or the past weeks. */
+function showPanel(id) {
+  for (const panel of ['lbMainView', 'lbPastPanel']) $(panel).classList.toggle('hidden', panel !== id);
 }
 
 function showLbState(st, msg = '') {
@@ -110,7 +123,9 @@ export function switchLbTab(tab) {
 
 /** Reloads whatever the leaderboard screen shows (after an icon pack change). */
 export function refreshLeaderboard() {
-  if (!$('lbPastPanel').classList.contains('hidden')) openPastLeaderboards();
+  const entry = currentEntry();
+  if (entry.view === 'pastWeeks') showPastWeeks();
+  else if (entry.view === 'pastWeek') showPastWeek(entry);
   else loadLeaderboardData(currentLbTab);
 }
 
@@ -133,8 +148,6 @@ function loadLeaderboardData(tab) {
 }
 
 // ── Past leaderboards ─────────────────────────────────────
-let pastPanelView = 'list'; // 'list', or the Monday of the week on show
-
 const loadingHtml = text => `<div class="lb-state"><div class="loading-spinner"></div><p class="loading-text">${text}</p></div>`;
 const messageHtml = text => `<p class="lb-empty-msg">${text}</p>`;
 
@@ -143,22 +156,18 @@ function setPastTitle(title) {
   $('lbPastTitle').focus({ preventScroll: true });
 }
 
-function showPastWeeks() {
-  pastPanelView = 'list';
+/** The past weeks view. */
+export function showPastWeeks() {
+  showPanel('lbPastPanel');
+  showScreen('leaderboard');
   setPastTitle('Past Leaderboards');
   const body = $('lbPastBody');
   return showRows('past_week_winners', { current_monday: thisMonday() }, {
-    isCurrent:   () => pastPanelView === 'list',
+    isCurrent:   () => currentEntry().view === 'pastWeeks',
     showLoading: () => { body.innerHTML = loadingHtml('Loading weeks…'); },
     showError:   e => { body.innerHTML = messageHtml(supabaseErrorMessage(e, 'Failed to load. Try again.')); },
     render:      renderPastWeekList,
   });
-}
-
-export function openPastLeaderboards() {
-  $('lbMainView').classList.add('hidden');
-  $('lbPastPanel').classList.remove('hidden');
-  return showPastWeeks();
 }
 
 function renderPastWeekList(pastWeeks) {
@@ -183,7 +192,7 @@ function renderPastWeekList(pastWeeks) {
       `<span class="lb-week-range">${formatWeekRange(week.monday, week.sunday)}</span>` +
       `<span class="lb-week-winners-wrap"><span class="lb-week-winners-inner">${winnerChips}</span></span>` +
       `<span class="lb-week-arrow" aria-hidden="true">›</span>`;
-    btn.addEventListener('click', () => openPastWeekScores(week));
+    btn.addEventListener('click', () => openView('pastWeek', { num: week.week_num, monday: week.monday }));
     container.appendChild(btn);
   });
 
@@ -191,12 +200,14 @@ function renderPastWeekList(pastWeeks) {
   body.appendChild(container);
 }
 
-function openPastWeekScores(week) {
-  pastPanelView = week.monday;
-  setPastTitle(`Week ${week.week_num}`);
+/** The view of one past week. */
+export function showPastWeek({ num, monday }) {
+  showPanel('lbPastPanel');
+  showScreen('leaderboard');
+  setPastTitle(`Week ${num}`);
   const body = $('lbPastBody');
-  return showRows('weekly_leaderboard', { monday: week.monday }, {
-    isCurrent:   () => pastPanelView === week.monday,
+  return showRows('weekly_leaderboard', { monday }, {
+    isCurrent:   () => currentEntry().monday === monday,
     showLoading: () => { body.innerHTML = loadingHtml('Loading…'); },
     showError:   e => { body.innerHTML = messageHtml(supabaseErrorMessage(e, 'Failed to load. Try again.')); },
     render: rows => {
@@ -211,14 +222,4 @@ function openPastWeekScores(week) {
       body.appendChild(ol);
     },
   });
-}
-
-export function onPastBackBtn() {
-  if (pastPanelView !== 'list') {
-    showPastWeeks();
-  } else {
-    $('lbPastPanel').classList.add('hidden');
-    $('lbMainView').classList.remove('hidden');
-    focusHeading($('lbMainView'));
-  }
 }

@@ -59,6 +59,7 @@ One of the question sources, The Trivia API, is free for **non-commercial use on
 |---|---|
 | `index.html`, `css/style.css` | The page and its styles |
 | `js/main.js` | Entry point: wiring, icon redraws, keyboard answers, version check |
+| `js/nav.js` | Moving between screens through the browser's history, so the phone's back button works |
 | `js/quiz.js` | Loads the day's questions, applies editions, runs the quiz |
 | `js/state.js`, `js/storage.js`, `js/progress.js`, `js/streak.js` | Game state, what's kept in `localStorage`, progress and streaks |
 | `js/supabase.js`, `js/leaderboard.js` | The database client and the leaderboards |

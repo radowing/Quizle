@@ -15,6 +15,7 @@ import { renderResults } from './render/results.js';
 import { preloadLeaderboards, refreshLeaderboard } from './leaderboard.js';
 import { autoSave, savePastScores } from './score.js';
 import { isNewDay, openNewDay } from './next-quiz.js';
+import { openView, goToHome } from './nav.js';
 
 let saveNotice   = null; // how the automatic save went, until the results show it
 let advanceTimer = null; // shows the next question, or the results, after an answer
@@ -161,7 +162,7 @@ function showSaveNotice() {
   saveNotice = null;
 }
 
-export function showResults() {
+function showResults() {
   renderResults();
   showScreen('results');
   showSaveNotice();
@@ -169,10 +170,11 @@ export function showResults() {
   preloadLeaderboards(); // so the leaderboard opens without a wait
 }
 
-/** Logo click: back to the intro or the results. */
-export function goHome() {
-  if (!state.todayData) return; // still loading, or the questions failed to load
-  if (hasPlayedToday()) {
+/** The home view: the results, or the intro before that. */
+export function showHome() {
+  if (!state.todayData) { // still loading, or the questions failed to load
+    showScreen('loading');
+  } else if (hasPlayedToday()) {
     showResults();
   } else {
     renderIntroScreen();
@@ -183,14 +185,14 @@ export function goHome() {
 /** The Start button: today's quiz, even if the page was opened on an earlier day. */
 export function startQuiz() {
   if (isNewDay() && navigator.onLine) openNewDay();
-  else continueQuiz();
+  else openView('game');
 }
 
-/** Opens the game at the next open question, or the results after the last one. */
-export function continueQuiz() {
+/** The game view: the next open question. After the last one there is only home. */
+export function showGame() {
   clearTimeout(advanceTimer);
-  if (state.isFinished) {
-    showResults();
+  if (!state.todayData || hasPlayedToday()) {
+    goToHome();
     return;
   }
   showScreen('game');
@@ -219,7 +221,7 @@ function onAnswer(selectedIdx, correctIdx, clickedBtn) {
   if (nextQuestion()) saveProgress();
   else finishQuiz();
   advanceTimer = setTimeout(() => {
-    if (isScreenActive('game')) continueQuiz();
+    if (isScreenActive('game')) showGame();
   }, AUTO_ADVANCE_MS);
 }
 

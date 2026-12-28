@@ -1,7 +1,7 @@
 // Statistics screen: gathers the player's days (this device, plus scores
 // saved from other devices when signed in) and draws js/stats.js results.
 
-import { $, showScreen, activeScreen, isScreenActive, escapeHtml } from './ui.js';
+import { $, showScreen, isScreenActive, escapeHtml } from './ui.js';
 import { QUESTIONS_DIR } from './config.js';
 import { state } from './state.js';
 import { EDITIONS } from './editions.js';
@@ -14,8 +14,7 @@ import { mergeDays, computeStats, STANDARD_TOTAL } from './stats.js';
 const FETCH_CONCURRENCY = 4;
 const SPECIAL_DAYS = EDITIONS.map(e => e.questionsDate).filter(Boolean);
 
-let returnTo = 'intro';
-let last     = null; // { stats, user, remoteFailed } of the last render, for icon pack changes
+let last = null; // { stats, user, remoteFailed } of the last render, for icon pack changes
 
 /** This device's finished days with their answers. */
 function localDays() {
@@ -51,8 +50,8 @@ async function categoriesFor(days) {
   return map;
 }
 
-export async function openStats() {
-  if (!isScreenActive('stats')) returnTo = activeScreen() || 'intro';
+/** The statistics view. */
+export async function showStats() {
   showScreen('stats');
   $('statsNote').textContent = '';
   $('statsBody').innerHTML =
@@ -76,12 +75,6 @@ export async function openStats() {
   const stats = computeStats({ days, categoriesByDay, currentStreak: getStreak(), today });
   last = { stats, user, remoteFailed };
   renderStats(last);
-}
-
-/** Back to where it was opened from; `onGame` puts the game back on show. */
-export function closeStats({ onGame }) {
-  if (returnTo === 'game') onGame();
-  else showScreen(returnTo);
 }
 
 /** Redraws the screen in the current icon pack. */

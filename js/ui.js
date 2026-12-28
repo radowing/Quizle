@@ -35,11 +35,6 @@ export function focusHeading(container) {
   heading?.focus({ preventScroll: true });
 }
 
-/** The name of the screen on show. */
-export function activeScreen() {
-  return Object.keys(SCREEN_IDS).find(isScreenActive);
-}
-
 export function isScreenActive(name) {
   return $(SCREEN_IDS[name]).classList.contains('screen--active');
 }
