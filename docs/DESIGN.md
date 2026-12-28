@@ -25,7 +25,7 @@ Take the first one that fits:
 
 ## Always
 
-- Filled and dashed buttons are at least 48px tall. Everything else that can be tapped has a tap area of at least 44px.
+- Filled and dashed buttons are at least 48px tall. Everything else that can be tapped has a tap area of at least 44px, except the account links in the settings (36px): they are rarely used, and at 44px their two rows drift apart.
 - Spacing comes from the container's `gap` (20px in the save panels), not from margins on single elements.
 - Text has a contrast of at least 4.5:1 in light and dark, on hover too. White text never goes on `--clr-accent`, which is light in the dark theme: use a fixed colour, or `--clr-on-accent` for the text.
 - `tests/e2e/accessibility.spec.js` checks contrast on every screen. Add new screens and panels to it.
