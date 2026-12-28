@@ -12,6 +12,7 @@ import { getIcon } from './icons.js';
 
 const PREVIEW_NO_SAVE_MSG = 'Preview mode: scores are not saved.';
 const PIN_IDS      = ['pinD1', 'pinD2', 'pinD3', 'pinD4'];
+const FIND_PIN_IDS = ['findPinD1', 'findPinD2', 'findPinD3', 'findPinD4'];
 const REG_PIN_IDS  = ['regPinD1', 'regPinD2', 'regPinD3', 'regPinD4'];
 const REG_CONF_IDS = ['regConD1', 'regConD2', 'regConD3', 'regConD4'];
 
@@ -39,7 +40,7 @@ function setupPinInputs(ids) {
 }
 
 function showSavePanel(name) {
-  ['Loading', 'Identity', 'Users', 'Pin', 'Register', 'Done'].forEach(p =>
+  ['Loading', 'Identity', 'Users', 'Pin', 'Find', 'Register', 'Done'].forEach(p =>
     $(`savePanel${p}`).classList.add('hidden')
   );
   $(`savePanel${name}`).classList.remove('hidden');
@@ -120,27 +121,49 @@ function lockedMessage(lockedUntil) {
   return `Too many wrong PINs. Try again in ${minutes} minute${minutes === 1 ? '' : 's'}.`;
 }
 
-async function onLoginSubmit() {
-  const pin   = getPinValue(PIN_IDS);
-  const errEl = $('pinError');
+/** Signs in the player picked from the list. */
+function onLoginSubmit() {
+  return signIn(selectedUser.username, {
+    pinIds: PIN_IDS, errEl: $('pinError'), btn: $('pinSubmitBtn'), wrongMsg: 'Wrong PIN.',
+  });
+}
+
+/** Signs in a player who typed their name because the list doesn't show them. */
+function onFindSubmit() {
+  const errEl    = $('findError');
+  const username = $('findUsername').value.trim();
+  if (!username) {
+    errEl.textContent = 'Enter your name.';
+    errEl.classList.remove('hidden');
+    return;
+  }
+  // check_pin doesn't say whether the name or the PIN was wrong
+  return signIn(username, {
+    pinIds: FIND_PIN_IDS, errEl, btn: $('findSubmitBtn'), wrongMsg: 'Wrong name or PIN.',
+  });
+}
+
+/** Checks the PIN typed in `pinIds` and, if it's right, remembers the player and saves the score. */
+async function signIn(username, { pinIds, errEl, btn, wrongMsg }) {
+  const pin = getPinValue(pinIds);
+  errEl.classList.add('hidden');
   if (pin.length < 4) {
     errEl.textContent = 'Enter all 4 digits.';
     errEl.classList.remove('hidden');
     return;
   }
-  const btn = $('pinSubmitBtn');
   btn.disabled = true; btn.textContent = 'Checking…';
   try {
     // The PIN is checked in the database (check_pin); pin_hash is not readable
     const result = await rpc('check_pin', {
-      p_username_normalized: selectedUser.username.toLowerCase(),
+      p_username_normalized: username.toLowerCase(),
       p_pin_hash: await hashPIN(pin),
     });
     if (!result?.ok) {
-      errEl.textContent = result?.locked_until ? lockedMessage(result.locked_until) : 'Wrong PIN.';
+      errEl.textContent = result?.locked_until ? lockedMessage(result.locked_until) : wrongMsg;
       errEl.classList.remove('hidden');
-      clearPinInputs(PIN_IDS);
-      $('pinD1').focus();
+      clearPinInputs(pinIds);
+      $(pinIds[0]).focus();
       return;
     }
     const user = { id: result.id, username: result.username };
@@ -245,6 +268,13 @@ export function initSaveFlow({ onShowResults, onOpenLeaderboard }) {
   $('saveBackBtn').addEventListener('click', onShowResults);
   $('saveConfirmBtn').addEventListener('click', () => trySaveScore(storage.getSavedUser()));
   $('saveSwitchBtn').addEventListener('click', async () => { storage.clearUser(); await loadSaveUserList(); });
+  $('saveFindBtn').addEventListener('click', () => {
+    $('findUsername').value = '';
+    clearPinInputs(FIND_PIN_IDS);
+    $('findError').classList.add('hidden');
+    showSavePanel('Find');
+    $('findUsername').focus();
+  });
   $('saveCreateBtn').addEventListener('click', () => {
     $('regUsername').value = '';
     clearPinInputs(REG_PIN_IDS);
@@ -255,11 +285,14 @@ export function initSaveFlow({ onShowResults, onOpenLeaderboard }) {
   });
   $('pinSubmitBtn').addEventListener('click', onLoginSubmit);
   $('pinBackBtn').addEventListener('click', () => showSavePanel('Users'));
+  $('findSubmitBtn').addEventListener('click', onFindSubmit);
+  $('findBackBtn').addEventListener('click', () => showSavePanel('Users'));
   $('regSubmitBtn').addEventListener('click', onRegisterSubmit);
   $('regBackBtn').addEventListener('click', () => showSavePanel('Users'));
   $('saveDoneLbBtn').addEventListener('click', onOpenLeaderboard);
 
   setupPinInputs(PIN_IDS);
+  setupPinInputs(FIND_PIN_IDS);
   setupPinInputs(REG_PIN_IDS);
   setupPinInputs(REG_CONF_IDS);
 }

@@ -255,6 +255,7 @@
         <div class="save-panel hidden" id="savePanelUsers">
           <p class="save-sub">Who's playing?</p>
           <div class="save-user-list" id="saveUserList"></div>
+          <button class="save-switch-link" id="saveFindBtn">Not on the list?</button>
           <div class="save-or-divider"><span>or</span></div>
           <button class="save-create-btn" id="saveCreateBtn">+ New player</button>
         </div>
@@ -271,6 +272,27 @@
           <p class="save-error hidden" id="pinError" role="alert"></p>
           <button class="btn btn--primary save-submit-btn" id="pinSubmitBtn">Confirm</button>
           <button class="save-switch-link" id="pinBackBtn">Switch player</button>
+        </div>
+
+        <!-- Sign in by name: players the list hides after ACTIVE_USER_DAYS without a score -->
+        <div class="save-panel hidden" id="savePanelFind">
+          <p class="save-sub">Haven't played in a while? Sign in with your name and PIN.</p>
+          <div class="save-field">
+            <label class="save-label" for="findUsername">Name</label>
+            <input type="text" id="findUsername" class="save-input" maxlength="30" autocomplete="off" spellcheck="false">
+          </div>
+          <div class="save-field">
+            <span class="save-label" id="findPinLabel">4-digit PIN</span>
+            <div class="pin-inputs" role="group" aria-labelledby="findPinLabel">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="findPinD1" aria-label="PIN digit 1 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="findPinD2" aria-label="PIN digit 2 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="findPinD3" aria-label="PIN digit 3 of 4">
+              <input class="pin-digit" type="password" inputmode="numeric" maxlength="1" id="findPinD4" aria-label="PIN digit 4 of 4">
+            </div>
+          </div>
+          <p class="save-error hidden" id="findError" role="alert"></p>
+          <button class="btn btn--primary save-submit-btn" id="findSubmitBtn">Confirm</button>
+          <button class="save-switch-link" id="findBackBtn">Back to the list</button>
         </div>
 
         <!-- Register -->

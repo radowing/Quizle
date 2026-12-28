@@ -81,6 +81,11 @@ for (const dark of [false, true]) {
     expect.soft(await violations(page)).toEqual([]);
 
     await page.locator('#pinBackBtn').click();
+    await page.locator('#saveFindBtn').click();
+    await expect(page.locator('#findUsername')).toBeVisible();
+    expect.soft(await violations(page)).toEqual([]);
+
+    await page.locator('#findBackBtn').click();
     await page.locator('#saveCreateBtn').click();
     await expect(page.locator('#regUsername')).toBeVisible();
     expect.soft(await violations(page)).toEqual([]);
