@@ -1,24 +1,32 @@
-// Save-score flow: pick or create a player (username + 4-digit PIN) and
-// store today's score in Supabase.
+// Signing in with a username and a 4-digit PIN: to save today's score, from the
+// results, or just to say who is playing, from the settings. Also changing the
+// PIN and signing out.
 
-import { $, showScreen, showToast, escapeHtml } from './ui.js';
+import { $, showScreen, showToast, escapeHtml, activeScreen } from './ui.js';
 import { ACTIVE_USER_DAYS } from './config.js';
-import { state, countCorrect, buildAnswersFromScore } from './state.js';
+import { state } from './state.js';
 import { getTodayKey } from './dates.js';
 import { getSupabase, rpc, supabaseErrorMessage } from './supabase.js';
 import * as storage from './storage.js';
-import { hasSavedToday, syncStreak } from './progress.js';
+import { syncStreak } from './progress.js';
+import { renderStreak } from './render/header.js';
 import { getIcon } from './icons.js';
 import { syncReminder } from './reminder.js';
-import { preloadLeaderboards } from './leaderboard.js';
+import { saveScore } from './score.js';
 
 const PREVIEW_NO_SAVE_MSG = 'Preview mode: scores are not saved.';
 const PIN_IDS      = ['pinD1', 'pinD2', 'pinD3', 'pinD4'];
 const FIND_PIN_IDS = ['findPinD1', 'findPinD2', 'findPinD3', 'findPinD4'];
 const REG_PIN_IDS  = ['regPinD1', 'regPinD2', 'regPinD3', 'regPinD4'];
 const REG_CONF_IDS = ['regConD1', 'regConD2', 'regConD3', 'regConD4'];
+const OLD_PIN_IDS  = ['oldPinD1', 'oldPinD2', 'oldPinD3', 'oldPinD4'];
+const NEW_PIN_IDS  = ['newPinD1', 'newPinD2', 'newPinD3', 'newPinD4'];
+const NEW_CONF_IDS = ['newConD1', 'newConD2', 'newConD3', 'newConD4'];
 
 let selectedUser = null;
+let isSaving     = false;     // signing in to save a score, not from the settings
+let returnTo     = 'results'; // the screen to go back to
+let callbacks    = {};        // see initSaveFlow
 
 async function hashPIN(pin) {
   const hashBuffer = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(pin));
@@ -42,37 +50,69 @@ function setupPinInputs(ids) {
 }
 
 function showSavePanel(name) {
-  ['Loading', 'Identity', 'Users', 'Pin', 'Find', 'Register', 'Done'].forEach(p =>
+  ['Loading', 'Users', 'Pin', 'Find', 'Register', 'ChangePin', 'Done'].forEach(p =>
     $(`savePanel${p}`).classList.add('hidden')
   );
   $(`savePanel${name}`).classList.remove('hidden');
   // Keyboard and screen reader users continue from the panel's main control
   const focusTarget = {
-    Identity: () => $('saveConfirmBtn'),
-    Users:    () => $('saveUserList').querySelector('button') || $('saveCreateBtn'),
-    Done:     () => $('saveDoneMsg'),
+    Users: () => $('saveUserList').querySelector('button') || $('saveCreateBtn'),
+    Done:  () => $('saveDoneMsg'),
   }[name]?.();
   focusTarget?.focus({ preventScroll: true });
 }
 
+function openFlow(title, { saving }) {
+  const from = activeScreen();
+  if (from !== 'saveScore') returnTo = from;
+  isSaving = saving;
+  $('saveTitle').textContent    = title;
+  $('regSubmitBtn').textContent = registerLabel();
+  showScreen('saveScore');
+}
+
+const registerLabel = () => (isSaving ? 'Create & Save Score' : 'Create Player');
+
+/** From the results, for someone who isn't signed in. */
 export async function openSaveFlow() {
   if (state.edition.preview) {
     showToast(PREVIEW_NO_SAVE_MSG, true);
     return;
   }
-  showScreen('saveScore');
-  // Block re-saving once a score is already locked in for today
-  if (hasSavedToday()) {
-    showSaveDone(false, storage.getSavedUser() || { username: '' }, 0);
-    return;
-  }
-  const savedUser = storage.getSavedUser();
-  if (savedUser) {
-    $('saveIdentityName').textContent = savedUser.username;
-    showSavePanel('Identity');
-    return;
-  }
+  openFlow('Save Score', { saving: true });
   await loadSaveUserList();
+}
+
+/** From the settings: sign in, or let someone else play. */
+export async function openSwitchPlayer() {
+  openFlow(storage.getSavedUser() ? 'Switch Player' : 'Sign In', { saving: false });
+  await loadSaveUserList(); // the old player stays until the new one signs in
+}
+
+/** From the settings. */
+export function openChangePin() {
+  openFlow('Change PIN', { saving: false });
+  $('changePinUsername').textContent = storage.getSavedUser().username;
+  [OLD_PIN_IDS, NEW_PIN_IDS, NEW_CONF_IDS].forEach(clearPinInputs);
+  $('changePinError').classList.add('hidden');
+  showSavePanel('ChangePin');
+  $('oldPinD1').focus();
+}
+
+/** From the settings. The progress of today's quiz stays on the device. */
+export async function signOut() {
+  storage.clearUser();
+  renderStreak();
+  syncReminder(); // it no longer knows who plays here
+  showToast('Signed out');
+  await callbacks.onPlayerChange();
+}
+
+/** The back button: to the screen the flow was opened from. */
+function leaveFlow() {
+  if (returnTo === 'results') callbacks.onShowResults();
+  else if (returnTo === 'game') callbacks.onGame();
+  else showScreen(returnTo);
 }
 
 async function loadSaveUserList() {
@@ -82,7 +122,7 @@ async function loadSaveUserList() {
     showSavePanel('Users');
   } catch (e) {
     showToast(supabaseErrorMessage(e, "Couldn't load the players. Try again."), true);
-    showScreen('results');
+    leaveFlow();
   }
 }
 
@@ -145,7 +185,7 @@ function onFindSubmit() {
   });
 }
 
-/** Checks the PIN typed in `pinIds` and, if it's right, remembers the player and saves the score. */
+/** Checks the PIN typed in `pinIds` and, if it's right, signs the player in. */
 async function signIn(username, { pinIds, errEl, btn, wrongMsg }) {
   const pin = getPinValue(pinIds);
   errEl.classList.add('hidden');
@@ -169,8 +209,7 @@ async function signIn(username, { pinIds, errEl, btn, wrongMsg }) {
       return;
     }
     const user = { id: result.id, username: result.username };
-    storage.saveUser(user);
-    await trySaveScore(user);
+    await onSignedIn(user);
   } catch (e) {
     showToast(supabaseErrorMessage(e, 'Something went wrong. Try again.'), true);
   } finally {
@@ -201,60 +240,78 @@ async function onRegisterSubmit() {
       .insert({ username: usernameRaw, username_normalized: usernameNormalized, pin_hash, created_at: new Date().toISOString() })
       .select('id, username').single();
     if (error) throw error;
-    storage.saveUser(newUser);
-    await trySaveScore(newUser);
+    await onSignedIn(newUser);
   } catch (e) {
     if (errEl.classList.contains('hidden')) showToast(supabaseErrorMessage(e, "Couldn't create the player. Try again."), true);
   } finally {
-    btn.disabled = false; btn.textContent = 'Create & Save Score';
+    btn.disabled = false; btn.textContent = registerLabel();
   }
 }
 
-async function trySaveScore(user) {
-  if (state.edition.preview) {
-    showToast(PREVIEW_NO_SAVE_MSG, true);
-    showScreen('results');
-    return;
-  }
-  showSavePanel('Loading');
-  // The day the answers belong to, even if midnight has passed since the page loaded
-  const today = state.todayKey;
+async function onChangePinSubmit() {
+  const errEl = $('changePinError');
+  const fail  = msg => { errEl.textContent = msg; errEl.classList.remove('hidden'); };
+  const [oldPin, newPin, confirmation] = [OLD_PIN_IDS, NEW_PIN_IDS, NEW_CONF_IDS].map(getPinValue);
+  errEl.classList.add('hidden');
+  if (oldPin.length < 4 || newPin.length < 4) return fail('Enter all 4 digits.');
+  if (newPin !== confirmation) return fail("The new PINs don't match.");
+
+  const user = storage.getSavedUser();
+  const btn  = $('changePinSubmitBtn');
+  btn.disabled = true; btn.textContent = 'Changing…';
   try {
-    const { data: existing } = await (await getSupabase())
-      .from('scores').select('id, score').eq('user_id', user.id).eq('played_at', today).maybeSingle();
-    if (existing) {
-      // Score already exists — sync the DB value locally so the results screen
-      // shows the real score, not whatever was scored in a re-play on this device.
-      state.answers = buildAnswersFromScore(existing.score, state.totalCats, state.qPerCat);
-      storage.markSaved(today);
-      storage.markCrossDevice(today);
-      storage.storeAnswers(today, state.answers);
-      await syncStreak(user, today); // the player may be new on this device
-      showSaveDone(false, user, 0);
+    const result = await rpc('change_pin', {
+      p_username_normalized: user.username.toLowerCase(),
+      p_pin_hash:     await hashPIN(oldPin),
+      p_new_pin_hash: await hashPIN(newPin),
+    });
+    if (!result?.ok) {
+      fail(result?.locked_until ? lockedMessage(result.locked_until) : 'Wrong current PIN.');
+      clearPinInputs(OLD_PIN_IDS);
+      $(OLD_PIN_IDS[0]).focus();
       return;
     }
-    const totalCorrect = countCorrect(state.answers);
-    const { error } = await (await getSupabase())
-      .from('scores').insert({ user_id: user.id, score: totalCorrect, played_at: today });
-    if (error) throw error;
-    storage.markSaved(today);
-    preloadLeaderboards({ fresh: true }); // with the new score, for "View Leaderboard"
-    await syncStreak(user, today); // now that the user is confirmed logged in
-    showSaveDone(true, user, totalCorrect);
+    leaveFlow();
+    showToast('PIN changed');
   } catch (e) {
-    showToast(supabaseErrorMessage(e, 'Could not save score. Try again.'), true);
-    showScreen('results');
+    showToast(supabaseErrorMessage(e, "Couldn't change the PIN. Try again."), true);
+  } finally {
+    btn.disabled = false; btn.textContent = 'Change PIN';
   }
 }
 
-function showSaveDone(success, user, score) {
+/** Remembers the player, and then does what the flow was opened for. */
+async function onSignedIn(user) {
+  storage.saveUser(user);
   syncReminder(); // the player on this device may have changed
-  $('saveDoneIcon').innerHTML = success ? getIcon('celebration') : getIcon('clipboard');
+  showSavePanel('Loading');
+  if (isSaving) {
+    await saveAndShow(user);
+    return;
+  }
+  await syncStreak(user);
+  // Loads the day again: they may have played it on another device already
+  await callbacks.onPlayerChange();
+  showToast(`Playing as ${user.username}`);
+}
+
+async function saveAndShow(user) {
+  try {
+    const { isNew, score } = await saveScore(user);
+    showSaveDone(isNew, user, score);
+  } catch (e) {
+    showToast(supabaseErrorMessage(e, 'Could not save score. Try again.'), true);
+    callbacks.onShowResults();
+  }
+}
+
+function showSaveDone(isNew, user, score) {
+  $('saveDoneIcon').innerHTML = isNew ? getIcon('celebration') : getIcon('clipboard');
   $('saveDoneIcon').classList.add('icon-slot');
-  const nameHtml = user.username ? `, <strong>${escapeHtml(user.username)}</strong>` : '';
-  $('saveDoneMsg').innerHTML = success
-    ? `Score saved! <strong>${escapeHtml(user.username)}</strong> scored <strong>${score}/${state.totalQ}</strong> today.`
-    : `You've already saved a score today${nameHtml}.`;
+  const name = `<strong>${escapeHtml(user.username)}</strong>`;
+  $('saveDoneMsg').innerHTML = isNew
+    ? `Score saved! ${name} scored <strong>${score}/${state.totalQ}</strong> today.`
+    : `You've already saved a score today, ${name}.`;
   showSavePanel('Done');
 }
 
@@ -267,12 +324,15 @@ export function refreshSaveDoneIcon() {
   }
 }
 
-/** Wires the save-flow buttons and PIN inputs. */
-export function initSaveFlow({ onShowResults, onOpenLeaderboard }) {
-  $('btnSaveScore').addEventListener('click', openSaveFlow);
-  $('saveBackBtn').addEventListener('click', onShowResults);
-  $('saveConfirmBtn').addEventListener('click', () => trySaveScore(storage.getSavedUser()));
-  $('saveSwitchBtn').addEventListener('click', loadSaveUserList); // the old player stays until the new one signs in
+/**
+ * Wires the flow's buttons and PIN inputs. `onShowResults`, `onGame` and
+ * `onOpenLeaderboard` open those screens; `onPlayerChange` loads the day again
+ * for whoever plays now.
+ */
+export function initSaveFlow(options) {
+  callbacks = options;
+  $('saveBackBtn').addEventListener('click', leaveFlow);
+  $('changePinSubmitBtn').addEventListener('click', onChangePinSubmit);
   $('saveFindBtn').addEventListener('click', () => {
     $('findUsername').value = '';
     clearPinInputs(FIND_PIN_IDS);
@@ -294,10 +354,7 @@ export function initSaveFlow({ onShowResults, onOpenLeaderboard }) {
   $('findBackBtn').addEventListener('click', () => showSavePanel('Users'));
   $('regSubmitBtn').addEventListener('click', onRegisterSubmit);
   $('regBackBtn').addEventListener('click', () => showSavePanel('Users'));
-  $('saveDoneLbBtn').addEventListener('click', onOpenLeaderboard);
+  $('saveDoneLbBtn').addEventListener('click', callbacks.onOpenLeaderboard);
 
-  setupPinInputs(PIN_IDS);
-  setupPinInputs(FIND_PIN_IDS);
-  setupPinInputs(REG_PIN_IDS);
-  setupPinInputs(REG_CONF_IDS);
+  [PIN_IDS, FIND_PIN_IDS, REG_PIN_IDS, REG_CONF_IDS, OLD_PIN_IDS, NEW_PIN_IDS, NEW_CONF_IDS].forEach(setupPinInputs);
 }

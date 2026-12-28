@@ -48,7 +48,6 @@ async function register(page) {
     await page.locator(`#regConD${i}`).fill('1');
   }
   await page.locator('#regSubmitBtn').click();
-  await expect(page.locator('#saveDoneMsg')).toContainText('Score saved!');
 }
 
 test('a new account keeps the streak played without one', async ({ page }) => {
@@ -57,19 +56,22 @@ test('a new account keeps the streak played without one', async ({ page }) => {
   await page.goto('/');
   await page.locator('#btnSaveScore').click();
   await register(page);
+  await expect(page.locator('#saveDoneMsg')).toContainText('Score saved!');
   await expect(page.locator('#streakCount')).toHaveText('10');
   await expect.poll(() => users).toEqual({ new: { streak: 10, streak_last: TODAY } });
 });
 
-test("a new account on another player's phone starts at 1", async ({ page }) => {
-  const users = { u1: { streak: 10, streak_last: TODAY } };
-  await setUp(page, { storage: { ...FINISHED, ...ANN, quizle_streak: '10', quizle_streak_last: TODAY }, supabase: supabaseMock(users) });
+test("a new account on another player's phone doesn't get their streak", async ({ page }) => {
+  const users = { u1: { streak: 10, streak_last: '2026-03-09' } };
+  await setUp(page, { storage: { ...ANN, quizle_streak: '10', quizle_streak_last: '2026-03-09' }, supabase: supabaseMock(users) });
   await page.goto('/');
-  await page.locator('#btnSaveScore').click();
-  await page.locator('#saveSwitchBtn').click();
+  await expect(page.locator('#streakCount')).toHaveText('10');
+  await page.locator('#settingsBtn').click();
+  await page.locator('#switchPlayerBtn').click();
   await register(page);
-  await expect(page.locator('#streakCount')).toHaveText('1');
-  await expect.poll(() => users).toEqual({ u1: { streak: 10, streak_last: TODAY }, new: { streak: 1, streak_last: TODAY } });
+  await expect(page.locator('#toast')).toHaveText('Playing as Newbie');
+  await expect(page.locator('#streakCount')).toHaveText('0');
+  expect(users).toEqual({ u1: { streak: 10, streak_last: '2026-03-09' }, new: { streak: 0, streak_last: null } });
 });
 
 test('signing in as an existing player continues their own streak', async ({ page }) => {

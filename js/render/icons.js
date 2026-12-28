@@ -14,7 +14,6 @@ const SLOTS = {
   uiCelebration2:   'celebration',
   uiTrophy1:        'trophy',
   uiTrophy2:        'trophy',
-  uiUser1:          'user',
   uiTrophy3:        'trophy',
   uiPlayIcon:       'play',
   uiShareIcon:      'share',

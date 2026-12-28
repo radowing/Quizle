@@ -103,6 +103,21 @@ for (const dark of [false, true]) {
   });
 }
 
+for (const dark of [false, true]) {
+  test(`no axe violations on the account parts (${dark ? 'dark' : 'light'})`, async ({ page }) => {
+    const user = { quizle_user: JSON.stringify({ id: 'u2', username: 'bob' }) };
+    await setUp(page, { storage: { ...user, ...(dark ? { quizle_dark: '1' } : {}) }, supabase: supabase() });
+    await page.goto('/');
+    await page.locator('#settingsBtn').click();
+    await expect(page.locator('#signOutBtn')).toBeVisible();
+    expect.soft(await violations(page)).toEqual([]);
+
+    await page.locator('#changePinBtn').click();
+    await expect(page.locator('#oldPinD1')).toBeFocused();
+    expect.soft(await violations(page)).toEqual([]);
+  });
+}
+
 test('a full game by keyboard only, with ✓/✗ marks and spoken feedback', async ({ page }) => {
   await setUp(page);
   await page.goto('/');

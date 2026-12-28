@@ -775,22 +775,6 @@ body.dark .category-tab.tab--active {
   text-align: center;
 }
 
-.save-identity-wrap {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-  padding: 8px 0 4px;
-}
-
-.save-identity-icon { font-size: 2rem; line-height: 1; }
-
-.save-identity-name {
-  font-size: 1.2rem;
-  font-weight: 800;
-  color: var(--clr-text);
-}
-
 .save-user-list {
   display: flex;
   flex-direction: column;
@@ -1295,9 +1279,18 @@ hr {
   color: var(--clr-text-muted);
 }
 
-.settings-player {
-  padding-top: 16px;
+/* Two columns: who is playing and "Switch", then "Change PIN" and "Sign out" */
+.settings-account {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  column-gap: 12px;
+  margin-bottom: -8px;         /* the tall tap areas already add space */
+  padding-top: 8px;
   border-top: 1px solid var(--clr-border);
+}
+
+.settings-player {
   font-size: 0.85rem;
   color: var(--clr-text-muted);
   overflow-wrap: anywhere;
@@ -1305,6 +1298,24 @@ hr {
 
 .settings-player strong {
   color: var(--clr-text);
+}
+
+.settings-link {
+  justify-self: start;
+  min-height: 44px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--clr-accent);
+}
+
+#switchPlayerBtn,
+#signOutBtn {
+  justify-self: end;
+}
+
+.settings-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* ── LEADERBOARD CARD ──────────────────────────────────── */

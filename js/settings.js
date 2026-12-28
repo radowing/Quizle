@@ -37,11 +37,12 @@ function onEscape(e) {
   $('settingsBtn').focus();
 }
 
-/** Read on every open, so it follows sign-in and "Switch user". */
+/** Read on every open, so it follows signing in and out. */
 function renderPlayer() {
   const user = storage.getSavedUser();
-  $('settingsPlayer').classList.toggle('hidden', !user);
   $('settingsPlayerName').textContent = user?.username ?? '';
+  for (const id of ['settingsPlayer', 'switchPlayerBtn', 'changePinBtn', 'signOutBtn']) $(id).classList.toggle('hidden', !user);
+  $('signInBtn').classList.toggle('hidden', !!user);
 }
 
 // ── Theme ─────────────────────────────────────────────────
@@ -78,12 +79,20 @@ function initPacks(onPackChange) {
   });
 }
 
-/** Applies the remembered theme and wires the menu; `onPackChange` redraws the page's icons. */
-export function initSettings({ onPackChange }) {
+/**
+ * Applies the remembered theme and wires the menu. `onPackChange` redraws the
+ * page's icons; the others open or do what their button says.
+ */
+export function initSettings({ onPackChange, onSwitchPlayer, onChangePin, onSignOut }) {
   initTheme();
   initPacks(onPackChange);
   initReminder();
   $('settingsBtn').addEventListener('click', () => toggleMenu(!isOpen()));
+  for (const [id, action] of [
+    ['signInBtn', onSwitchPlayer], ['switchPlayerBtn', onSwitchPlayer], ['changePinBtn', onChangePin], ['signOutBtn', onSignOut],
+  ]) {
+    $(id).addEventListener('click', () => { toggleMenu(false); action(); });
+  }
   document.addEventListener('click', closeFromOutside);
   document.addEventListener('focusin', closeFromOutside);
   document.addEventListener('keydown', onEscape);

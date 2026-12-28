@@ -105,3 +105,39 @@ end
 $$;
 
 rollback;
+
+-- change_pin: right PIN, wrong PIN, a new "PIN" that isn't a hash, the lock
+do $$
+declare
+  old_hash constant text := repeat('a', 64);
+  new_hash constant text := repeat('b', 64);
+begin
+  update public.users set pin_hash = old_hash, pin_failures = 0, pin_locked_until = null where username = 'Cleo';
+  set local role anon;
+
+  if (public.change_pin('cleo', new_hash, old_hash) ->> 'ok')::boolean then
+    raise exception 'change_pin accepts a wrong PIN';
+  end if;
+  begin
+    perform public.change_pin('cleo', old_hash, '1234');
+    raise exception 'change_pin stores something that is not a hash';
+  exception when raise_exception then
+    if sqlerrm not like 'The new PIN must be%' then raise; end if;
+  end;
+  if not (public.change_pin('cleo', old_hash, new_hash) ->> 'ok')::boolean then
+    raise exception 'change_pin refuses the right PIN';
+  end if;
+  if not (public.check_pin('cleo', new_hash) ->> 'ok')::boolean
+     or (public.check_pin('cleo', old_hash) ->> 'ok')::boolean then
+    raise exception 'the PIN did not change';
+  end if;
+
+  for i in 1..5 loop perform public.change_pin('cleo', old_hash, old_hash); end loop;
+  if public.change_pin('cleo', new_hash, old_hash) ->> 'locked_until' is null then
+    raise exception 'change_pin does not lock after 5 wrong PINs';
+  end if;
+
+  reset role;
+  update public.users set pin_failures = 0, pin_locked_until = null where username = 'Cleo';
+end
+$$;

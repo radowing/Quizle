@@ -8,7 +8,7 @@ Which style a new action gets. Reuse these classes before writing new CSS.
 | Outlined | `.lb-past-btn` | Useful, but secondary: more content if you want it | Past Leaderboards |
 | Dashed | `.save-create-btn` | Adding something that isn't in the list above it | + New player |
 | Round icon | `.lb-btn`, `.back-btn` | Navigation, always in the same place | Back, statistics, leaderboard, settings |
-| Text link | `.save-switch-link` | A way out for the few people the screen doesn't fit | Not you? Switch player |
+| Text link | `.save-switch-link`, `.settings-link` | A way out for the few people the screen doesn't fit, or a rare action in the settings | Not on the list? Sign in by name, Sign out |
 | Switch | `.settings-switch` | Turning one thing on or off, in the settings | Daily reminder |
 
 To pick between equal options (Light or Dark), use the settings' segmented control (`.settings-theme`), not a switch.
