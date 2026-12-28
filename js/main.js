@@ -22,6 +22,7 @@ import {
 } from './leaderboard.js';
 import { initSaveFlow, refreshSaveDoneIcon } from './save-flow.js';
 import { initNextQuiz } from './next-quiz.js';
+import { limitSplash, hideSplash } from './splash.js';
 import { openStats, closeStats, refreshStats } from './stats-screen.js';
 
 // ── Icon pack change ─────────────────────────────────────
@@ -105,6 +106,7 @@ function bindEvents() {
 }
 
 async function init() {
+  limitSplash();
   initIconPack();
   bindEvents();
   initSettings({ onPackChange: redrawIcons });
@@ -127,6 +129,7 @@ async function init() {
   syncReminder(); // non-blocking too
 
   await loadQuiz();
+  hideSplash(); // onto the intro, the results, or the retry button
 }
 
 init();

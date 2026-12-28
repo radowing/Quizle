@@ -277,6 +277,40 @@ body.dark .streak-count {
   padding: 24px 20px;
 }
 
+/* ── SPLASH ────────────────────────────────────────────── */
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;              /* above the header and the toast */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--clr-bg);
+}
+
+/* The logo stands still, and its light breathes */
+.splash-logo {
+  fill: var(--clr-text);
+  animation: splashBreathe 0.8s ease-in-out infinite alternate;
+}
+
+.splash--done {
+  pointer-events: none;
+  animation: splashLeave 0.3s ease-out both;
+}
+
+@keyframes splashBreathe {
+  from {
+    opacity: 0.44;
+  }
+}
+
+@keyframes splashLeave {
+  to {
+    opacity: 0;
+  }
+}
+
 /* ── LOADING SCREEN ────────────────────────────────────── */
 #screenLoading.screen--active {
   display: flex;

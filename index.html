@@ -31,6 +31,18 @@
 </head>
 
 <body>
+  <!-- The saved theme (js/settings.js), before anything is drawn -->
+  <script>if (localStorage.getItem('quizle_dark') === '1') document.body.classList.add('dark');</script>
+
+  <!-- ─── SPLASH ─────────────────────────────────────────────────────────── -->
+  <!-- Covers the page until js/splash.js takes it away. Screen readers hear the loading screen's text instead. -->
+  <div class="splash" id="splash" aria-hidden="true">
+    <svg class="splash-logo" viewBox="136 134 240 240" width="80" height="80">
+      <path fill-rule="evenodd" d="M141 254a115 114 0 1 0 230 0a115 114 0 1 0-230 0zM186 254.3a70 71.5 0 1 0 140 0a70 71.5 0 1 0-140 0z" />
+      <path d="M282.5 262.5L368.5 345L340 374L254 291.5z" />
+    </svg>
+  </div>
+
   <!-- ─── HEADER ─────────────────────────────────────────────────────────── -->
   <header class="site-header">
     <div class="header-inner">
