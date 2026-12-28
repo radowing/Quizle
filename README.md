@@ -67,6 +67,7 @@ One of the question sources, The Trivia API, is free for **non-commercial use on
 | `js/next-quiz.js` | The countdown to the next quiz on the results screen |
 | `js/settings.js` | The settings menu: theme, icon pack, daily reminder, who is playing |
 | `js/reminder.js`, `sw.js` | The daily reminder: this device's push subscription, and the service worker that shows the notification |
+| `js/splash.js` | The logo that covers the page while the app opens |
 | `js/render/`, `js/ui.js` | The screens, and small DOM helpers (focus, toasts, screen-reader announcements) |
 | `questions/` | One file per day, `YYYY-MM-DD.json` |
 | `bank/` | The local question banks |

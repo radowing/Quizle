@@ -3,6 +3,7 @@
 export const QUESTIONS_DIR     = 'questions';     // per-day JSON files: questions/YYYY-MM-DD.json
 export const AUTO_ADVANCE_MS   = 1500;            // delay before auto-advancing after an answer
 export const TOAST_DURATION_MS = 2500;            // how long a toast notification stays visible
+export const SPLASH_MAX_MS     = 3000;            // longest the splash covers a slow start
 export const ACTIVE_USER_DAYS  = 30;              // look-back window for "active users" in the Save flow
 
 // Public half of the key that signs push notifications (scripts/generate-vapid-keys.js)
