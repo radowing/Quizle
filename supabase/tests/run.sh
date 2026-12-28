@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Tests the migrations on a local PostgreSQL, for both likely
 # column types. Needs psql and a server reachable with the PG* variables
-# (CI uses a postgres service container).
+# (CI uses a postgres service container), and node for the restore.
 #   bash supabase/tests/run.sh
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -27,6 +27,8 @@ run_variant() {
   if echo "$checks" | grep -q '|f$'; then
     echo "❌ checks failed"; exit 1
   fi
+  "${PSQL[@]}" -f ../checks/describe_tables.sql > /dev/null
+  bash restore_test.sh
 }
 
 run_variant uuid   'uuid primary key default gen_random_uuid()'          date

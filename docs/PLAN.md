@@ -26,8 +26,8 @@ Phases 1–11 and the README refresh are done (short notes below). Phases 10–1
 |---|---|---|---|---|
 | 10 | Streak, progress and midnight bugs | `fix/streaks-and-lost-answers` | Opus 5.6 | ✅ Done |
 | 11 | Four weeks of questions, Food & Drink | `feat/question-stock` | Opus 5.6 | ✅ Done |
-| 12 | Database backup | `chore/database-backup` | Opus 5.6 | Next |
-| 13 | Account in the settings, automatic save | `feat/account-and-auto-save` | Opus 5.6 | Ready |
+| 12 | Database backup | `chore/database-backup` | Opus 5.6 | Backup done; table definitions waiting for the owner |
+| 13 | Account in the settings, automatic save | `feat/account-and-auto-save` | Opus 5.6 | Next |
 | 14 | Phone back button | `feat/back-button` | Opus 5.6 | Ready |
 | 15 | World Cup skin out, Inter self-hosted | `chore/lighter-page` | Sonnet 5.6 | Ready |
 | 16 | The Q as the score on the results | `feat/results-q` | Sonnet 5.6 | Ready |
@@ -37,9 +37,8 @@ Phases 1–11 and the README refresh are done (short notes below). Phases 10–1
 
 ## Phase 12 — Database backup
 
-- The definitions of `users` and `scores` exist only in the dashboard. Give the owner a query to run there and commit the result as a baseline schema (`supabase/schema.sql`), used by `supabase/tests/run.sh` instead of its stand-in if it fits.
-- A weekly GitHub Action saves players, streaks and scores as a workflow artifact (90 days), and a script puts them back. It reads only what the publishable key can already read, so it needs no secrets.
-- **Never the PINs** (owner's decision): the repository is public, and a `pin_hash` is as good as the PIN. After a disaster every player chooses a new one.
+- **Done:** `backup-database.yml` saves players, streaks and scores every Monday as an artifact (90 days), without the PINs (owner's decision: the repository is public, and a `pin_hash` is as good as the PIN). `scripts/restore-database.js` turns one into SQL, tested in `supabase/tests/restore_test.sh`. How to use both is in the README.
+- **Left:** the definitions of `users` and `scores` exist only in the dashboard, and a restore into a new project needs them. The owner runs `supabase/checks/describe_tables.sql` in the SQL Editor and sends the text back. Write `supabase/schema.sql` from it, use it in `supabase/tests/run.sh` instead of the stand-in, and drop the variant that doesn't match. Seen through the API: both ids are `uuid`, `played_at` is a `date`, `created_at` has no time zone.
 
 ## Phase 13 — Account in the settings, automatic save
 

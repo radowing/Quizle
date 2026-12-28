@@ -183,6 +183,15 @@ curl -X PATCH "https://<project>.supabase.co/rest/v1/users?username_normalized=e
 
 `bash supabase/tests/run.sh` tries every migration on a local PostgreSQL against a stand-in schema (two column-type variants, more than 1000 seeded scores, each migration run twice) and checks the results, privileges and PIN lock included. It needs `psql` and the usual `PG*` variables; CI uses a `postgres:15` service.
 
+### Backups
+Supabase's free plan keeps no backups, so a GitHub Action (`.github/workflows/backup-database.yml`) saves the players, streaks and scores every Monday. The file is on the run's page (**Actions → Back Up Database →** a run **→ Artifacts**) for 90 days. It holds only what the publishable key can read anyway, so it needs no secret, and **never the PINs**. The devices with a daily reminder aren't in it either: people turn it on again.
+
+To put a backup back:
+```bash
+node scripts/restore-database.js quizle-backup-2026-12-28.json 4821 > restore.sql
+```
+Paste `restore.sql` into the **SQL Editor** and press **Run**. It adds what's missing and changes nothing that's there. `4821` becomes the PIN of every player it brings back; people who are already signed in on their phone stay signed in.
+
 ### Daily reminder
 `push_subscriptions` holds the devices with the reminder on; the public key can't read it. A `pg_cron` job calls the `daily-reminder` Edge Function at 20:00, and `claim_due_reminders()` hands it the devices that haven't played yet, each one once a day. To set it up:
 1. **Edge Functions → Secrets:** add `VAPID_PRIVATE_KEY`. `node scripts/generate-vapid-keys.js` makes a pair; the public half goes in `js/config.js`.

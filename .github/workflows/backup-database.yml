@@ -1,0 +1,38 @@
+# Weekly backup of the database: players, streaks and scores, without PINs.
+# It holds only what the app's public key can read, so it needs no secret.
+# The file stays in the run's page for 90 days: Actions → Back Up Database →
+# a run → Artifacts. To put one back: README, "Backups".
+name: Back Up Database
+
+on:
+  schedule:
+    # Every Monday at 02:17 UTC, after the week's last scores
+    - cron: '17 2 * * 1'
+  workflow_dispatch:
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Read the database
+        run: node scripts/backup-database.js
+
+      - name: Keep the file
+        uses: actions/upload-artifact@v4
+        with:
+          name: quizle-backup
+          path: quizle-backup-*.json
+          retention-days: 90
+          if-no-files-found: error
