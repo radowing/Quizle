@@ -39,3 +39,22 @@ test('the service worker shows the reminder for an empty push', async ({ page, c
     expect(shown).toEqual([['A new quiz', 'is waiting for you 🔥', 'daily-reminder', '/assets/badge-96.png', true]]);
   }).toPass({ timeout: 10_000 });
 });
+
+test('tapping the reminder tells an open page to show today', async ({ page, context }) => {
+  await context.grantPermissions(['notifications']);
+  await setUp(page);
+  await page.goto('/');
+  const started = context.waitForEvent('serviceworker');
+  await page.evaluate(async () => {
+    window.__messages = [];
+    navigator.serviceWorker.addEventListener('message', e => window.__messages.push(e.data));
+    await navigator.serviceWorker.register('/sw.js');
+    await navigator.serviceWorker.ready;
+  });
+  // Stands in for the tap: the browser gives tests no way to click a notification
+  await (await started).evaluate(() => {
+    const tap = Object.assign(new Event('notificationclick'), { notification: { close() {} }, waitUntil: p => p.catch(() => {}) });
+    self.dispatchEvent(tap);
+  });
+  await expect.poll(() => page.evaluate(() => window.__messages)).toEqual(['open-today']);
+});

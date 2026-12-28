@@ -45,13 +45,20 @@ function renderPlayer() {
 }
 
 // ── Theme ─────────────────────────────────────────────────
+const BAR_COLORS = { light: '#ffffff', dark: '#1c1c1a' }; // the header's; index.html sets the first one
+
+function applyTheme(dark) {
+  document.body.classList.toggle('dark', dark);
+  document.querySelector('meta[name="theme-color"]').content = dark ? BAR_COLORS.dark : BAR_COLORS.light;
+}
+
 function initTheme() {
   const isDark = storage.isDarkTheme();
-  document.body.classList.toggle('dark', isDark);
+  applyTheme(isDark);
   $(isDark ? 'themeDark' : 'themeLight').checked = true;
   $('themeOptions').addEventListener('change', e => {
     const dark = e.target.value === 'dark';
-    document.body.classList.toggle('dark', dark);
+    applyTheme(dark);
     storage.storeDarkTheme(dark);
   });
 }

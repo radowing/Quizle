@@ -7,7 +7,7 @@ import { state, countCorrect, buildAnswersFromScore } from './state.js';
 import { getTodayKey } from './dates.js';
 import { getSupabase, rpc, supabaseErrorMessage } from './supabase.js';
 import * as storage from './storage.js';
-import { hasSavedToday, updateStreakInSupabase } from './progress.js';
+import { hasSavedToday, syncStreak } from './progress.js';
 import { getIcon } from './icons.js';
 import { syncReminder } from './reminder.js';
 import { preloadLeaderboards } from './leaderboard.js';
@@ -229,6 +229,7 @@ async function trySaveScore(user) {
       storage.markSaved(today);
       storage.markCrossDevice(today);
       storage.storeAnswers(today, state.answers);
+      await syncStreak(user, today); // the player may be new on this device
       showSaveDone(false, user, 0);
       return;
     }
@@ -238,7 +239,7 @@ async function trySaveScore(user) {
     if (error) throw error;
     storage.markSaved(today);
     preloadLeaderboards({ fresh: true }); // with the new score, for "View Leaderboard"
-    await updateStreakInSupabase(user); // sync streak now that the user is confirmed logged in
+    await syncStreak(user, today); // now that the user is confirmed logged in
     showSaveDone(true, user, totalCorrect);
   } catch (e) {
     showToast(supabaseErrorMessage(e, 'Could not save score. Try again.'), true);
@@ -271,7 +272,7 @@ export function initSaveFlow({ onShowResults, onOpenLeaderboard }) {
   $('btnSaveScore').addEventListener('click', openSaveFlow);
   $('saveBackBtn').addEventListener('click', onShowResults);
   $('saveConfirmBtn').addEventListener('click', () => trySaveScore(storage.getSavedUser()));
-  $('saveSwitchBtn').addEventListener('click', async () => { storage.clearUser(); await loadSaveUserList(); });
+  $('saveSwitchBtn').addEventListener('click', loadSaveUserList); // the old player stays until the new one signs in
   $('saveFindBtn').addEventListener('click', () => {
     $('findUsername').value = '';
     clearPinInputs(FIND_PIN_IDS);

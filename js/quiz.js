@@ -1,8 +1,8 @@
 // Loading the day's quiz and playing it.
 
-import { $, showScreen } from './ui.js';
+import { $, showScreen, isScreenActive } from './ui.js';
 import { QUESTIONS_DIR, AUTO_ADVANCE_MS } from './config.js';
-import { state, buildAnswersFromScore } from './state.js';
+import { state, countAnswered, buildAnswersFromScore } from './state.js';
 import { getTodayKey } from './dates.js';
 import { resolveEditions } from './editions.js';
 import { fetchScoreForDay } from './supabase.js';
@@ -13,6 +13,9 @@ import { renderIntroScreen } from './render/intro.js';
 import { renderCategoryTabs, renderCategoryBanner, renderProgress, renderQuestion, revealAnswer } from './render/game.js';
 import { renderResults } from './render/results.js';
 import { preloadLeaderboards } from './leaderboard.js';
+import { isNewDay, openNewDay } from './next-quiz.js';
+
+let advanceTimer = null; // shows the next question, or the results, after an answer
 
 function showLoadingState(failed) {
   $('loadingSpinner').classList.toggle('hidden', failed);
@@ -112,6 +115,12 @@ export async function loadQuiz() {
 
   // Resume where a refreshed page left off
   loadProgress();
+  if (countAnswered(state.answers) >= state.totalQ) {
+    // Closed right after the last answer, before v21 saved that as finished
+    finishQuiz();
+    showResults();
+    return;
+  }
   if (state.answers.some(arr => arr.length > 0)) {
     for (let ci = 0; ci < state.totalCats; ci++) {
       if ((state.answers[ci] || []).length < state.qPerCat) {
@@ -143,12 +152,29 @@ export function goHome() {
   }
 }
 
+/** The Start button: today's quiz, even if the page was opened on an earlier day. */
 export function startQuiz() {
+  if (isNewDay() && navigator.onLine) openNewDay();
+  else continueQuiz();
+}
+
+/** Opens the game at the next open question, or the results after the last one. */
+export function continueQuiz() {
+  clearTimeout(advanceTimer);
+  if (state.isFinished) {
+    showResults();
+    return;
+  }
   showScreen('game');
   renderCategoryTabs();
   renderCategoryBanner();
   renderProgress();
   renderQuestion(onAnswer);
+}
+
+function finishQuiz() {
+  state.isFinished = true;
+  saveProgress();
 }
 
 function onAnswer(selectedIdx, correctIdx, clickedBtn) {
@@ -158,32 +184,25 @@ function onAnswer(selectedIdx, correctIdx, clickedBtn) {
 
   renderCategoryTabs();
   renderProgress();
-  saveProgress();
 
-  // Auto-advance after a brief pause so the player can see the result
-  setTimeout(onNext, AUTO_ADVANCE_MS);
+  // The game moves on at once, so nothing is lost or asked twice if the player
+  // leaves now. Only the screen waits, so they can see the result.
+  if (nextQuestion()) saveProgress();
+  else finishQuiz();
+  advanceTimer = setTimeout(() => {
+    if (isScreenActive('game')) continueQuiz();
+  }, AUTO_ADVANCE_MS);
 }
 
-function onNext() {
-  const isLastQ   = state.qIndex   === state.qPerCat   - 1;
-  const isLastCat = state.catIndex === state.totalCats - 1;
-
-  if (isLastQ && isLastCat) {
-    state.isFinished = true;
-    saveProgress();
-    showResults();
-    return;
-  }
-
-  if (isLastQ) {
+/** Moves the state to the next question. Returns false after the last one. */
+function nextQuestion() {
+  if (state.qIndex < state.qPerCat - 1) {
+    state.qIndex++;
+  } else if (state.catIndex < state.totalCats - 1) {
     state.catIndex++;
     state.qIndex = 0;
   } else {
-    state.qIndex++;
+    return false;
   }
-
-  renderCategoryTabs();
-  renderCategoryBanner();
-  renderProgress();
-  renderQuestion(onAnswer);
+  return true;
 }

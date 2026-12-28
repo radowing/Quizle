@@ -50,9 +50,9 @@ test('gives way to the retry button when the questions fail to load', async ({ p
   await expect(page.locator('#loadingRetryBtn')).toBeVisible();
 });
 
-for (const [theme, storage, background] of /** @type {const} */ ([
-  ['light', {}, 'rgb(247, 247, 245)'],
-  ['dark', { quizle_dark: '1' }, 'rgb(17, 17, 16)'],
+for (const [theme, storage, background, bar] of /** @type {const} */ ([
+  ['light', {}, 'rgb(247, 247, 245)', '#ffffff'],
+  ['dark', { quizle_dark: '1' }, 'rgb(17, 17, 16)', '#1c1c1a'],
 ])) {
   test(`is ${theme} from the first thing drawn`, async ({ page }) => {
     await setUp(page, { storage });
@@ -60,6 +60,7 @@ for (const [theme, storage, background] of /** @type {const} */ ([
     await page.goto('/');
     await expect(page.locator('#splash')).toBeVisible();
     await expect(page.locator('#splash')).toHaveCSS('background-color', background);
+    await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute('content', bar);
   });
 }
 
