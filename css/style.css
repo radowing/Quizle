@@ -761,6 +761,9 @@ body.dark .category-tab.tab--active {
   letter-spacing: 0.01em;
 }
 
+/* Wraps as a whole: the parenthesis moves to its own line when the note doesn't fit on one. */
+.cross-device-note span { display: inline-block; }
+
 .results-actions {
   display: flex;
   flex-wrap: wrap;

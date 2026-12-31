@@ -54,7 +54,7 @@ export function renderResults() {
     todayData.categories.forEach(cat => catEl.appendChild(categoryRow(cat, '', '—')));
     const note = document.createElement('p');
     note.className   = 'cross-device-note';
-    note.textContent = 'Detailed breakdown unavailable (saved from another device).';
+    note.innerHTML   = 'Detailed breakdown unavailable <span>(saved from another device).</span>';
     catEl.appendChild(note);
   } else {
     catResults.forEach(({ cat, catAnswers, cc }) => {
